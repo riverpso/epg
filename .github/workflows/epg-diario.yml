@@ -260,7 +260,9 @@ jobs:
           python3 - <<'PY'
           import json
           d = json.load(open("automation/last-run.json", encoding="utf-8"))
-          if d.get("resultado") != "ok":
+          if d.get("resultado") == "parcial":
+              print("::warning::Publicação parcial: EPG único anterior mantido e válido, com ficheiros publicados nesta execução; ver automation/last-run.json")
+          elif d.get("resultado") != "ok":
               print("::error::EPG único mantido sem publicar nesta execução; ver automation/last-run.json")
               raise SystemExit(1)
           print("EPG único publicado:", d["ficheiros"]["epg.xml.gz"].get("canais_publicados"), "canais")
