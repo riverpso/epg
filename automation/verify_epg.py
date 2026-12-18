@@ -71,6 +71,11 @@ def analisar(path):
         for _ev, el in ET.iterparse(f, events=("end",)):
             if el.tag == "channel":
                 ic = el.find("icon")
+                if not el.get("id"):
+                    ids_repetidos += 0  # canal sem id: registado abaixo
+                    canais.setdefault("", {"nome": "", "icone": None})
+                    el.clear()
+                    continue
                 if el.get("id") in canais:
                     ids_repetidos += 1
                 canais[el.get("id")] = {
@@ -141,7 +146,15 @@ def main():
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
-    res = analisar(args.ficheiro)
+    try:
+        res = analisar(args.ficheiro)
+    except Exception as exc:
+        saida = {"ficheiro": os.path.basename(args.ficheiro),
+                 "ok": False,
+                 "falhas": [f"erro de leitura do ficheiro: "
+                            f"{type(exc).__name__}: {exc}"]}
+        print(json.dumps(saida, ensure_ascii=False, indent=1))
+        sys.exit(1)
     canais = res.pop("_canais")
     res["ficheiro"] = os.path.basename(args.ficheiro)
     res["bytes"] = os.path.getsize(args.ficheiro)
@@ -169,7 +182,12 @@ def main():
     ant_canais = args.prev_canais
     ant_programas = args.prev_programas
     if ant_canais is None and args.prev and os.path.exists(args.prev):
-        ant = analisar(args.prev)
+        try:
+            ant = analisar(args.prev)
+        except Exception as exc:
+            falhas.append(f"ficheiro anterior ilegível: "
+                          f"{type(exc).__name__}: {exc}")
+            ant = {"canais": 0, "programas": 0}
         ant_canais = ant["canais"]
         ant_programas = ant["programas"]
     if ant_canais:
