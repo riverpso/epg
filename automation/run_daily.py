@@ -112,7 +112,7 @@ def verificar(caminho, prev=None, max_drop=0.20, logos=False,
         dados = json.loads(r.stdout)
     except Exception:
         dados = {"ok": False, "falhas": [f"verificação sem saída: "
-                                         f"{r.stderr[-600:]}"]}
+                                         f"{r.stderr[:300]}"]}
     return dados
 
 
@@ -929,9 +929,6 @@ def main():
         "logos_alteracoes_evitadas": logos_alteracoes_evitadas,
         "logos_novos": logos_novos,
         "resultado": "ok" if "epg.xml.gz" in publicados else
-                     "parcial" if publicados and
-                     resultados.get("epg.xml.gz", {}).get(
-                         "canais_publicados") else
                      "epg-unico-mantido",
     }
     with open(os.path.join(AUT, "last-run.json"), "w",

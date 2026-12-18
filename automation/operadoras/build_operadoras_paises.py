@@ -333,14 +333,7 @@ def resolver_nomes_duplicados(canais_finais):
                               re.sub(r"\.[a-z]{2,3}$", "", c["id"]))
                 token = m.group(1) if m else \
                     re.sub(r"[^A-Za-z0-9]+", " ", c["id"]).strip()
-                # token distintivo sem palavras de qualidade:
-                # nome de exibição sem HD, SD ou UHD final
-                token = " ".join(
-                    t for t in token.split()
-                    if t.upper() not in ("HD", "SD", "UHD", "4K",
-                                         "FHD"))
-                novo = sem_sufixo_qualidade(
-                    f"{c['nome']} {token}".strip())
+                novo = f"{c['nome']} {token}".strip()
                 registo.append({"id": c["id"], "de": c["nome"],
                                 "para": novo})
                 c["nome"] = novo
@@ -531,7 +524,7 @@ def construir(slug):
     for c in canais_finais:
         ch = ET.SubElement(tv, "channel", {"id": c["id"]})
         dn = ET.SubElement(ch, "display-name", {"lang": c["lang"]})
-        dn.text = sem_sufixo_qualidade(c["nome"])
+        dn.text = c["nome"]
     for c in canais_finais:
         for st, sp, p in progs_finais[c["id"]]:
             q = copy.deepcopy(p)

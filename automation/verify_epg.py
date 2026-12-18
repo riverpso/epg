@@ -71,11 +71,6 @@ def analisar(path):
         for _ev, el in ET.iterparse(f, events=("end",)):
             if el.tag == "channel":
                 ic = el.find("icon")
-                if not el.get("id"):
-                    ids_repetidos += 0  # canal sem id: registado abaixo
-                    canais.setdefault("", {"nome": "", "icone": None})
-                    el.clear()
-                    continue
                 if el.get("id") in canais:
                     ids_repetidos += 1
                 canais[el.get("id")] = {
@@ -146,15 +141,7 @@ def main():
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
-    try:
-        res = analisar(args.ficheiro)
-    except Exception as exc:
-        saida = {"ficheiro": os.path.basename(args.ficheiro),
-                 "ok": False,
-                 "falhas": [f"erro de leitura do ficheiro: "
-                            f"{type(exc).__name__}: {exc}"]}
-        print(json.dumps(saida, ensure_ascii=False, indent=1))
-        sys.exit(1)
+    res = analisar(args.ficheiro)
     canais = res.pop("_canais")
     res["ficheiro"] = os.path.basename(args.ficheiro)
     res["bytes"] = os.path.getsize(args.ficheiro)
@@ -179,54 +166,10 @@ def main():
     if res["programas_stop_invalido"] > 0:
         falhas.append(f"{res['programas_stop_invalido']} programas com "
                       f"stop inválido")
-    # Regras de nomes e de entradas por operadora: nome de
-    # exibição sem HD, SD ou UHD final; no EPG único, nome de
-    # exibição diferente do identificador técnico e entradas
-    # de operadora com logótipo da pasta da própria operadora.
-    import re as _re
-    nomes_qualidade = []
-    nomes_tecnicos = []
-    entradas_pacote_errado = []
-    for _cid, _v in canais.items():
-        _nome = (_v.get("nome") or "").strip()
-        if _re.search(r"(?i)\b(HD|SD|UHD)\s*$", _nome) or (
-                _nome == _cid and
-                _re.search(r"(?i)[.](HD|SD|UHD)[.]", _nome)):
-            nomes_qualidade.append(_cid)
-        if res["ficheiro"] == "epg.xml.gz":
-            if _nome == _cid:
-                nomes_tecnicos.append(_cid)
-            _m = _re.search(
-                r"(?i)[.](nos|digi|claro|oi|sky)[.](pt|br)$", _cid)
-            if _m:
-                _op = _m.group(1).lower()
-                _ic = _v.get("icone") or ""
-                _mp = _re.search(r"/logos/([^/]+)/", _ic)
-                if not _mp or _mp.group(1) != _op:
-                    entradas_pacote_errado.append(_cid)
-    res["nomes_com_qualidade_final"] = len(nomes_qualidade)
-    res["nomes_tecnicos"] = len(nomes_tecnicos)
-    res["entradas_operadora_pacote_errado"] = \
-        len(entradas_pacote_errado)
-    if nomes_qualidade:
-        falhas.append(f"{len(nomes_qualidade)} nomes de exibição "
-                      f"com HD, SD ou UHD final")
-    if nomes_tecnicos:
-        falhas.append(f"{len(nomes_tecnicos)} nomes de exibição "
-                      f"iguais ao identificador técnico")
-    if entradas_pacote_errado:
-        falhas.append(f"{len(entradas_pacote_errado)} entradas de "
-                      f"operadora sem logótipo da pasta da "
-                      f"operadora")
     ant_canais = args.prev_canais
     ant_programas = args.prev_programas
     if ant_canais is None and args.prev and os.path.exists(args.prev):
-        try:
-            ant = analisar(args.prev)
-        except Exception as exc:
-            falhas.append(f"ficheiro anterior ilegível: "
-                          f"{type(exc).__name__}: {exc}")
-            ant = {"canais": 0, "programas": 0}
+        ant = analisar(args.prev)
         ant_canais = ant["canais"]
         ant_programas = ant["programas"]
     if ant_canais:

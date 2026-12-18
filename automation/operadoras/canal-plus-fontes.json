@@ -5,32 +5,26 @@
   "dias": 8
  },
  "canais_grelha": 368,
- "canais_com_programas": 6,
- "programas": 507,
- "com_resumo": 434,
+ "canais_com_programas": 4,
+ "programas": 374,
+ "com_resumo": 314,
  "com_categoria": 187,
- "com_creditos": 94,
+ "com_creditos": 93,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
   "guide-op-canal-plus-batch-02.xml",
-  "guide-op-canal-plus-batch-03.xml",
-  "guide-op-canal-plus-batch-08.xml",
-  "guide-op-canal-plus-batch-13.xml",
   "guide-op-canal-plus-batch-17.xml",
   "guide-op-canal-plus.xml"
  ],
  "fonte_por_canal": {
   "AlJazeera.qa@English": "pool+recolha-fresca",
   "DasErste.de@SD": "pool",
-  "Eurosport360HD7.fr@SD": "recolha-fresca",
-  "Eurosport360HD8.fr@SD": "recolha-fresca",
   "RFMTV.fr@SD": "pool+recolha-fresca",
   "RMCDecouverte.fr@SD": "pool+recolha-fresca"
  },
  "fontes_contadas": {
   "pool+recolha-fresca": 3,
-  "pool": 1,
-  "recolha-fresca": 2
+  "pool": 1
  },
  "canais_fora": [
   {
@@ -1324,6 +1318,16 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "EUROSPORT 360 7",
+   "id": "Eurosport360HD7.fr@SD",
+   "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "EUROSPORT 360 8",
+   "id": "Eurosport360HD8.fr@SD",
+   "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "FRANCE 2",
    "id": "France2.fr@SD",
    "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1846,9 +1850,9 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 2,
-  "removidos_duplicados": 316,
-  "removidos_invalidos": 14419,
+  "removidos_sobreposicao": 3,
+  "removidos_duplicados": 184,
+  "removidos_invalidos": 14366,
   "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [],
@@ -1871,7 +1875,17 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-02.xml",
-   "estado": "falha-zero-reposta",
+   "estado": "falha-zero-sem-anterior",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
+   "guia": "guide-op-canal-plus-batch-03.xml",
+   "estado": "falha-zero-sem-anterior",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
+   "guia": "guide-op-canal-plus-batch-03.xml",
+   "estado": "falha-zero-sem-anterior",
    "mensagem": "recolha terminou com zero programas"
   },
   {
@@ -1950,6 +1964,11 @@
    "mensagem": "recolha terminou com zero programas"
   },
   {
+   "guia": "guide-op-canal-plus-batch-08.xml",
+   "estado": "falha-zero-sem-anterior",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
    "guia": "guide-op-canal-plus-batch-09.xml",
    "estado": "falha-zero-sem-anterior",
    "mensagem": "recolha terminou com zero programas"
@@ -2006,6 +2025,21 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-12.xml",
+   "estado": "falha-zero-sem-anterior",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
+   "guia": "guide-op-canal-plus-batch-13.xml",
+   "estado": "falha-zero-sem-anterior",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
+   "guia": "guide-op-canal-plus-batch-13.xml",
+   "estado": "falha-zero-sem-anterior",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
+   "guia": "guide-op-canal-plus-batch-13.xml",
    "estado": "falha-zero-sem-anterior",
    "mensagem": "recolha terminou com zero programas"
   },
@@ -2056,7 +2090,7 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-17.xml",
-   "estado": "falha-zero-reposta",
+   "estado": "falha-zero-sem-anterior",
    "mensagem": "recolha terminou com zero programas"
   },
   {

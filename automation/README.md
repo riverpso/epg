@@ -136,26 +136,6 @@ Regras registadas. A automação aplica-as sem as reabrir:
   operadora, em todas as entradas. A distinção de operadora fica
   apenas no identificador técnico do canal e no nome do ficheiro
   de logótipo na pasta da operadora.
-- Nome de exibição sem HD, SD ou UHD final em todos os
-  ficheiros publicados, incluindo nomes derivados de
-  identificadores técnicos e tokens distintivos de nomes
-  duplicados. Perante nome igual ao identificador técnico, o
-  nome de exibição deriva do identificador sem sufixo de país,
-  sem segmento de operadora e sem segmentos de qualidade:
-  SIC Replay e SIC Alta Definição ficam com esses nomes, sem
-  operadora e sem identificador.
-- Entradas de operadora já presentes na construção combinada
-  ficam com nome de exibição e logótipo substituídos na etapa
-  das entradas: logótipo a cores próprio da pasta da
-  operadora, zero logótipos brancos de outro pacote nas
-  entradas a cores.
-- Canais Pluto do ficheiro separado apontam para
-  `logos/pluto-branco` no EPG único, sem excepções por canal
-  fundido em linear.
-- A verificação `automation/verify_epg.py` reprova nomes com
-  HD, SD ou UHD final, nomes iguais ao identificador técnico
-  no EPG único e entradas de operadora sem logótipo da pasta
-  da operadora.
 - As entradas Vodafone mantêm os logótipos brancos actuais,
   intactos, sem substituição. As entradas Pluto TV mantêm os
   logótipos brancos corrigidos sem marca Pluto TV, intactos.
