@@ -502,12 +502,44 @@ def main():
     # entradas de operadora (a predefinida é a entrada base:
     # Vodafone em Portugal, Vivo no Brasil)
     entradas_op = {} # novo cid -> {nome, url, op, base}
+
+    def _cobertura_desc(progs):
+        total = len(progs)
+        if not total:
+            return (0, 0)
+        com = 0
+        for (_s, _e, _xml) in progs:
+            try:
+                _el = ET.fromstring(_xml)
+            except ET.ParseError:
+                continue
+            if any((d.text or "").strip()
+                   for d in _el.findall("desc")):
+                com += 1
+        return (com, total)
+
     for op in ("nos", "digi", "claro", "oi", "sky"):
         sufixo = ".pt" if op in OPS_PT else ".br"
         for ocid in op_canais[op]:
             base = base_de(op, ocid)
             novo_id = base[: -len(sufixo)] + f".{op}" + sufixo
             if novo_id in entradas_op:
+                # variantes da mesma operadora para a mesma
+                # base: os programas da entrada vêm da
+                # variante com mais resumos no candidato
+                # completo da operadora; identificador,
+                # nome e logótipo ficam os da primeira
+                if op in OPS_PT:
+                    _actual = entradas_op[novo_id]
+                    _com_a, _tot_a = _cobertura_desc(
+                        op_progs[op].get(_actual["ocid"], []))
+                    _com_n, _tot_n = _cobertura_desc(
+                        op_progs[op].get(ocid, []))
+                    _frac_a = _com_a / _tot_a if _tot_a else 0
+                    _frac_n = _com_n / _tot_n if _tot_n else 0
+                    if (_frac_n, _com_n) > (_frac_a, _com_a):
+                        _actual["ocid"] = ocid
+                        contagens["variante_rica_pt"] += 1
                 continue
             # identificador pré-existente em canais é entrada
             # restaurada: o registo fresco substitui os
@@ -617,13 +649,28 @@ def main():
             progs = list(op_progs["vodafone"].get(ocid_v, []))
             ocupados = [(s, e) for (s, e, _x) in progs]
             fonte_pt["vodafone"] += 1
-        # preenchimento com a base (NOS/DIGI) sem sobreposição
+        # preenchimento com a base sem sobreposição
         resto = sem_sobreposicao(base_pt_progs.get(bcid, []), ocupados)
         if resto and ocid_v:
             fonte_pt["vodafone_com_preenchimento"] += 1
         elif not ocid_v:
             fonte_pt["sem_vodafone_base"] += 1
         progs = sorted(progs + resto)
+        # preenchimento adicional pelos candidatos completos
+        # NOS e DIGI mapeados para a mesma base, sem
+        # sobreposição: o principal português prefere a
+        # fonte com programas e resumos reais
+        ocupados = [(s, e) for (s, e, _x) in progs]
+        for _op_pt in ("nos", "digi"):
+            _ocid_pt = inv[_op_pt].get(bcid)
+            if not _ocid_pt:
+                continue
+            _resto_pt = sem_sobreposicao(
+                op_progs[_op_pt].get(_ocid_pt, []), ocupados)
+            if _resto_pt:
+                progs = sorted(progs + _resto_pt)
+                ocupados = [(s, e) for (s, e, _x) in progs]
+                fonte_pt[f"preenchimento_{_op_pt}"] += 1
         # sem sobreposições finais
         limpos = []
         occ = []
@@ -862,7 +909,17 @@ def main():
         if base in _indice_base_cache:
             return _indice_base_cache[base]
         if base.endswith(".pt"):
-            fonte = pt_main_progs.get(base, [])
+            fonte = list(pt_main_progs.get(base, []))
+            # candidatos completos das operadoras
+            # portuguesas mapeados para a mesma base entram
+            # no índice de dadores de resumos: as entradas
+            # NOS e DIGI e o principal português recebem
+            # resumos reais do ficheiro de operadora rico
+            for _op_pt in OPS_PT:
+                _ocid_pt = inv[_op_pt].get(base)
+                if _ocid_pt:
+                    fonte.extend(
+                        op_progs[_op_pt].get(_ocid_pt, []))
         elif base.endswith(".br"):
             fonte = br_main_progs.get(base, [])
         else:
@@ -1318,6 +1375,9 @@ def main():
                     el.clear()
         for bcid, progs in pt_main_progs.items():
             for (_s, _e, xml) in progs:
+                xml, _fundido_pt = fundir_resumo(xml, bcid)
+                if _fundido_pt:
+                    contagens["fusao_resumos_pt_principal"] += 1
                 fout.write(xml_prog(xml, bcid) + b"\n")
                 total_progs += 1
         for bcid, progs in br_main_progs.items():
@@ -1357,6 +1417,9 @@ def main():
         "entradas_preexistentes": contagens[
             "entradas_preexistentes"],
         "fusao_resumos": contagens["fusao_resumos"],
+        "fusao_resumos_pt_principal": contagens[
+            "fusao_resumos_pt_principal"],
+        "variante_rica_pt": contagens["variante_rica_pt"],
         "fusao_unico": {
             "grupos_com_duplicados": sum(
                 1 for v in _grupos_fusao.values() if len(v) >= 2),
