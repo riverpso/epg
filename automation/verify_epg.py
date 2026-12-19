@@ -63,6 +63,8 @@ def analisar(path):
     orfaos = 0
     stop_invalido = 0
     resumos = 0
+    titulos = 0
+    nomes_tecnicos = 0
     categorias = 0
     por_canal = {}
     minimo = None
@@ -78,8 +80,11 @@ def analisar(path):
                     continue
                 if el.get("id") in canais:
                     ids_repetidos += 1
+                _nome = el.findtext("display-name") or ""
+                if _nome.strip() == el.get("id"):
+                    nomes_tecnicos += 1
                 canais[el.get("id")] = {
-                    "nome": el.findtext("display-name") or el.get("id"),
+                    "nome": _nome or el.get("id"),
                     "icone": ic.get("src") if ic is not None else None,
                 }
                 el.clear()
@@ -97,6 +102,8 @@ def analisar(path):
                     por_canal.setdefault(cid, []).append((st, sp))
                     minimo = st if minimo is None or st < minimo else minimo
                     maximo = st if maximo is None or st > maximo else maximo
+                if (el.findtext("title") or "").strip():
+                    titulos += 1
                 if (el.findtext("desc") or "").strip():
                     resumos += 1
                 if el.find("category") is not None:
@@ -119,6 +126,9 @@ def analisar(path):
         "canais": len(canais),
         "programas": programas,
         "resumos": resumos,
+        "titulos": titulos,
+        "programas_sem_titulo": programas - titulos,
+        "nomes_exibicao_tecnicos": nomes_tecnicos,
         "categorias": categorias,
         "canais_sem_programas": len(sem_programas),
         "exemplos_sem_programas": sem_programas[:10],
@@ -176,6 +186,21 @@ def main():
     if res["ids_canal_repetidos"] > 0:
         falhas.append(f"{res['ids_canal_repetidos']} ids de canal "
                       f"repetidos")
+    if res["programas"] > 0:
+        sem_titulo_pct = res["programas_sem_titulo"] / res["programas"]
+        res["programas_sem_titulo_pct"] = round(sem_titulo_pct * 100, 2)
+        if sem_titulo_pct > 0.10:
+            falhas.append(
+                f"{res['programas_sem_titulo']} programas sem título "
+                f"({sem_titulo_pct * 100:.1f}% acima do limite de 10%)")
+    if res["canais"] > 0:
+        tecnicos_pct = res["nomes_exibicao_tecnicos"] / res["canais"]
+        res["nomes_exibicao_tecnicos_pct"] = round(tecnicos_pct * 100, 2)
+        if tecnicos_pct > 0.30:
+            falhas.append(
+                f"{res['nomes_exibicao_tecnicos']} canais com nome de "
+                f"exibição técnico ({tecnicos_pct * 100:.1f}% acima "
+                f"do limite de 30%)")
     if res["programas_stop_invalido"] > 0:
         falhas.append(f"{res['programas_stop_invalido']} programas com "
                       f"stop inválido")
