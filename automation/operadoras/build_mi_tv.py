@@ -200,6 +200,10 @@ def parse_day(html, d):
     return progs
 
 
+# programas-tampao da fonte com o nome antigo do canal
+TITLE_OVERRIDES = {('tv-cidadania', 'TV Cidadania'): 'Canal da Cidadania'}
+
+
 def fetch_channel(c):
     allp = []
     for d in DATES:
@@ -208,6 +212,8 @@ def fetch_channel(c):
                 f"https://mi.tv/br/async/channel/{c['slug']}/{d.isoformat()}/0"), d))
         except Exception:
             pass
+    for p in allp:
+        p['title'] = TITLE_OVERRIDES.get((c['slug'], p['title']), p['title'])
     allp.sort(key=lambda p: p['start'])
     seen = set()
     out = []
