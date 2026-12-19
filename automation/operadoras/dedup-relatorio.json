@@ -304,16 +304,6 @@
     ]
    },
    {
-    "hash": "11e5138b586ef903be5d7a75d1ff40e43b64db8c101aa69ccbda32a77dbc2544",
-    "ficheiros": [
-     "DISCOVERY.HD.br.png",
-     "Discovery.HD.3.br.png"
-    ],
-    "bases": [
-     "discovery"
-    ]
-   },
-   {
     "hash": "26dc95bbc7b99cf5cff367a50422b1dfe9e527b7b591d261cad366db2a9ed14e",
     "ficheiros": [
      "DISCOVERY.KIDS.HD.br.png",
@@ -482,46 +472,6 @@
     ],
     "bases": [
      "megatv"
-    ]
-   },
-   {
-    "hash": "268278a8073c223aca157dfe223b845fd4a3f8ef0d34f98425cae16f0156bbb9",
-    "ficheiros": [
-     "OFF.HD.br.png",
-     "Off.HD.3.br.png"
-    ],
-    "bases": [
-     "off"
-    ]
-   },
-   {
-    "hash": "a36e6d3db73edc5476b9139848039f5b410946b53fa04ed06e3e9f3bb4162be3",
-    "ficheiros": [
-     "PREMIERE.3.HD.br.png",
-     "PREMIERE.HD.3.3.br.png"
-    ],
-    "bases": [
-     "premiere"
-    ]
-   },
-   {
-    "hash": "1db99995020d4a8a1d8142c31955834d17f65f8142fb61b212cc6cc5f2986030",
-    "ficheiros": [
-     "PREMIERE.4.HD.br.png",
-     "PREMIERE.HD.4.3.br.png"
-    ],
-    "bases": [
-     "premiere4"
-    ]
-   },
-   {
-    "hash": "ec64091b93ab803940f421f90fe0f8dfcd3b7abdb7bd02c981a77eca12ba78f6",
-    "ficheiros": [
-     "PREMIERE.5.HD.br.png",
-     "PREMIERE.HD.5.3.br.png"
-    ],
-    "bases": [
-     "premiere5"
     ]
    },
    {
@@ -706,7 +656,6 @@
    "Canal.Brasil.HD.3.br": "CANAL.BRASIL.HD.br",
    "Cinemax.HD.3.br": "CINEMAX.HD.br",
    "Cartoon.Network.HD.br": "Cartoon.Network.br",
-   "Discovery.HD.3.br": "DISCOVERY.HD.br",
    "Discovery.Kids.HD.3.br": "DISCOVERY.KIDS.HD.br",
    "Discovery.Science.HD.3.br": "DISCOVERY.SCIENCE.HD.br",
    "Discovery.Theater.HD.3.br": "DISCOVERY.THEATER.HD.br",
@@ -725,10 +674,6 @@
    "Multishow.HD.3.br": "MULTISHOW.HD.br",
    "Music.Box.Brazil.HD.3.br": "MUSIC.BOX.BRAZIL.br",
    "Mega.TV.HD.br": "Mega.TV.br",
-   "Off.HD.3.br": "OFF.HD.br",
-   "PREMIERE.HD.3.3.br": "PREMIERE.3.HD.br",
-   "PREMIERE.HD.4.3.br": "PREMIERE.4.HD.br",
-   "PREMIERE.HD.5.3.br": "PREMIERE.5.HD.br",
    "Prime.Box.Brazil.HD.3.br": "PRIME.BOX.BRAZIL.br",
    "Space.HD.3.br": "SPACE.HD.br",
    "SporTV.2.HD.3.br": "SPORTV.2.br",
@@ -1072,32 +1017,10 @@
      "",
      "sky sports"
     ]
-   },
-   {
-    "hash": "266b8351b6f036b3917ec5f65ed27a1b545845c93e5a628db6fa7ac7535a8ef1",
-    "ficheiros": [
-     "Quest.uk-HD.png",
-     "Quest.uk-Plus1.png"
-    ],
-    "bases": [
-     "quest"
-    ]
-   },
-   {
-    "hash": "e22e251db60381bcb8e881c51f4a6b0b121c491e09d55b38e589a400be01ea9b",
-    "ficheiros": [
-     "TLC.uk-HD.png",
-     "TLC.uk-Plus1.png"
-    ],
-    "bases": [
-     "tlc"
-    ]
    }
   ],
   "partilhas": {
-   "2265": "2265",
-   "Quest.uk-Plus1": "Quest.uk-HD",
-   "TLC.uk-Plus1": "TLC.uk-HD"
+   "2265": "2265"
   },
   "epg_reescrito": "epg-virgin-media.xml.gz"
  },
@@ -2323,7 +2246,6 @@
   "logos/claro/Cartoon.Network.HD.br.png",
   "logos/claro/Cinemax.HD.3.br.png",
   "logos/claro/DOG.TV.HD.br.png",
-  "logos/claro/Discovery.HD.3.br.png",
   "logos/claro/Discovery.Kids.HD.3.br.png",
   "logos/claro/Discovery.Science.HD.3.br.png",
   "logos/claro/Discovery.Theater.HD.3.br.png",
@@ -2341,10 +2263,6 @@
   "logos/claro/Megapix.HD.3.br.png",
   "logos/claro/Multishow.HD.3.br.png",
   "logos/claro/Music.Box.Brazil.HD.3.br.png",
-  "logos/claro/Off.HD.3.br.png",
-  "logos/claro/PREMIERE.HD.3.3.br.png",
-  "logos/claro/PREMIERE.HD.4.3.br.png",
-  "logos/claro/PREMIERE.HD.5.3.br.png",
   "logos/claro/Prime.Box.Brazil.HD.3.br.png",
   "logos/claro/Space.HD.3.br.png",
   "logos/claro/SporTV.2.HD.3.br.png",
@@ -2987,8 +2905,6 @@
   "logos/sky-it/SkyDocumentaries.it-Plus1.png",
   "logos/sky-uk/Nickelodeon.uk-Plus1.png",
   "logos/virgin-media/2258.png",
-  "logos/virgin-media/Quest.uk-Plus1.png",
-  "logos/virgin-media/TLC.uk-Plus1.png",
   "logos/vivo/Band.HD.br.png",
   "logos/vivo/CNN.Brasil.HD.br.png",
   "logos/vivo/Curta.HD.br.png",

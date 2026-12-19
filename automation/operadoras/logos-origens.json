@@ -19,9 +19,9 @@
    "sem": 0
   },
   "claro": {
-   "guardado": 192,
+   "guardado": 187,
    "oficial_convertido": 42,
-   "criado": 0,
+   "criado": 5,
    "sem": 0
   },
   "oi": {
@@ -43,9 +43,9 @@
    "sem": 0
   },
   "virgin-media": {
-   "guardado": 193,
+   "guardado": 194,
    "oficial_convertido": 0,
-   "criado": 1,
+   "criado": 0,
    "sem": 0
   },
   "movistar": {
@@ -61,7 +61,7 @@
    "sem": 0
   },
   "canal-plus": {
-   "guardado": 4,
+   "guardado": 6,
    "oficial_convertido": 0,
    "criado": 0,
    "sem": 0
@@ -85,9 +85,9 @@
    "sem": 0
   },
   "original": {
-   "guardado": 1934,
-   "oficial_convertido": 0,
-   "criado": 2,
+   "guardado": 1936,
+   "oficial_convertido": 2,
+   "criado": 0,
    "sem": 0
   }
  },
@@ -2021,6 +2021,8 @@
   "canal-plus": {
    "AlJazeera.qa@English": "guardado",
    "DasErste.de@SD": "guardado",
+   "Eurosport360HD7.fr@SD": "guardado",
+   "Eurosport360HD8.fr@SD": "guardado",
    "RFMTV.fr@SD": "guardado",
    "RMCDecouverte.fr@SD": "guardado"
   },
@@ -3966,6 +3968,8 @@
    "TraceUrban.fr@SD": "outra fonte oficial",
    "XTRM.es@SD": "criado",
    "DasErste.de@SD": "outra fonte oficial",
+   "Eurosport360HD7.fr@SD": "outra fonte oficial",
+   "Eurosport360HD8.fr@SD": "outra fonte oficial",
    "RFMTV.fr@SD": "criado",
    "RMCDecouverte.fr@SD": "criado",
    "ClubbingTV.us@France": "outra fonte oficial",

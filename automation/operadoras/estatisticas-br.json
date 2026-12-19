@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 31911,
+  "programas": 31515,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31265,
-  "programas_com_categoria": 157,
+  "programas_com_resumo": 30876,
+  "programas_com_categoria": 205,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "19:05",
+    "hora": "19:55",
     "titulo": "Polícia em Ação"
    },
    {
     "canal": "AMC",
-    "hora": "17:35",
-    "titulo": "Insurgente"
+    "hora": "19:40",
+    "titulo": "Missão Madrinha de Casamento"
    },
    {
     "canal": "AXN HD",
-    "hora": "18:50",
-    "titulo": "CSI : Big Middle"
+    "hora": "19:40",
+    "titulo": "CSI : Compulsion"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 234,
-  "programas": 48209,
+  "programas": 48134,
   "sobreposicoes": 0,
-  "programas_com_resumo": 38992,
-  "programas_com_categoria": 1545,
+  "programas_com_resumo": 40664,
+  "programas_com_categoria": 3198,
   "em_falta": [
    {
     "nome": "NICKELODEON HD",
@@ -1457,28 +1457,28 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "19:05",
+    "hora": "19:55",
     "titulo": "Polícia em Ação"
    },
    {
     "canal": "AMC HD",
-    "hora": "17:35",
-    "titulo": "Insurgente"
+    "hora": "19:40",
+    "titulo": "Missão Madrinha de Casamento"
    },
    {
     "canal": "ANIMAL PLANET HD",
-    "hora": "18:18",
-    "titulo": "A Família Irwin - Mordidas Extras : Frenesi de Alimentação"
+    "hora": "19:52",
+    "titulo": "Dra. Dee - Veterinária do Alasca : Cirurgias na Lavanderia"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 120,
-  "programas": 22245,
+  "programas": 22083,
   "sobreposicoes": 0,
-  "programas_com_resumo": 21444,
-  "programas_com_categoria": 965,
+  "programas_com_resumo": 21342,
+  "programas_com_categoria": 1070,
   "em_falta": [
    {
     "nome": "+ Globosat HD",
@@ -1846,28 +1846,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "19:05",
+    "hora": "19:55",
     "titulo": "Polícia em Ação"
    },
    {
     "canal": "AXN",
-    "hora": "18:50",
-    "titulo": "CSI : Big Middle"
+    "hora": "19:40",
+    "titulo": "CSI : Compulsion"
    },
    {
     "canal": "Adult Swim",
-    "hora": "18:19",
-    "titulo": "Frieren e a Jornada para o Além : A Terra Onde Descansam as Almas"
+    "hora": "19:32",
+    "titulo": "Dragon Ball Z : The Horror Won't End"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 136,
-  "programas": 25185,
+  "programas": 24952,
   "sobreposicoes": 0,
-  "programas_com_resumo": 24255,
-  "programas_com_categoria": 990,
+  "programas_com_resumo": 24112,
+  "programas_com_categoria": 1102,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -2259,18 +2259,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "19:05",
+    "hora": "19:55",
     "titulo": "Polícia em Ação"
    },
    {
     "canal": "AMC Séries",
-    "hora": "17:35",
-    "titulo": "Insurgente"
+    "hora": "19:40",
+    "titulo": "Missão Madrinha de Casamento"
    },
    {
     "canal": "AMC",
-    "hora": "17:35",
-    "titulo": "Insurgente"
+    "hora": "19:40",
+    "titulo": "Missão Madrinha de Casamento"
    }
   ]
  }
