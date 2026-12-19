@@ -12,12 +12,12 @@ O ficheiro inclui canais, logótipos, resumos e categorias quando as fontes os f
 
 ## Ficheiros
 
-22 ficheiros publicados todos os dias: `epg.xml.gz` (EPG único),
+23 ficheiros publicados todos os dias: `epg.xml.gz` (EPG único),
 `epg-pluto.xml.gz` (só Pluto TV), `epg-plutotv-cores.xml.gz`
-(Pluto TV a cores) e 19 ficheiros de operadora:
+(Pluto TV a cores) e 20 ficheiros de operadora:
 `epg-vodafone.xml.gz`, `epg-nos.xml.gz`, `epg-digi.xml.gz`,
 `epg-vivo.xml.gz`, `epg-claro.xml.gz`, `epg-oi.xml.gz`,
-`epg-sky.xml.gz`, `epg-sky-uk.xml.gz`, `epg-virgin-media.xml.gz`,
+`epg-sky.xml.gz`, `epg-mi-tv.xml.gz`, `epg-sky-uk.xml.gz`, `epg-virgin-media.xml.gz`,
 `epg-movistar.xml.gz`, `epg-orange-es.xml.gz`,
 `epg-canal-plus.xml.gz`, `epg-orange-fr.xml.gz`,
 `epg-sky-it.xml.gz`, `epg-timvision.xml.gz`, `epg-bell.xml.gz`,
@@ -41,6 +41,21 @@ Este registo convive com os portugueses completos
 (completos só nos canais .pt, forma leve nos
 restantes): a tensão entre os dois registos fica assinalada
 para decisão, sem apagar nenhum deles.
+
+## mi.tv Brasil
+
+Ficheiro `epg-mi-tv.xml.gz` com canais brasileiros do guia
+mi.tv Brasil que as grelhas Vivo, Claro, Oi e Sky não têm.
+Variantes regionais só do Rio de Janeiro cidade e de São
+Paulo; afiliadas de outras cidades e regiões ficam fora.
+Canais nacionais únicos sem variante regional mantêm-se.
+Entradas sem programas datados e entradas extintas ficam
+fora. Nomes de exibição sem HD, SD, UHD nem 4K finais e sem
+marcas fora do nome do canal; identificadores técnicos
+mantidos. Logótipos oficiais a cores em `logos/mi-tv`, PNG
+transparente 512x512 com transparência incluída, sem letras
+HD no desenho, com prioridade ao desenho SD sem HD. A
+construção diária está em `automation/operadoras/build_mi_tv.py`.
 
 ## Operadoras a cores dos outros países
 

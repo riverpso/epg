@@ -46,7 +46,7 @@ OVERLAY = os.path.join(AUT, "iptv-org-overlay")
 RAW_BASE = "https://raw.githubusercontent.com/riverpso/epg/main/logos"
 
 OPERADORAS_PT_BR = ["vodafone", "nos", "digi", "vivo", "claro",
-                    "oi", "sky"]
+                    "oi", "sky", "mi-tv"]
 # Operadoras a cores dos outros países: Sky UK, Virgin Media,
 # Movistar Plus+,
 # Orange TV ES, Canal+, Orange FR, Sky Italia, TIMvision, Bell,
@@ -58,7 +58,7 @@ OPERADORAS_PAISES = ["sky-uk", "virgin-media", "movistar",
                      "sky-it", "timvision", "bell", "rogers",
                      "directv", "xfinity"]
 OPERADORAS = OPERADORAS_PT_BR + OPERADORAS_PAISES
-# 22 ficheiros: EPG único, 19 de operadora, Pluto TV separado e
+# 23 ficheiros: EPG único, 20 de operadora, Pluto TV separado e
 # Pluto TV a cores
 FICHEIROS = ["epg.xml.gz"] + [f"epg-{op}.xml.gz" for op in OPERADORAS] + ["epg-pluto.xml.gz", "epg-plutotv-cores.xml.gz"]
 
@@ -291,6 +291,16 @@ def main():
                    env=env, cwd=os.path.join(AUT, "operadoras"))
     for op in ("vivo", "claro", "oi", "sky"):
         etapas_ok[op] = br_ok
+
+    # mi.tv Brasil: canais brasileiros fora das grelhas Vivo,
+    # Claro, Oi e Sky, com variantes regionais só do Rio de
+    # Janeiro cidade e de São Paulo. Em falha, o ficheiro
+    # publicado anterior fica.
+    etapas_ok["mi-tv"] = correr(
+        "operadoras-mi-tv",
+        [sys.executable, os.path.join(
+            AUT, "operadoras", "build_mi_tv.py")],
+        env=env, cwd=os.path.join(AUT, "operadoras"))
 
     # Operadoras a cores dos outros países: uma etapa por slug,
     # com etapas_ok próprio. Em falha de uma operadora, só o
