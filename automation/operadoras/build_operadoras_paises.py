@@ -145,9 +145,30 @@ def fmt_dt(dt):
 
 
 def sem_sufixo_qualidade(nome):
-    """Nome de exibição sem HD, SD ou UHD final."""
-    n = re.sub(r"\s+(HD|SD|UHD|4K|FHD)\s*$", "", nome or "",
+    """Nome de exibição sem HD, SD ou UHD final e sem
+    atribuição de empresa com by no fim do nome."""
+    n = re.sub(r"(?i)\s+by\s+[A-ZÀ-Þ][^|]*$", "", nome or "")
+    for _marca in ("France Télévisions", "National Geographic",
+                   "Warner Bros", "NBCUniversal", "NBC Universal",
+                   "ViacomCBS", "Viacom", "Paramount", "Disney",
+                   "Warner", "Sony", "Fox", "BBC", "Sky", "Canal+",
+                   "Discovery", "Euronews", "Mediaset",
+                   "Atresmedia", "Televisa", "Univision",
+                   "Telemundo", "Azteca", "Caracol", "RCN",
+                   "Globo", "Record", "SBT", "Band", "Movistar",
+                   "Orange", "Vodafone", "Bell", "Rogers",
+                   "Xfinity", "DirecTV", "Virgin", "TIMvision",
+                   "TIM", "Claro", "Vivo", "Oi", "M6", "TF1",
+                   "RTL", "RAI", "AMC", "A&E"):
+        _m = re.search(r"(?i)\s+" + re.escape(_marca) + r"\s*$", n)
+        if _m and n[:_m.start()].strip():
+            n = n[:_m.start()].strip()
+            break
+    n = re.sub(r"\s+(HD|SD|UHD|4K|FHD)\s*$", "", n,
                flags=re.I).strip()
+    _toks = n.split()
+    if len(_toks) >= 2 and _toks[-1].lower() == _toks[0].lower():
+        n = " ".join(_toks[:-1])
     return n or (nome or "").strip()
 
 

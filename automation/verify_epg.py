@@ -243,6 +243,8 @@ def main():
         if _e_pluto:
             if not _nome or _nome == _cid:
                 _pluto_vazios.append(_cid)
+            if re.search(r"(?i)pluto", _nome):
+                _pluto_vazios.append(_cid)
             _fn = (_v.get("icone") or "").rsplit("/", 1)[-1]
             if re.match(r"(?i)[0-9a-f]{24}([.][a-z]{2})?[.]png$",
                         _fn):
@@ -259,7 +261,8 @@ def main():
                       f"HD, SD ou UHD final")
     if _pluto_vazios:
         falhas.append(f"{len(_pluto_vazios)} canais Pluto com "
-                      f"nome de exibição vazio ou técnico")
+                      f"nome de exibição vazio, técnico ou com "
+                      f"marca Pluto TV")
     if _pluto_hex:
         falhas.append(f"{len(_pluto_hex)} ícones Pluto com "
                       f"identificador interno hexadecimal")

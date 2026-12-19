@@ -17,7 +17,14 @@ HEX24 = re.compile(r'[0-9a-f]{24}')
 
 
 def _sanitizar(nome):
-    nome = re.sub(r'^\s*pluto\s*(tv\s+)?', '', nome or '', flags=re.I)
+    # marca Pluto TV fora em todas as formas: início, meio e
+    # fim, com ou sem by
+    nome = re.sub(r'(?i)\bby\s+pluto\s*tv\b', ' ', nome or '')
+    nome = re.sub(r'(?i)\bby\s+pluto\b', ' ', nome)
+    nome = re.sub(r'(?i)\bpluto\s*tv\b', ' ', nome)
+    nome = re.sub(r'(?i)\bplutotv\b', ' ', nome)
+    nome = re.sub(r'(?i)\bpluto\b', ' ', nome)
+    nome = re.sub(r'(?i)plutotv(?=[A-Z])', '', nome)
     nome = nome.replace('+', ' Plus ')
     for a, b in (('ß', 'ss'), ('æ', 'ae'), ('Æ', 'Ae'), ('ø', 'o'), ('Ø', 'O'), ('đ', 'd'), ('Đ', 'D')):
         nome = nome.replace(a, b)

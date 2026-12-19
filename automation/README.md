@@ -201,7 +201,10 @@ Regras registadas. A automação aplica-as sem as reabrir:
 - Nomes de exibição Pluto com o nome do canal, sem marca Pluto
   TV e sem nomes vazios: perante nome vazio ou igual ao
   identificador, o nome restaura-se da guia Pluto ou deriva do
-  identificador do canal. Referências de ícone Pluto com nomes
+  identificador do canal. A marca sai em todas as formas, no
+  início, no meio e no fim do nome, com ou sem by: Pluto TV
+  Travel, Travel Pluto, Travel Pluto TV e Travel by Pluto TV
+  ficam Travel. Referências de ícone Pluto com nomes
   de ficheiro de canais e código do país nas pastas
   `logos/pluto-branco` e `logos/pluto-cores`, sem
   identificadores internos hexadecimais, sem alteração dos

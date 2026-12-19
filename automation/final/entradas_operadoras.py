@@ -90,6 +90,30 @@ _PAISES_SEG = {"pt", "br", "uk", "us", "us2", "ca", "ca2", "es",
 _RENOMEACOES_NOME = {"RTP.Internacional.pt": "RTP Mundo"}
 
 
+
+_MARCAS_EMPRESA = (
+    "France Télévisions", "National Geographic", "Warner Bros",
+    "NBCUniversal", "NBC Universal", "ViacomCBS", "Viacom",
+    "Paramount", "Disney", "Warner", "Sony", "Fox", "BBC", "Sky",
+    "Canal+", "Discovery", "Euronews", "Mediaset", "Atresmedia",
+    "Televisa", "Univision", "Telemundo", "Azteca", "Caracol",
+    "RCN", "Globo", "Record", "SBT", "Band", "RTP", "SIC", "TVI",
+    "Movistar", "Orange", "Vodafone", "Bell", "Rogers",
+    "Xfinity", "DirecTV", "Virgin", "TIMvision", "TIM", "Claro",
+    "Vivo", "Oi", "M6", "TF1", "RTL", "RAI", "AMC", "A&E",
+)
+
+
+def sem_marca_empresa(nome):
+    """Marca de empresa ou de plataforma no fim do nome, sem
+    integrar o nome do canal, sai do nome de exibição."""
+    n = (nome or "").strip()
+    for marca in _MARCAS_EMPRESA:
+        m = re.search(r"(?i)\s+" + re.escape(marca) + r"\s*$", n)
+        if m and n[:m.start()].strip():
+            return n[:m.start()].strip()
+    return n
+
 def limpar_nome_exibicao(cid, nome):
     """Nome de exibição apenas com o nome do canal: sem
     operadora, sem identificador técnico e sem HD, SD ou UHD
@@ -116,6 +140,29 @@ def limpar_nome_exibicao(cid, nome):
                   nome, flags=re.I)
     nome = re.sub(r"[.\s]+(HD|SD|UHD|4K|FHD)\s*$", "", nome,
                   flags=re.I)
+    # marcas e atribuições de empresa fora dos nomes de
+    # exibição: sufixo de atribuição com by seguido de marca de
+    # empresa sai, no padrão Paramount+ by Viacom para
+    # Paramount+; marca de plataforma repetida no fim do nome
+    # sai também, com o nome do canal mantido
+    nome = re.sub(r"(?i)\s+by\s+[A-ZÀ-Þ][^|]*$", "", nome)
+    nome = sem_marca_empresa(nome)
+    _toks = nome.split()
+    if len(_toks) >= 2 and _toks[-1].lower() == _toks[0].lower():
+        nome = " ".join(_toks[:-1])
+    # marca Pluto TV fora dos nomes de exibição em todas as
+    # formas: início, meio e fim, com ou sem by, on ou x
+    if "pluto" in (cid or "").lower() or re.search(
+            r"(?i)pluto", nome):
+        nome = re.sub(r"(?i)\bby\s+pluto\s*tv\b", " ", nome)
+        nome = re.sub(r"(?i)\bby\s+pluto\b", " ", nome)
+        nome = re.sub(r"(?i)\bon\s+pluto\s*tv\b", " ", nome)
+        nome = re.sub(r"(?i)\bx\s+pluto\s*tv\b", " ", nome)
+        nome = re.sub(r"(?i)\bpluto\s*tv\b", " ", nome)
+        nome = re.sub(r"(?i)\bplutotv\b", " ", nome)
+        nome = re.sub(r"(?i)\bpluto\b", " ", nome)
+        nome = re.sub(r"(?i)plutotv(?=[A-Z])", "", nome)
+        nome = re.sub(r"\s+", " ", nome).strip(" -|·")
     return nome.strip() or (cid or "")
 
 

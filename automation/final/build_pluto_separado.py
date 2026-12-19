@@ -124,11 +124,16 @@ def clean_name(name, cid):
     n = (name or '').strip()
     if not n or n == cid:
         n = nomes_guia.get(cid, '') or nome_de_cid(cid) or n
-    n = re.sub(r'\s*[|·\-–]?\s*by\s+Pluto\s*TV\b', '', n, flags=re.I)
-    n = re.sub(r'\s+on\s+Pluto\b', '', n, flags=re.I)
-    n = re.sub(r'\s*x\s+Pluto\s*TV\b', '', n, flags=re.I)
-    n = re.sub(r'\s*Pluto\s*TV\b', '', n, flags=re.I)
-    n = re.sub(r'\s+Pluto\b', '', n, flags=re.I)
+    # marca Pluto TV fora em todas as formas: início, meio e
+    # fim do nome, com ou sem by, on ou x; fica o resto do nome
+    n = re.sub(r'(?i)\bby\s+pluto\s*tv\b', ' ', n)
+    n = re.sub(r'(?i)\bby\s+pluto\b', ' ', n)
+    n = re.sub(r'(?i)\bon\s+pluto\s*tv\b', ' ', n)
+    n = re.sub(r'(?i)\bx\s+pluto\s*tv\b', ' ', n)
+    n = re.sub(r'(?i)\bpluto\s*tv\b', ' ', n)
+    n = re.sub(r'(?i)\bplutotv\b', ' ', n)
+    n = re.sub(r'(?i)\bpluto\b', ' ', n)
+    n = re.sub(r'(?i)plutotv(?=[A-Z])', '', n)
     n = re.sub(r'\s+(HD|SD|UHD|4K|FHD)\s*$', '', n, flags=re.I)
     n = re.sub(r'\s+', ' ', n).strip(' -|·')
     return n or nome_de_cid(cid) or cid

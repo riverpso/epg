@@ -486,10 +486,32 @@ def escreve(caminho, resultado, gerador):
         for cid in sorted(canais):
             ch = ET.Element('channel', {'id': cid})
             dn = ET.SubElement(ch, 'display-name', {'lang': 'pt'})
-            # nome de exibição sem HD, SD ou UHD final
+            # nome de exibição sem HD, SD ou UHD final e sem
+            # atribuição de empresa com by no fim do nome
+            _n = re.sub(r'(?i)\s+by\s+[A-ZÀ-Þ][^|]*$', '',
+                        canais[cid]['nome'] or '')
+            for _marca in ("France Télévisions",
+                           "National Geographic", "Warner Bros",
+                           "NBCUniversal", "NBC Universal",
+                           "ViacomCBS", "Viacom", "Paramount",
+                           "Disney", "Warner", "Sony", "Fox",
+                           "BBC", "Sky", "Canal+", "Discovery",
+                           "Euronews", "Mediaset", "Atresmedia",
+                           "Televisa", "Univision", "Telemundo",
+                           "Azteca", "Caracol", "RCN", "Globo",
+                           "Record", "SBT", "Band", "Movistar",
+                           "Orange", "Vodafone", "Bell", "Rogers",
+                           "Xfinity", "DirecTV", "Virgin",
+                           "TIMvision", "TIM", "Claro", "Vivo",
+                           "Oi", "M6", "TF1", "RTL", "RAI",
+                           "AMC", "A&E"):
+                _m = re.search(r'(?i)\s+' + re.escape(_marca) +
+                               r'\s*$', _n)
+                if _m and _n[:_m.start()].strip():
+                    _n = _n[:_m.start()].strip()
+                    break
             dn.text = re.sub(r'\s+(HD|SD|UHD|4K|FHD)\s*$', '',
-                             canais[cid]['nome'] or '',
-                             flags=re.I).strip() or canais[cid]['nome']
+                             _n, flags=re.I).strip() or canais[cid]['nome']
             f.write(ET.tostring(ch, encoding='utf-8') + b'\n')
         for cid in sorted(canais):
             for p in canais[cid]['progs']:
