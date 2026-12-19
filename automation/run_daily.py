@@ -52,48 +52,15 @@ OPERADORAS_PT_BR = ["vodafone", "nos", "digi", "vivo", "claro",
 # Orange TV ES, Canal+, Orange FR, Sky Italia, TIMvision, Bell,
 # Rogers, DirecTV e Xfinity. Cada uma tem grelha própria datada,
 # logótipos a cores em logos/<operadora> e ficheiro completo
-# epg-<operadora>.<país>.xml.gz (ver SAIDA_POR_OPERADORA).
+# epg-<operadora>.xml.gz.
 OPERADORAS_PAISES = ["sky-uk", "virgin-media", "movistar",
                      "orange-es", "canal-plus", "orange-fr",
                      "sky-it", "timvision", "bell", "rogers",
                      "directv", "xfinity"]
 OPERADORAS = OPERADORAS_PT_BR + OPERADORAS_PAISES
-# Nome do ficheiro de saída publicado por slug de operadora: o
-# nome inclui o código do país. O slug continua a ser o
-# identificador interno (etapas, pastas de logótipos e
-# resolvido_ok); só o nome de saída muda. Slugs com país no
-# próprio slug (sky-uk, orange-es, orange-fr e sky-it) perdem
-# esse sufixo no nome: epg-sky.uk.xml.gz, epg-orange.es.xml.gz,
-# epg-orange.fr.xml.gz e epg-sky.it.xml.gz.
-SAIDA_POR_OPERADORA = {
-    "vodafone": "epg-vodafone.pt.xml.gz",
-    "nos": "epg-nos.pt.xml.gz",
-    "digi": "epg-digi.pt.xml.gz",
-    "vivo": "epg-vivo.br.xml.gz",
-    "claro": "epg-claro.br.xml.gz",
-    "oi": "epg-oi.br.xml.gz",
-    "sky": "epg-sky.br.xml.gz",
-    "mi-tv": "epg-mi-tv.br.xml.gz",
-    "sky-uk": "epg-sky.uk.xml.gz",
-    "virgin-media": "epg-virgin-media.uk.xml.gz",
-    "movistar": "epg-movistar.es.xml.gz",
-    "orange-es": "epg-orange.es.xml.gz",
-    "canal-plus": "epg-canal-plus.fr.xml.gz",
-    "orange-fr": "epg-orange.fr.xml.gz",
-    "sky-it": "epg-sky.it.xml.gz",
-    "timvision": "epg-timvision.it.xml.gz",
-    "bell": "epg-bell.ca.xml.gz",
-    "rogers": "epg-rogers.ca.xml.gz",
-    "directv": "epg-directv.us.xml.gz",
-    "xfinity": "epg-xfinity.us.xml.gz",
-}
-# Mapa inverso: do nome de saída publicado para o slug interno.
-# Substitui a antiga extracção por corte do nome do ficheiro,
-# que com o código do país já não devolve o slug.
-OPERADORA_POR_SAIDA = {v: k for k, v in SAIDA_POR_OPERADORA.items()}
 # 22 ficheiros: EPG único, 19 de operadora, Pluto TV separado e
 # Pluto TV a cores
-FICHEIROS = ["epg.xml.gz"] + [SAIDA_POR_OPERADORA[op] for op in OPERADORAS] + ["epg-pluto.xml.gz", "epg-plutotv-cores.xml.gz"]
+FICHEIROS = ["epg.xml.gz"] + [f"epg-{op}.xml.gz" for op in OPERADORAS] + ["epg-pluto.xml.gz", "epg-plutotv-cores.xml.gz"]
 
 falhas_globais = []
 
@@ -369,13 +336,12 @@ def main():
         sys.path.insert(0, os.path.join(AUT, "operadoras"))
         os.environ.update(env)
         import pacotes_logos as _pl # noqa: E402
-        _pl.reescreve(vf_res, os.path.join(
-            OPW, SAIDA_POR_OPERADORA["vodafone"]), "vodafone")
+        _pl.reescreve(vf_res, os.path.join(OPW, "epg-vodafone.xml.gz"),
+                      "vodafone")
     correr("garantir-icones-vodafone",
            [sys.executable, os.path.join(
                AUT, "operadoras", "garantir_icones_vodafone.py"),
-            "--epg", os.path.join(OPW,
-                                  SAIDA_POR_OPERADORA["vodafone"]),
+            "--epg", os.path.join(OPW, "epg-vodafone.xml.gz"),
             "--logos-dir", LOGOS,
             "--backup", os.path.join(LOGOS_BACKUP, "vodafone")],
            env=env, cwd=os.path.join(AUT, "operadoras"))
@@ -438,9 +404,9 @@ def main():
     correr("filmbox-festival",
            [sys.executable, os.path.join(AUT, "operadoras",
                                          "filmbox_festival.py"),
-            os.path.join(OPW, SAIDA_POR_OPERADORA["digi"]),
-            os.path.join(OPW, SAIDA_POR_OPERADORA["vodafone"]),
-            os.path.join(OPW, SAIDA_POR_OPERADORA["claro"]),
+            os.path.join(OPW, "epg-digi.xml.gz"),
+            os.path.join(OPW, "epg-vodafone.xml.gz"),
+            os.path.join(OPW, "epg-claro.xml.gz"),
             final_candidato],
            env=env, cwd=os.path.join(AUT, "operadoras"))
 
@@ -452,8 +418,7 @@ def main():
     # ficheiros resolvidos das 19 operadoras (e depois do FilmBox+
     # Festival), com a lista completa; escreve
     # epg-<operadora>-completo.xml.gz para as entradas do EPG
-    # único e o mesmo conteúdo sobre o ficheiro de saída da
-    # operadora (SAIDA_POR_OPERADORA).
+    # único e o mesmo conteúdo sobre epg-<operadora>.xml.gz.
     env_enriq = dict(env, EPG_FULL=final_candidato, EPG_OP_DIR=OPW)
     if correr("operadoras-completas",
               [sys.executable, os.path.join(
@@ -462,8 +427,8 @@ def main():
         for _op in OPERADORAS:
             _completo = os.path.join(OPW, f"epg-{_op}-completo.xml.gz")
             if os.path.exists(_completo):
-                shutil.copyfile(_completo, os.path.join(
-                    OPW, SAIDA_POR_OPERADORA[_op]))
+                shutil.copyfile(_completo,
+                                os.path.join(OPW, f"epg-{_op}.xml.gz"))
 
     # Pastas Pluto TV branco e cores e EPG Pluto TV a cores:
     # logos/pluto-branco com os brancos corrigidos,
@@ -641,7 +606,10 @@ def main():
     # continuar acima do limite, o aligeiramento continua pelos
     # restantes países por ordem decrescente de programas, com
     # portugueses e brasileiros sempre completos, até caber
-    # abaixo de 100 MB. Se ainda passar de 100 MB, o EPG único
+    # abaixo de 100 MB. Se a primeira passagem não chegar, uma
+    # segunda passagem nos mesmos países corta os resumos a 45
+    # caracteres e retira sub-título e número de episódio
+    # nesses países. Se ainda passar de 100 MB, o EPG único
     # não publica. A
     # forma completa substitui qualquer forma leve anterior:
     # sem cortes de resumos, sem retirar créditos nem
@@ -653,13 +621,14 @@ def main():
         import gzip as _gz
         import re as _re
 
-        def _aligeirar(sufixos):
+        def _aligeirar(sufixos, corte=90, profundo=False):
             _tmp = final_candidato + ".compacto"
             _prog = _re.compile(
                 r'(<programme[^>]*channel="[^"]*\.(?:'
                 + "|".join(sufixos) + r')"[^>]*>)(.*?)(</programme>)',
                 _re.S)
-            _desc = _re.compile(r"(<desc[^>]*>)([^<]{90})[^<]*(</desc>)")
+            _desc = _re.compile(
+                r"(<desc[^>]*>)([^<]{%d})[^<]*(</desc>)" % corte)
             with _gz.open(final_candidato, "rt", encoding="utf-8",
                           errors="ignore") as _fi:
                 _txt = _fi.read()
@@ -669,7 +638,17 @@ def main():
                                  "", m.group(2))
                 _corpo = _re.sub(r"<credits>.*?</credits>", "",
                                  _corpo, flags=_re.S)
+                if profundo:
+                    _corpo = _re.sub(
+                        r"<sub-title[^>]*>[^<]*</sub-title>", "",
+                        _corpo)
+                    _corpo = _re.sub(
+                        r"<episode-num[^>]*>[^<]*</episode-num>",
+                        "", _corpo)
                 _corpo = _desc.sub(r"\1\2\3", _corpo)
+                # espaços de formatação entre elementos fora,
+                # sem tocar no texto dos elementos
+                _corpo = _re.sub(r">\s+<", "><", _corpo)
                 return m.group(1) + _corpo + m.group(3)
 
             _txt = _prog.sub(_rep, _txt)
@@ -688,7 +667,7 @@ def main():
             _txt0 = _fi.read()
         from collections import Counter as _Counter
         _cont = _Counter(_re.findall(
-            r'<programme[^>]*channel="[^"]*\.([a-z]{2})"',
+            r'<programme[^>]*channel="[^"]*\.([a-z]{2}\d*)"',
             _txt0))
         del _txt0
         for _suf0, _n0 in _cont.most_common():
@@ -705,6 +684,23 @@ def main():
                              f"fixada"})
             print(f"::warning::EPG único acima de 95 MB; canais "
                   f"{_pais} aligeirados", flush=True)
+        # segunda passagem mais funda nos mesmos países, só se
+        # a primeira não chegar: resumos a 45 caracteres e sem
+        # sub-título nem número de episódio nesses países,
+        # com portugueses e brasileiros sempre completos
+        if os.path.getsize(final_candidato) > LIMITE:
+            for _pais, _suf in _ordem:
+                if os.path.getsize(final_candidato) <= LIMITE:
+                    break
+                _aligeirar(_suf, corte=45, profundo=True)
+                falhas_globais.append(
+                    {"etapa": "tamanho-epg-unico", "rc": 0,
+                     "mensagem": f"EPG único acima de 95 MB: "
+                                 f"canais {_pais} aligeirados "
+                                 f"em segunda passagem"})
+                print(f"::warning::EPG único acima de 95 MB; "
+                      f"canais {_pais} aligeirados em segunda "
+                      f"passagem", flush=True)
         if os.path.getsize(final_candidato) > 100 * 1024 * 1024:
             falhas_globais.append(
                 {"etapa": "tamanho-epg-unico", "rc": 1,
@@ -731,7 +727,7 @@ def main():
                         os.path.join(BUILD, "epg-pluto.xml.gz"),
                         os.path.join(BUILD,
                                      "epg-plutotv-cores.xml.gz")] + \
-                [os.path.join(OPW, SAIDA_POR_OPERADORA[_op])
+                [os.path.join(OPW, f"epg-{_op}.xml.gz")
                  for _op in OPERADORAS]:
             if not os.path.exists(_cand_c):
                 continue
@@ -768,8 +764,8 @@ def main():
                   "epg-plutotv-cores.xml.gz": os.path.join(
                       BUILD, "epg-plutotv-cores.xml.gz")}
     for op in OPERADORAS:
-        candidatos[SAIDA_POR_OPERADORA[op]] = os.path.join(
-            OPW, SAIDA_POR_OPERADORA[op])
+        candidatos[f"epg-{op}.xml.gz"] = os.path.join(
+            OPW, f"epg-{op}.xml.gz")
     publicados = []
     for nome in FICHEIROS:
         prev = os.path.join(REPO, nome)
@@ -794,7 +790,7 @@ def main():
                                      "falhou")
         if nome not in ("epg.xml.gz", "epg-pluto.xml.gz",
                         "epg-plutotv-cores.xml.gz"):
-            op = OPERADORA_POR_SAIDA[nome]
+            op = nome[4:-7]
             if not resolvido_ok.get(op):
                 pronto = False
                 entrada["falhas"].append("recolha ou resolução de "
@@ -817,7 +813,7 @@ def main():
             # pluto-branco.
             # Repetidos entre operadoras diferentes são regra de
             # Registam-se sem bloquear.
-            pacote = "pluto-cores" if nome == "epg-plutotv-cores.xml.gz" else "pluto-branco" if nome == "epg-pluto.xml.gz" else "vodafone" if nome == "epg.xml.gz" else OPERADORA_POR_SAIDA[nome]
+            pacote = "pluto-cores" if nome == "epg-plutotv-cores.xml.gz" else "pluto-branco" if nome == "epg-pluto.xml.gz" else "vodafone" if nome == "epg.xml.gz" else nome[4:-7]
             refs = icones_referenciados(cand, pacote)
             dups = duplicados_pack(os.path.join(LOGOS, pacote), refs)
             if dups:
@@ -869,7 +865,7 @@ def main():
                 "pluto-cores" if nome == "epg-plutotv-cores.xml.gz"
                 else "pluto-branco" if nome == "epg-pluto.xml.gz"
                 else "vodafone" if nome == "epg.xml.gz"
-                else OPERADORA_POR_SAIDA[nome])
+                else nome[4:-7])
         if "epg-pluto.xml.gz" in publicados or \
                 "epg-plutotv-cores.xml.gz" in publicados:
             pacotes_publicados.add("pluto-branco")
