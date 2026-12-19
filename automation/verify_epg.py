@@ -204,12 +204,17 @@ def main():
                 f"do limite de 30%)")
     _ops_errados = []
     for _cid, _v in canais.items():
+        _ic = _v.get("icone") or ""
         _m = re.search(r"\.(nos|digi|claro|oi|sky)\.(pt|br)$",
                        _cid, re.IGNORECASE)
         if _m:
-            _ic = _v.get("icone") or ""
             if f"/logos/{_m.group(1).lower()}/" not in _ic:
                 _ops_errados.append(_cid)
+        elif re.search(r"/logos/(nos|digi|claro|oi|sky)/", _ic):
+            # entrada principal com logótipo de operadora: o
+            # logótipo da operadora não se repete como se fosse
+            # o da entrada principal Vodafone
+            _ops_errados.append(_cid)
     res["entradas_operadora_icone_errado"] = len(_ops_errados)
     res["exemplos_icone_errado"] = _ops_errados[:10]
     if _ops_errados:
