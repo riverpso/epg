@@ -30,12 +30,9 @@
   distinto, nomes de exibição sem operadora. O mecanismo genérico
   está escrito abaixo (OPS_PAISES). A forma das entradas novas é
   completa: sem cortes de resumos, sem retirar créditos nem
-  categorias em nenhum país. Decisão registada: no EPG único
-  as entradas base de todos os países são as brancas, com os
-  desenhos white-logos existentes e sem alterações; as
-  entradas de operadora a cores são adicionais, com
-  identificadores próprios, sem dependência de operadora
-  predefinida.
+  categorias em nenhum país. A operadora predefinida de cada
+  país novo continua decisão pendente, sem decisão inventada:
+  enquanto a predefinida for None, nenhuma entrada nova é criada
   e a pendência fica no relatório.
 """
 import argparse, gzip, hashlib, json, os, re, shutil, sys, unicodedata
@@ -54,29 +51,28 @@ OPS_BR = ("vivo", "claro", "oi", "sky")
 OP_NOME = {"vodafone": "Vodafone", "nos": "NOS", "digi": "DIGI",
            "vivo": "Vivo", "claro": "Claro", "oi": "Oi", "sky": "Sky"}
 
-# Mecanismo genérico das entradas dos países novos.
-# "predefinida" fica "branco": a entrada base de todos os
-# países é a branca, com os desenhos white-logos existentes;
-# nenhuma operadora é a entrada base.
+# Mecanismo genérico das entradas dos países novos. "predefinida"
+# é o slug da operadora predefinida do país (entrada base branca,
+# prioridade de programação); None = decisão pendente, registada
 # no relatório sem entradas criadas. "forma" é completa: sem
 # cortes de resumos, sem retirar créditos nem categorias.
 OPS_PAISES = {
-    "sky-uk": {"sufixo": ".uk", "predefinida": "branco", "forma": "completa"},
-    "virgin-media": {"sufixo": ".uk", "predefinida": "branco",
+    "sky-uk": {"sufixo": ".uk", "predefinida": None, "forma": "completa"},
+    "virgin-media": {"sufixo": ".uk", "predefinida": None,
                      "forma": "completa"},
-    "movistar": {"sufixo": ".es", "predefinida": "branco", "forma": "completa"},
-    "orange-es": {"sufixo": ".es", "predefinida": "branco", "forma": "completa"},
-    "canal-plus": {"sufixo": ".fr", "predefinida": "branco",
+    "movistar": {"sufixo": ".es", "predefinida": None, "forma": "completa"},
+    "orange-es": {"sufixo": ".es", "predefinida": None, "forma": "completa"},
+    "canal-plus": {"sufixo": ".fr", "predefinida": None,
                    "forma": "completa"},
-    "orange-fr": {"sufixo": ".fr", "predefinida": "branco",
+    "orange-fr": {"sufixo": ".fr", "predefinida": None,
                   "forma": "completa"},
-    "sky-it": {"sufixo": ".it", "predefinida": "branco", "forma": "completa"},
-    "timvision": {"sufixo": ".it", "predefinida": "branco",
+    "sky-it": {"sufixo": ".it", "predefinida": None, "forma": "completa"},
+    "timvision": {"sufixo": ".it", "predefinida": None,
                   "forma": "completa"},
-    "bell": {"sufixo": ".ca", "predefinida": "branco", "forma": "completa"},
-    "rogers": {"sufixo": ".ca", "predefinida": "branco", "forma": "completa"},
-    "directv": {"sufixo": ".us", "predefinida": "branco", "forma": "completa"},
-    "xfinity": {"sufixo": ".us", "predefinida": "branco", "forma": "completa"},
+    "bell": {"sufixo": ".ca", "predefinida": None, "forma": "completa"},
+    "rogers": {"sufixo": ".ca", "predefinida": None, "forma": "completa"},
+    "directv": {"sufixo": ".us", "predefinida": None, "forma": "completa"},
+    "xfinity": {"sufixo": ".us", "predefinida": None, "forma": "completa"},
 }
 
 def norm(s):
@@ -84,91 +80,6 @@ def norm(s):
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = re.sub(r"\b(hd|sd|uhd|4k|fhd)\b", " ", s.lower())
     return re.sub(r"[^a-z0-9]", "", s)
-
-_QUALIDADE = {"hd", "sd", "uhd", "4k", "fhd"}
-_OPERADORAS_SEG = {"vodafone", "nos", "digi", "vivo", "claro", "oi",
-                   "sky"}
-_PAISES_SEG = {"pt", "br", "uk", "us", "us2", "ca", "ca2", "es",
-               "fr", "it", "de", "dk", "fi", "no", "se", "au", "mx",
-               "ie", "in", "plex", "us_locals1"}
-_RENOMEACOES_NOME = {"RTP.Internacional.pt": "RTP Mundo"}
-
-
-
-_MARCAS_EMPRESA = (
-    "France Télévisions", "National Geographic", "Warner Bros",
-    "NBCUniversal", "NBC Universal", "ViacomCBS", "Viacom",
-    "Paramount", "Disney", "Warner", "Sony", "Fox", "BBC", "Sky",
-    "Canal+", "Discovery", "Euronews", "Mediaset", "Atresmedia",
-    "Televisa", "Univision", "Telemundo", "Azteca", "Caracol",
-    "RCN", "Globo", "Record", "SBT", "Band", "RTP", "SIC", "TVI",
-    "Movistar", "Orange", "Vodafone", "Bell", "Rogers",
-    "Xfinity", "DirecTV", "Virgin", "TIMvision", "TIM", "Claro",
-    "Vivo", "Oi", "M6", "TF1", "RTL", "RAI", "AMC", "A&E",
-)
-
-
-def sem_marca_empresa(nome):
-    """Marca de empresa ou de plataforma no fim do nome, sem
-    integrar o nome do canal, sai do nome de exibição."""
-    n = (nome or "").strip()
-    for marca in _MARCAS_EMPRESA:
-        m = re.search(r"(?i)\s+" + re.escape(marca) + r"\s*$", n)
-        if m and n[:m.start()].strip():
-            return n[:m.start()].strip()
-    return n
-
-def limpar_nome_exibicao(cid, nome):
-    """Nome de exibição apenas com o nome do canal: sem
-    operadora, sem identificador técnico e sem HD, SD ou UHD
-    final. Perante nome igual ao identificador ou em forma
-    técnica, o nome deriva do identificador sem sufixo de país,
-    sem segmento de operadora e sem segmentos de qualidade."""
-    if cid in _RENOMEACOES_NOME:
-        return _RENOMEACOES_NOME[cid]
-    nome = (nome or "").strip()
-    tecnico = nome == cid or (
-        "." in nome and " " not in nome and
-        (nome.rsplit(".", 1)[-1].lower() in _PAISES_SEG or
-         "@" in nome))
-    if tecnico:
-        base = cid.split("@", 1)[0]
-        partes = [p for p in base.split(".") if p]
-        while partes and partes[-1].lower() in _PAISES_SEG:
-            partes.pop()
-        partes = [p for p in partes
-                  if p.lower() not in _OPERADORAS_SEG
-                  and p.lower() not in _QUALIDADE]
-        nome = " ".join(partes).strip() or nome
-    nome = re.sub(r"\s+(HD|SD|UHD|4K|FHD)(\s+\S{1,2})?\s*$", "",
-                  nome, flags=re.I)
-    nome = re.sub(r"[.\s]+(HD|SD|UHD|4K|FHD)\s*$", "", nome,
-                  flags=re.I)
-    # marcas e atribuições de empresa fora dos nomes de
-    # exibição: sufixo de atribuição com by seguido de marca de
-    # empresa sai, no padrão Paramount+ by Viacom para
-    # Paramount+; marca de plataforma repetida no fim do nome
-    # sai também, com o nome do canal mantido
-    nome = re.sub(r"(?i)\s+by\s+[A-ZÀ-Þ][^|]*$", "", nome)
-    nome = sem_marca_empresa(nome)
-    _toks = nome.split()
-    if len(_toks) >= 2 and _toks[-1].lower() == _toks[0].lower():
-        nome = " ".join(_toks[:-1])
-    # marca Pluto TV fora dos nomes de exibição em todas as
-    # formas: início, meio e fim, com ou sem by, on ou x
-    if "pluto" in (cid or "").lower() or re.search(
-            r"(?i)pluto", nome):
-        nome = re.sub(r"(?i)\bby\s+pluto\s*tv\b", " ", nome)
-        nome = re.sub(r"(?i)\bby\s+pluto\b", " ", nome)
-        nome = re.sub(r"(?i)\bon\s+pluto\s*tv\b", " ", nome)
-        nome = re.sub(r"(?i)\bx\s+pluto\s*tv\b", " ", nome)
-        nome = re.sub(r"(?i)\bpluto\s*tv\b", " ", nome)
-        nome = re.sub(r"(?i)\bplutotv\b", " ", nome)
-        nome = re.sub(r"(?i)\bpluto\b", " ", nome)
-        nome = re.sub(r"(?i)plutotv(?=[A-Z])", "", nome)
-        nome = re.sub(r"\s+", " ", nome).strip(" -|·")
-    return nome.strip() or (cid or "")
-
 
 def parse_ts(s):
     return s or ""
@@ -309,13 +220,15 @@ def main():
         op_progs[op] = carregar_programas(caminho_op)
         print(op, "mapeados", len(op_mapa[op]), "sem mapa",
               len(op_sem[op]), flush=True)
-        # decisão registada: entradas base brancas em todos
-        # os países novos, com os desenhos white-logos
-        # existentes e sem alterações; as entradas de
-        # operadora a cores são adicionais, com
-        # identificadores próprios, sem dependência de
-        # operadora predefinida
-        paises_activos[op] = cfg
+        if cfg["predefinida"] is None:
+            paises_pendentes[op] = {
+                "razao": "operadora predefinida do país por "
+                         "decidir; forma das entradas novas: "
+                         "completa, sem cortes de resumos, sem "
+                         "retirar créditos nem categorias",
+                "predefinida": None, "forma": cfg["forma"]}
+        else:
+            paises_activos[op] = cfg
 
     # canais novos (principais) a partir de operadoras sem mapa
     novos_canais = {} # cid -> {nome, url}
@@ -438,16 +351,15 @@ def main():
                 "op": op, "base": base, "ocid": ocid}
             contagens[f"entradas_{op}"] += 1
 
-    # Entradas genéricas dos países novos: identificador
-    # técnico base.<slug><sufixo>, logótipo a cores próprio da
-    # pasta da operadora, nome de exibição só com o nome do
-    # canal. Decisão registada: a entrada base de todos os
-    # países é a branca, com os desenhos white-logos
-    # existentes e sem alterações; nenhuma operadora é a
-    # entrada base, e todas as entradas de operadora a cores
-    # são adicionais.
+    # Entradas genéricas dos países novos com predefinida decidida:
+    # identificador técnico base.<slug><sufixo>, logótipo a cores
+    # próprio da pasta da operadora, nome de exibição só com o
+    # nome do canal. A predefinida é a entrada base, sem entrada
+    # própria duplicada.
     for op, cfg in paises_activos.items():
         sufixo = cfg["sufixo"]
+        if op == cfg["predefinida"]:
+            continue
         for ocid in op_canais[op]:
             base = op_mapa[op].get(ocid)
             if not base:
@@ -568,12 +480,41 @@ def main():
         br_main_progs[bcid] = limpos
     print("fontes BR principais:", dict(fonte_br), flush=True)
 
-    # programação das entradas base dos países novos: fica a
-    # programação base, sem prioridade de operadora; as
-    # entradas de operadora a cores levam a programação
-    # completa da própria operadora
+    # programação principal dos países novos com predefinida
+    # decidida: prioridade da predefinida e preenchimento pela
+    # base sem sobreposição, como no Brasil
     pais_main_progs = {}
+    fonte_pais = Counter()
     pools_activos = set()
+    for op, cfg in paises_activos.items():
+        pred = cfg["predefinida"]
+        if pred not in op_progs:
+            continue
+        pool_pais = {c for c in order if c.endswith(cfg["sufixo"])}
+        pools_activos |= pool_pais
+        base_pais = carregar_programas(args.epg, pool_pais)
+        for bcid in pool_pais:
+            progs = []
+            ocupados = []
+            ocid_p = inv.get(pred, {}).get(bcid)
+            if ocid_p:
+                progs = list(op_progs[pred].get(ocid_p, []))
+                ocupados = [(s, e) for (s, e, _x) in progs]
+                fonte_pais[f"{pred}"] += 1
+            resto = sem_sobreposicao(base_pais.get(bcid, []),
+                                     ocupados)
+            progs = sorted(progs + resto)
+            limpos = []
+            occ = []
+            for (s, e, xml) in progs:
+                if any(s < e2 and s2 < e for (s2, e2) in occ):
+                    continue
+                limpos.append((s, e, xml))
+                occ.append((s, e))
+            pais_main_progs[bcid] = limpos
+    if pais_main_progs:
+        print("fontes principais países novos:", dict(fonte_pais),
+              flush=True)
 
     # ícones dos canais principais e restantes países
     def fonte_url(cid):
@@ -658,12 +599,6 @@ def main():
     _novo_pluto = {}
     if args.pluto_epg and os.path.exists(args.pluto_epg):
         _pc, _po = bc.ler_canais(args.pluto_epg)
-        # canais Pluto do ficheiro separado entram no conjunto
-        # Pluto do EPG único: logótipo em logos/pluto-branco,
-        # sem excepções por canal fundido em linear
-        for _cid in _pc:
-            if _cid in canais and _cid not in pluto_ids:
-                pluto_ids[_cid] = _cid.rsplit(".", 1)[-1]
         for _cid, _info in _pc.items():
             _u = _info.get("url") or ""
             if "/logos/pluto-branco/" in _u and _u.endswith(".png"):
@@ -691,6 +626,8 @@ def main():
             for marca in (f".{op}{sufixo}", f".{op.upper()}{sufixo}"):
                 if cid.endswith(marca):
                     base = cid[: -len(marca)] + sufixo
+                    if base not in canais:
+                        return None  # canal com nome da operadora
                     if op == "nos" and base in sic_nos:
                         return RAW + "nos/" + sic_nos[base]
                     ocid = inv.get(op, {}).get(base)
@@ -724,16 +661,9 @@ def main():
                 icones[cid] = canais[cid]["url"]
                 origens["branco-sem-fonte-vivo"] += 1
             continue
-        # restantes países: entrada base branca com os
-        # desenhos white-logos existentes, sem alterações
-        _url_b = canais[cid]["url"] or ""
-        _fn_b = _url_b.rsplit("/", 1)[-1] if _url_b else cid + ".png"
-        _wl = os.path.join(os.path.dirname(args.branco_pack),
-                           "white-logos", _fn_b)
-        if "/white-logos/" in _url_b or os.path.exists(_wl):
-            icones[cid] = RAW + "white-logos/" + _fn_b
-        else:
-            icones[cid] = _url_b
+        # restantes países: entrada base com logótipo branco no
+        # estilo Vodafone, o actual, intacto
+        icones[cid] = canais[cid]["url"]
         origens["branco-base"] += 1
 
     # escrita
@@ -748,17 +678,23 @@ def main():
     def xml_canal(cid, nome, url):
         el = ET.Element("channel", {"id": cid})
         dn = ET.SubElement(el, "display-name")
-        dn.text = limpar_nome_exibicao(cid, nome)
+        dn.text = nome
         if url:
             ic = ET.SubElement(el, "icon", {"src": url})
         return ET.tostring(el, encoding="utf-8")
 
+    def _sem_espacos(el):
+        for _e in el.iter():
+            if _e.tail and not _e.tail.strip():
+                _e.tail = None
+        el.tail = None
+        return el
+
     def xml_prog(xml_bytes, novo_cid=None):
-        if novo_cid is None:
-            return xml_bytes
         el = ET.fromstring(xml_bytes)
-        el.set("channel", novo_cid)
-        return ET.tostring(el, encoding="utf-8")
+        if novo_cid is not None:
+            el.set("channel", novo_cid)
+        return ET.tostring(_sem_espacos(el), encoding="utf-8")
 
     total_progs = 0
     with gzip.open(args.out, "wb") as fout:
@@ -773,7 +709,7 @@ def main():
                     cid = el.get("channel")
                     if cid not in pt_pool and cid not in br_pool \
                             and cid not in pools_activos:
-                        fout.write(ET.tostring(el, encoding="utf-8") + b"\n")
+                        fout.write(ET.tostring(_sem_espacos(el), encoding="utf-8") + b"\n")
                         total_progs += 1
                     el.clear()
                 elif el.tag == "channel":
