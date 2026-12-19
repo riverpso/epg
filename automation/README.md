@@ -51,10 +51,10 @@ neste README. Operadoras: Sky UK
 Orange FR (`orange-fr`), Sky Italia (`sky-it`), TIMvision
 (`timvision`), Bell (`bell`), Rogers (`rogers`), DirecTV
 (`directv`) e Xfinity (`xfinity`). Ficheiros
-`epg-<operadora>.xml.gz` e logótipos em `logos/<operadora>/`.
+`epg-<operadora>.<país>.xml.gz` e logótipos em `logos/<operadora>/`.
 
 - Cada operadora tem grelha própria datada, logótipos a cores em
-  `logos/<operadora>` e ficheiro `epg-<operadora>.xml.gz`
+  `logos/<operadora>` e ficheiro `epg-<operadora>.<país>.xml.gz`
   completo (resumos completos sem corte, categorias e créditos
   onde a fonte os traz). Operadora sem fonte datada fica
   registada com razão, sem ficheiro inventado. Canal sem
@@ -166,9 +166,9 @@ Regras registadas. A automação aplica-as sem as reabrir:
   repetido face à outra operadora. A deduplicação nunca apaga um
   ficheiro por existir igual noutra pasta de operadora.
 - A programação de cada operadora fica intacta nos ficheiros
-  separados `epg-vodafone.xml.gz`, `epg-nos.xml.gz`,
-  `epg-digi.xml.gz`, `epg-vivo.xml.gz`, `epg-claro.xml.gz`,
-  `epg-oi.xml.gz` e `epg-sky.xml.gz`. As regras do EPG único não
+  separados `epg-vodafone.pt.xml.gz`, `epg-nos.pt.xml.gz`,
+  `epg-digi.pt.xml.gz`, `epg-vivo.br.xml.gz`, `epg-claro.br.xml.gz`,
+  `epg-oi.br.xml.gz` e `epg-sky.br.xml.gz`. As regras do EPG único não
   mudam horários, títulos nem programas desses ficheiros.
 - A etapa `final/entradas_operadoras.py` aplica estas regras ao
   `epg.xml.gz` depois dos portugueses completos, com a versão
