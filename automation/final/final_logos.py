@@ -117,7 +117,16 @@ def margem_ok(img):
                ys.min(), img.height - 1 - ys.max()) >= 12
 
 
+def _exigir_ferramenta():
+    if os.environ.get("EPG_FERRAMENTA_LOGOS") != "1":
+        raise RuntimeError(
+            "criação de logótipos fora do caminho diário: definir "
+            "EPG_FERRAMENTA_LOGOS=1 apenas em trabalho externo à "
+            "construção diária")
+
+
 def texto_logo(nome):
+    _exigir_ferramenta()
     masc = Image.new("L", (512, 512), 0)
     d = ImageDraw.Draw(masc)
     palavras = " ".join((nome or "").split())
@@ -144,6 +153,7 @@ class Fontes:
         os.makedirs(cache_dir, exist_ok=True)
 
     def img(self, url):
+        _exigir_ferramenta()
         chave = hashlib.sha1(url.encode()).hexdigest()
         caminho = os.path.join(self.cache, chave + ".img")
         if os.path.exists(caminho):
@@ -161,6 +171,7 @@ class Fontes:
 
 # ---------- correcções dirigidas ----------
 def corrigir_viva(src):
+    _exigir_ferramenta()
     arr = np.asarray(src, dtype=np.float32) / 255.0
     a = arr[..., 3]
     lum = arr[..., :3].mean(axis=2)
@@ -173,6 +184,7 @@ def corrigir_viva(src):
 
 
 def corrigir_sky_atlantic(src):
+    _exigir_ferramenta()
     arr = np.asarray(src, dtype=np.float32) / 255.0
     lum = arr[..., :3].mean(axis=2)
     letras = (lum > 0.42) & (arr[..., 3] > 0.5)
@@ -181,6 +193,7 @@ def corrigir_sky_atlantic(src):
 
 
 def corrigir_wnba(src):
+    _exigir_ferramenta()
     arr = np.asarray(src, dtype=np.float32) / 255.0
     a = arr[..., 3]
     lum = arr[..., :3].mean(axis=2)
@@ -193,6 +206,7 @@ def corrigir_wnba(src):
 
 
 def corrigir_tlc(logos_dir):
+    _exigir_ferramenta()
     src = Image.open(os.path.join(
         logos_dir, "original", "TLC.pt.png")).convert("RGBA")
     img, _metodo, _diag = converter(src)
@@ -200,6 +214,7 @@ def corrigir_tlc(logos_dir):
 
 
 def corrigir_tlc_mais1(logos_dir):
+    _exigir_ferramenta()
     img = corrigir_tlc(logos_dir)
     base = Image.new("RGBA", (512, 512), (0, 0, 0, 0))
     reduzido = img.resize((380, 380), Image.LANCZOS)
@@ -211,6 +226,7 @@ def corrigir_tlc_mais1(logos_dir):
 
 
 def numerado(img, numero):
+    _exigir_ferramenta()
     img = img.copy()
     d = ImageDraw.Draw(img)
     fonte = ImageFont.truetype(FONTE_BOLD, 150)
@@ -293,6 +309,7 @@ def aplicar_sombra(tela):
 
 
 def compor_sic(pack, orig_path, largura_simbolo=360):
+    _exigir_ferramenta()
     simbolo_img = simbolo_sic(pack)
     orig = Image.open(orig_path).convert("RGBA")
     mascara, ratio_altura, ratio_largura = banda_texto(orig)
@@ -393,6 +410,17 @@ def main():
             return os.path.join(args.pack, ficheiro)
         return os.path.join(branco_dir, ficheiro)
 
+    # Desenho final (19 de Dezembro de 2026): leitura apenas.
+    # Nenhum logótipo é criado, convertido, redesenhado, renomeado
+    # ou apagado nesta etapa. Canal com ficheiro guardado recebe o
+    # endereço desse ficheiro; canal sem ficheiro sai sem ícone e
+    # a falta regista-se. Substituições por qualidade (oficial
+    # Vodafone perante texto, texto com nome desactualizado)
+    # registam-se como candidatos para a auditoria mensal, sem
+    # troca. As funções de criação acima ficam como ferramenta
+    # externa ao caminho diário.
+    faltas = []
+    candidatos = []
     for cid, info in canais.items():
         nome = info["nome"]
         url = info["url"]
@@ -402,237 +430,118 @@ def main():
                 mapa_pt[cid], {}).get("metodo") == "partilha-variante":
             ficheiro = metodos_op[mapa_pt[cid]]["ficheiro"]
         destino = destino_de(ficheiro)
-        entrada = {"ficheiro": ficheiro, "origem": "", "fonte": url or "",
-                   "metodo": "", "canonico": "", "nota": ""}
-        try:
+        entrada = dict(anterior)
+        entrada.update({"ficheiro": ficheiro,
+                        "origem": anterior.get("origem", ""),
+                        "fonte": anterior.get("fonte") or url or "",
+                        "metodo": anterior.get("metodo", ""),
+                        "canonico": anterior.get("canonico", ""),
+                        "nome_texto": anterior.get("nome_texto", ""),
+                        "nota": anterior.get("nota", "")})
+        if os.path.exists(destino):
             if cid in mapa_pt and anterior.get("origem") in (
-                    "criado", "criado-numerado", "") and \
-                    os.path.exists(
-                    os.path.join(args.pack, mapa_pt[cid] + ".png")):
-                # canal da grelha Vodafone sem logótipo aproveitável
-                # (texto inventado ou sem registo): logótipo
-                # original da Vodafone do pacote da operadora.
-                # Logótipos melhorados ou corrigidos já guardados
-                # (ampliação, correcções RTP 2026, compostos
-                # aprovados, identidade nova) ficam como estão:
-                # o original Vodafone de baixa qualidade ou com
-                # marca antiga não os substitui.
+                    "criado", "criado-numerado", ""):
                 _op_file = os.path.join(args.pack,
                                         mapa_pt[cid] + ".png")
-                if os.path.abspath(_op_file) != os.path.abspath(destino):
-                    shutil.copyfile(_op_file, destino)
-                _met = metodos_op.get(mapa_pt[cid], {})
-                entrada.update(
-                    origem=_met.get("metodo") or "original-vodafone",
-                    metodo=_met.get("metodo", ""),
-                    fonte="pacote Vodafone operadoras",
-                    nome_texto="",
-                    nota="logótipo original da Vodafone")
-            elif os.path.exists(destino) and anterior.get("origem") in (
-                    "criado", "criado-numerado") and \
-                    anterior.get("nome_texto") != nome:
-                # logótipo de texto desenhado com outro nome (por
-                # exemplo o identificador técnico): redesenhar com
-                # o nome de exibição actual
-                texto_logo(nome).save(destino)
-                entrada.update(origem="criado", nome_texto=nome,
-                               nota="texto redesenhado com o nome "
-                                    "de exibição actual")
-                criados.add(cid)
-            elif os.path.exists(destino):
-                entrada.update(
-                    origem=anterior.get("origem", "guardado"),
-                    metodo=anterior.get("metodo", ""),
-                    fonte=anterior.get("fonte") or url or "",
-                    canonico=anterior.get("canonico", ""),
-                    nome_texto=anterior.get("nome_texto", ""),
-                    nota="logótipo guardado na pasta pública, "
-                         "mantido como está")
-            elif cid in mapa_pt:
-                # ficheiro em falta: cria a partir do logótipo do
-                # mesmo canal no pacote Vodafone público
-                op_cid = mapa_pt[cid]
-                met = metodos_op.get(op_cid, {"metodo": "convertido"})
-                origem = os.path.join(args.pack, op_cid + ".png")
-                if os.path.abspath(origem) != os.path.abspath(destino):
-                    shutil.copyfile(origem, destino)
-                if met["metodo"] == "partilha-variante":
-                    entrada.update(origem="partilha-variante",
-                                   canonico="SPORTTV.pt")
-                else:
-                    entrada.update(origem=met["metodo"],
-                                   fonte="pacote Vodafone operadoras")
-                criados.add(cid)
-            elif cid == "Viva.br" and url:
-                corrigir_viva(fontes.img(url)).save(destino)
-                entrada.update(origem="convertido", metodo="caixa-vazada",
-                               nota="disco branco com letras VIVA pretas")
-            elif cid == "Sky.Atlantic.uk" and url:
-                corrigir_sky_atlantic(fontes.img(url)).save(destino)
-                entrada.update(origem="convertido", metodo="silhueta",
-                               nota="letras brancas da fonte oficial")
-            elif cid == "WNBA-ChicagoSky.us" and url:
-                corrigir_wnba(fontes.img(url)).save(destino)
-                entrada.update(origem="convertido", metodo="caixa-vazada",
-                               nota="disco branco com letras pretas")
-            elif cid == "TLC.uk":
-                corrigir_tlc(args.logos_dir).save(destino)
-                entrada.update(origem="convertido",
-                               nota="caixas brancas com letras TLC "
-                                    "pretas da fonte oficial TLC")
-            elif cid == "TLC+1.uk":
-                corrigir_tlc_mais1(args.logos_dir).save(destino)
-                entrada.update(origem="convertido",
-                               nota="caixas TLC com +1 branco ao lado")
-            elif url:
-                src = fontes.img(url)
-                if max(src.size) > 640:
-                    src.thumbnail((640, 640))
-                img, metodo, diag = converter(src)
-                if not legivel(diag, metodo) or not margem_ok(img):
-                    texto_logo(nome).save(destino)
-                    entrada.update(origem="criado", nome_texto=nome,
-                                   nota="conversão sem letras legíveis")
-                else:
-                    img.save(destino)
-                    entrada.update(origem="convertido", metodo=metodo)
-            else:
-                texto_logo(nome).save(destino)
-                entrada.update(origem="criado", nome_texto=nome,
-                               nota="sem fonte de "
-                               "logótipo resolvida")
-        except Exception as e: # noqa: BLE001
-            falhas.append([cid, f"{type(e).__name__}: {e}"[:200]])
-            if os.path.exists(destino):
-                entrada.update(origem="mantido-fonte-inacessivel",
-                               nota="fonte inacessível nesta execução; "
-                                    "logótipo anterior mantido")
-            else:
-                texto_logo(nome).save(destino)
-                entrada.update(origem="criado", nome_texto=nome,
-                               nota="fonte inacessível; texto criado")
-        if entrada["origem"] in ("convertido", "criado"):
-            criados.add(cid)
+                if os.path.exists(_op_file) and os.path.abspath(
+                        _op_file) != os.path.abspath(destino):
+                    candidatos.append({
+                        "canal_id": cid, "nome_exibicao": nome,
+                        "defeito": "texto_perante_oficial_vodafone",
+                        "detalhe": f"ficheiro oficial guardado: "
+                                   f"{mapa_pt[cid]}.png"})
+            if anterior.get("origem") in ("criado", "criado-numerado") \
+                    and anterior.get("nome_texto") != nome:
+                candidatos.append({
+                    "canal_id": cid, "nome_exibicao": nome,
+                    "defeito": "texto_com_nome_desactualizado",
+                    "detalhe": f"texto registado: "
+                               f"{anterior.get('nome_texto')!r}"})
+            entrada.update(
+                origem=anterior.get("origem") or "guardado",
+                fonte=anterior.get("fonte") or raw_for(ficheiro),
+                nota="logótipo guardado na pasta pública, "
+                     "mantido como está")
+        elif cid in mapa_pt and os.path.exists(
+                os.path.join(args.pack, mapa_pt[cid] + ".png")):
+            # ficheiro próprio em falta: o ícone aponta para o
+            # ficheiro guardado do mesmo canal no pacote Vodafone,
+            # sem cópia nem criação
+            met = metodos_op.get(mapa_pt[cid], {"metodo": "convertido"})
+            entrada.update(
+                ficheiro=mapa_pt[cid] + ".png",
+                origem=met.get("metodo") or "original-vodafone",
+                metodo=met.get("metodo", ""),
+                fonte="pacote Vodafone operadoras",
+                nome_texto="",
+                nota="ficheiro guardado do mesmo canal no pacote "
+                     "Vodafone")
+        else:
+            entrada.update(origem="em-falta", fonte="",
+                           nota="ficheiro em falta na pasta")
+            pacote_falta = "vodafone" if ficheiro.endswith(".pt.png") \
+                else "white-logos"
+            faltas.append({
+                "canal_id": cid, "nome_exibicao": nome,
+                "pacote": pacote_falta,
+                "pais": cid.rsplit(".", 1)[-1].upper()
+                if "." in cid else "??",
+                "ficheiro_esperado": ficheiro,
+                "guia": "epg.xml.gz",
+                "razao": "ficheiro em falta na pasta"})
         novo[cid] = entrada
         relatorio[cid] = {"origem": entrada["origem"],
                           "metodo": entrada["metodo"]}
 
-    # número sobre a marca oficial só nos logótipos criados
-    # nesta execução; os guardados ficam como estão
-    for cid in NUMERADOS:
-        if cid in criados:
-            p = destino_de(novo[cid]["ficheiro"])
-            numero = re.search(r"(\d+)\.(uk|fr)$", cid).group(1)
-            numerado(Image.open(p).convert("RGBA"), numero).save(p)
-            novo[cid]["origem"] = "criado-numerado"
-            novo[cid]["nota"] = "número do canal sobre a marca oficial"
-
-    # nomes técnicos originais da fonte Vodafone: identificadores
-    # da operadora no mapeamento e no EPG da operadora. Nome técnico
-    # é o nome do ficheiro e o identificador do canal, por exemplo
-    # Cinemundo.pt.png.
-    originais_vdf = set(metodos_op) | set(nomes_op) \
-        | set(mapa_pt.values())
-
-    def _base_ficheiro(ficheiro):
-        return ficheiro[:-4] if ficheiro.endswith(".png") else ficheiro
-
-    def _eh_original_vdf(ficheiro):
-        return _base_ficheiro(ficheiro) in originais_vdf
-
-    def _chave_canal_pt(ficheiro):
-        core = _base_ficheiro(ficheiro)
-        if core.endswith(".pt"):
-            core = core[:-3]
-        core = re.sub(r"\.(HD|4K)$", "", core, flags=re.I)
-        return norm(core)
-
-    def _hash_pack(ficheiro):
-        p = os.path.join(args.pack, ficheiro)
-        return hashlib.sha256(open(p, "rb").read()).hexdigest()
-
-    # repetidos exactos pelo mesmo hash: fica o ficheiro com o nome
-    # técnico original da fonte Vodafone e os restantes partilham o
-    # endereço dele. Sem original no grupo, fica o ficheiro com o
-    # nome técnico do canal do EPG.
+    # Partilha de endereço entre ficheiros guardados com o mesmo
+    # hash: nenhum ficheiro é apagado nem renomeado; o ícone das
+    # variantes aponta para o ficheiro canónico guardado. Partilha
+    # entre famílias distintas assinala-se para a auditoria mensal.
     hashes = defaultdict(list)
     for cid, v in novo.items():
+        if v["origem"] == "em-falta":
+            continue
         p = destino_de(v["ficheiro"])
-        h = hashlib.sha256(open(p, "rb").read()).hexdigest()
-        hashes[h].append(cid)
+        if os.path.exists(p):
+            h = hashlib.sha256(open(p, "rb").read()).hexdigest()
+            hashes[h].append(cid)
     partilhas = {}
-    apagar = set()
     for grupo in hashes.values():
         if len(grupo) < 2:
             continue
-        if not any(c in criados for c in grupo):
-            continue
         grupo_ord = sorted(grupo, key=lambda c: (
-            0 if c not in criados else 1,
-            0 if _eh_original_vdf(novo[c]["ficheiro"]) else 1,
             0 if novo[c].get("origem") == "original-vodafone" else 1,
-            0 if _base_ficheiro(novo[c]["ficheiro"]) == c else 1,
+            0 if novo[c]["ficheiro"][:-4] == c else 1,
             len(novo[c]["ficheiro"]), novo[c]["ficheiro"]))
         canonico = grupo_ord[0]
+        familias = {re.sub(r"\s+\d+$", "", norm(canais[c]["nome"]))
+                    for c in grupo}
         for cid in grupo_ord[1:]:
             partilhas[cid] = canonico
-            if cid in criados:
-                apagar.add(novo[cid]["ficheiro"])
-            novo[cid]["origem"] = "partilha"
             novo[cid]["canonico"] = canonico
             novo[cid]["ficheiro"] = novo[canonico]["ficheiro"]
+            if len(familias) > 1 and novo[cid].get("origem") in (
+                    "criado", "criado-numerado"):
+                candidatos.append({
+                    "canal_id": cid,
+                    "nome_exibicao": canais[cid]["nome"],
+                    "defeito": "generico_partilhado",
+                    "detalhe": f"ficheiro partilhado com {canonico}"})
 
-    # repetidos portugueses com desenho diferente criados nesta
-    # execução: o ficheiro com o nome técnico original fica
-    # principal e os restantes passam a <nome>.pt.alt.png, com o
-    # desenho preservado. Ficheiros guardados não se renomeiam.
-    ficheiros_criados = {novo[c]["ficheiro"] for c in criados
-                         if c in novo}
-    grupos_pt = defaultdict(set)
-    for cid, v in novo.items():
-        if v["ficheiro"].endswith(".pt.png"):
-            grupos_pt[_chave_canal_pt(v["ficheiro"])].add(
-                v["ficheiro"])
-    for _chave, ficheiros in grupos_pt.items():
-        if len(ficheiros) < 2:
-            continue
-        principais = [f for f in ficheiros if _eh_original_vdf(f)]
-        if len(principais) != 1:
-            continue
-        principal = principais[0]
-        base_principal = _base_ficheiro(principal)
-        n_alt = 0
-        for f in sorted(ficheiros):
-            if f == principal or f not in ficheiros_criados:
-                continue
-            n_alt += 1
-            novo_nome = (f"{base_principal}.alt.png" if n_alt == 1
-                         else f"{base_principal}.alt{n_alt}.png")
-            if f == novo_nome:
-                continue
-            os.replace(os.path.join(args.pack, f),
-                       os.path.join(args.pack, novo_nome))
-            for cid, v in novo.items():
-                if v["ficheiro"] == f:
-                    v["ficheiro"] = novo_nome
-
-    # Regra das entradas base brancas: canal base fora de
-    # Portugal referencia logos/white-logos, nunca a pasta
-    # Vodafone nem pasta a cores. Perante ficheiro partilhado
-    # .pt.png vindo da deduplicação exacta, o desenho copia-se
-    # sem alteração de píxeis para white-logos com o nome do
-    # país do canal, ou reutiliza-se o ficheiro branco com o
-    # mesmo hash já existente na pasta. Desenhos guardados não
-    # se alteram.
+    # Regra das entradas base brancas: canal base fora de Portugal
+    # referencia logos/white-logos. Perante ficheiro .pt.png sem
+    # gémeo de mesmo hash em white-logos, o canal fica sem ícone e
+    # a falta regista-se; nenhuma cópia é criada.
     _brancos_hash = {}
     for _f in sorted(os.listdir(branco_dir)):
         if _f.endswith(".png"):
             _brancos_hash.setdefault(
                 hashlib.sha256(open(os.path.join(
                     branco_dir, _f), "rb").read()).hexdigest(), _f)
-    _used_branco = {v["ficheiro"]: cid for cid, v in novo.items()}
     for cid, v in novo.items():
         if cid.endswith(".pt") or not v["ficheiro"].endswith(".pt.png"):
+            continue
+        if v["origem"] == "em-falta":
             continue
         _origem = os.path.join(args.pack, v["ficheiro"])
         if not os.path.exists(_origem):
@@ -640,80 +549,21 @@ def main():
         _h = hashlib.sha256(open(_origem, "rb").read()).hexdigest()
         if _h in _brancos_hash:
             v["ficheiro"] = _brancos_hash[_h]
+            v["canonico"] = ""
+            v["nota"] = (v.get("nota", "") +
+                         "; referência base branca em "
+                         "white-logos").strip("; ")
         else:
-            _novo_nome = fname_for(cid, _used_branco)
-            shutil.copyfile(_origem,
-                            os.path.join(branco_dir, _novo_nome))
-            _brancos_hash[_h] = _novo_nome
-            v["ficheiro"] = _novo_nome
-        v["canonico"] = ""
-        v["nota"] = (v.get("nota", "") +
-                     "; referência base branca em "
-                     "white-logos").strip("; ")
-
-    # ficheiros referenciados pelo EPG Vodafone com o nome técnico
-    # original ficam preservados
-    refs_vodafone = set()
-    try:
-        with gzip.open(args.op_epg, "rt", encoding="utf-8",
-                       errors="ignore") as _f:
-            for _linha in _f:
-                for _m in re.finditer(r"logos/vodafone/([^\"/]+\.png)",
-                                      _linha):
-                    refs_vodafone.add(_m.group(1))
-    except Exception:
-        pass
-    for f in apagar:
-        p = destino_de(f)
-        if os.path.exists(p) and f not in {
-                v["ficheiro"] for v in novo.values()} \
-                and not (f in refs_vodafone and _eh_original_vdf(f)):
-            os.remove(p)
-
-    # mesma regra apenas sobre ficheiros criados nesta execução
-    # sem entrada no manifesto: exactos não originais saem quando
-    # o original existe; desenhos diferentes não originais passam
-    # a .alt. Ficheiros guardados ficam como estão.
-    referenciados = {v["ficheiro"] for v in novo.values()}
-    pack_pt = [f for f in sorted(ficheiros_criados)
-               if f.endswith(".pt.png")
-               and os.path.exists(os.path.join(args.pack, f))]
-    hashes_pack = {f: _hash_pack(f) for f in pack_pt}
-    por_hash_pack = defaultdict(list)
-    for f, h in hashes_pack.items():
-        por_hash_pack[h].append(f)
-    for fs in por_hash_pack.values():
-        if len(fs) < 2:
-            continue
-        origs = [f for f in fs if _eh_original_vdf(f)]
-        if len(origs) != 1:
-            continue
-        for f in fs:
-            if f != origs[0] and f not in referenciados:
-                os.remove(os.path.join(args.pack, f))
-                hashes_pack.pop(f, None)
-    grupos_pack = defaultdict(list)
-    for f in hashes_pack:
-        grupos_pack[_chave_canal_pt(f)].append(f)
-    for _chave, fs in grupos_pack.items():
-        if len(fs) < 2:
-            continue
-        origs = [f for f in fs if _eh_original_vdf(f)]
-        if len(origs) != 1:
-            continue
-        principal = origs[0]
-        base_principal = _base_ficheiro(principal)
-        n_alt = 0
-        for f in sorted(fs):
-            if f == principal or f in referenciados:
-                continue
-            n_alt += 1
-            novo_nome = (f"{base_principal}.alt.png" if n_alt == 1
-                         else f"{base_principal}.alt{n_alt}.png")
-            if f != novo_nome and not os.path.exists(
-                    os.path.join(args.pack, novo_nome)):
-                os.replace(os.path.join(args.pack, f),
-                           os.path.join(args.pack, novo_nome))
+            faltas.append({
+                "canal_id": cid, "nome_exibicao": canais[cid]["nome"],
+                "pacote": "white-logos",
+                "pais": cid.rsplit(".", 1)[-1].upper()
+                if "." in cid else "??",
+                "ficheiro_esperado": fname_for(cid, {}),
+                "guia": "epg.xml.gz",
+                "razao": "sem gémeo branco guardado em white-logos"})
+            v["origem"] = "em-falta"
+            v["nota"] = "sem gémeo branco guardado em white-logos"
 
     # reescrita dos ícones em fluxo
     with gzip.open(args.epg, "rb") as fin, \
@@ -731,8 +581,9 @@ def main():
                 cid = el.get("id")
                 for ic in el.findall("icon"):
                     el.remove(ic)
-                ic = ET.SubElement(el, "icon")
-                ic.set("src", raw_for(novo[cid]["ficheiro"]))
+                if novo[cid]["origem"] != "em-falta":
+                    ic = ET.SubElement(el, "icon")
+                    ic.set("src", raw_for(novo[cid]["ficheiro"]))
                 fout.write(ET.tostring(el, encoding="utf-8") + b"\n")
                 el.clear()
             elif ev == "end" and el.tag == "programme":
@@ -744,6 +595,8 @@ def main():
         json.dump(novo, f, ensure_ascii=False, indent=1)
     rel = {
         "canais": len(novo),
+        "faltas": faltas,
+        "candidatos_auditoria_mensal": candidatos,
         "origens": dict(Counter(v["origem"] for v in novo.values())),
         "falhas_fonte": falhas,
         "partilhas": len(partilhas),

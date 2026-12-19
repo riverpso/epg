@@ -22,6 +22,7 @@ nunca entra na saída.
 """
 
 import argparse
+import hashlib
 import os
 import gzip
 import json
@@ -37,6 +38,24 @@ from concurrent.futures import ThreadPoolExecutor
 
 MAX_CONCORRENCIA = 8
 TEMPO_LIMITE = 15
+
+# Modo mecânico (construção diária): sem criação nem substituição por
+# qualidade. Logótipo guardado fica; candidato oficial verificado
+# regista-se para a auditoria mensal; correcção registada em
+# correccoes-visuais.json tem prioridade absoluta e nunca reverte
+# para a fonte defeituosa registada; perante endereço morto mantém-se
+# o ficheiro guardado na pasta perante existência, senão o canal
+# fica sem ícone e a falta regista-se. O modo legado, com
+# substituição por qualidade, fica como ferramenta externa ao
+# caminho diário.
+sys.path.insert(0, os.path.dirname(os.path.dirname(
+    os.path.abspath(__file__))))
+try:
+    import logos_mecanico as _lm
+except Exception:  # noqa: BLE001
+    _lm = None
+
+RAW_LOGOS = "https://raw.githubusercontent.com/riverpso/epg/main/logos"
 
 # ---------------------------------------------------------------------------
 # Normalização e identidade de canal
@@ -692,10 +711,239 @@ def candidato_rede(canal, fontes):
     return cands
 
 
+def baixar_completo(url, limite=8 * 1024 * 1024):
+    """Descarrega a imagem completa para conferência de hash."""
+    try:
+        pedido = urllib.request.Request(url, headers={
+            'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) '
+                          'AppleWebKit/537.36 (KHTML, like Gecko) '
+                          'Chrome/126.0 Safari/537.36',
+            'Accept': 'image/avif,image/webp,image/png,image/*,*/*;q=0.5',
+        })
+        with urllib.request.urlopen(pedido, timeout=TEMPO_LIMITE) as resp:
+            if not (200 <= resp.status < 300):
+                return None
+            dados = resp.read(limite + 1)
+        if not dados or len(dados) > limite:
+            return None
+        for m, _t in MAGIAS:
+            if dados.startswith(m):
+                return dados
+        if b'<svg' in dados[:2048].lower() or \
+                dados.lstrip().startswith(b'<?xml'):
+            return dados
+        return None
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _ficheiro_saneado(cid):
+    n = unicodedata.normalize('NFKD', cid).encode(
+        'ascii', 'ignore').decode()
+    return re.sub(r'[^A-Za-z0-9._-]', '-', n) + '.png'
+
+
+def ficheiro_guardado(canal, manifest, logos_dir, pacote):
+    """Ficheiro de logótipo existente na pasta para o canal.
+
+    Devolve (caminho_relativo, url) ou (None, None). Leitura apenas:
+    nenhum ficheiro é criado.
+    """
+    if not logos_dir:
+        return None, None
+    cid = canal['id']
+    candidatos = []
+    entrada = (manifest or {}).get(cid, {})
+    ficheiro = entrada.get('ficheiro')
+    if ficheiro:
+        pasta = 'vodafone' if ficheiro.endswith('.pt.png') \
+            else 'white-logos'
+        candidatos.append(f'{pasta}/{ficheiro}')
+        if pacote:
+            candidatos.append(f'{pacote}/{ficheiro}')
+    if pacote:
+        candidatos.append(f'{pacote}/{cid}.png')
+        candidatos.append(f'{pacote}/{_ficheiro_saneado(cid)}')
+    for rel in candidatos:
+        if os.path.exists(os.path.join(logos_dir, rel)):
+            return rel, f'{RAW_LOGOS}/{rel}'
+    return None, None
+
+
+def decisoes_mecanicas(canais, correccoes, verif, manifest,
+                       logos_dir, pacote):
+    """Decisões do modo mecânico: leitura apenas, sem substituição
+    por qualidade e sem criação. Correcção registada tem prioridade
+    absoluta; perante falha da correcção mantém-se o guardado e
+    nunca entra a fonte defeituosa registada nem candidato de
+    qualidade."""
+    decisoes = {}
+    rel = {'modo': 'mecanico', 'candidatos_auditoria_mensal': [],
+           'quebras_endereco_morto': [], 'correccoes_aplicadas': [],
+           'correccoes_inacessiveis': [], 'sem_logotipo': [],
+           'texto_perante_oficial_existente': []}
+
+    def primeiro_verificado(cands):
+        for url, fonte, detalhe in cands or []:
+            if url and verif.get(url, {}).get('ok'):
+                return url, fonte, detalhe
+        return None
+
+    for c in canais:
+        dec = {'url': None, 'fonte': None, 'detalhe': '', 'categoria': '',
+               'problema': c['problema'], 'nota': c['nota_rede']}
+        rel_guardado, url_guardado = ficheiro_guardado(
+            c, manifest, logos_dir, pacote)
+        candidato = primeiro_verificado(c.get('candidatos'))
+        if candidato is None:
+            candidato = primeiro_verificado(c.get('candidatos_rede'))
+        vman = manifest.get(c['id'], {})
+        e_texto = vman.get('origem') in ('criado', 'criado-numerado') \
+            or bool(vman.get('nome_texto'))
+        if e_texto and candidato:
+            rel['texto_perante_oficial_existente'].append(c['id'])
+            rel['candidatos_auditoria_mensal'].append({
+                'canal_id': c['id'], 'nome_exibicao': c['nome'],
+                'problema': 'texto perante oficial existente',
+                'candidato_url': candidato[0], 'fonte': candidato[1],
+                'detalhe': candidato[2]})
+        if c['id'] in correccoes:
+            reg = correccoes[c['id']]
+            # hash do ficheiro guardado na pasta, quando existe
+            hash_guardado = None
+            if rel_guardado and logos_dir:
+                _pg = os.path.join(logos_dir, rel_guardado)
+                if os.path.exists(_pg):
+                    hash_guardado = hashlib.sha256(
+                        open(_pg, 'rb').read()).hexdigest()
+            if reg.get('url') is None:
+                dec['categoria'] = 'sem logótipo correcto'
+                dec['razao'] = reg.get('razao') or (
+                    'correcção registada: sem logótipo correcto')
+                rel['correccoes_aplicadas'].append({
+                    'canal_id': c['id'], 'resultado': 'sem logótipo',
+                    'razao': dec['razao']})
+                rel['sem_logotipo'].append({
+                    'canal_id': c['id'], 'nome_exibicao': c['nome'],
+                    'pacote': pacote, 'razao': dec['razao']})
+            else:
+                dados = baixar_completo(reg['url'])
+                sha = hashlib.sha256(dados).hexdigest() if dados else None
+                defeituosa = False
+                if _lm is not None:
+                    defeituosa = _lm.url_e_defeituosa_registada(
+                        reg['url'], reg, sha)
+                ok = bool(dados) and not defeituosa and (
+                    not reg.get('hash_corrigido')
+                    or sha == reg['hash_corrigido'])
+                if ok:
+                    # endereço do ficheiro guardado quando o ficheiro
+                    # na pasta já é o corrigido; sem ficheiro
+                    # corrigido na pasta fica o endereço registado e
+                    # a garantia mecânica da construção retira o
+                    # ícone perante ficheiro corrigido em falta
+                    _url_aplicada = url_guardado \
+                        if url_guardado and hash_guardado == sha \
+                        else reg['url']
+                    dec.update(url=_url_aplicada,
+                               fonte=reg.get('fonte', 'correcção visual'),
+                               detalhe=reg.get('razao', ''),
+                               categoria='correcção registada aplicada')
+                    rel['correccoes_aplicadas'].append({
+                        'canal_id': c['id'], 'url': _url_aplicada,
+                        'sha256': sha, 'razao': reg.get('razao', '')})
+                else:
+                    # Nunca reverter para a fonte defeituosa: o
+                    # endereço actual nunca se mantém perante
+                    # correcção registada; o ficheiro guardado só
+                    # se mantém quando o hash prova ser o corrigido
+                    # (ou, sem hash corrigido registado, quando não
+                    # é o defeituoso registado).
+                    mantido = None
+                    if url_guardado and hash_guardado:
+                        if reg.get('hash_corrigido'):
+                            if hash_guardado == reg['hash_corrigido']:
+                                mantido = url_guardado
+                        elif _lm is None or not \
+                                _lm.url_e_defeituosa_registada(
+                                    url_guardado, reg, hash_guardado):
+                            mantido = url_guardado
+                    dec.update(
+                        url=mantido,
+                        fonte='ficheiro corrigido guardado mantido '
+                              'perante correcção inacessível'
+                        if mantido else None,
+                        categoria='correcção registada inacessível: '
+                                  'guardado mantido' if mantido else
+                                  'correcção registada inacessível: '
+                                  'sem logótipo')
+                    if not mantido:
+                        dec['razao'] = ('correcção registada '
+                                        'inacessível e sem ficheiro '
+                                        'corrigido guardado na pasta')
+                        rel['sem_logotipo'].append({
+                            'canal_id': c['id'],
+                            'nome_exibicao': c['nome'],
+                            'pacote': pacote, 'razao': dec['razao']})
+                    rel['correccoes_inacessiveis'].append({
+                        'canal_id': c['id'], 'url': reg['url'],
+                        'sha256_obtido': sha,
+                        'hash_esperado': reg.get('hash_corrigido'),
+                        'guardado_mantido': mantido})
+        elif c['problema'] is None and not c['nota_rede']:
+            dec.update(url=c['url_actual_ok'],
+                       fonte='ícone actual mantido',
+                       categoria='correcto mantido')
+        elif c['problema'] == 'src mal formado reparado':
+            dec.update(url=c['url_actual_ok'],
+                       fonte='reparação do src actual (srcset)',
+                       categoria='reparado')
+        else:
+            if c['problema'] == 'endereço morto':
+                rel['quebras_endereco_morto'].append({
+                    'canal_id': c['id'], 'nome_exibicao': c['nome'],
+                    'url_morta': c['src'],
+                    'guardado': rel_guardado})
+            if candidato:
+                rel['candidatos_auditoria_mensal'].append({
+                    'canal_id': c['id'], 'nome_exibicao': c['nome'],
+                    'problema': c['problema'] or c['nota_rede'],
+                    'candidato_url': candidato[0],
+                    'fonte': candidato[1], 'detalhe': candidato[2]})
+            if c['url_actual_ok']:
+                dec.update(url=c['url_actual_ok'],
+                           fonte='guardado mantido: candidato para '
+                                 'auditoria mensal',
+                           categoria='guardado mantido com candidato')
+            elif url_guardado:
+                dec.update(url=url_guardado,
+                           fonte='ficheiro guardado na pasta',
+                           detalhe=rel_guardado,
+                           categoria='guardado da pasta aplicado')
+            else:
+                dec['categoria'] = 'sem logótipo correcto'
+                dec['razao'] = (
+                    f"{c['problema'] or 'sem ícone'}; sem ficheiro "
+                    f"guardado na pasta")
+                rel['sem_logotipo'].append({
+                    'canal_id': c['id'], 'nome_exibicao': c['nome'],
+                    'pacote': pacote, 'razao': dec['razao']})
+        decisoes[c['id']] = dec
+        c['decisao'] = dec
+    return decisoes, rel
+
+
 def resolver(caminho_entrada, caminho_saida, caminho_relatorio,
              caminho_indice, caminho_inventario, caminho_correccoes=None,
-             caminho_cache=None):
+             caminho_cache=None, modo='legado', caminho_manifest=None,
+             logos_dir=None, pacote=None, caminho_relatorio_json=None):
     fontes = Fontes(caminho_indice, caminho_inventario)
+    manifest = {}
+    if caminho_manifest and os.path.exists(caminho_manifest):
+        try:
+            manifest = json.load(open(caminho_manifest, encoding='utf-8'))
+        except (OSError, ValueError):
+            manifest = {}
     cache = {}
     if caminho_cache:
         try:
@@ -704,7 +952,21 @@ def resolver(caminho_entrada, caminho_saida, caminho_relatorio,
             cache = {}
     correccoes = {}
     if caminho_correccoes:
-        correccoes = json.load(open(caminho_correccoes, encoding='utf-8'))
+        if _lm is not None:
+            correccoes = _lm.carregar_correccoes(caminho_correccoes)
+        else:
+            bruto = json.load(open(caminho_correccoes, encoding='utf-8'))
+            correccoes = {cid: {'url': r.get('url'),
+                                'fonte': r.get('fonte', 'correcção visual'),
+                                'razao': r.get('razao') or r.get('nota', ''),
+                                'data_registo': r.get('data_registo'),
+                                'hash_corrigido': r.get('hash_corrigido'),
+                                'origem_defeituosa':
+                                    r.get('origem_defeituosa'),
+                                'hash_defeituoso':
+                                    r.get('hash_defeituoso'),
+                                'ficheiro': r.get('ficheiro')}
+                          for cid, r in bruto.items()}
     canais = ler_canais(caminho_entrada)
     for c in canais:
         c['pais'] = pais_do_id(c['id'])
@@ -802,17 +1064,26 @@ def resolver(caminho_entrada, caminho_saida, caminho_relatorio,
             bons[(c['pais'], c['canonico'])].append(
                 (c['url_actual_ok'], c['id']))
 
-    # Fase 2: candidatos para quem precisa
+    # Fase 2: candidatos para quem precisa. No modo mecânico os
+    # candidatos servem de registo para a auditoria mensal e nunca
+    # substituem logótipo guardado; canais com logótipo de texto no
+    # manifesto entram para assinalar oficial existente.
+    def _e_texto(c):
+        v = manifest.get(c['id'], {})
+        return v.get('origem') in ('criado', 'criado-numerado') or \
+            bool(v.get('nome_texto'))
+
     precisam = [c for c in canais
                 if c['problema'] not in (None, 'src mal formado reparado')
-                or c['nota_rede'] or c['id'] in correccoes]
+                or c['nota_rede'] or c['id'] in correccoes
+                or (modo == 'mecanico' and _e_texto(c))]
     urls_fase2 = []
     for c in precisam:
         cands = gerar_candidatos(c, fontes, bons)
-        if c['id'] in correccoes:
+        if c['id'] in correccoes and modo != 'mecanico':
             cor = correccoes[c['id']]
             cands = [(cor.get('url'), cor.get('fonte', 'correcção visual'),
-                      cor.get('nota', ''))] + cands
+                      cor.get('razao', ''))] + cands
         c['candidatos'] = cands
         c['candidatos_rede'] = candidato_rede(c, fontes)
         urls_fase2 += [u for u, _f, _d in cands]
@@ -823,6 +1094,17 @@ def resolver(caminho_entrada, caminho_saida, caminho_relatorio,
         json.dump(cache, open(caminho_cache, 'w', encoding='utf-8'))
 
     # Decisões
+    if modo == 'mecanico':
+        decisoes, rel_mecanico = decisoes_mecanicas(
+            canais, correccoes, verif, manifest, logos_dir, pacote)
+        escrever_saida(caminho_entrada, caminho_saida, decisoes)
+        escrever_relatorio(caminho_relatorio, caminho_entrada, canais,
+                           verif, fontes)
+        if caminho_relatorio_json:
+            with open(caminho_relatorio_json, 'w',
+                      encoding='utf-8') as fh:
+                json.dump(rel_mecanico, fh, ensure_ascii=False, indent=1)
+        return canais, decisoes, verif
     decisoes = {}
     for c in canais:
         dec = {'url': None, 'fonte': None, 'detalhe': '', 'categoria': '',
@@ -1099,10 +1381,21 @@ def main():
     ap.add_argument('--correccoes', default=None)
     ap.add_argument('--cache',
                     default=f'{base}/verificacao-cache.json')
+    ap.add_argument('--modo', choices=('legado', 'mecanico'),
+                    default='legado',
+                    help='mecanico: construção diária, leitura apenas; '
+                         'legado: ferramenta externa ao caminho diário')
+    ap.add_argument('--manifest', default=None)
+    ap.add_argument('--logos-dir', default=None)
+    ap.add_argument('--pacote', default=None)
+    ap.add_argument('--relatorio-json', default=None)
     args = ap.parse_args()
     relatorio = args.relatorio or (args.saida + '.md')
     resolver(args.entrada, args.saida, relatorio, args.indice,
-             args.inventario, args.correccoes, args.cache)
+             args.inventario, args.correccoes, args.cache,
+             modo=args.modo, caminho_manifest=args.manifest,
+             logos_dir=args.logos_dir, pacote=args.pacote,
+             caminho_relatorio_json=args.relatorio_json)
 
 
 if __name__ == '__main__':

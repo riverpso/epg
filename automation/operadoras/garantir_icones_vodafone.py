@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Garante ficheiro para cada ícone referenciado pelo EPG Vodafone.
+"""FERRAMENTA EXTERNA AO CAMINHO DIÁRIO (desde 19 de Dezembro de 2026).
+
+A construção diária não cria logótipos nem repõe ficheiros: perante
+ficheiro em falta regista logos_em_falta. Este ficheiro fica como
+ferramenta de trabalho externo e recusa execução sem
+EPG_FERRAMENTA_LOGOS=1.
+
+Garante ficheiro para cada ícone referenciado pelo EPG Vodafone.
 
 Para cada ícone de logos/vodafone em falta no pacote de trabalho:
 repõe do pacote anterior quando existe; senão converte o logótipo
@@ -18,6 +25,10 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image, ImageDraw, ImageFont
+
+import os as _os
+if _os.environ.get("EPG_FERRAMENTA_LOGOS") != "1":
+    raise SystemExit("ferramenta externa ao caminho diário: definir EPG_FERRAMENTA_LOGOS=1 apenas em trabalho externo à construção diária")
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--epg", required=True)

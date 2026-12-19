@@ -2,156 +2,311 @@
  "Ayozat.TV.uk": {
   "url": "https://i.imgur.com/JY4F36w.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era Sky Sports Tennis; substituto confirmado visualmente. AyozatTV.uk (UK); sem versão nacional nas fontes",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "5a6913783e0ad3916e92801def8781dd2bdaeb70dba960252633cd50876de109",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era Sky Sports Tennis; substituto confirmado visualmente. AyozatTV.uk (UK); sem versão nacional nas fontes"
  },
  "Clubland.TV.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/clubland-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era NOW Christmas (sazonal); substituto confirmado visualmente. clubland-uk.png; sufixo genérico TV ou Channel",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "423f535fac2a54d58876129504d023951aa0a17d46eee5bb4f46e728de9e02fa",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era NOW Christmas (sazonal); substituto confirmado visualmente. clubland-uk.png; sufixo genérico TV ou Channel"
  },
  "G!.romance+1.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/great-romance-uk.png",
   "fonte": "correcção visual (tv-logos)",
+  "razao": "canal +1 partilha a marca GREAT! Romance; o ícone da v3 era a marca sazonal GREAT! Christmas",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "dc4dcd2a770b2be32227d50317bbd44840738de2987ae25a40b4591840af2fbd",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "canal +1 partilha a marca GREAT! Romance; o ícone da v3 era a marca sazonal GREAT! Christmas"
  },
  "GREAT!.romance.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/great-romance-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era GREAT! Christmas (sazonal); substituto confirmado visualmente. great-romance-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "dc4dcd2a770b2be32227d50317bbd44840738de2987ae25a40b4591840af2fbd",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era GREAT! Christmas (sazonal); substituto confirmado visualmente. great-romance-uk.png"
  },
  "Good.News.TV.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/good-news-tv-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era Zee Punjabi; substituto confirmado visualmente. good-news-tv-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "650cf363946d1db3d6aa076f8a8f71b5a399ae83402e6c58b594146f5cdb2d6f",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era Zee Punjabi; substituto confirmado visualmente. good-news-tv-uk.png"
  },
  "Greatest.Hits.uk": {
   "url": null,
   "fonte": "correcção visual",
+  "razao": "ícone actual de outro canal (Ideal World), confirmado por inspecção visual, sem substituto verificado nas fontes",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": null,
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "ícone actual de outro canal (Ideal World), confirmado por inspecção visual, sem substituto verificado nas fontes"
  },
  "HUM.Masala.uk": {
   "url": "https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era HUM News; substituto confirmado visualmente. MasalaTV.pk (PK); sem versão nacional nas fontes",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "52832005eaf7dffd09cc7959a68680408b3b63fb58feedbc4081e94f139fd45c",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era HUM News; substituto confirmado visualmente. MasalaTV.pk (PK); sem versão nacional nas fontes"
  },
  "High.Street.TV.4.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/high-street-tv-uk.png",
   "fonte": "correcção visual (tv-logos)",
+  "razao": "os canais numerados High Street TV partilham a mesma marca, confirmada nos canais 1, 2 e 3; o ícone da v3 era Quest, outro canal",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "152dcfac546309fa34e813a345a96955abcf55ff41d46333cb4f617dc5139710",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "os canais numerados High Street TV partilham a mesma marca, confirmada nos canais 1, 2 e 3; o ícone da v3 era Quest, outro canal"
  },
  "KTV.uk": {
   "url": null,
   "fonte": "correcção visual",
+  "razao": "ícone actual é Sky Crime, confirmado por inspecção visual; os candidatos Kantipur TV e Kapital TV são outros canais, sem logótipo correcto nas fontes",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": null,
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "ícone actual é Sky Crime, confirmado por inspecção visual; os candidatos Kantipur TV e Kapital TV são outros canais, sem logótipo correcto nas fontes"
  },
  "Live.360.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/live-360-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era GREAT! Action; substituto confirmado visualmente. live-360-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "2d9466ebf3ac8027643a5b8818b14cd2a864322db6f60f4c26fe7371cf00f2fb",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era GREAT! Action; substituto confirmado visualmente. live-360-uk.png"
  },
  "Movies24+.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/movies-24-plus-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era Christmas24+ (sazonal); substituto confirmado visualmente. movies-24-plus-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "b8b2b19eda81b7878a23d140ff9eb8b260d81f6f74bab76695cb73baf1f2bbce",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era Christmas24+ (sazonal); substituto confirmado visualmente. movies-24-plus-uk.png"
  },
  "Movies24.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/movies-24-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era Christmas24 (sazonal); substituto confirmado visualmente. movies-24-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "4bb5bb7d1cf766572dd74bad4d10e5b6a4f9fc77d8a795191f04d9efe6476368",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era Christmas24 (sazonal); substituto confirmado visualmente. movies-24-uk.png"
  },
  "NOW.90s.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/now-90s-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era NOW Rock; substituto confirmado visualmente. now-90s-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "d95c1965b120773b0b6aeae985555b5411058dfb7c98c0ad532e52a5bd7b3afc",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era NOW Rock; substituto confirmado visualmente. now-90s-uk.png"
  },
  "New.Vision.TV.uk": {
   "url": "https://i.imgur.com/D6u3ThD.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era ARY World; substituto confirmado visualmente. NewVision.uk (UK); sem versão nacional nas fontes",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "9bd212fdc16278322eb99400c9f0957c8405c7d11649052d572a9973b8086375",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era ARY World; substituto confirmado visualmente. NewVision.uk (UK); sem versão nacional nas fontes"
  },
  "QVC.Extra.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/qvc-extra-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era QVC Christmas (sazonal); substituto confirmado visualmente. qvc-extra-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "b556c3b090b90df7b16995a65d8c4447b0e64518ed6d5ce7ce64846bdbf5a361",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era QVC Christmas (sazonal); substituto confirmado visualmente. qvc-extra-uk.png"
+ },
+ "RTP2.pt": {
+  "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/rtp-2-pt.png",
+  "fonte": "correcção visual (tv-logos)",
+  "razao": "marca actual da RTP com o símbolo de linhas, confirmada visualmente; o ícone da NOS traz a marca antiga",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "7b03e22b7bcadf2b8ebd4d3ba707c150a89a1db91a40fa3e67be28d505da7e8f",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
+  "nota": "marca actual da RTP com o símbolo de linhas, confirmada visualmente; o ícone da NOS traz a marca antiga"
  },
  "Sky.Adventure.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-adventure-uk.png",
   "fonte": "correcção visual (tv-logos)",
+  "razao": "Sky Adventure é o canal Sky Cinema Adventure na grelha Sky, como Sky Action é Sky Cinema Action; o ícone da v3 era Sky Cinema Jumanji, pop-up terminado",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "971d9c2238c6a2d108bd3b7fb889870ddc73145e0ec34b6382b86d5d1446fb92",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "Sky Adventure é o canal Sky Cinema Adventure na grelha Sky, como Sky Action é Sky Cinema Action; o ícone da v3 era Sky Cinema Jumanji, pop-up terminado"
+ },
+ "Sky.Cinema.Select.uk": {
+  "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-select-uk.png",
+  "fonte": "correcção visual (tv-logos)",
+  "razao": "logótipo Sky Cinema Select confirmado visualmente; o ficheiro -hd traz a marca genérica Sky Cinema",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "50d09d420d407243fc17533f363fbeb3f120c7cab7dcb7c2f00861094d540abd",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
+  "nota": "logótipo Sky Cinema Select confirmado visualmente; o ficheiro -hd traz a marca genérica Sky Cinema"
  },
  "Sky.Family.HD.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-family-uk.png",
   "fonte": "correcção visual (tv-logos)",
+  "razao": "Sky Family é o canal Sky Cinema Family na grelha Sky; o ícone da v3 era Sky Cinema Jumanji, pop-up terminado",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "da4602ec61e70d7afc9bd7556e867f72a89f5987967d9d69f1c191656eeb4925",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "Sky Family é o canal Sky Cinema Family na grelha Sky; o ícone da v3 era Sky Cinema Jumanji, pop-up terminado"
  },
  "Sky.History2.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-history-2-hd-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era Mystery X (pop-up); substituto confirmado visualmente. sky-history-2-hd-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "d8c10b356631b2f998452d50dab8a3d90648a3ffe168244409252d775830bfc7",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era Mystery X (pop-up); substituto confirmado visualmente. sky-history-2-hd-uk.png"
  },
  "Sky.Valentine.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-valentine-uk.png",
   "fonte": "correcção visual (tv-logos)",
+  "razao": "o ícone da v3 era Sky Cinema Christmas, marca sazonal de outro pop-up; entra o logótipo próprio Sky Cinema Valentine",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "13e623e106b489a15641772ddc0fe139677556668f294fefcc3774a24eec7e95",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "o ícone da v3 era Sky Cinema Christmas, marca sazonal de outro pop-up; entra o logótipo próprio Sky Cinema Valentine"
  },
  "SkyAdventureHD.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-adventure-uk.png",
   "fonte": "correcção visual (tv-logos)",
+  "razao": "Sky Adventure é o canal Sky Cinema Adventure na grelha Sky; o ícone da v3 era Sky Cinema Jumanji, pop-up terminado",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "971d9c2238c6a2d108bd3b7fb889870ddc73145e0ec34b6382b86d5d1446fb92",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "Sky Adventure é o canal Sky Cinema Adventure na grelha Sky; o ícone da v3 era Sky Cinema Jumanji, pop-up terminado"
  },
  "SkyHistory2HD.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-history-2-hd-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era Mystery X (pop-up); substituto confirmado visualmente. sky-history-2-hd-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "d8c10b356631b2f998452d50dab8a3d90648a3ffe168244409252d775830bfc7",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era Mystery X (pop-up); substituto confirmado visualmente. sky-history-2-hd-uk.png"
  },
  "SkySp.Action.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-action-hd-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era Sky Sports NFL; substituto confirmado visualmente. sky-sports-action-hd-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "a3b99d7254cc055929f46bd31c10fd0eb8dde005697b00dc42bb675f4b1c41e2",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era Sky Sports NFL; substituto confirmado visualmente. sky-sports-action-hd-uk.png"
  },
  "SkySp.ActionHD.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-action-hd-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era Sky Sports NFL; substituto confirmado visualmente. sky-sports-action-hd-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "a3b99d7254cc055929f46bd31c10fd0eb8dde005697b00dc42bb675f4b1c41e2",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era Sky Sports NFL; substituto confirmado visualmente. sky-sports-action-hd-uk.png"
  },
  "SkySp.F1.HD.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-f1-hd-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era Sky Sports Darts (sazonal); substituto confirmado visualmente. sky-sports-f1-hd-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "f6a1bd14ee46256e69097a7358c955869909cfcf253b6bd5c4c89c4efb19e45d",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era Sky Sports Darts (sazonal); substituto confirmado visualmente. sky-sports-f1-hd-uk.png"
  },
  "SkySp.F1.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-f1-hd-uk.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era Sky Sports Darts (sazonal); substituto confirmado visualmente. sky-sports-f1-hd-uk.png",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "f6a1bd14ee46256e69097a7358c955869909cfcf253b6bd5c4c89c4efb19e45d",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era Sky Sports Darts (sazonal); substituto confirmado visualmente. sky-sports-f1-hd-uk.png"
  },
  "SkyValentineHD.uk": {
   "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-valentine-uk.png",
   "fonte": "correcção visual (tv-logos)",
+  "razao": "o ícone da v3 era Sky Cinema Christmas, marca sazonal de outro pop-up; entra o logótipo próprio Sky Cinema Valentine",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "13e623e106b489a15641772ddc0fe139677556668f294fefcc3774a24eec7e95",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "o ícone da v3 era Sky Cinema Christmas, marca sazonal de outro pop-up; entra o logótipo próprio Sky Cinema Valentine"
+ },
+ "São.Paulo/SP..HBO.Xtreme.br": {
+  "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/hbo-xtreme-br.png",
+  "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era -; substituto confirmado visualmente. mesma marca HBO Xtreme em PNG transparente, confirmado visualmente",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "e457c1e6fdbbf86e0c92a451dc07b66ee4003b0048e51b6b49fc6448edc23cb2",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
+  "nota": "inspecção visual: o ícone da v3 era -; substituto confirmado visualmente. mesma marca HBO Xtreme em PNG transparente, confirmado visualmente"
  },
  "Word.Network.uk": {
   "url": "https://i.imgur.com/ltFBrrj.png",
   "fonte": "correcção visual",
+  "razao": "inspecção visual: o ícone da v3 era Sky Sports F1 UHD; substituto confirmado visualmente. TheWordNetwork.us (US); sem versão nacional nas fontes",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": "d173364934465adb00d5ceec687c8b6a6ce4feaefcd1afb0d9c30c4de0c6c901",
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "inspecção visual: o ícone da v3 era Sky Sports F1 UHD; substituto confirmado visualmente. TheWordNetwork.us (US); sem versão nacional nas fontes"
  },
  "XXXpublicpikups.uk": {
   "url": null,
   "fonte": "correcção visual",
+  "razao": "ícone actual de outro canal (Rewind TV), confirmado por inspecção visual, sem substituto verificado nas fontes",
+  "data_registo": "2026-12-19",
+  "hash_corrigido": null,
+  "origem_defeituosa": null,
+  "hash_defeituoso": null,
   "nota": "ícone actual de outro canal (Rewind TV), confirmado por inspecção visual, sem substituto verificado nas fontes"
- },
- "Sky.Cinema.Select.uk": {
-  "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-select-uk.png",
-  "fonte": "correcção visual (tv-logos)",
-  "nota": "logótipo Sky Cinema Select confirmado visualmente; o ficheiro -hd traz a marca genérica Sky Cinema"
- },
- "São.Paulo/SP..HBO.Xtreme.br": {
-  "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/hbo-xtreme-br.png",
-  "fonte": "correcção visual",
-  "nota": "inspecção visual: o ícone da v3 era -; substituto confirmado visualmente. mesma marca HBO Xtreme em PNG transparente, confirmado visualmente"
- },
- "RTP2.pt": {
-  "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/rtp-2-pt.png",
-  "fonte": "correcção visual (tv-logos)",
-  "nota": "marca actual da RTP com o símbolo de linhas, confirmada visualmente; o ícone da NOS traz a marca antiga"
  }
 }

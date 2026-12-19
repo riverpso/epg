@@ -146,6 +146,18 @@ jobs:
               linhas += ["", "Falhas registadas:"]
               for f in d["falhas_etapas"]:
                   linhas.append(f"- {f['etapa']}: {f['mensagem'][:200]}")
+          faltas = d.get("logos_em_falta", [])
+          linhas += ["", f"Logótipos em falta: {len(faltas)}"]
+          for f in faltas[:40]:
+              linhas.append(
+                  f"- {f['nome_exibicao']} ({f['canal_id']}, "
+                  f"{f['pacote']}, {f['pais']})")
+          if faltas:
+              canais = "; ".join(
+                  f"{f['nome_exibicao']} ({f['canal_id']}, "
+                  f"{f['pacote']})" for f in faltas[:40])
+              print(f"::warning title=Logótipos em falta::"
+                    f"{len(faltas)} logótipo(s) em falta: {canais}")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a",
                     encoding="utf-8") as fh:
               fh.write("\n".join(linhas) + "\n")

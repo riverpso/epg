@@ -154,6 +154,9 @@ def main():
     ap.add_argument("--max-drop", type=float, default=0.20)
     ap.add_argument("--logos-dir", default=None)
     ap.add_argument("--raw-prefix", default=None)
+    ap.add_argument("--manifest", default=None,
+                    help="manifesto de logótipos para avisos de "
+                         "qualidade da auditoria mensal (sem recusa)")
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
@@ -257,8 +260,8 @@ def main():
             if re.match(r"(?i)[0-9a-f]{24}([.][a-z]{2})?[.]png$",
                         _fn):
                 _pluto_hex.append(_cid)
-            if f"/logos/{_pacote_pluto}/" not in (_v.get("icone")
-                                                  or ""):
+            if _v.get("icone") and \
+                    f"/logos/{_pacote_pluto}/" not in _v["icone"]:
                 _pluto_pacote.append(_cid)
     res["nomes_com_qualidade_final"] = len(_qualidade)
     res["pluto_nomes_vazios"] = len(_pluto_vazios)
@@ -323,8 +326,32 @@ def main():
                                  "razao": "ficheiro em falta"})
         res["icones_em_falta"] = len(em_falta)
         res["exemplos_icones_em_falta"] = em_falta[:10]
+        # Desenho final: logótipo em falta não recusa a publicação
+        # do guia. A falta regista-se como aviso e entra no campo
+        # logos_em_falta do relatório da execução.
+        res["avisos"] = res.get("avisos", [])
         if em_falta:
-            falhas.append(f"{len(em_falta)} ícones sem ficheiro")
+            res["avisos"].append(
+                f"{len(em_falta)} ícones sem ficheiro guardado: "
+                f"canais sem ícone no guia, falta registada")
+    res["canais_sem_icone"] = sum(
+        1 for _v in canais.values() if not _v.get("icone"))
+    if args.manifest and os.path.exists(args.manifest):
+        try:
+            sys.path.insert(0, os.path.dirname(
+                os.path.abspath(__file__)))
+            import logos_mecanico as _lm
+            _manifest = json.load(open(args.manifest,
+                                       encoding="utf-8"))
+            _nomes = {c: v.get("nome", "") for c, v in canais.items()}
+            res["avisos_auditoria_mensal"] = \
+                _lm.flags_qualidade_manifest(
+                    _manifest, _nomes, logos_dir=args.logos_dir)
+        except Exception as exc:  # noqa: BLE001
+            res["avisos_auditoria_mensal"] = []
+            res.setdefault("avisos", []).append(
+                f"avisos de qualidade por calcular: "
+                f"{type(exc).__name__}: {exc}")
     if args.janela_inicio and ant_programas:
         res["queda_programas_pct"] = round(
             (ant_programas - res["programas"]) / ant_programas * 100, 2)

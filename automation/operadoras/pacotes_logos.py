@@ -42,12 +42,58 @@ FONTE = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 MARGEM = 48
 CAIXA = 512 - 2 * MARGEM
 
+# Desenho final (19 de Dezembro de 2026): a construção diária não
+# cria logótipos. Este módulo, no caminho diário, apenas lê os
+# ficheiros existentes nas pastas e mapeia canais para ficheiros
+# guardados; perante ficheiro em falta o canal sai sem ícone e a
+# falta regista-se. As funções de criação e conversão (texto,
+# branco, cor, baixar e fontes das plataformas) ficam como
+# ferramenta externa ao caminho diário e recusam execução sem
+# EPG_FERRAMENTA_LOGOS=1.
+sys.path.insert(0, os.path.dirname(os.path.dirname(
+    os.path.abspath(__file__))))
+try:
+    import logos_mecanico as _lm
+except Exception:  # noqa: BLE001
+    _lm = None
+
+FALTAS = []
+PARTILHAS_SINALIZADAS = []
+
+
+def _exigir_ferramenta():
+    if os.environ.get('EPG_FERRAMENTA_LOGOS') != '1':
+        raise RuntimeError(
+            'criação de logótipos fora do caminho diário: definir '
+            'EPG_FERRAMENTA_LOGOS=1 apenas em trabalho externo à '
+            'construção diária')
+
+
+def _pais(cid):
+    if _lm is not None:
+        return _lm.pais_do_id(cid)
+    tok = cid.rsplit('.', 1)[-1].lower() if '.' in cid else ''
+    return {'pt': 'PT', 'br': 'BR', 'us': 'US', 'uk': 'GB',
+            'es': 'ES', 'fr': 'FR', 'it': 'IT', 'ca': 'CA'}.get(tok, '??')
+
+
+def _registar_falta(cid, nome, pacote, ficheiro, guia):
+    if _lm is not None:
+        FALTAS.append(_lm.entrada_falta(cid, nome, pacote, ficheiro,
+                                        guia))
+    else:
+        FALTAS.append({'canal_id': cid, 'nome_exibicao': nome or cid,
+                       'pacote': pacote, 'pais': _pais(cid),
+                       'ficheiro_esperado': ficheiro, 'guia': guia,
+                       'razao': 'ficheiro em falta na pasta'})
+
 CACHE_IMG = {}
 CACHE_DIR = os.environ.get('EPG_LOGOS_CACHE', f'{BASE}/logos-cache')
 os.makedirs(CACHE_DIR, exist_ok=True)
 
 
 def baixar(url):
+    _exigir_ferramenta()
     if url in CACHE_IMG:
         return CACHE_IMG[url]
     import hashlib
@@ -157,10 +203,12 @@ def tela(masc, cor=(255, 255, 255)):
 
 
 def branco(img):
+    _exigir_ferramenta()
     return tela(mascara(img))
 
 
 def cor(img):
+    _exigir_ferramenta()
     # fundo preto opaco (ícones NOS via mage) passa a transparência
     alfa = img.split()[3]
     if sum(alfa.histogram()[250:]) > img.width * img.height * 0.98:
@@ -187,10 +235,11 @@ def cor(img):
 
 
 def texto(nome):
+    _exigir_ferramenta()
     saida = Image.new('RGBA', (512, 512), (0, 0, 0, 0))
     desenho = ImageDraw.Draw(saida)
     palavras = nome.split()
-    for tamanho in (92, 76, 62, 50, 42, 36):
+    for tamanho in (92, 76, 62, 50, 42, 36, 30, 24, 20, 16):
         fonte = ImageFont.truetype(FONTE, tamanho)
         linhas, atual = [], ''
         for p in palavras:
@@ -213,6 +262,26 @@ def texto(nome):
                              fill=(255, 255, 255, 255))
                 y += alt
             return saida
+    # Nunca devolver imagem vazia: último recurso com o tamanho
+    # mínimo e quebra por caracteres.
+    fonte = ImageFont.truetype(FONTE, 16)
+    linhas, atual = [], ''
+    for ch in nome:
+        teste = atual + ch
+        if desenho.textlength(teste, font=fonte) <= CAIXA:
+            atual = teste
+        else:
+            linhas.append(atual)
+            atual = ch
+    if atual:
+        linhas.append(atual)
+    alt = 26
+    y = max(0, (512 - len(linhas) * alt) // 2)
+    for l in linhas:
+        w = desenho.textlength(l, font=fonte)
+        desenho.text(((512 - w) / 2, y), l, font=fonte,
+                     fill=(255, 255, 255, 255))
+        y += alt
     return saida
 
 
@@ -289,18 +358,21 @@ def reescreve_paises(entrada, saida, pacote, mapa_ficheiros):
                 for ic in el.findall("icon"):
                     el.remove(ic)
                 _fn = mapa_ficheiros.get(cid, cid + '.png')
-                if not os.path.exists(f'{LOGOS}/{pacote}/{_fn}'):
+                if os.path.exists(f'{LOGOS}/{pacote}/{_fn}'):
+                    novo = ET.Element(
+                        "icon",
+                        {"src": f"{RAW}/{pacote}/{_fn}"})
+                    pos = 0
+                    for i, filho in enumerate(el):
+                        if filho.tag == "display-name":
+                            pos = i + 1
+                    el.insert(pos, novo)
+                else:
                     _dn = el.find('display-name')
-                    texto((_dn.text if _dn is not None else cid)
-                          or cid).save(f'{LOGOS}/{pacote}/{_fn}')
-                novo = ET.Element(
-                    "icon",
-                    {"src": f"{RAW}/{pacote}/{_fn}"})
-                pos = 0
-                for i, filho in enumerate(el):
-                    if filho.tag == "display-name":
-                        pos = i + 1
-                el.insert(pos, novo)
+                    _registar_falta(
+                        cid,
+                        (_dn.text if _dn is not None else cid) or cid,
+                        pacote, _fn, os.path.basename(saida))
                 fout.write(ET.tostring(el, encoding="utf-8") + b"\n")
                 el.clear()
             elif ev == "end" and el.tag == "programme":
@@ -311,6 +383,7 @@ def reescreve_paises(entrada, saida, pacote, mapa_ficheiros):
 
 # ------------------------------------------------------------- fontes logos
 def logos_digi():
+    _exigir_ferramenta()
     t = open(f'{BASE}/digi-canais.html', encoding='utf-8').read()
     saida = {}
     for m in re.finditer(r'<img src="data:image/png;base64,([^"]+)" '
@@ -325,6 +398,7 @@ def logos_digi():
 
 
 def logos_nos():
+    _exigir_ferramenta()
     from build_operadoras import nos_headers
     chave, headers = nos_headers()
     lista = json.loads(http_get(
@@ -366,6 +440,7 @@ def logos_nos():
 
 
 def logos_vivo():
+    _exigir_ferramenta()
     from build_operadoras_br import VIVO_CANAIS_URL
     saida = {}
     try:
@@ -388,6 +463,7 @@ def logos_vivo():
 
 
 def logos_claro():
+    _exigir_ferramenta()
     from build_operadoras_br import GK_HEADERS
     saida = {}
     try:
@@ -476,16 +552,20 @@ def reescreve(entrada, saida, pacote):
                 for ic in el.findall('icon'):
                     el.remove(ic)
                 _fn = _canonico.get(cid, cid) + '.png'
-                if not os.path.exists(f'{LOGOS}/{pacote}/{_fn}'):
+                if os.path.exists(f'{LOGOS}/{pacote}/{_fn}'):
+                    novo = ET.Element(
+                        'icon', {'src': f'{RAW}/{pacote}/{_fn}'})
+                    pos = 0
+                    for i, filho in enumerate(el):
+                        if filho.tag == 'display-name':
+                            pos = i + 1
+                    el.insert(pos, novo)
+                else:
                     _dn = el.find('display-name')
-                    texto((_dn.text if _dn is not None else cid)
-                          or cid).save(f'{LOGOS}/{pacote}/{_fn}')
-                novo = ET.Element('icon', {'src': f'{RAW}/{pacote}/{_fn}'})
-                pos = 0
-                for i, filho in enumerate(el):
-                    if filho.tag == 'display-name':
-                        pos = i + 1
-                el.insert(pos, novo)
+                    _registar_falta(
+                        cid,
+                        (_dn.text if _dn is not None else cid) or cid,
+                        pacote, cid + '.png', os.path.basename(saida))
                 fout.write(ET.tostring(el, encoding='utf-8') + b'\n')
                 el.clear()
             elif ev == 'end' and el.tag == 'programme':
@@ -536,44 +616,11 @@ def main():
         'directv': ('epg-directv.us', 'directv'),
         'xfinity': ('epg-xfinity.us', 'xfinity'),
     }
-    # Pacotes corrigidos a cores por operadora dos países novos
-    # (logos-<slug>-corrigidos, quando existirem): prioridade
-    # máxima, guardados como estão. Nunca conversão branca
-    # Vodafone e nunca logótipo de outra operadora.
-    corrigidos_paises = {}
-    for slug_p in PAISES:
-        pasta_p = os.path.join(os.path.dirname(
-            os.path.abspath(__file__)), f'logos-{slug_p}-corrigidos')
-        if os.path.isdir(pasta_p):
-            for nome_f in sorted(os.listdir(pasta_p)):
-                if nome_f.endswith('.png'):
-                    try:
-                        corrigidos_paises[(slug_p, nome_f[:-4])] = \
-                            Image.open(os.path.join(
-                                pasta_p, nome_f)).convert('RGBA')
-                    except Exception: # noqa: BLE001
-                        pass
-    print('Países corrigidos', len(corrigidos_paises), flush=True)
-    # Os logótipos vivem nas pastas públicas logos e são lidos
-    # directamente daí. Este passo não reconstrói pacotes: só
-    # cria logótipo para canal novo sem logótipo na pasta ou
-    # perante ficheiro em falta. As fontes das plataformas só
-    # são consultadas quando falta algum logótipo.
-    _fontes = {}
-
-    def fonte(nome):
-        if nome not in _fontes:
-            try:
-                _fontes[nome] = {'digi': logos_digi, 'nos': logos_nos,
-                                 'vivo': logos_vivo,
-                                 'claro': logos_claro}[nome]()
-            except Exception as e:  # noqa: BLE001
-                print(nome.upper(), 'fonte inacessível:', e,
-                      flush=True)
-                _fontes[nome] = {}
-            print(nome.upper(), len(_fontes[nome]), flush=True)
-        return _fontes[nome]
-
+    # Desenho final: leitura apenas. Nenhum logótipo é criado,
+    # convertido ou descarregado nesta etapa. Canal com ficheiro
+    # guardado na pasta recebe o endereço desse ficheiro; canal
+    # sem ficheiro sai sem ícone e a falta regista-se para o
+    # campo logos_em_falta do relatório da execução.
     origens_ant = {}
     try:
         with open(f'{BASE}/logos-origens.json', encoding='utf-8') as fh:
@@ -581,203 +628,104 @@ def main():
     except Exception:  # noqa: BLE001
         origens_ant = {}
 
+    def contagens_de(detalhe):
+        cont = {'guardado': 0, 'oficial_convertido': 0, 'criado': 0,
+                'sem': 0}
+        for valor in detalhe.values():
+            v = str(valor)
+            if v == 'em-falta':
+                cont['sem'] += 1
+            elif 'criado' in v:
+                cont['criado'] += 1
+            elif v in ('guardado',):
+                cont['guardado'] += 1
+            else:
+                cont['oficial_convertido'] += 1
+        return cont
+
     origens = {}
     contagens = {}
     todos = {}
 
     for op, (base_ficheiro, pacote) in operadoras.items():
-        # Intermédio resolvido com o slug interno
-        # (epg-<slug>-resolvido.xml.gz, escrito por run_daily);
-        # só o ficheiro publicado leva o código do país
-        # (base_ficheiro).
         resolvido = f'{BASE}/epg-{op}-resolvido.xml.gz'
         if not os.path.exists(resolvido):
             print(op, 'sem resolvido: pacote mantido', flush=True)
             continue
         try:
             canais = canais_de(resolvido)
-            oficial = icones_resolvedor(resolvido)
-        except Exception as e: # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
             print(op, f'resolvido ilegível ({e}): pacote mantido',
                   flush=True)
             continue
         todos.update(canais)
         if op == 'vodafone':
-            # O pacote branco Vodafone lê-se da pasta pública
-            # logos/vodafone. Os ícones em falta são criados por
-            # garantir_icones_vodafone.py e pelos logótipos do
-            # EPG único; este passo só reescreve os ícones do
-            # ficheiro Vodafone.
             continue
-        os.makedirs(f'{LOGOS}/{pacote}', exist_ok=True)
-        cont = {'guardado': 0, 'oficial_convertido': 0, 'criado': 0,
-                'sem': 0}
         origens[op] = {}
         if op in PAISES:
-            # Operadoras a cores dos outros países. Fontes por
-            # ordem: pacote logos-<slug>-corrigidos com prioridade
-            # máxima quando existir; depois o logótipo guardado na
-            # pasta pública logos/<slug>, que fica como está;
-            # para canal novo sem ficheiro, tv-logos/logos.json do
-            # iptv-org pelo ícone resolvido, só com cor medida.
-            # Sem
-            # cor: marca oficial monocromática fica registada como
-            # tal com fonte; logótipo sem cor encontrado mantém-se
-            # com razão registada, sem desenho inventado. Nunca
-            # conversão branca Vodafone, nunca logótipo de outra
-            # operadora. Repetidos entre operadoras ficam: cada
-            # operadora guarda o seu ficheiro mesmo repetido.
             usados_p = {}
             mapa_ficheiros = {}
             for cid, nome in canais.items():
                 mapa_ficheiros[cid] = ficheiro_pais(cid, usados_p)
             for cid, nome in canais.items():
                 destino = f'{LOGOS}/{pacote}/{mapa_ficheiros[cid]}'
-                os.makedirs(os.path.dirname(destino), exist_ok=True)
-                img = corrigidos_paises.get((op, cid))
-                if img is not None:
-                    img.save(destino)
-                    cont['oficial_convertido'] += 1
-                    origens[op][cid] = 'pacote corrigido a cores'
-                    continue
                 if os.path.exists(destino):
-                    # logótipo guardado na pasta pública: fica
-                    # como está, com a origem registada; só se
-                    # cria logótipo para canal novo sem ficheiro
-                    cont['guardado'] += 1
                     origens[op][cid] = origens_ant.get(
                         op, {}).get(cid, 'guardado')
-                    continue
-                cand = None
-                origem_cand = None
-                if oficial.get(cid):
-                    cand = abrir_imagem(baixar(url_png(oficial[cid])))
-                    origem_cand = 'tv-logos/logos.json com cor medida'
-                if cand is not None and tem_cor(cand):
-                    final = cor(cand)
-                    if final is not None:
-                        final.save(destino)
-                        cont['oficial_convertido'] += 1
-                        origens[op][cid] = origem_cand
-                        continue
-                if cand is not None:
-                    final = cor(cand)
-                    if final is not None:
-                        final.save(destino)
-                        cont['oficial_convertido'] += 1
-                        origens[op][cid] = (
-                            'marca oficial genuinamente '
-                            'monocromática registada com fonte '
-                            '(tv-logos/logos.json)')
-                        continue
-                texto(nome).save(destino)
-                cont['criado'] += 1
-                origens[op][cid] = 'criado sem fonte a cores'
-            contagens[op] = cont
+                else:
+                    origens[op][cid] = 'em-falta'
+                    _registar_falta(cid, nome, pacote,
+                                    mapa_ficheiros[cid],
+                                    f'{base_ficheiro}.xml.gz')
+            contagens[op] = contagens_de(origens[op])
             reescreve_paises(resolvido, f'{BASE}/{base_ficheiro}.xml.gz',
                              pacote, mapa_ficheiros)
             folha_contacto(pacote, sorted(canais), canais,
                            f'{BASE}/contacto-{pacote}.png',
                            mapa_ficheiros)
-            print(op, cont, flush=True)
+            print(op, contagens[op], flush=True)
             continue
         for cid, nome in canais.items():
             destino = f'{LOGOS}/{pacote}/{cid}.png'
-            os.makedirs(os.path.dirname(destino), exist_ok=True)
             if os.path.exists(destino):
-                # logótipo guardado na pasta pública: fica como está
-                cont['guardado'] += 1
                 origens[op][cid] = origens_ant.get(op, {}).get(
                     cid, 'guardado')
-                continue
-            chave = canon(nome)
-            img = None
-            origem = None
-            if op == 'nos':
-                ordem = [('NOS', lambda: fonte('nos').get(chave))]
-            elif op == 'digi':
-                ordem = [('DIGI', lambda: fonte('digi').get(chave)),
-                         ('NOS convertido',
-                          lambda: fonte('nos').get(chave))]
-            elif op == 'vivo':
-                ordem = [('Vivo', lambda: fonte('vivo').get(chave))]
-            elif op == 'claro':
-                ordem = [('Claro', lambda: fonte('claro').get(chave))]
             else:
-                ordem = []
-            for rotulo, obter in ordem:
-                cand = obter()
-                if cand is not None:
-                    img, origem = cand, rotulo
-                    break
-            if img is None and oficial.get(cid):
-                img = abrir_imagem(baixar(url_png(oficial[cid])))
-                if img is not None:
-                    origem = 'outra fonte oficial convertida'
-            if img is not None:
-                final = branco(img) if pacote == 'vodafone' else cor(img)
-                if final is not None:
-                    final.save(destino)
-                    cont['oficial_convertido'] += 1
-                    origens[op][cid] = origem
-                    continue
-            texto(nome).save(destino)
-            cont['criado'] += 1
-            origens[op][cid] = 'criado'
-        contagens[op] = cont
+                origens[op][cid] = 'em-falta'
+                _registar_falta(cid, nome, pacote, f'{cid}.png',
+                                f'{base_ficheiro}.xml.gz')
+        contagens[op] = contagens_de(origens[op])
         reescreve(resolvido, f'{BASE}/{base_ficheiro}.xml.gz', pacote)
         folha_contacto(pacote, sorted(canais), canais,
                        f'{BASE}/contacto-{pacote}.png')
-        print(op, cont, flush=True)
+        print(op, contagens[op], flush=True)
 
-    # pacote original: cores oficiais para todos os canais, com a
-    # mesma regra: logótipo guardado fica como está e só se cria
-    # o que falta
-    os.makedirs(f'{LOGOS}/original', exist_ok=True)
-    cont = {'guardado': 0, 'oficial_convertido': 0, 'criado': 0,
-            'sem': 0}
     origens['original'] = {}
-    oficial_todos = {}
-    for op, (base_ficheiro, _pacote) in operadoras.items():
-        _res = f'{BASE}/epg-{op}-resolvido.xml.gz'
-        if os.path.exists(_res):
-            oficial_todos.update(icones_resolvedor(_res))
     for cid, nome in todos.items():
         destino = f'{LOGOS}/original/{cid}.png'
-        os.makedirs(os.path.dirname(destino), exist_ok=True)
         if os.path.exists(destino):
-            cont['guardado'] += 1
             origens['original'][cid] = origens_ant.get(
                 'original', {}).get(cid, 'guardado')
-            continue
-        chave = canon(nome)
-        img = (fonte('nos').get(chave) or fonte('digi').get(chave)
-               or fonte('vivo').get(chave)
-               or fonte('claro').get(chave))
-        origem = 'operadora'
-        if img is None and oficial_todos.get(cid):
-            img = abrir_imagem(baixar(url_png(oficial_todos[cid])))
-            origem = 'outra fonte oficial'
-        if img is not None:
-            final = cor(img)
-            if final is not None:
-                final.save(destino)
-                cont['oficial_convertido'] += 1
-                origens['original'][cid] = origem
-                continue
-        texto(nome).save(destino)
-        cont['criado'] += 1
-        origens['original'][cid] = 'criado'
-    contagens['original'] = cont
+        else:
+            origens['original'][cid] = 'em-falta'
+    contagens['original'] = contagens_de(origens['original'])
     folha_contacto('original', sorted(todos), todos,
                    f'{BASE}/contacto-original.png')
-    print('original', cont, flush=True)
+    print('original', contagens['original'], flush=True)
 
     json.dump({'contagens': contagens, 'origens': origens},
               open(f'{BASE}/logos-origens.json', 'w', encoding='utf-8'),
               ensure_ascii=False, indent=1)
+    relatorio = {
+        'faltas': FALTAS,
+        'partilhas_sinalizadas': PARTILHAS_SINALIZADAS,
+        'contagens': contagens,
+    }
+    json.dump(relatorio,
+              open(f'{BASE}/pacotes-logos-relatorio.json', 'w',
+                   encoding='utf-8'),
+              ensure_ascii=False, indent=1)
     print('OK')
-
 
 if __name__ == '__main__':
     main()

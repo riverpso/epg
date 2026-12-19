@@ -15,30 +15,51 @@ Corre antes da verificação e publicação: garante os canais e troca
 os programas pelos da DIGI em cada ficheiro. Os horários vão em hora
 universal, por isso o mesmo programa serve Portugal e Brasil com
 conversão automática no aparelho.
+
+Desenho final de logótipos (19 de Dezembro de 2026): nenhum
+logótipo é criado, copiado ou convertido nesta etapa. O ícone só
+entra perante ficheiro guardado existente na pasta; perante
+ficheiro em falta o canal sai sem ícone e a falta regista-se no
+relatório de faltas para logos_em_falta.
 """
 import gzip
+import json
 import os
 import sys
 
 BASE = "https://raw.githubusercontent.com/riverpso/epg/main/"
 
+# chave: (identificador, pacote, ficheiro)
 CANAIS = {
-    "pt": ("FilmBox.Festival.pt",
-           '<channel id="FilmBox.Festival.pt">'
-           '<display-name lang="pt">FilmBox+ Festival</display-name>'
-           f'<icon src="{BASE}logos/vodafone/'
-           'FilmBox.Festival.pt.png" /></channel>'),
-    "claro": ("FILMBOX.FESTIVAL.br",
-              '<channel id="FILMBOX.FESTIVAL.br">'
-              '<display-name lang="pt">FilmBox+ Festival</display-name>'
-              f'<icon src="{BASE}logos/claro/'
-              'FILMBOX.FESTIVAL.br.png" /></channel>'),
-    "br": ("FilmBox.Festival.br",
-           '<channel id="FilmBox.Festival.br">'
-           '<display-name lang="pt">FilmBox+ Festival</display-name>'
-           f'<icon src="{BASE}logos/claro/'
-           'FILMBOX.FESTIVAL.br.png" /></channel>'),
+    "pt": ("FilmBox.Festival.pt", "vodafone",
+           "FilmBox.Festival.pt.png"),
+    "claro": ("FILMBOX.FESTIVAL.br", "claro",
+              "FILMBOX.FESTIVAL.br.png"),
+    "br": ("FilmBox.Festival.br", "claro",
+           "FILMBOX.FESTIVAL.br.png"),
 }
+
+FALTAS = []
+
+
+def canal_xml(chave):
+    cid, pacote, ficheiro = CANAIS[chave]
+    logos_dir = os.environ.get("EPG_LOGOS_DIR")
+    existe = bool(logos_dir) and os.path.exists(
+        os.path.join(logos_dir, pacote, ficheiro))
+    icone = (f'<icon src="{BASE}logos/{pacote}/{ficheiro}" />'
+             if existe else "")
+    if not existe:
+        FALTAS.append({
+            "canal_id": cid, "nome_exibicao": "FilmBox+ Festival",
+            "pacote": pacote,
+            "pais": cid.rsplit(".", 1)[-1].upper(),
+            "ficheiro_esperado": ficheiro,
+            "guia": "filmbox-festival",
+            "razao": "ficheiro em falta na pasta"})
+    return (f'<channel id="{cid}">'
+            '<display-name lang="pt">FilmBox+ Festival</display-name>'
+            f'{icone}</channel>')
 
 
 def programas_digi(path):
@@ -85,7 +106,7 @@ def aplicar(alvo, progs_pt, canais):
             if '<programme' in line:
                 for chave in canais:
                     if chave not in presentes and chave not in inseridos:
-                        fout.write(CANAIS[chave][1] + "\n\n\n")
+                        fout.write(canal_xml(chave) + "\n\n\n")
                         inseridos.add(chave)
             if '</tv>' in line:
                 for chave in canais:
@@ -100,36 +121,25 @@ def aplicar(alvo, progs_pt, canais):
           f"existiam={sorted(presentes)} programas={len(progs_pt)}")
 
 
-def garantir_logotipo_claro():
-    """Garante o logótipo a cores no pacote Claro publicado.
-
-    O logótipo guardado na pasta pública fica como está; só
-    perante ficheiro em falta é que se cria, a partir do
-    logótipo oficial a cores do mesmo canal no pacote
-    original público."""
-    logos_dir = os.environ.get("EPG_LOGOS_DIR")
-    if not logos_dir:
+def registar_faltas():
+    caminho = os.environ.get("EPG_FILMBOX_FALTAS")
+    if not caminho:
         return
-    destino = os.path.join(logos_dir, "claro",
-                           "FILMBOX.FESTIVAL.br.png")
-    if os.path.exists(destino):
-        return
-    fonte = os.path.join(logos_dir, "original",
-                         "FilmBox.Festival.pt.png")
-    if os.path.exists(fonte):
-        os.makedirs(os.path.dirname(destino), exist_ok=True)
-        with open(fonte, "rb") as fin, open(destino, "wb") as fout:
-            fout.write(fin.read())
-        print(f"filmbox: logotipo Claro criado em {destino}")
+    vistos = {}
+    for f in FALTAS:
+        vistos.setdefault((f["canal_id"], f["pacote"]), f)
+    with open(caminho, "w", encoding="utf-8") as f:
+        json.dump({"faltas": [vistos[k] for k in sorted(vistos)]}, f,
+                  ensure_ascii=False, indent=1)
 
 
 def main():
-    garantir_logotipo_claro()
     digi = sys.argv[1]
     vodafone, claro, final = sys.argv[2], sys.argv[3], sys.argv[4]
     progs = programas_digi(digi)
     if not progs:
         print("filmbox: sem programas na DIGI, nada alterado")
+        registar_faltas()
         return 0
     if os.path.exists(vodafone):
         aplicar(vodafone, progs, ["pt"])
@@ -137,6 +147,7 @@ def main():
         aplicar(claro, progs, ["claro"])
     if os.path.exists(final):
         aplicar(final, progs, ["pt", "br"])
+    registar_faltas()
     return 0
 
 

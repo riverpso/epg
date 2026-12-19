@@ -18,9 +18,13 @@ sem ficheiros duplicados com conteúdo igual.
 - TV Justiça e TV Senado no pacote Vivo: conversão com marcas
   pretas e sombra uniforme, por regra.
 
-Saídas: pacotes e EPGs corrigidos no lugar, dedup-relatorio.json
-com grupos, canónicos, partilhas e ficheiros a apagar no
-repositório.
+Desenho final (19 de Dezembro de 2026): relatório apenas. A
+construção diária não apaga, não cria e não reescreve logótipos;
+grupos repetidos e partilhas propostas registam-se em
+dedup-relatorio.json para a auditoria mensal. Os casos distintos
+já resolvidos (Daystar Español, Premiere numerados, canais de
+teste, TV Justiça e TV Senado) vivem nos ficheiros guardados das
+pastas; o código de criação desses casos saiu do caminho diário.
 
 Regra: os ficheiros
 repetidos na DIGI e na NOS ficam. Cada operadora guarda o seu
@@ -154,7 +158,16 @@ def canonico(ficheiros):
     return sorted(ficheiros, key=chave)[0]
 
 
+def _exigir_ferramenta():
+    if os.environ.get('EPG_FERRAMENTA_LOGOS') != '1':
+        raise RuntimeError(
+            'criação de logótipos fora do caminho diário: definir '
+            'EPG_FERRAMENTA_LOGOS=1 apenas em trabalho externo à '
+            'construção diária')
+
+
 def tela512(img):
+    _exigir_ferramenta()
     img = img.convert('RGBA')
     caixa = img.getbbox()
     if caixa:
@@ -166,6 +179,7 @@ def tela512(img):
 
 
 def premiere_numerado(base_img, numero):
+    _exigir_ferramenta()
     tela = Image.new('RGBA', (512, 512), (0, 0, 0, 0))
     logo = base_img.convert('RGBA')
     caixa = logo.getbbox()
@@ -183,6 +197,7 @@ def premiere_numerado(base_img, numero):
 
 
 def texto_logo(nome):
+    _exigir_ferramenta()
     tela = Image.new('RGBA', (512, 512), (0, 0, 0, 0))
     d = ImageDraw.Draw(tela)
     tamanho = 90
@@ -278,147 +293,46 @@ def main():
                 grupos[-1]['distintos'] = True
         relatorio[pacote] = {'grupos': grupos, 'partilhas': partilhas}
         partilhas_epg[pacote] = partilhas
-    # --- casos distintos identificados ---
-    # NOS: Daystar Español recebe o logótipo oficial com «Español»
-    origem = os.path.join(BASE, 'vodafone-originais', '8976.png')
-    destino = os.path.join(os.environ.get('EPG_LOGOS_DIR', os.path.join(BASE, 'logos')), 'nos', 'DaystarTVEspanol.pt.png')
-    if os.path.exists(origem):
-        im = Image.open(origem).convert('RGBA')
-        tela512(im).save(destino)
-    relatorio['nos']['distintos_resolvidos'] = [{
-        'canal': 'DaystarTVEspanol.pt',
-        'accao': 'logótipo oficial Daystar Español da plataforma '
-                 'Vodafone, com a palavra Español lida no logótipo; '
-                 'o ficheiro anterior era o Daystar genérico'}]
-    # NOS: Arte Deutsch e Arte partilham a mesma marca arte
-    partilhas_epg['nos']['ARTE.Deutsch.pt'] = 'arte.pt'
-    relatorio['nos']['partilhas']['ARTE.Deutsch.pt'] = 'arte.pt'
-    # Vivo: Premiere numerados criados a partir do oficial
-    base_premiere = Image.open(
-        os.path.join(os.environ.get('EPG_LOGOS_DIR', os.path.join(BASE, 'logos')), 'vivo', 'Premiere.br.png'))
-    resolvidos_vivo = []
-    for n in range(2, 10):
-        premiere_numerado(base_premiere, n).save(
-            os.path.join(os.environ.get('EPG_LOGOS_DIR', os.path.join(BASE, 'logos')), 'vivo', f'Premiere.{n}.br.png'))
-        resolvidos_vivo.append({
-            'canal': f'Premiere.{n}.br',
-            'accao': f'logótipo numerado criado: oficial Premiere '
-                     f'com o número {n} do canal'})
-    # Vivo: canais de teste com texto do nome
-    testes = {'Canal.De.Testes.br': 'Canal de Testes',
-              'Canal.Teste.2.br': 'Canal Teste 2',
-              'TESTE.10.br': 'TESTE 10', 'TESTE.9.br': 'TESTE 9'}
-    for cid, nome in testes.items():
-        p = os.path.join(os.environ.get('EPG_LOGOS_DIR', os.path.join(BASE, 'logos')), 'vivo', f'{cid}.png')
-        if os.path.exists(p):
-            texto_logo(nome).save(p)
-            resolvidos_vivo.append({
-                'canal': cid,
-                'accao': f'logótipo de texto criado com o nome {nome}'})
-    # Vivo: TV Justiça e TV Senado convertidos com o estilo final
-    for cid in ('TV.JUSTICA.br', 'TV.SENADO.br'):
-        p = os.path.join(os.environ.get('EPG_LOGOS_DIR', os.path.join(BASE, 'logos')), 'vivo', f'{cid}.png')
-        fonte = Image.open(p).convert('RGBA')
-        img, metodo, diag = converter(fonte)
-        if img is None:
-            img = texto_logo(cid.replace('.', ' ').replace(' br', ''))
-            metodo = 'texto-criado'
-        img.save(p)
-        resolvidos_vivo.append({
-            'canal': cid,
-            'accao': f'conversão com marcas pretas e sombra uniforme '
-                     f'({metodo}), por ordem das 11h06'})
-    relatorio['vivo']['distintos_resolvidos'] = resolvidos_vivo
-    # --- apagar duplicados variantes e reescrever ícones dos EPGs ---
-    # NOS e DIGI ficam de fora do apagamento (regra): ficheiros repetidos ficam, cada
-    # operadora com o seu logótipo original próprio na sua pasta.
-    for pacote, epg_ficheiro in PACOTES.items():
+    # Relatório apenas: nenhum ficheiro é apagado, criado ou
+    # reescrito e nenhum ícone de EPG é alterado nesta etapa.
+    # Grupos repetidos entre canais distintos ficam assinalados
+    # como candidatos para a auditoria mensal.
+    for pacote in PACOTES:
         if pacote in ('nos', 'digi'):
             relatorio[pacote]['repetidos_mantidos'] = True
-            continue
-        partilhas = partilhas_epg[pacote]
-        if not partilhas:
-            continue
-        pasta = os.path.join(os.environ.get('EPG_LOGOS_DIR', os.path.join(BASE, 'logos')), pacote)
-        fmap = cid_por_ficheiro(pacote, epg_ficheiro) \
-            if pacote in PAISES else {}
-        inv_fmap = {v: k for k, v in fmap.items()}
-        for variante in partilhas:
-            ficheiro = inv_fmap.get(variante, f'{variante}.png')
-            p = os.path.join(pasta, ficheiro)
-            if os.path.exists(p):
-                os.remove(p)
-            apagar_repo.append(f'logos/{pacote}/{ficheiro}')
-        caminho = os.path.join(BASE, epg_ficheiro)
-        if not os.path.exists(caminho):
-            relatorio[pacote]['epg_ausente'] = epg_ficheiro
-            continue
-        tree = ET.parse(gzip.open(caminho, 'rb'))
-        raiz = tree.getroot()
-        for c in raiz.findall('channel'):
-            cid = c.get('id')
-            if cid in partilhas:
-                ic = c.find('icon')
-                if ic is None:
-                    ic = ET.SubElement(c, 'icon')
-                ficheiro_can = inv_fmap.get(
-                    partilhas[cid], f'{partilhas[cid]}.png')
-                ic.set('src', 'https://raw.githubusercontent.com/'
-                       f'riverpso/epg/main/logos/{pacote}/'
-                       f'{ficheiro_can}')
-        _tmp = caminho + '.tmp'
-        with gzip.open(_tmp, 'wb') as f:
-            tree.write(f, encoding='utf-8', xml_declaration=True)
-        os.replace(_tmp, caminho)
-        relatorio[pacote]['epg_reescrito'] = epg_ficheiro
-    # Vodafone: SPORTTV1 partilha SPORTTV
-    caminho = os.path.join(BASE, 'epg-vodafone.pt.xml.gz')
-    if not os.path.exists(caminho):
-        relatorio['vodafone'] = {'epg_ausente': 'epg-vodafone.pt.xml.gz'}
-        caminho = None
-    tree = ET.parse(gzip.open(caminho, 'rb')) if caminho else None
-    if tree is not None:
-        for c in tree.getroot().findall('channel'):
-            if c.get('id') == 'SPORTTV1.pt':
-                ic = c.find('icon')
-                if ic is None:
-                    ic = ET.SubElement(c, 'icon')
-                ic.set('src', 'https://raw.githubusercontent.com/riverpso/'
-                       'epg/main/logos/vodafone/SPORTTV.pt.png')
-        _tmp = caminho + '.tmp'
-        with gzip.open(_tmp, 'wb') as f:
-            tree.write(f, encoding='utf-8', xml_declaration=True)
-        os.replace(_tmp, caminho)
-        apagar_repo.append('logos/vodafone/SPORTTV1.pt.png')
-    # Original: mapa de canónicos para o repositório
-    pasta = os.path.join(os.environ.get('EPG_LOGOS_DIR', os.path.join(BASE, 'logos')), 'original')
-    hashes = defaultdict(list)
-    for f in sorted(os.listdir(pasta)):
-        _caminho = os.path.join(pasta, f)
-        if not os.path.isfile(_caminho):
-            continue
-        h = hashlib.sha256(open(_caminho, 'rb').read())
-        hashes[h.hexdigest()].append(f)
+    relatorio['vodafone'] = {
+        'partilhas_propostas': {'SPORTTV1.pt': 'SPORTTV.pt'}}
+    pasta = os.path.join(os.environ.get(
+        'EPG_LOGOS_DIR', os.path.join(BASE, 'logos')), 'original')
     mapa_original = {}
-    for h, fs in hashes.items():
-        if len(fs) < 2:
-            continue
-        can = canonico(fs)
-        for f in fs:
-            if f != can:
-                mapa_original[f[:-4]] = can[:-4]
-                apagar_repo.append(f'logos/original/{f}')
-    relatorio['original'] = {'partilhas': mapa_original,
-                             'grupos': sum(1 for v in hashes.values()
-                                           if len(v) > 1)}
-    relatorio['apagar_repo'] = sorted(set(apagar_repo))
+    grupos_original = 0
+    if os.path.isdir(pasta):
+        hashes = defaultdict(list)
+        for f in sorted(os.listdir(pasta)):
+            _caminho = os.path.join(pasta, f)
+            if not os.path.isfile(_caminho):
+                continue
+            h = hashlib.sha256(open(_caminho, 'rb').read())
+            hashes[h.hexdigest()].append(f)
+        for h, fs in hashes.items():
+            if len(fs) < 2:
+                continue
+            grupos_original += 1
+            can = canonico(fs)
+            for f in fs:
+                if f != can:
+                    mapa_original[f[:-4]] = can[:-4]
+    relatorio['original'] = {'partilhas_propostas': mapa_original,
+                             'grupos': grupos_original}
+    relatorio['apagar_repo'] = []
+    relatorio['modo'] = 'relatorio_apenas'
     with open(os.path.join(BASE, 'dedup-relatorio.json'), 'w') as f:
         json.dump(relatorio, f, ensure_ascii=False, indent=1)
     for pacote in PACOTES:
-        print(pacote, 'partilhas:', len(partilhas_epg[pacote]))
-    print('original partilhas:', len(mapa_original))
-    print('apagar no repo:', len(relatorio['apagar_repo']))
-
+        print(pacote, 'partilhas propostas:',
+              len(partilhas_epg[pacote]))
+    print('original partilhas propostas:', len(mapa_original))
+    print('apagar no repo: 0 (relatório apenas)')
 
 if __name__ == '__main__':
     main()

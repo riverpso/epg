@@ -9,6 +9,14 @@ a cores:
 - Pluto TV: oficiais a cores sem marca Pluto TV (remoção por OCR);
 - restantes: fonte oficial a cores do manifesto, normalizada;
 - sem fonte a cores: ficheiro branco verificado, registado.
+
+Ferramenta externa ao caminho diário (desenho final de 19 de
+Dezembro de 2026): a construção diária não executa este módulo
+como programa nem cria logótipos a cores. A execução directa
+exige EPG_FERRAMENTA_LOGOS=1 e serve apenas trabalho de
+logótipos fora da construção diária. A importação por
+entradas_operadoras.py usa apenas constantes e a classe Fontes,
+cuja leitura de imagens tem a mesma guarda.
 """
 import argparse, gzip, hashlib, io, json, os, re, shutil, sys, unicodedata
 import urllib.request
@@ -126,6 +134,13 @@ class Fontes:
         os.makedirs(cache_dir, exist_ok=True)
 
     def img(self, url):
+        # Ferramenta externa ao caminho diário: a construção diária
+        # não descarrega logótipos.
+        if os.environ.get("EPG_FERRAMENTA_LOGOS") != "1":
+            raise RuntimeError(
+                "descarregamento de logótipos fora do caminho "
+                "diário: definir EPG_FERRAMENTA_LOGOS=1 apenas em "
+                "trabalho externo à construção diária")
         chave = hashlib.sha1(url.encode()).hexdigest()
         caminho = os.path.join(self.cache, chave + ".img")
         if os.path.exists(caminho):
@@ -356,7 +371,16 @@ def conjunto_pluto(canais, order):
                     break
     return pluto_ids
 
+def _exigir_ferramenta():
+    if os.environ.get("EPG_FERRAMENTA_LOGOS") != "1":
+        raise RuntimeError(
+            "build_cores fora do caminho diário: definir "
+            "EPG_FERRAMENTA_LOGOS=1 apenas em trabalho externo "
+            "à construção diária")
+
+
 def main():
+    _exigir_ferramenta()
     ap = argparse.ArgumentParser()
     ap.add_argument("--epg", required=True)
     ap.add_argument("--out", required=True)
