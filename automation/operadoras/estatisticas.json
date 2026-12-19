@@ -2,13 +2,13 @@
  "nos": {
   "grelha": 164,
   "canais": 164,
-  "programas": 40618,
+  "programas": 39584,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "1+1 International",
-    "hora": "15:05",
+    "hora": "11:00",
     "titulo": "The World Inside Out"
    },
    {
@@ -18,7 +18,7 @@
    },
    {
     "canal": "TVE 24h",
-    "hora": "14:32",
+    "hora": "14:41",
     "titulo": "Teledeporte 1"
    }
   ]
@@ -26,7 +26,7 @@
  "digi": {
   "grelha": 89,
   "canais": 81,
-  "programas": 26165,
+  "programas": 22737,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -140,42 +140,42 @@
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "12:11",
-    "titulo": "Os Segredos da Tia Cátia"
+    "hora": "11:20",
+    "titulo": "Nigella: Cozinhar Com Paixão, Especial de Natal"
    },
    {
     "canal": "A Bola TV",
-    "hora": "10:05",
-    "titulo": "Vamos Falar de F1"
+    "hora": "09:40",
+    "titulo": "Magazine FMP"
    },
    {
     "canal": "AMC Break",
-    "hora": "12:48",
-    "titulo": "Lance Certo"
+    "hora": "12:19",
+    "titulo": "Guerra de Vizinhos"
    }
   ]
  },
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 44952,
+  "programas": 39166,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "12:11",
-    "titulo": "Os Segredos da Tia Cátia"
+    "hora": "11:20",
+    "titulo": "Nigella: Cozinhar Com Paixão, Especial de Natal"
    },
    {
     "canal": "A Bola TV",
-    "hora": "10:05",
-    "titulo": "Vamos Falar de F1"
+    "hora": "09:40",
+    "titulo": "Magazine FMP"
    },
    {
     "canal": "AMC",
-    "hora": "10:44",
-    "titulo": "Um Príncipe em Nova Iorque"
+    "hora": "10:04",
+    "titulo": "A Vida por um Fio"
    }
   ]
  }

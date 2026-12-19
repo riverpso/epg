@@ -69,7 +69,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "1Plus1International.pt": {
   "ficheiro": "1Plus1International.pt.png",
@@ -101,7 +101,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "24Horas.pt": {
   "ficheiro": "24Horas.pt.png",
@@ -12829,7 +12829,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "A.Bola.TV.HD.pt": {
   "ficheiro": "ABolaTV.pt.png",
@@ -13269,7 +13269,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "AMCEurope.pt": {
   "ficheiro": "AMCEurope.pt.png",
@@ -13999,14 +13999,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
- "Al.Jazeera.Arabic.us": {
-  "ficheiro": "Al.Jazeera.Arabic.us.png",
-  "origem": "guardado",
-  "fonte": "",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
  "Al.Jazeera.English.ca2": {
   "ficheiro": "Al.Jazeera.English.fr.png",
   "origem": "partilha",
@@ -14097,14 +14089,6 @@
  },
  "Al.Masriya.fr": {
   "ficheiro": "Al.Masriya.fr.png",
-  "origem": "criado",
-  "fonte": "",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
- "AlJazeera.Arabic.net": {
-  "ficheiro": "AlJazeera.Arabic.net.png",
   "origem": "criado",
   "fonte": "",
   "metodo": "",
@@ -16485,7 +16469,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "BNT.World.pt": {
   "ficheiro": "BNT.World.pt.png",
@@ -16573,7 +16557,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Baby.TV.HD.pt": {
   "ficheiro": "BabyTV.pt.alt.png",
@@ -16951,6 +16935,54 @@
   "canonico": "TV.Aparecida.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "Belo.Horizonte/MG..Hbo.Mundi.br": {
+  "ficheiro": "Belo.Horizonte-MG..Hbo.Mundi.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "Belo.Horizonte/MG..Polishop.br": {
+  "ficheiro": "Belo.Horizonte-MG..Polishop.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "Belo.Horizonte/MG..Premiere.6.br": {
+  "ficheiro": "Belo.Horizonte-MG..Premiere.6.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "Belo.Horizonte/MG..Premiere.7.br": {
+  "ficheiro": "Belo.Horizonte-MG..Premiere.7.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "Belo.Horizonte/MG..Shoptime.br": {
+  "ficheiro": "Belo.Horizonte-MG..Shoptime.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "Belo.Horizonte/MG..TV.Pai.Eterno.br": {
+  "ficheiro": "Belo.Horizonte-MG..TV.Pai.Eterno.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "Benfica.TV.fr": {
   "ficheiro": "Benfica.TV.fr.png",
   "origem": "convertido",
@@ -16965,7 +16997,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "BenficaTV.pt": {
   "ficheiro": "BenficaTV.pt.png",
@@ -17117,30 +17149,6 @@
   "fonte": "",
   "metodo": "",
   "canonico": "Big.Ten.Network.Overflow.HD.us2",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
- "Big.Ten.Network.Overflow2.us": {
-  "ficheiro": "Big.Ten.Network.us.png",
-  "origem": "partilha",
-  "fonte": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
-  "metodo": "",
-  "canonico": "Big.Ten.Network.HD.us2",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
- "Big.Ten.Network.Overflow3.us": {
-  "ficheiro": "Big.Ten.Network.us.png",
-  "origem": "partilha",
-  "fonte": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
-  "metodo": "",
-  "canonico": "Big.Ten.Network.HD.us2",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
- "Big.Ten.Network.Overflow4.us": {
-  "ficheiro": "Big.Ten.Network.us.png",
-  "origem": "partilha",
-  "fonte": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
-  "metodo": "",
-  "canonico": "Big.Ten.Network.HD.us2",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Big.Ten.Network.us": {
@@ -17389,7 +17397,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "BloombergTV.pt": {
   "ficheiro": "BloombergTV.pt.png",
@@ -18909,7 +18917,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "CCTV4Europe.pt": {
   "ficheiro": "CCTV4Europe.pt.png",
@@ -20197,7 +20205,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "CNBCEurope.pt": {
   "ficheiro": "CNBCEurope.pt.png",
@@ -20317,7 +20325,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "CNN.International.pt": {
   "ficheiro": "CNNInternational.pt.alt.png",
@@ -21717,7 +21725,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "CartoonNetworkWesternEurope.pt": {
   "ficheiro": "CartoonNetworkWesternEurope.pt.png",
@@ -24429,7 +24437,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "DaystarTV.pt": {
   "ficheiro": "DaystarTV.pt.png",
@@ -24445,7 +24453,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "DaystarTVEspanol.pt": {
   "ficheiro": "DaystarTVEspanol.pt.png",
@@ -24917,7 +24925,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Discovery.Channel.pt": {
   "ficheiro": "Discovery.Channel.pt.png",
@@ -25733,7 +25741,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "E.pt": {
   "ficheiro": "E.pt.png",
@@ -26661,7 +26669,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "EuronewsPortuguese.pt": {
   "ficheiro": "EuronewsPortuguese.pt.png",
@@ -27853,7 +27861,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "FashionTVHD.pt": {
   "ficheiro": "FashionTVHD.pt.png",
@@ -27941,7 +27949,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Fight.Network.pt": {
   "ficheiro": "FightNetwork.pt.png",
@@ -28285,7 +28293,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "FoodNetworkEMEA.pt": {
   "ficheiro": "FoodNetworkEMEA.pt.png",
@@ -28925,7 +28933,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "France24.pt": {
   "ficheiro": "France24.pt.png",
@@ -29045,7 +29053,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "FunBox.4K.pt": {
   "ficheiro": "FunBox.pt.png",
@@ -29509,7 +29517,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "GaliciaTVEuropa.pt": {
   "ficheiro": "GaliciaTVEuropa.pt.png",
@@ -31157,7 +31165,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Historia.pt": {
   "ficheiro": "Historia.pt.png",
@@ -32269,7 +32277,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "InvestigationDiscoveryEurope.pt": {
   "ficheiro": "InvestigationDiscoveryEurope.pt.png",
@@ -65341,7 +65349,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "MTV.pt": {
   "ficheiro": "MTV.pt.png",
@@ -70085,7 +70093,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "NHKWorldJapan.pt": {
   "ficheiro": "NHKWorldJapan.pt.png",
@@ -77893,7 +77901,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "RT.pt": {
   "ficheiro": "RT.pt.png",
@@ -78925,7 +78933,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "RecordTVEuropa.pt": {
   "ficheiro": "RecordTVEuropa.pt.png",
@@ -79749,7 +79757,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "SIC.Alta.Definição.pt": {
   "ficheiro": "SIC.Alta.Definicao.pt.png",
@@ -79941,7 +79949,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "SIC.Replay.pt": {
   "ficheiro": "SIC.Replay.pt.png",
@@ -80149,7 +80157,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "SPlus.pt": {
   "ficheiro": "SPlus.pt.png",
@@ -82069,7 +82077,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "SkyNewsAustralia.pt": {
   "ficheiro": "SkyNewsAustralia.pt.png",
@@ -82533,7 +82541,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "SonyEntertainmentTelevisionAsia.pt": {
   "ficheiro": "SonyEntertainmentTelevisionAsia.pt.png",
@@ -82549,7 +82557,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "SonyMax.pt": {
   "ficheiro": "SonyMax.pt.png",
@@ -83277,7 +83285,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "SportTVPlus.pt": {
   "ficheiro": "SportTVPlus.pt.png",
@@ -84869,7 +84877,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Syfy.HD.pt": {
   "ficheiro": "SyFy.pt.alt.png",
@@ -84935,6 +84943,14 @@
   "canonico": "Belo.Horizonte/MG...TV.Aparecida.(espelho).br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP...TV.Brasil.2.br": {
+  "ficheiro": "Sao.Paulo-SP...TV.Brasil.2.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP...Universal.TV.HD.br": {
   "ficheiro": "Universal.br.png",
   "origem": "partilha",
@@ -84990,6 +85006,22 @@
   "metodo": "",
   "canonico": "São.Paulo/SP..AXN.HD.³.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..Agro.Mais.HD..br": {
+  "ficheiro": "Sao.Paulo-SP..Agro.Mais.HD..br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Agro.Mais.br": {
+  "ficheiro": "Sao.Paulo-SP..Agro.Mais.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..Animal.Planet.HD.br": {
   "ficheiro": "Animal.Planet.br.png",
@@ -85111,6 +85143,30 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP..CGTN.br": {
+  "ficheiro": "Sao.Paulo-SP..CGTN.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..CNN.Brasil.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..CNN.Brasil.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..CNN.Brasil.br": {
+  "ficheiro": "Sao.Paulo-SP..CNN.Brasil.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP..CNN.International.br": {
   "ficheiro": "CNN.Intl..it.png",
   "origem": "partilha",
@@ -85118,6 +85174,22 @@
   "metodo": "",
   "canonico": "CNN.International.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..CONMEBOL.TV.4.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..CONMEBOL.TV.4.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Canal.2.br": {
+  "ficheiro": "Sao.Paulo-SP..Canal.2.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..Canal.Brasil.HD.³.br": {
   "ficheiro": "Canal.Brasil.br.png",
@@ -85135,6 +85207,22 @@
   "canonico": "São.Paulo/SP..Canal.Brasil.HD.³.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP..Canal.Comunitário.br": {
+  "ficheiro": "Sao.Paulo-SP..Canal.Comunitario.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Canal.Legislativo.br": {
+  "ficheiro": "Sao.Paulo-SP..Canal.Legislativo.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP..Canal.Rural.br": {
   "ficheiro": "Canal.Rural.br.png",
   "origem": "partilha",
@@ -85142,6 +85230,22 @@
   "metodo": "",
   "canonico": "Canal.Rural.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..Canal.Universitário.br": {
+  "ficheiro": "Sao.Paulo-SP..Canal.Universitario.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Canal.de.Vendas.NET.br": {
+  "ficheiro": "Sao.Paulo-SP..Canal.de.Vendas.NET.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..Canal.do.Boi.br": {
   "ficheiro": "Canal.do.Boi.br.png",
@@ -85166,6 +85270,14 @@
   "metodo": "",
   "canonico": "São.Paulo/SP..Cartoon.Network.HD.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..Cartoonito.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..Cartoonito.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..Cinemax.HD.³.br": {
   "ficheiro": "Cinemax.br.png",
@@ -85214,6 +85326,22 @@
   "metodo": "",
   "canonico": "São.Paulo/SP..Cultura.HD.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..Curta!.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..Curta-.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Curta!.br": {
+  "ficheiro": "Sao.Paulo-SP..Curta-.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..DW-TV.br": {
   "ficheiro": "DW.br.png",
@@ -85319,6 +85447,14 @@
   "canonico": "Discovery.World.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP..DogTV.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..DogTV.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP..E!..br": {
   "ficheiro": "E.br.png",
   "origem": "partilha",
@@ -85367,6 +85503,38 @@
   "canonico": "Eurochannel.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP..FISH.TV.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..FISH.TV.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..FISH.TV.br": {
+  "ficheiro": "Sao.Paulo-SP..FISH.TV.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..FOOD.NETWORK.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..FOOD.NETWORK.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Fashion.TV.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..Fashion.TV.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP..Film&Arts.HD.br": {
   "ficheiro": "Film.and.Arts.br.png",
   "origem": "partilha",
@@ -85374,6 +85542,14 @@
   "metodo": "",
   "canonico": "Campinas/SP..Film&Arts.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..Food.Network.br": {
+  "ficheiro": "Sao.Paulo-SP..Food.Network.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..Futura.HD.br": {
   "ficheiro": "Futura.br.png",
@@ -85471,6 +85647,22 @@
   "canonico": "São.Paulo/SP..Gloob.HD.³.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP..Gloobinho.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..Gloobinho.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Gloobinho.br": {
+  "ficheiro": "Sao.Paulo-SP..Gloobinho.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP..HBO.2.br": {
   "ficheiro": "HBO.2.br.png",
   "origem": "partilha",
@@ -85510,6 +85702,14 @@
   "metodo": "",
   "canonico": "HBO.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..HBO.MUNDI.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..HBO.MUNDI.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..HBO.POP.HD.br": {
   "ficheiro": "HBO.Pop.br.png",
@@ -85591,6 +85791,22 @@
   "canonico": "History.Channel.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP..ID.HD.³.br": {
+  "ficheiro": "Sao.Paulo-SP..ID.HD.3.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..ID.br": {
+  "ficheiro": "Sao.Paulo-SP..ID.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP..Lifetime.HD.br": {
   "ficheiro": "Lifetime.br.png",
   "origem": "partilha",
@@ -85606,6 +85822,22 @@
   "metodo": "",
   "canonico": "DIRECTV.Lifetime.us2",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..Mega.TV.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..Mega.TV.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Mega.TV.br": {
+  "ficheiro": "Sao.Paulo-SP..Mega.TV.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..Megapix.HD.³.br": {
   "ficheiro": "Megapix.br.png",
@@ -85623,6 +85855,22 @@
   "canonico": "São.Paulo/SP..Megapix.HD.³.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP..Modo.viagem.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..Modo.viagem.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Mosaico.Multijogos.br": {
+  "ficheiro": "Sao.Paulo-SP..Mosaico.Multijogos.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP..Multishow.HD.³.br": {
   "ficheiro": "Multishow.br.png",
   "origem": "partilha",
@@ -85638,6 +85886,30 @@
   "metodo": "",
   "canonico": "São.Paulo/SP..Multishow.HD.³.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..Music.Box.Brazil.HD.³.br": {
+  "ficheiro": "Sao.Paulo-SP..Music.Box.Brazil.HD.3.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Music.Box.Brazil.br": {
+  "ficheiro": "Sao.Paulo-SP..Music.Box.Brazil.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..NHK.World.Premium.br": {
+  "ficheiro": "Sao.Paulo-SP..NHK.World.Premium.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..Off.HD.³.br": {
   "ficheiro": "Sao.Paulo-SP..Off.HD.3.br.png",
@@ -85655,6 +85927,30 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP..PREMIERE.HD.4.³.br": {
+  "ficheiro": "Sao.Paulo-SP..PREMIERE.HD.4.3.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..PREMIERE.HD.5.³.br": {
+  "ficheiro": "Sao.Paulo-SP..PREMIERE.HD.5.3.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Play.TV.br": {
+  "ficheiro": "Sao.Paulo-SP..Play.TV.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP..Playboy.HD.br": {
   "ficheiro": "Sao.Paulo-SP..Playboy.HD.br.png",
   "origem": "criado",
@@ -85671,6 +85967,54 @@
   "canonico": "Playboy.TV.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP..Premiere.2.br": {
+  "ficheiro": "Sao.Paulo-SP..Premiere.2.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Premiere.3.br": {
+  "ficheiro": "Sao.Paulo-SP..Premiere.3.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Premiere.4.br": {
+  "ficheiro": "Sao.Paulo-SP..Premiere.4.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Premiere.5.br": {
+  "ficheiro": "Sao.Paulo-SP..Premiere.5.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Premiere.6.br": {
+  "ficheiro": "Sao.Paulo-SP..Premiere.6.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Premiere.7.br": {
+  "ficheiro": "Sao.Paulo-SP..Premiere.7.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP..Premiere.Clubes.HD.br": {
   "ficheiro": "Premiere.Clubes.br.png",
   "origem": "partilha",
@@ -85686,6 +86030,30 @@
   "metodo": "",
   "canonico": "São.Paulo/SP..Premiere.Clubes.HD.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..Premiere.HD.2.br": {
+  "ficheiro": "Sao.Paulo-SP..Premiere.HD.2.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Prime.Box.Brazil.HD.³.br": {
+  "ficheiro": "Sao.Paulo-SP..Prime.Box.Brazil.HD.3.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Prime.Box.Brazil.br": {
+  "ficheiro": "Sao.Paulo-SP..Prime.Box.Brazil.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..RAI.International.br": {
   "ficheiro": "Sao.Paulo-SP..RAI.International.br.png",
@@ -85726,6 +86094,22 @@
   "metodo": "",
   "canonico": "Rede.21.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..Rede.Gospel.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..Rede.Gospel.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Rede.Gospel.br": {
+  "ficheiro": "Sao.Paulo-SP..Rede.Gospel.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..Rede.TV.HD.br": {
   "ficheiro": "RedeTV.br.png",
@@ -85975,6 +86359,22 @@
   "canonico": "São.Paulo/SP..TV.Brasil.HD.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP..TV.Climatempo.br": {
+  "ficheiro": "Sao.Paulo-SP..TV.Climatempo.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..TV.Câmara.br": {
+  "ficheiro": "Sao.Paulo-SP..TV.Camara.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP..TV.Escola.br": {
   "ficheiro": "TV.Escola.br.png",
   "origem": "partilha",
@@ -85990,6 +86390,30 @@
   "metodo": "",
   "canonico": "TV.Justica.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..TV.Korea.br": {
+  "ficheiro": "Sao.Paulo-SP..TV.Korea.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..TV.Rá.Tim.Bum.HD.³.br": {
+  "ficheiro": "Sao.Paulo-SP..TV.Ra.Tim.Bum.HD.3.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..TV.Rá.Tim.Bum.br": {
+  "ficheiro": "Sao.Paulo-SP..TV.Ra.Tim.Bum.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..TV.Senado.br": {
   "ficheiro": "TV.Senado.br.png",
@@ -86111,6 +86535,14 @@
   "canonico": "São.Paulo/SP..Telecine.Touch.HD.³.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
+ "São.Paulo/SP..Terra.Viva.br": {
+  "ficheiro": "Sao.Paulo-SP..Terra.Viva.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
  "São.Paulo/SP..The.History.Channel.br": {
   "ficheiro": "History.br.png",
   "origem": "partilha",
@@ -86118,6 +86550,22 @@
   "metodo": "",
   "canonico": "History.Channel.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..Tnt.novelas.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..Tnt.novelas.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..Tnt.novelas.br": {
+  "ficheiro": "Sao.Paulo-SP..Tnt.novelas.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP..Travel.Box.Brasil.HD..br": {
   "ficheiro": "Travel.Box.Brasil.br.png",
@@ -86190,6 +86638,30 @@
   "metodo": "",
   "canonico": "São.Paulo/SP..Woohoo.HD.br",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "São.Paulo/SP..ZooMoo.HD.br": {
+  "ficheiro": "Sao.Paulo-SP..ZooMoo.HD.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..ZooMoo.br": {
+  "ficheiro": "Sao.Paulo-SP..ZooMoo.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
+ },
+ "São.Paulo/SP..cartoonito.br": {
+  "ficheiro": "Sao.Paulo-SP..cartoonito.br.png",
+  "origem": "criado",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "sem fonte de logótipo resolvida"
  },
  "São.Paulo/SP.Record.News.br": {
   "ficheiro": "Record.News.br.png",
@@ -87013,7 +87485,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "TPAi.pt": {
   "ficheiro": "TPAi.pt.png",
@@ -88213,7 +88685,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "TVCancaoNova.pt": {
   "ficheiro": "TVCancaoNova.pt.png",
@@ -88349,7 +88821,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "TVEInternacionalEuropeAsia.pt": {
   "ficheiro": "TVEInternacionalEuropeAsia.pt.png",
@@ -88541,7 +89013,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "TVR.International.pt": {
   "ficheiro": "TVR.Internacional.pt.png",
@@ -88565,7 +89037,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "TVZimboInternacional.pt": {
   "ficheiro": "TVZimboInternacional.pt.png",
@@ -89805,7 +90277,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "TimelessDiziChannel.pt": {
   "ficheiro": "TimelessDiziChannel.pt.png",
@@ -90141,7 +90613,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "TraceBrazuca.pt": {
   "ficheiro": "TraceBrazuca.pt.png",
@@ -90221,7 +90693,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "TravelChannelEMEA.pt": {
   "ficheiro": "TravelChannelEMEA.pt.png",
@@ -91469,7 +91941,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "VITECAzoresTV.pt": {
   "ficheiro": "VITECAzoresTV.pt.png",
@@ -91509,7 +91981,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "VPlusTVI.pt": {
   "ficheiro": "VPlusTVI.pt.png",
@@ -115237,7 +115709,7 @@
   "fonte": "",
   "metodo": "",
   "canonico": "",
-  "nota": "sem fonte de logótipo resolvida"
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "arte.pt": {
   "ficheiro": "arte.pt.png",

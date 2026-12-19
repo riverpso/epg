@@ -1,242 +1,242 @@
 {
- "inicio_utc": "2026-12-18T21:27:01.594426+00:00",
- "fim_utc": "2026-12-19T00:18:41.432486+00:00",
+ "inicio_utc": "2026-12-19T00:20:43.023778+00:00",
+ "fim_utc": "2026-12-19T03:15:47.207096+00:00",
  "janela": {
-  "inicio": "2026-12-18",
+  "inicio": "2026-12-19",
   "dias": 8
  },
  "evento": "workflow_dispatch",
- "run_id": "50391695927",
- "run_url": "https://github.com/riverpso/epg/actions/runs/50391695927",
+ "run_id": "50417146994",
+ "run_url": "https://github.com/riverpso/epg/actions/runs/50417146994",
  "iptv_org_commit": "803342c069ba7ee30bb3f434469e31af1e698ed1",
  "ficheiros": {
   "epg.xml.gz": {
    "estado": "publicado",
    "falhas": [],
-   "canais": 15074,
-   "programas": 1888689,
-   "resumos": 164059,
+   "canais": 15133,
+   "programas": 1644333,
+   "resumos": 158446,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 22142961,
-   "sha256": "608c3d6aa016490ae89c22f3abcea154d83d6376b3feb54a88f495db5ce7cd0a",
-   "git_blob_sha": "4e68702ec7a1d5744a160fb8aa9c08a945f16b1c",
-   "queda_canais_pct": 0.0,
+   "bytes": 19748420,
+   "sha256": "26ad52c119d0e9123e5d471da3e67f5e4b015a084747dee1deb9fb57750d02b4",
+   "git_blob_sha": "87c290e0826b6fbdc189305fd7fade3b16b09836",
+   "queda_canais_pct": -0.39,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
-   "canais_publicados": 15074,
-   "programas_publicados": 1888689,
-   "sha256_publicado": "608c3d6aa016490ae89c22f3abcea154d83d6376b3feb54a88f495db5ce7cd0a",
-   "git_blob_sha_publicado": "4e68702ec7a1d5744a160fb8aa9c08a945f16b1c"
+   "canais_publicados": 15133,
+   "programas_publicados": 1644333,
+   "sha256_publicado": "26ad52c119d0e9123e5d471da3e67f5e4b015a084747dee1deb9fb57750d02b4",
+   "git_blob_sha_publicado": "87c290e0826b6fbdc189305fd7fade3b16b09836"
   },
   "epg-vodafone.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 161,
-   "programas": 44952,
-   "resumos": 44952,
+   "programas": 39166,
+   "resumos": 39166,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2688934,
-   "sha256": "b5bcc15e459f9bfcef7f02ed1ee24c0940669365081dcb9fb14e2f427b5acab9",
-   "git_blob_sha": "132f25056cfe521e2558ca8fda85f607ac9c78d5",
+   "bytes": 2348020,
+   "sha256": "7b8afecb6086811146898c2be636e5c26c9c8958edc689c9a769da45df0c332f",
+   "git_blob_sha": "3c1424f97d2a933a28e264de34e7337829fd0ce9",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 161,
-   "programas_publicados": 44952,
-   "sha256_publicado": "b5bcc15e459f9bfcef7f02ed1ee24c0940669365081dcb9fb14e2f427b5acab9",
-   "git_blob_sha_publicado": "132f25056cfe521e2558ca8fda85f607ac9c78d5"
+   "programas_publicados": 39166,
+   "sha256_publicado": "7b8afecb6086811146898c2be636e5c26c9c8958edc689c9a769da45df0c332f",
+   "git_blob_sha_publicado": "3c1424f97d2a933a28e264de34e7337829fd0ce9"
   },
   "epg-nos.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 164,
-   "programas": 40618,
-   "resumos": 37584,
+   "programas": 39584,
+   "resumos": 36536,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1953800,
-   "sha256": "f950ee051287bbab7f71ca66949d68101d4e972a33f0ef9f93d58b2b0eaa376c",
-   "git_blob_sha": "1fce7a738e86222e5da66b6076f3516697d3a484",
+   "bytes": 1898212,
+   "sha256": "d6c59abae40b57ea16c36bd8c339740728a233267eb6ada24e42c05709cd733f",
+   "git_blob_sha": "7613b65ce384c516e20832b7b5cadfea0acc32c1",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 164,
-   "programas_publicados": 40618,
-   "sha256_publicado": "f950ee051287bbab7f71ca66949d68101d4e972a33f0ef9f93d58b2b0eaa376c",
-   "git_blob_sha_publicado": "1fce7a738e86222e5da66b6076f3516697d3a484"
+   "programas_publicados": 39584,
+   "sha256_publicado": "d6c59abae40b57ea16c36bd8c339740728a233267eb6ada24e42c05709cd733f",
+   "git_blob_sha_publicado": "7613b65ce384c516e20832b7b5cadfea0acc32c1"
   },
   "epg-digi.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 81,
-   "programas": 26165,
-   "resumos": 25530,
+   "programas": 22737,
+   "resumos": 22265,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1298937,
-   "sha256": "63cf9ce2ce06fb8ebfba350a96bf43817433bba48f78f3420cca51a6daa88750",
-   "git_blob_sha": "6aed09bdd4184a60b4b9ceead5297bf5bb553c87",
+   "bytes": 1139894,
+   "sha256": "78ff814532b6756f9e48364dd9a409f19405facc6489ee28200cc6451ad92912",
+   "git_blob_sha": "b29ef15171bb6dbeb7131bc2593d48dd0885e24c",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 81,
-   "programas_publicados": 26165,
-   "sha256_publicado": "63cf9ce2ce06fb8ebfba350a96bf43817433bba48f78f3420cca51a6daa88750",
-   "git_blob_sha_publicado": "6aed09bdd4184a60b4b9ceead5297bf5bb553c87"
+   "programas_publicados": 22737,
+   "sha256_publicado": "78ff814532b6756f9e48364dd9a409f19405facc6489ee28200cc6451ad92912",
+   "git_blob_sha_publicado": "b29ef15171bb6dbeb7131bc2593d48dd0885e24c"
   },
   "epg-vivo.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 166,
-   "programas": 31515,
-   "resumos": 30876,
+   "programas": 31933,
+   "resumos": 31216,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1613441,
-   "sha256": "988b2c0dfd9c36debae4c8b49a778e3f8b6bec7ff465245af28c1f5c385d4dbc",
-   "git_blob_sha": "2cc20ef99dc2e407b91928ce9b94afaccf77085a",
+   "bytes": 1627454,
+   "sha256": "fe972d642e7be9b41846deb90d6647ce60203883c61acb7b1269c2f311a08bec",
+   "git_blob_sha": "7edb22a1ec1f50c9d973ca5f315630f0b14cc10a",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 166,
-   "programas_publicados": 31515,
-   "sha256_publicado": "988b2c0dfd9c36debae4c8b49a778e3f8b6bec7ff465245af28c1f5c385d4dbc",
-   "git_blob_sha_publicado": "2cc20ef99dc2e407b91928ce9b94afaccf77085a"
+   "programas_publicados": 31933,
+   "sha256_publicado": "fe972d642e7be9b41846deb90d6647ce60203883c61acb7b1269c2f311a08bec",
+   "git_blob_sha_publicado": "7edb22a1ec1f50c9d973ca5f315630f0b14cc10a"
   },
   "epg-claro.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 234,
-   "programas": 48134,
-   "resumos": 40664,
+   "programas": 47538,
+   "resumos": 39620,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2161618,
-   "sha256": "5e8b21f5056bafb4c2715772f6c78f30c62bf59035ded0c9196900caa5fc368f",
-   "git_blob_sha": "0922ba68455b8b2177dfe976d7beb8c13bcd9f6b",
+   "bytes": 2125178,
+   "sha256": "ff5aeea82ada6ac95398f2975199309fc30e4f2dea964588a68c0f6d19dc80c6",
+   "git_blob_sha": "18a62d499e08cafed395f3dcb7849464cd495f23",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 234,
-   "programas_publicados": 48134,
-   "sha256_publicado": "5e8b21f5056bafb4c2715772f6c78f30c62bf59035ded0c9196900caa5fc368f",
-   "git_blob_sha_publicado": "0922ba68455b8b2177dfe976d7beb8c13bcd9f6b"
+   "programas_publicados": 47538,
+   "sha256_publicado": "ff5aeea82ada6ac95398f2975199309fc30e4f2dea964588a68c0f6d19dc80c6",
+   "git_blob_sha_publicado": "18a62d499e08cafed395f3dcb7849464cd495f23"
   },
   "epg-oi.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 120,
-   "programas": 22083,
-   "resumos": 21342,
+   "programas": 22325,
+   "resumos": 21489,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1184170,
-   "sha256": "4ec1f6a6658a9158404006755c48fd3d0817582132db77e6d0c0280d5d6dfa26",
-   "git_blob_sha": "b38219c6e4b4eef78f0c2eee487d1d7fbf88fa9a",
+   "bytes": 1190789,
+   "sha256": "1183b513bd8ca5c370fd0280339daf6f54c359489c7854b44bc9a3f01dff74d7",
+   "git_blob_sha": "e0cc40f775e9742207ba571f36e01877915e9f34",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 120,
-   "programas_publicados": 22083,
-   "sha256_publicado": "4ec1f6a6658a9158404006755c48fd3d0817582132db77e6d0c0280d5d6dfa26",
-   "git_blob_sha_publicado": "b38219c6e4b4eef78f0c2eee487d1d7fbf88fa9a"
+   "programas_publicados": 22325,
+   "sha256_publicado": "1183b513bd8ca5c370fd0280339daf6f54c359489c7854b44bc9a3f01dff74d7",
+   "git_blob_sha_publicado": "e0cc40f775e9742207ba571f36e01877915e9f34"
   },
   "epg-sky.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 136,
-   "programas": 24952,
-   "resumos": 24112,
+   "programas": 25240,
+   "resumos": 24324,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1313832,
-   "sha256": "b23d4199c9dd591044f01d8e88bbf5f178372272cf811bddc550381184b7f389",
-   "git_blob_sha": "5386e5199eb1956655138d4e2e63dcd8c8f91f0e",
+   "bytes": 1322206,
+   "sha256": "6c37f9cdd35cac084200b2a3a71845991eaffbc28f2a66400b5fba76dc80c29f",
+   "git_blob_sha": "0276572620e42496a8db098e4814a9a5a8bc35e3",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 136,
-   "programas_publicados": 24952,
-   "sha256_publicado": "b23d4199c9dd591044f01d8e88bbf5f178372272cf811bddc550381184b7f389",
-   "git_blob_sha_publicado": "5386e5199eb1956655138d4e2e63dcd8c8f91f0e"
+   "programas_publicados": 25240,
+   "sha256_publicado": "6c37f9cdd35cac084200b2a3a71845991eaffbc28f2a66400b5fba76dc80c29f",
+   "git_blob_sha_publicado": "0276572620e42496a8db098e4814a9a5a8bc35e3"
   },
   "epg-sky-uk.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 466,
-   "programas": 105484,
-   "resumos": 104861,
+   "programas": 104852,
+   "resumos": 104231,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 8140094,
-   "sha256": "90737d5ae93728637adfa32b029ff9ab57650c3c4a573f36a5676da666afde6a",
-   "git_blob_sha": "4a4f9cbc800cfde40063484dcfd419313719c692",
+   "bytes": 8060917,
+   "sha256": "ff4063f565002a26a811ad30c0434230f04da83094592aa18c73b78197466fb8",
+   "git_blob_sha": "79f67ed29b8017d558c83edd16cf07ab569d8e2d",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 466,
-   "programas_publicados": 105484,
-   "sha256_publicado": "90737d5ae93728637adfa32b029ff9ab57650c3c4a573f36a5676da666afde6a",
-   "git_blob_sha_publicado": "4a4f9cbc800cfde40063484dcfd419313719c692"
+   "programas_publicados": 104852,
+   "sha256_publicado": "ff4063f565002a26a811ad30c0434230f04da83094592aa18c73b78197466fb8",
+   "git_blob_sha_publicado": "79f67ed29b8017d558c83edd16cf07ab569d8e2d"
   },
   "epg-virgin-media.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 194,
-   "programas": 44909,
-   "resumos": 44809,
+   "programas": 44652,
+   "resumos": 44543,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 4060535,
-   "sha256": "6bcc7ae81785a78fc75e6c5d6b81bb089cf1e324d7250881f429e797f18dabf4",
-   "git_blob_sha": "fe5297a745cff10b55d34ad3fa3699473c9fbc4a",
+   "bytes": 4019557,
+   "sha256": "81106d52fdacd45a119ccbcdb4fef79f08358a3d89c1a2684aed179bb03e87c1",
+   "git_blob_sha": "d1db6ec85247655d67a6cf48f50ec85098414046",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 194,
-   "programas_publicados": 44909,
-   "sha256_publicado": "6bcc7ae81785a78fc75e6c5d6b81bb089cf1e324d7250881f429e797f18dabf4",
-   "git_blob_sha_publicado": "fe5297a745cff10b55d34ad3fa3699473c9fbc4a"
+   "programas_publicados": 44652,
+   "sha256_publicado": "81106d52fdacd45a119ccbcdb4fef79f08358a3d89c1a2684aed179bb03e87c1",
+   "git_blob_sha_publicado": "d1db6ec85247655d67a6cf48f50ec85098414046"
   },
   "epg-movistar.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 137,
-   "programas": 21556,
-   "resumos": 21394,
+   "programas": 23930,
+   "resumos": 23698,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1815506,
-   "sha256": "eeba82816cc446c813c2ab47a9e654c49854e3487f5fa609c1f7cfb2f7d73e0c",
-   "git_blob_sha": "60f84dc32d00953a56097da69a2cda7d0c88d8a7",
+   "bytes": 2000649,
+   "sha256": "b5763cf4f55b17cd628a1701feb5ebadff167c305daf48a204ed5221c77cce42",
+   "git_blob_sha": "0d0745b4d40c44b1e11aa60c5426352573aaffca",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 137,
-   "programas_publicados": 21556,
-   "sha256_publicado": "eeba82816cc446c813c2ab47a9e654c49854e3487f5fa609c1f7cfb2f7d73e0c",
-   "git_blob_sha_publicado": "60f84dc32d00953a56097da69a2cda7d0c88d8a7"
+   "programas_publicados": 23930,
+   "sha256_publicado": "b5763cf4f55b17cd628a1701feb5ebadff167c305daf48a204ed5221c77cce42",
+   "git_blob_sha_publicado": "0d0745b4d40c44b1e11aa60c5426352573aaffca"
   },
   "epg-orange-es.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 208,
-   "programas": 40440,
-   "resumos": 39649,
+   "programas": 39164,
+   "resumos": 38359,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2243539,
-   "sha256": "5656922358b4c31fba9740b2f95415586f0c4687a9802abbd2396bfe706bbf93",
-   "git_blob_sha": "f77ca5c2d1cd0c749cd791c0843f0f3d3318e658",
+   "bytes": 2161300,
+   "sha256": "2837d004ed715ace40d4945cfc3a85a39959c2a23f4064638f6851fdd612173e",
+   "git_blob_sha": "7fe29671f4f875afb5946cc48e7836f68bb09c6d",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 208,
-   "programas_publicados": 40440,
-   "sha256_publicado": "5656922358b4c31fba9740b2f95415586f0c4687a9802abbd2396bfe706bbf93",
-   "git_blob_sha_publicado": "f77ca5c2d1cd0c749cd791c0843f0f3d3318e658"
+   "programas_publicados": 39164,
+   "sha256_publicado": "2837d004ed715ace40d4945cfc3a85a39959c2a23f4064638f6851fdd612173e",
+   "git_blob_sha_publicado": "7fe29671f4f875afb5946cc48e7836f68bb09c6d"
   },
   "epg-canal-plus.xml.gz": {
    "estado": "mantido",
@@ -244,13 +244,13 @@
     "queda de canais de 96.0% acima do limite de 20%"
    ],
    "canais": 6,
-   "programas": 507,
-   "resumos": 434,
+   "programas": 468,
+   "resumos": 422,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 36479,
-   "sha256": "4c2931f0910a20f2ede8c2e64bd2b96475bcbdbef50830a3048d1abd3c61268d",
-   "git_blob_sha": "90133ce9ef66e8106887fc6c8066c107e259cb67",
+   "bytes": 37619,
+   "sha256": "13a5fee43623a97690898ccf5e7572eb295536a710c6f580cf830d327840e1c6",
+   "git_blob_sha": "89df06a2b044b686c695bf0ce53bdb889661e618",
    "queda_canais_pct": 96.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
@@ -265,13 +265,13 @@
     "queda de canais de 99.5% acima do limite de 20%"
    ],
    "canais": 1,
-   "programas": 137,
-   "resumos": 137,
+   "programas": 113,
+   "resumos": 113,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 3879,
-   "sha256": "7d15312f6250d3d22d5a7c566a484513a8d316e6d5cd8a1f8494e212637249cf",
-   "git_blob_sha": "28810542e12d0d3c78b3133c283a9bff4cf5ed65",
+   "bytes": 3570,
+   "sha256": "fc6981591c05340516169e5fb164788b53f36886b2a985a87cb6349411b0bc87",
+   "git_blob_sha": "362df9d392bad3b2f5f9c6648fdc066d45bdc180",
    "queda_canais_pct": 99.53,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
@@ -286,13 +286,13 @@
     "queda de canais de 98.4% acima do limite de 20%"
    ],
    "canais": 2,
-   "programas": 448,
-   "resumos": 448,
+   "programas": 440,
+   "resumos": 440,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 24471,
-   "sha256": "8ab7429ea676d7824ce363c758fb9773633d5136478ebe5785b13223e8df310f",
-   "git_blob_sha": "2e7184bbd04f85de559c8dab3b301a7a1f281c5b",
+   "bytes": 24406,
+   "sha256": "5dea964c8b718a6055a2ad9ab7736933f3ee241cc106d3efa0b1872b78ecb9d9",
+   "git_blob_sha": "a14485f75f90c4f010690c752d0cb50ca59361e2",
    "queda_canais_pct": 98.41,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
@@ -335,20 +335,20 @@
    "estado": "publicado",
    "falhas": [],
    "canais": 326,
-   "programas": 59157,
-   "resumos": 54992,
+   "programas": 66248,
+   "resumos": 61526,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 4102972,
-   "sha256": "5d957a9de49a6bb17550607a6be6fc63f3e6319a517606138d4807cf95b8aadb",
-   "git_blob_sha": "df626ee1b02e5df60fe62272ab1aaaa3e47453f2",
+   "bytes": 4585217,
+   "sha256": "3f06c6240a524c243222b0aca17e56a7f5911e9c7c06d93414d549d110431cab",
+   "git_blob_sha": "5457dc81bdb307d6685739186f27a453cd91de90",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 326,
-   "programas_publicados": 59157,
-   "sha256_publicado": "5d957a9de49a6bb17550607a6be6fc63f3e6319a517606138d4807cf95b8aadb",
-   "git_blob_sha_publicado": "df626ee1b02e5df60fe62272ab1aaaa3e47453f2"
+   "programas_publicados": 66248,
+   "sha256_publicado": "3f06c6240a524c243222b0aca17e56a7f5911e9c7c06d93414d549d110431cab",
+   "git_blob_sha_publicado": "5457dc81bdb307d6685739186f27a453cd91de90"
   },
   "epg-xfinity.xml.gz": {
    "estado": "mantido",
@@ -364,39 +364,39 @@
    "estado": "publicado",
    "falhas": [],
    "canais": 2107,
-   "programas": 84544,
+   "programas": 80433,
    "resumos": 0,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 691334,
-   "sha256": "1cb33bf847bd94c5fd610c51c44fcc048480565006505713646811a1ccf3ce86",
-   "git_blob_sha": "a5aacd91d93a606f091aee4c49a8854ed68d5ef7",
+   "bytes": 661574,
+   "sha256": "fc4c5929709bd0a51015cde269624ce03fb62bd61786010c6056e58f820a1678",
+   "git_blob_sha": "c81e13116699f60e4c7ac21446c9603362f4b5d7",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 2107,
-   "programas_publicados": 84544,
-   "sha256_publicado": "1cb33bf847bd94c5fd610c51c44fcc048480565006505713646811a1ccf3ce86",
-   "git_blob_sha_publicado": "a5aacd91d93a606f091aee4c49a8854ed68d5ef7"
+   "programas_publicados": 80433,
+   "sha256_publicado": "fc4c5929709bd0a51015cde269624ce03fb62bd61786010c6056e58f820a1678",
+   "git_blob_sha_publicado": "c81e13116699f60e4c7ac21446c9603362f4b5d7"
   },
   "epg-plutotv-cores.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 2107,
-   "programas": 84544,
+   "programas": 80433,
    "resumos": 0,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 691401,
-   "sha256": "24792de36b3d9368bf9b7ce56366e111d2ef10b3d277e54f1b95106ee5f83a7e",
-   "git_blob_sha": "b4430260eefa237b927c86490ffed77ae72b82b5",
+   "bytes": 661641,
+   "sha256": "ef950ab255ccd74d0856b13c9d78a19722e098cc32c975ff37bf609143bf60d7",
+   "git_blob_sha": "03dc08a854caff7fdd5faa287944441f608ab47e",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 2107,
-   "programas_publicados": 84544,
-   "sha256_publicado": "24792de36b3d9368bf9b7ce56366e111d2ef10b3d277e54f1b95106ee5f83a7e",
-   "git_blob_sha_publicado": "b4430260eefa237b927c86490ffed77ae72b82b5"
+   "programas_publicados": 80433,
+   "sha256_publicado": "ef950ab255ccd74d0856b13c9d78a19722e098cc32c975ff37bf609143bf60d7",
+   "git_blob_sha_publicado": "03dc08a854caff7fdd5faa287944441f608ab47e"
   }
  },
  "publicados": [
@@ -421,63 +421,63 @@
    "guia": "guide.xml",
    "estado": "ok",
    "canais": "107",
-   "programas": "19368",
+   "programas": "18428",
    "mensagem": ""
   },
   {
    "guia": "guide-nos.xml",
    "estado": "ok",
    "canais": "165",
-   "programas": "41379",
+   "programas": "40345",
    "mensagem": ""
   },
   {
    "guia": "guide-br.xml",
    "estado": "ok",
    "canais": "393",
-   "programas": "65607",
+   "programas": "65185",
    "mensagem": ""
   },
   {
    "guia": "guide-br-mi.xml",
    "estado": "ok",
    "canais": "43",
-   "programas": "5498",
+   "programas": "5477",
    "mensagem": ""
   },
   {
    "guia": "guide-br-mi2.xml",
    "estado": "ok",
    "canais": "31",
-   "programas": "4881",
+   "programas": "4889",
    "mensagem": ""
   },
   {
    "guia": "guide-br-mi3.xml",
    "estado": "ok",
    "canais": "43",
-   "programas": "3195",
+   "programas": "3212",
    "mensagem": ""
   },
   {
    "guia": "guide-br-alt-mi.xml",
    "estado": "ok",
    "canais": "22",
-   "programas": "2905",
+   "programas": "2879",
    "mensagem": ""
   },
   {
    "guia": "guide-br-alt-mi2.xml",
    "estado": "ok",
    "canais": "5",
-   "programas": "404",
+   "programas": "403",
    "mensagem": ""
   },
   {
    "guia": "guide-br-alt-vivoplay.xml",
    "estado": "ok",
    "canais": "28",
-   "programas": "1276",
+   "programas": "1290",
    "mensagem": ""
   },
   {
@@ -491,78 +491,71 @@
    "guia": "guide-br-sky-oi.xml",
    "estado": "ok",
    "canais": "21",
-   "programas": "1955",
+   "programas": "1946",
    "mensagem": ""
   },
   {
    "guia": "guide-br-alt-oficiais.xml",
    "estado": "ok",
    "canais": "3",
-   "programas": "846",
+   "programas": "780",
    "mensagem": ""
   },
   {
    "guia": "guide-br-alt-agregadores.xml",
    "estado": "ok",
    "canais": "86",
-   "programas": "6607",
+   "programas": "4970",
    "mensagem": ""
   },
   {
    "guia": "guide-vivo-full.xml",
    "estado": "ok",
    "canais": "397",
-   "programas": "30677",
-   "mensagem": ""
-  },
-  {
-   "guia": "guide-us-pluto-tv.xml",
-   "estado": "ok",
-   "canais": "427",
-   "programas": "28113",
+   "programas": "31059",
    "mensagem": ""
   },
   {
    "guia": "guide-us-directv-com.xml",
    "estado": "ok",
    "canais": "355",
-   "programas": "68856",
+   "programas": "68813",
    "mensagem": ""
   },
   {
    "guia": "guide-us-zap2it-com.xml",
    "estado": "ok",
    "canais": "59",
-   "programas": "323",
+   "programas": "2841",
    "mensagem": ""
   },
   {
-   "guia": "guide-us-xumo-tv.xml",
+   "guia": "guide-us-pluto-tv.xml",
    "estado": "ok",
-   "canais": "165",
-   "programas": "14562",
+   "canais": "427",
+   "programas": "16336",
    "mensagem": ""
   },
   {
    "guia": "guide-us-ontvtonight-com.xml",
    "estado": "ok",
    "canais": "110",
-   "programas": "28312",
+   "programas": "28356",
+   "mensagem": ""
+  },
+  {
+   "guia": "guide-us-xumo-tv.xml",
+   "estado": "ok",
+   "canais": "165",
+   "programas": "12803",
    "mensagem": ""
   },
   {
    "guia": "guide-us-tcm-com.xml",
    "estado": "ok",
    "canais": "1",
-   "programas": "144",
+   "programas": "143",
    "mensagem": ""
-  },
-  {
-   "guia": "guide-us-thesportplus-com.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
   },
   {
    "guia": "guide-us-streamingtvguides-com.xml",
@@ -579,38 +572,45 @@
    "mensagem": "recolha terminou com zero programas"
   },
   {
+   "guia": "guide-us-thesportplus-com.xml",
+   "estado": "falha-zero-sem-anterior",
+   "canais": "0",
+   "programas": "0",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
    "guia": "guide-us.xml",
    "estado": "ok",
    "canais": "1042",
-   "programas": "140310",
+   "programas": "129292",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-ee.xml",
    "estado": "ok",
    "canais": "77",
-   "programas": "16650",
+   "programas": "16252",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-mytelly.xml",
    "estado": "ok",
    "canais": "134",
-   "programas": "4089",
+   "programas": "4098",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-sky.xml",
    "estado": "ok",
    "canais": "308",
-   "programas": "63195",
+   "programas": "62883",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-virgin.xml",
    "estado": "ok",
    "canais": "4",
-   "programas": "304",
+   "programas": "307",
    "mensagem": ""
   },
   {
@@ -624,161 +624,161 @@
    "guia": "guide-uk-freeview.xml",
    "estado": "ok",
    "canais": "265",
-   "programas": "46877",
+   "programas": "46348",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-itvfix2.xml",
    "estado": "ok",
    "canais": "1",
-   "programas": "173",
-   "mensagem": ""
-  },
-  {
-   "guia": "guide-uk-mytelly3.xml",
-   "estado": "ok",
-   "canais": "8",
-   "programas": "305",
+   "programas": "168",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-itvfix.xml",
    "estado": "ok",
    "canais": "7",
-   "programas": "1169",
+   "programas": "1141",
+   "mensagem": ""
+  },
+  {
+   "guia": "guide-uk-mytelly3.xml",
+   "estado": "ok",
+   "canais": "8",
+   "programas": "307",
    "mensagem": ""
   },
   {
    "guia": "guide-uk.xml",
    "estado": "ok",
    "canais": "496",
-   "programas": "132762",
+   "programas": "131504",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-au.xml",
    "estado": "ok",
    "canais": "40",
-   "programas": "2421",
+   "programas": "1446",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-br.xml",
    "estado": "ok",
    "canais": "172",
-   "programas": "12793",
+   "programas": "7701",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-de.xml",
    "estado": "ok",
    "canais": "203",
-   "programas": "13957",
+   "programas": "8358",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-ca.xml",
    "estado": "ok",
    "canais": "212",
-   "programas": "16779",
+   "programas": "10029",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-fr.xml",
    "estado": "ok",
    "canais": "138",
-   "programas": "10579",
+   "programas": "6339",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-es.xml",
    "estado": "ok",
    "canais": "149",
-   "programas": "10500",
+   "programas": "6301",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-fi.xml",
    "estado": "ok",
    "canais": "157",
-   "programas": "12348",
+   "programas": "7397",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-dk.xml",
    "estado": "ok",
    "canais": "240",
-   "programas": "18813",
+   "programas": "11313",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-it.xml",
    "estado": "ok",
    "canais": "128",
-   "programas": "9088",
+   "programas": "5479",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-no.xml",
    "estado": "ok",
    "canais": "188",
-   "programas": "15176",
-   "mensagem": ""
-  },
-  {
-   "guia": "guide-pluto-se.xml",
-   "estado": "ok",
-   "canais": "207",
-   "programas": "16329",
-   "mensagem": ""
-  },
-  {
-   "guia": "guide-pluto-uk.xml",
-   "estado": "ok",
-   "canais": "205",
-   "programas": "13027",
+   "programas": "9076",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-latam.xml",
    "estado": "ok",
    "canais": "203",
-   "programas": "14783",
+   "programas": "8942",
+   "mensagem": ""
+  },
+  {
+   "guia": "guide-pluto-uk.xml",
+   "estado": "ok",
+   "canais": "205",
+   "programas": "7881",
+   "mensagem": ""
+  },
+  {
+   "guia": "guide-pluto-se.xml",
+   "estado": "ok",
+   "canais": "207",
+   "programas": "9904",
    "mensagem": ""
   },
   {
    "guia": "guide-op-orange-es.xml",
    "estado": "ok",
    "canais": "227",
-   "programas": "45516",
+   "programas": "44292",
    "mensagem": ""
   },
   {
    "guia": "guide-op-sky-uk.xml",
    "estado": "ok",
    "canais": "507",
-   "programas": "121601",
+   "programas": "120644",
    "mensagem": ""
   },
   {
    "guia": "guide-op-movistar.xml",
    "estado": "ok",
    "canais": "143",
-   "programas": "24970",
+   "programas": "24940",
    "mensagem": ""
   },
   {
    "guia": "guide-op-virgin-media.xml",
    "estado": "ok",
    "canais": "236",
-   "programas": "47772",
+   "programas": "47527",
    "mensagem": ""
   },
   {
    "guia": "guide-op-canal-plus-batch-00.xml",
    "estado": "ok",
    "canais": "20",
-   "programas": "222",
+   "programas": "185",
    "mensagem": ""
   },
   {
@@ -804,24 +804,17 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-02.xml",
-   "estado": "falha-zero-reposta",
+   "estado": "ok",
    "canais": "20",
    "programas": "130",
-   "mensagem": "recolha terminou com zero programas"
+   "mensagem": ""
   },
   {
    "guia": "guide-op-canal-plus-batch-03.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-03.xml",
-   "estado": "ok",
+   "estado": "falha-zero-reposta",
    "canais": "20",
    "programas": "163",
-   "mensagem": ""
+   "mensagem": "recolha terminou com zero programas"
   },
   {
    "guia": "guide-op-canal-plus-batch-04.xml",
@@ -909,45 +902,24 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-08.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-08.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-08.xml",
-   "estado": "ok",
+   "estado": "falha-zero-reposta",
    "canais": "20",
    "programas": "161",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
+   "guia": "guide-op-canal-plus-batch-09.xml",
+   "estado": "falha-zero-sem-anterior",
+   "canais": "0",
+   "programas": "0",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
+   "guia": "guide-op-canal-plus-batch-09.xml",
+   "estado": "ok",
+   "canais": "20",
+   "programas": "452",
    "mensagem": ""
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-09.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-09.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-09.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
   },
   {
    "guia": "guide-op-canal-plus-batch-10.xml",
@@ -1014,10 +986,10 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-13.xml",
-   "estado": "ok",
+   "estado": "falha-zero-reposta",
    "canais": "20",
    "programas": "209",
-   "mensagem": ""
+   "mensagem": "recolha terminou com zero programas"
   },
   {
    "guia": "guide-op-canal-plus-batch-14.xml",
@@ -1113,8 +1085,8 @@
   {
    "guia": "guide-op-canal-plus.xml",
    "estado": "ok",
-   "canais": "120",
-   "programas": "1035",
+   "canais": "140",
+   "programas": "1450",
    "mensagem": ""
   },
   {
@@ -1142,21 +1114,11 @@
    "guia": "guide-op-sky-it.xml",
    "estado": "ok",
    "canais": "135",
-   "programas": "32755",
+   "programas": "32531",
    "mensagem": ""
   }
  ],
  "falhas_fontes": [
-  {
-   "fonte": "recolha guide-us-thesportplus-com.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
   {
    "fonte": "recolha guide-us-streamingtvguides-com.xml",
    "mensagem": "recolha terminou com zero programas",
@@ -1169,6 +1131,16 @@
   },
   {
    "fonte": "recolha guide-us-distro-tv.xml",
+   "mensagem": "recolha terminou com zero programas",
+   "sufixos": [
+    ".us",
+    ".us2",
+    ".us_locals1"
+   ],
+   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
+  },
+  {
+   "fonte": "recolha guide-us-thesportplus-com.xml",
    "mensagem": "recolha terminou com zero programas",
    "sufixos": [
     ".us",
@@ -1207,16 +1179,6 @@
   },
   {
    "fonte": "recolha guide-op-canal-plus-batch-01.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
-   "fonte": "recolha guide-op-canal-plus-batch-02.xml",
    "mensagem": "recolha terminou com zero programas",
    "sufixos": [
     ".us",
@@ -1366,36 +1328,6 @@
    "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
   },
   {
-   "fonte": "recolha guide-op-canal-plus-batch-08.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
-   "fonte": "recolha guide-op-canal-plus-batch-09.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
-   "fonte": "recolha guide-op-canal-plus-batch-09.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
    "fonte": "recolha guide-op-canal-plus-batch-09.xml",
    "mensagem": "recolha terminou com zero programas",
    "sufixos": [
@@ -1487,6 +1419,16 @@
   },
   {
    "fonte": "recolha guide-op-canal-plus-batch-12.xml",
+   "mensagem": "recolha terminou com zero programas",
+   "sufixos": [
+    ".us",
+    ".us2",
+    ".us_locals1"
+   ],
+   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
+  },
+  {
+   "fonte": "recolha guide-op-canal-plus-batch-13.xml",
    "mensagem": "recolha terminou com zero programas",
    "sufixos": [
     ".us",
@@ -1650,7 +1592,7 @@
    "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
   }
  ],
- "canais_restaurados": 356,
+ "canais_restaurados": 354,
  "falhas_etapas": [
   {
    "etapa": "operadoras-timvision",
@@ -1695,61 +1637,70 @@
   }
  ],
  "logos_novos": [
-  "claro/Discovery.HD.3.br.png",
-  "claro/Off.HD.3.br.png",
-  "claro/PREMIERE.HD.3.3.br.png",
-  "claro/PREMIERE.HD.4.3.br.png",
-  "claro/PREMIERE.HD.5.3.br.png",
-  "original/Eurosport360HD7.fr@SD.png",
-  "original/Eurosport360HD8.fr@SD.png",
-  "vodafone/1Plus1International.nos.pt.png",
-  "vodafone/24Horas.nos.pt.png",
-  "vodafone/A.Bola.TV.HD.digi.pt.png",
-  "vodafone/AMCEurope.nos.pt.png",
-  "vodafone/BNT.World.nos.pt.png",
-  "vodafone/Baby.TV.HD.digi.pt.png",
-  "vodafone/BenficaTV.nos.pt.png",
-  "vodafone/BloombergTV.nos.pt.png",
-  "vodafone/CCTV4Europe.nos.pt.png",
-  "vodafone/CNBCEurope.nos.pt.png",
-  "vodafone/CNN.International.nos.pt.png",
-  "vodafone/CartoonNetworkWesternEurope.nos.pt.png",
-  "vodafone/DaystarTV.nos.pt.png",
-  "vodafone/DaystarTVEspanol.nos.pt.png",
-  "vodafone/Discovery.Channel.nos.pt.png",
-  "vodafone/E.nos.pt.png",
-  "vodafone/EuronewsPortuguese.nos.pt.png",
-  "vodafone/FashionTVHD.nos.pt.png",
-  "vodafone/Fight.Network.nos.pt.png",
-  "vodafone/FoodNetworkEMEA.nos.pt.png",
-  "vodafone/France24.nos.pt.png",
-  "vodafone/FunBox.4K.digi.pt.png",
-  "vodafone/GaliciaTVEuropa.nos.pt.png",
-  "vodafone/Historia.nos.pt.png",
-  "vodafone/InvestigationDiscoveryEurope.nos.pt.png",
-  "vodafone/MTV.nos.pt.png",
-  "vodafone/NHKWorldJapan.nos.pt.png",
-  "vodafone/RT.nos.pt.png",
-  "vodafone/RecordTVEuropa.nos.pt.png",
-  "vodafone/SIC.Alta.Definicao.NOS.pt.png",
-  "vodafone/SIC.Replay.NOS.pt.png",
-  "vodafone/SPlus.nos.pt.png",
-  "vodafone/SkyNewsAustralia.nos.pt.png",
-  "vodafone/SonyEntertainmentTelevisionAsia.nos.pt.png",
-  "vodafone/SonyMax.nos.pt.png",
-  "vodafone/SportTVPlus.nos.pt.png",
-  "vodafone/Syfy.HD.nos.pt.png",
-  "vodafone/TPAi.nos.pt.png",
-  "vodafone/TVCancaoNova.nos.pt.png",
-  "vodafone/TVEInternacionalEuropeAsia.nos.pt.png",
-  "vodafone/TVR.International.nos.pt.png",
-  "vodafone/TVZimboInternacional.nos.pt.png",
-  "vodafone/TimelessDiziChannel.nos.pt.png",
-  "vodafone/TraceBrazuca.nos.pt.png",
-  "vodafone/TravelChannelEMEA.nos.pt.png",
-  "vodafone/VITECAzoresTV.nos.pt.png",
-  "vodafone/VPlusTVI.nos.pt.png",
-  "vodafone/arte.nos.pt.png"
+  "white-logos/Belo.Horizonte-MG..Hbo.Mundi.br.png",
+  "white-logos/Belo.Horizonte-MG..Polishop.br.png",
+  "white-logos/Belo.Horizonte-MG..Premiere.6.br.png",
+  "white-logos/Belo.Horizonte-MG..Premiere.7.br.png",
+  "white-logos/Belo.Horizonte-MG..Shoptime.br.png",
+  "white-logos/Belo.Horizonte-MG..TV.Pai.Eterno.br.png",
+  "white-logos/Sao.Paulo-SP...TV.Brasil.2.br.png",
+  "white-logos/Sao.Paulo-SP..Agro.Mais.HD..br.png",
+  "white-logos/Sao.Paulo-SP..Agro.Mais.br.png",
+  "white-logos/Sao.Paulo-SP..CGTN.br.png",
+  "white-logos/Sao.Paulo-SP..CNN.Brasil.HD.br.png",
+  "white-logos/Sao.Paulo-SP..CNN.Brasil.br.png",
+  "white-logos/Sao.Paulo-SP..CONMEBOL.TV.4.HD.br.png",
+  "white-logos/Sao.Paulo-SP..Canal.2.br.png",
+  "white-logos/Sao.Paulo-SP..Canal.Comunitario.br.png",
+  "white-logos/Sao.Paulo-SP..Canal.Legislativo.br.png",
+  "white-logos/Sao.Paulo-SP..Canal.Universitario.br.png",
+  "white-logos/Sao.Paulo-SP..Canal.de.Vendas.NET.br.png",
+  "white-logos/Sao.Paulo-SP..Cartoonito.HD.br.png",
+  "white-logos/Sao.Paulo-SP..Curta-.HD.br.png",
+  "white-logos/Sao.Paulo-SP..Curta-.br.png",
+  "white-logos/Sao.Paulo-SP..DogTV.HD.br.png",
+  "white-logos/Sao.Paulo-SP..FISH.TV.HD.br.png",
+  "white-logos/Sao.Paulo-SP..FISH.TV.br.png",
+  "white-logos/Sao.Paulo-SP..FOOD.NETWORK.HD.br.png",
+  "white-logos/Sao.Paulo-SP..Fashion.TV.HD.br.png",
+  "white-logos/Sao.Paulo-SP..Food.Network.br.png",
+  "white-logos/Sao.Paulo-SP..Gloobinho.HD.br.png",
+  "white-logos/Sao.Paulo-SP..Gloobinho.br.png",
+  "white-logos/Sao.Paulo-SP..HBO.MUNDI.HD.br.png",
+  "white-logos/Sao.Paulo-SP..ID.HD.3.br.png",
+  "white-logos/Sao.Paulo-SP..ID.br.png",
+  "white-logos/Sao.Paulo-SP..Mega.TV.HD.br.png",
+  "white-logos/Sao.Paulo-SP..Mega.TV.br.png",
+  "white-logos/Sao.Paulo-SP..Modo.viagem.HD.br.png",
+  "white-logos/Sao.Paulo-SP..Mosaico.Multijogos.br.png",
+  "white-logos/Sao.Paulo-SP..Music.Box.Brazil.HD.3.br.png",
+  "white-logos/Sao.Paulo-SP..Music.Box.Brazil.br.png",
+  "white-logos/Sao.Paulo-SP..NHK.World.Premium.br.png",
+  "white-logos/Sao.Paulo-SP..PREMIERE.HD.4.3.br.png",
+  "white-logos/Sao.Paulo-SP..PREMIERE.HD.5.3.br.png",
+  "white-logos/Sao.Paulo-SP..Play.TV.br.png",
+  "white-logos/Sao.Paulo-SP..Premiere.2.br.png",
+  "white-logos/Sao.Paulo-SP..Premiere.3.br.png",
+  "white-logos/Sao.Paulo-SP..Premiere.4.br.png",
+  "white-logos/Sao.Paulo-SP..Premiere.5.br.png",
+  "white-logos/Sao.Paulo-SP..Premiere.6.br.png",
+  "white-logos/Sao.Paulo-SP..Premiere.7.br.png",
+  "white-logos/Sao.Paulo-SP..Premiere.HD.2.br.png",
+  "white-logos/Sao.Paulo-SP..Prime.Box.Brazil.HD.3.br.png",
+  "white-logos/Sao.Paulo-SP..Prime.Box.Brazil.br.png",
+  "white-logos/Sao.Paulo-SP..Rede.Gospel.HD.br.png",
+  "white-logos/Sao.Paulo-SP..Rede.Gospel.br.png",
+  "white-logos/Sao.Paulo-SP..TV.Camara.br.png",
+  "white-logos/Sao.Paulo-SP..TV.Climatempo.br.png",
+  "white-logos/Sao.Paulo-SP..TV.Korea.br.png",
+  "white-logos/Sao.Paulo-SP..TV.Ra.Tim.Bum.HD.3.br.png",
+  "white-logos/Sao.Paulo-SP..TV.Ra.Tim.Bum.br.png",
+  "white-logos/Sao.Paulo-SP..Terra.Viva.br.png",
+  "white-logos/Sao.Paulo-SP..Tnt.novelas.HD.br.png",
+  "white-logos/Sao.Paulo-SP..Tnt.novelas.br.png",
+  "white-logos/Sao.Paulo-SP..ZooMoo.HD.br.png",
+  "white-logos/Sao.Paulo-SP..ZooMoo.br.png",
+  "white-logos/Sao.Paulo-SP..cartoonito.br.png"
  ],
  "resultado": "ok"
 }

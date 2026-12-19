@@ -1,13 +1,13 @@
 {
  "operadora": "movistar",
  "janela": {
-  "inicio": "2026-12-18",
+  "inicio": "2026-12-19",
   "dias": 8
  },
  "canais_grelha": 143,
  "canais_com_programas": 137,
- "programas": 21556,
- "com_resumo": 21394,
+ "programas": 23930,
+ "com_resumo": 23698,
  "com_categoria": 0,
  "com_creditos": 0,
  "guias_frescas_usadas": [
@@ -190,7 +190,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 947,
+  "removidos_duplicados": 956,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },

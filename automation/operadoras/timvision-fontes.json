@@ -1,7 +1,7 @@
 {
  "operadora": "timvision",
  "janela": {
-  "inicio": "2026-12-18",
+  "inicio": "2026-12-19",
   "dias": 8
  },
  "canais_grelha": 32,
@@ -179,7 +179,7 @@
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
-  "removidos_invalidos": 2712,
+  "removidos_invalidos": 2678,
   "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [],

@@ -1,14 +1,14 @@
 {
  "operadora": "sky-it",
  "janela": {
-  "inicio": "2026-12-18",
+  "inicio": "2026-12-19",
   "dias": 8
  },
  "canais_grelha": 143,
  "canais_com_programas": 2,
- "programas": 448,
- "com_resumo": 448,
- "com_categoria": 448,
+ "programas": 440,
+ "com_resumo": 440,
+ "com_categoria": 440,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-op-sky-it.xml"
@@ -731,7 +731,7 @@
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
-  "removidos_invalidos": 13527,
+  "removidos_invalidos": 13567,
   "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [],

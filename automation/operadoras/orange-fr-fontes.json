@@ -1,14 +1,14 @@
 {
  "operadora": "orange-fr",
  "janela": {
-  "inicio": "2026-12-18",
+  "inicio": "2026-12-19",
   "dias": 8
  },
  "canais_grelha": 397,
  "canais_com_programas": 1,
- "programas": 137,
- "com_resumo": 137,
- "com_categoria": 137,
+ "programas": 113,
+ "com_resumo": 113,
+ "com_categoria": 113,
  "com_creditos": 0,
  "guias_frescas_usadas": [],
  "fonte_por_canal": {
@@ -2003,7 +2003,7 @@
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
-  "removidos_invalidos": 25941,
+  "removidos_invalidos": 19454,
   "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [],

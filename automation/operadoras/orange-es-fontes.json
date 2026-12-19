@@ -1,14 +1,14 @@
 {
  "operadora": "orange-es",
  "janela": {
-  "inicio": "2026-12-18",
+  "inicio": "2026-12-19",
   "dias": 8
  },
  "canais_grelha": 227,
  "canais_com_programas": 208,
- "programas": 40440,
- "com_resumo": 39649,
- "com_categoria": 40440,
+ "programas": 39164,
+ "com_resumo": 38359,
+ "com_categoria": 39164,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-op-orange-es.xml"
@@ -325,9 +325,9 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 0,
-  "removidos_duplicados": 4782,
-  "removidos_invalidos": 27,
+  "removidos_sobreposicao": 4,
+  "removidos_duplicados": 4713,
+  "removidos_invalidos": 133,
   "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [

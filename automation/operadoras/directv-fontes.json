@@ -1,14 +1,14 @@
 {
  "operadora": "directv",
  "janela": {
-  "inicio": "2026-12-18",
+  "inicio": "2026-12-19",
   "dias": 8
  },
  "canais_grelha": 355,
  "canais_com_programas": 326,
- "programas": 59157,
- "com_resumo": 54992,
- "com_categoria": 58651,
+ "programas": 66248,
+ "com_resumo": 61526,
+ "com_categoria": 65680,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-us-directv-com.xml"
@@ -493,8 +493,8 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 2,
-  "removidos_duplicados": 2260,
+  "removidos_sobreposicao": 0,
+  "removidos_duplicados": 2266,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },

@@ -1,7 +1,7 @@
 {
  "operadora": "bell",
  "janela": {
-  "inicio": "2026-12-18",
+  "inicio": "2026-12-19",
   "dias": 8
  },
  "canais_grelha": 278,
@@ -1409,7 +1409,7 @@
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
-  "removidos_invalidos": 28898,
+  "removidos_invalidos": 23997,
   "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [],

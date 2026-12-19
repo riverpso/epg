@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 31515,
+  "programas": 31933,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30876,
-  "programas_com_categoria": 205,
+  "programas_com_resumo": 31216,
+  "programas_com_categoria": 194,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "19:55",
-    "titulo": "Polícia em Ação"
+    "hora": "09:55",
+    "titulo": "Clientes em Guerra : Viajante Mal Educado"
    },
    {
     "canal": "AMC",
-    "hora": "19:40",
-    "titulo": "Missão Madrinha de Casamento"
+    "hora": "08:30",
+    "titulo": "Making the Movies"
    },
    {
     "canal": "AXN HD",
-    "hora": "19:40",
-    "titulo": "CSI : Compulsion"
+    "hora": "09:20",
+    "titulo": "CSI : Gumdrops"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 234,
-  "programas": 48134,
+  "programas": 47538,
   "sobreposicoes": 0,
-  "programas_com_resumo": 40664,
-  "programas_com_categoria": 3198,
+  "programas_com_resumo": 39620,
+  "programas_com_categoria": 2504,
   "em_falta": [
    {
     "nome": "NICKELODEON HD",
@@ -1457,28 +1457,28 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "19:55",
-    "titulo": "Polícia em Ação"
+    "hora": "09:55",
+    "titulo": "Clientes em Guerra : Viajante Mal Educado"
    },
    {
     "canal": "AMC HD",
-    "hora": "19:40",
-    "titulo": "Missão Madrinha de Casamento"
+    "hora": "08:30",
+    "titulo": "Making the Movies"
    },
    {
     "canal": "ANIMAL PLANET HD",
-    "hora": "19:52",
-    "titulo": "Dra. Dee - Veterinária do Alasca : Cirurgias na Lavanderia"
+    "hora": "09:06",
+    "titulo": "O Tigre Siberiano"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 120,
-  "programas": 22083,
+  "programas": 22325,
   "sobreposicoes": 0,
-  "programas_com_resumo": 21342,
-  "programas_com_categoria": 1070,
+  "programas_com_resumo": 21489,
+  "programas_com_categoria": 1041,
   "em_falta": [
    {
     "nome": "+ Globosat HD",
@@ -1846,28 +1846,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "19:55",
-    "titulo": "Polícia em Ação"
+    "hora": "09:55",
+    "titulo": "Clientes em Guerra : Viajante Mal Educado"
    },
    {
     "canal": "AXN",
-    "hora": "19:40",
-    "titulo": "CSI : Compulsion"
+    "hora": "09:20",
+    "titulo": "CSI : Gumdrops"
    },
    {
     "canal": "Adult Swim",
-    "hora": "19:32",
-    "titulo": "Dragon Ball Z : The Horror Won't End"
+    "hora": "07:57",
+    "titulo": "Blue Lock : To Be Reborn"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 136,
-  "programas": 24952,
+  "programas": 25240,
   "sobreposicoes": 0,
-  "programas_com_resumo": 24112,
-  "programas_com_categoria": 1102,
+  "programas_com_resumo": 24324,
+  "programas_com_categoria": 1073,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -2259,18 +2259,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "19:55",
-    "titulo": "Polícia em Ação"
+    "hora": "09:55",
+    "titulo": "Clientes em Guerra : Viajante Mal Educado"
    },
    {
     "canal": "AMC Séries",
-    "hora": "19:40",
-    "titulo": "Missão Madrinha de Casamento"
+    "hora": "08:30",
+    "titulo": "Making the Movies"
    },
    {
     "canal": "AMC",
-    "hora": "19:40",
-    "titulo": "Missão Madrinha de Casamento"
+    "hora": "08:30",
+    "titulo": "Making the Movies"
    }
   ]
  }
