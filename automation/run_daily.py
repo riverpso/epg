@@ -739,6 +739,29 @@ def main():
         if entradas_ok and os.path.exists(entradas_candidato):
             shutil.copyfile(entradas_candidato, final_candidato)
 
+    # FIFA+ no EPG único: português em Portugal, com os
+    # identificadores FIFAPlus.uk e fifa-plus-pt-new e
+    # programas da fonte Rakuten Portugal; inglês nos outros
+    # países, com o jogo no título e resumo específico do
+    # jogo por enxerto Samsung por episódio e hora. Nos
+    # programas FIFA+ ficam só os elementos com uso no
+    # TiviMate: title, sub-title, desc, category,
+    # episode-num, date e rating; o icon do canal fica.
+    # Perante falha das fontes dadoras, os FIFA+ ficam como
+    # estão e a falha regista-se nas estatísticas da etapa.
+    if final_logos_ok and os.path.exists(final_candidato):
+        fifa_candidato = os.path.join(
+            BUILD, "epg-fifa-candidato.xml.gz")
+        if correr("fifa-plus",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "fifa_plus.py"),
+                   "--epg", final_candidato,
+                   "--out", fifa_candidato,
+                   "--stats", os.path.join(
+                       LOGS, "fifa-plus.json")],
+                  env=env) and os.path.exists(fifa_candidato):
+            shutil.copyfile(fifa_candidato, final_candidato)
+
     # sem sobreposições no EPG único: por canal, programas
     # ordenados por início e fim; mantém-se o primeiro e
     # descartam-se os que sobrepõem um programa mantido. Os
