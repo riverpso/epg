@@ -413,6 +413,22 @@ def _intervalo_sobreposto(lst, start, stop):
     return None, i
 
 
+ELEMENTOS_TIVIMATE = {"title", "sub-title", "desc", "category",
+                      "episode-num", "date", "rating"}
+
+
+def _canal_usca(cid):
+    return cid.endswith((".us", ".us2", ".us_locals1", ".ca", ".ca2"))
+
+
+def _filtrar_tivimate(p):
+    """Nos canais US/CA ficam só os elementos que o TiviMate
+    mostra; icon de programa e restantes elementos saem."""
+    for child in list(p):
+        if child.tag not in ELEMENTOS_TIVIMATE:
+            p.remove(child)
+
+
 def add_programme(pr, new_id, skip_placeholders=False):
     start = parse_dt(pr.get("start", ""))
     stop = parse_dt(pr.get("stop", ""))
@@ -447,6 +463,8 @@ def add_programme(pr, new_id, skip_placeholders=False):
         seen.add(key)
         p = copy.deepcopy(pr)
         p.set("channel", new_id)
+        if _canal_usca(new_id):
+            _filtrar_tivimate(p)
         programmes.append((new_id, pr.get("start", ""), ET.tostring(p, encoding="utf-8")))
         filler_by_interval.setdefault(new_id, {})[(start, stop)] = len(programmes) - 1
         return 1
@@ -455,7 +473,10 @@ def add_programme(pr, new_id, skip_placeholders=False):
         if kept_idx is not None:
             kept = ET.fromstring(programmes[kept_idx][2])
             changed = _substituir_desc_prefixo(kept, pr)
-            for tag in ("category", "sub-title", "episode-num", "date", "icon"):
+            tags_dador = ("category", "sub-title", "episode-num", "date", "icon")
+            if _canal_usca(new_id):
+                tags_dador = ("category", "sub-title", "episode-num", "date")
+            for tag in tags_dador:
                 if kept.find(tag) is None and pr.find(tag) is not None:
                     kept.append(copy.deepcopy(pr.find(tag)))
                     changed = True
@@ -466,6 +487,11 @@ def add_programme(pr, new_id, skip_placeholders=False):
                 nt = (new_title.text or "").strip()
                 if kt in ("VT", "Programa", "") and len(nt) > len(kt):
                     kept_title.text = nt
+                    changed = True
+            if _canal_usca(new_id):
+                antes = ET.tostring(kept, encoding="utf-8")
+                _filtrar_tivimate(kept)
+                if ET.tostring(kept, encoding="utf-8") != antes:
                     changed = True
             if changed:
                 programmes[kept_idx] = (programmes[kept_idx][0], programmes[kept_idx][1], ET.tostring(kept, encoding="utf-8"))
@@ -481,6 +507,8 @@ def add_programme(pr, new_id, skip_placeholders=False):
     for desc_el in p.findall("desc"):
         if _norm_simples(desc_el.text) in DESC_PREENCHIMENTO:
             p.remove(desc_el)
+    if _canal_usca(new_id):
+        _filtrar_tivimate(p)
     programmes.append((new_id, pr.get("start", ""), ET.tostring(p, encoding="utf-8")))
     kept_by_interval.setdefault(new_id, {})[(start, stop)] = len(programmes) - 1
     return 1
@@ -1762,6 +1790,7 @@ US_MAP = {
     "Charge.us": {"display": "Charge!", "sources": [["US2", "CHARGE!.us2"]], "aliases": ["CHARGE!.us2"]},
     "Charming.China.us": {"display": "Charming China", "sources": [["US2", "Charming.China.us2"]], "aliases": ["Charming.China.us2"]},
     "Chasing.Criminals.us": {"display": "Chasing Criminals", "sources": [["US2", "Chasing.Criminals.us2"]], "aliases": ["Chasing.Criminals.us2"]},
+    "Cheddar.News.us": {"display": "Cheddar News", "sources": [["US2", "Cheddar.us2"]], "aliases": []},
     "Cheddar.us": {"display": "Cheddar", "sources": [["US2", "Cheddar.us2"], ["PLEX1", "plex.tv.Cheddar.plex"]], "aliases": ["Cheddar.us2", "plex.tv.Cheddar.plex"]},
     "Chicago.Sports.Network.us": {"display": "Chicago Sports Network (CHSN)", "sources": [["US2", "CHSN.Chicago.Sports.Network.us2"]], "aliases": ["CHSN.Chicago.Sports.Network.us2"]},
     "China.Global.Television.Network.us": {"display": "China Global Television Network", "sources": [["US2", "China.Global.Television.Network.us2"]], "aliases": ["China.Global.Television.Network.us2"]},
