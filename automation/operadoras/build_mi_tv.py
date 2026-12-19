@@ -101,8 +101,11 @@ MANUAL_MATCHED = {'disney', 'espn-1', 'bbc-news', 'investigacao-discovery',
                   'venus-tv-sd', 'trace-brazuca', 'globo-sp', 'sbt-s-o-paulo',
                   'redetv-s-o-paulo-hd', 'cultura', 'gazeta-hd', 'rede-gazeta',
                   'tv-educativa', 'multicultura-educac-o'}
-FORCE_KEEP = {'tv-alesp', 'band-rio', 'globo-rj', 'record-rio', 'sbt-rio',
-              'tv-brasil-rio-de-janeiro', 'tv-brasil-s-o-paulo'}
+# variantes regionais Rio/Sao Paulo em HD; SBT e Record em SD;
+# TV Brasil Sao Paulo HD sem grelha na fonte, fica a SD
+FORCE_KEEP = {'tv-alesp', 'band-rj-hd', 'globo-rio-hd', 'record-rio',
+              'sbt-rio', 'tv-brasil-rio-de-janeiro-hd',
+              'tv-brasil-s-o-paulo'}
 DROP_TOKENS = ['amazonas', 'bahia', 'belem', 'brasilia', 'curitiba', 'maceio',
                'mato-grosso', 'minas', 'natal', 'porto-alegre', 'rio-grande',
                'goiania', 'ceara', 'ufsc', 'unifor', 'nordeste', 'chapeco',

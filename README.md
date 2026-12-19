@@ -54,8 +54,11 @@ fora. Nomes de exibição sem HD, SD, UHD nem 4K finais e sem
 marcas fora do nome do canal; identificadores técnicos
 mantidos. Logótipos oficiais a cores em `logos/mi-tv`, PNG
 transparente 512x512 com transparência incluída, sem letras
-HD no desenho, com prioridade ao desenho SD sem HD. A
-construção diária está em `automation/operadoras/build_mi_tv.py`.
+HD no desenho. Variantes regionais do Rio e de São Paulo
+nas versões HD da fonte, excepto SBT e Record nas versões
+SD; TV Brasil São Paulo fica na SD por a entrada HD não
+trazer grelha. A construção diária está em
+`automation/operadoras/build_mi_tv.py`.
 
 ## Operadoras a cores dos outros países
 
