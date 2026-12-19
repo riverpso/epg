@@ -483,13 +483,7 @@ def escreve(caminho, resultado, gerador):
         f.write(f'<tv generator-info-name="{gerador}" '
                 f'generator-info-url="https://github.com/riverpso/epg">\n'
                 .encode('utf-8'))
-        for cid in sorted(canais):
-            ch = ET.Element('channel', {'id': cid})
-            dn = ET.SubElement(ch, 'display-name', {'lang': 'pt'})
-            # nome de exibição sem HD, SD ou UHD final e sem
-            # atribuição de empresa com by no fim do nome
-            _n = re.sub(r'(?i)\s+by\s+[A-ZÀ-Þ][^|]*$', '',
-                        canais[cid]['nome'] or '')
+        def _limpar_marca_final(_n):
             for _marca in ("France Télévisions",
                            "National Geographic", "Warner Bros",
                            "NBCUniversal", "NBC Universal",
@@ -508,10 +502,29 @@ def escreve(caminho, resultado, gerador):
                 _m = re.search(r'(?i)\s+' + re.escape(_marca) +
                                r'\s*$', _n)
                 if _m and _n[:_m.start()].strip():
-                    _n = _n[:_m.start()].strip()
+                    return _n[:_m.start()].strip()
+            return _n
+
+        for cid in sorted(canais):
+            ch = ET.Element('channel', {'id': cid})
+            dn = ET.SubElement(ch, 'display-name', {'lang': 'pt'})
+            # nome de exibição sem HD, SD ou UHD final e sem
+            # atribuição de empresa com by no fim do nome;
+            # limpeza repetida até estabilizar, para a remoção
+            # de marca ou de atribuição não expor qualidade
+            # final nem o contrário
+            _n = canais[cid]['nome'] or ''
+            for _passo in range(3):
+                _antes = _n
+                _n = re.sub(r'(?i)\s+by\s+[A-ZÀ-Þ][^|]*$',
+                            '', _n)
+                _n = _limpar_marca_final(_n)
+                _n = re.sub(
+                    r'(?i)[\s\-–—·.|]+(HD|SD|UHD|4K|FHD)'
+                    r'[\s.]*$', '', _n).strip()
+                if _n == _antes:
                     break
-            dn.text = re.sub(r'\s+(HD|SD|UHD|4K|FHD)\s*$', '',
-                             _n, flags=re.I).strip() or canais[cid]['nome']
+            dn.text = _n or canais[cid]['nome']
             f.write(ET.tostring(ch, encoding='utf-8') + b'\n')
         for cid in sorted(canais):
             for p in canais[cid]['progs']:

@@ -32,8 +32,12 @@ aligeiramento faz-se por esta ordem: primeiro os canais
 italianos, depois os franceses e depois os espanhóis, só até
 caber abaixo de 100 MB. Aligeirar um país remove categorias e
 créditos e corta os resumos a 90 caracteres nos programas
-desse país. Se mesmo assim passar de 100 MB, o EPG único não
-publica e o ficheiro bom anterior fica.
+desse país. Se depois de italianos, franceses e espanhóis o
+ficheiro continuar acima do limite, o aligeiramento continua
+pelos restantes países por ordem decrescente de programas,
+com portugueses e brasileiros sempre completos, até caber
+abaixo de 100 MB. Se mesmo assim passar de 100 MB, o EPG
+único não publica e o ficheiro bom anterior fica.
 
 ## Operadoras a cores dos outros países
 
@@ -91,7 +95,10 @@ Orange FR (`orange-fr`), Sky Italia (`sky-it`), TIMvision
   operadora). A forma das entradas novas é completa: sem
   cortes de resumos, sem retirar créditos nem categorias em
   nenhum país, com aligeiramento só perante excesso de
-  100 MB na ordem italianos, franceses, espanhóis. Decisão
+  100 MB na ordem italianos, franceses, espanhóis e, se
+  necessário, restantes países por ordem decrescente de
+  programas, com portugueses e brasileiros sempre
+  completos. Decisão
   registada: as entradas base de todos os países são
   as brancas, com os desenhos white-logos existentes e sem
   alterações; as entradas de operadora a cores são

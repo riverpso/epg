@@ -602,7 +602,12 @@ def main():
     # depois franceses, depois espanhóis, só até caber abaixo de
     # 100 MB. Aligeirar um país: remover categorias e créditos e
     # cortar resumos a 90 caracteres nos programas desse país.
-    # Se ainda passar de 100 MB, o EPG único não publica. A
+    # Se depois de italianos, franceses e espanhóis o ficheiro
+    # continuar acima do limite, o aligeiramento continua pelos
+    # restantes países por ordem decrescente de programas, com
+    # portugueses e brasileiros sempre completos, até caber
+    # abaixo de 100 MB. Se ainda passar de 100 MB, o EPG único
+    # não publica. A
     # forma completa substitui qualquer forma leve anterior:
     # sem cortes de resumos, sem retirar créditos nem
     # categorias em nenhum país, salvo o aligeiramento por
@@ -638,9 +643,23 @@ def main():
                 _fo.write(_txt)
             os.replace(_tmp, final_candidato)
 
-        for _pais, _suf in (("italianos", ["it"]),
-                            ("franceses", ["fr"]),
-                            ("espanhóis", ["es"])):
+        _ordem = [("italianos", ["it"]),
+                  ("franceses", ["fr"]),
+                  ("espanhóis", ["es"])]
+        # restantes países por ordem decrescente de programas,
+        # com portugueses e brasileiros sempre completos
+        with _gz.open(final_candidato, "rt", encoding="utf-8",
+                      errors="ignore") as _fi:
+            _txt0 = _fi.read()
+        from collections import Counter as _Counter
+        _cont = _Counter(_re.findall(
+            r'<programme[^>]*channel="[^"]*\.([a-z]{2})"',
+            _txt0))
+        del _txt0
+        for _suf0, _n0 in _cont.most_common():
+            if _suf0 not in ("pt", "br", "it", "fr", "es"):
+                _ordem.append((f"canais .{_suf0}", [_suf0]))
+        for _pais, _suf in _ordem:
             if os.path.getsize(final_candidato) <= LIMITE:
                 break
             _aligeirar(_suf)
@@ -655,7 +674,7 @@ def main():
             falhas_globais.append(
                 {"etapa": "tamanho-epg-unico", "rc": 1,
                  "mensagem": "EPG único acima de 100 MB mesmo "
-                             "depois do aligeiramento IT, FR e ES: "
+                             "depois do aligeiramento por países: "
                              "não publica"})
             print(f"::error::EPG único acima de 100 MB "
                   f"({os.path.getsize(final_candidato)} bytes); "

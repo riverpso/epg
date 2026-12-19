@@ -263,7 +263,10 @@ def main():
     if getattr(args, "pluto_epg", None) and \
             os.path.exists(args.pluto_epg):
         _pc_u, _ = bc.ler_canais(args.pluto_epg)
-        pluto_ids |= {c for c in _pc_u if c in canais}
+        for _c in _pc_u:
+            if _c in canais:
+                pluto_ids.setdefault(
+                    _c, _c.rsplit(".", 1)[-1])
     exacts, mapas = {}, {}
     for op in OPS_PT + OPS_BR:
         exacts[op], mapas[op] = bc.mapa_operadora(op)
