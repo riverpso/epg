@@ -762,6 +762,27 @@ def main():
                   env=env) and os.path.exists(fifa_candidato):
             shutil.copyfile(fifa_candidato, final_candidato)
 
+    # Alternativas UK, ES e IT no EPG único: canais pobres
+    # substituídos por fontes provadas com títulos e resumos
+    # reais (ficheiros de operadora, Sky Hawk, Freeview,
+    # epgshare01 IT1 e Samsung TV Plus). Nos programas
+    # substituídos ficam só os elementos com uso no
+    # TiviMate; o icon do canal fica. Perante falha de uma
+    # fonte dadora, o canal fica como está e a falha
+    # regista-se nas estatísticas da etapa.
+    if final_logos_ok and os.path.exists(final_candidato):
+        ukesit_candidato = os.path.join(
+            BUILD, "epg-uk-es-it-candidato.xml.gz")
+        if correr("uk-es-it",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "uk_es_it.py"),
+                   "--epg", final_candidato,
+                   "--out", ukesit_candidato,
+                   "--stats", os.path.join(
+                       LOGS, "uk-es-it.json")],
+                  env=env) and os.path.exists(ukesit_candidato):
+            shutil.copyfile(ukesit_candidato, final_candidato)
+
     # sem sobreposições no EPG único: por canal, programas
     # ordenados por início e fim; mantém-se o primeiro e
     # descartam-se os que sobrepõem um programa mantido. Os
