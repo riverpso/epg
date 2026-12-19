@@ -398,7 +398,23 @@ def main():
         entrada = {"ficheiro": ficheiro, "origem": "", "fonte": url or "",
                    "metodo": "", "canonico": "", "nota": ""}
         try:
-            if os.path.exists(destino) and anterior.get("origem") in (
+            if cid in mapa_pt and os.path.exists(
+                    os.path.join(args.pack, mapa_pt[cid] + ".png")):
+                # canal da grelha Vodafone: logótipo original da
+                # Vodafone, com a qualidade do pacote da
+                # operadora; sem conversão nova nem texto inventado
+                _op_file = os.path.join(args.pack,
+                                        mapa_pt[cid] + ".png")
+                if os.path.abspath(_op_file) != os.path.abspath(destino):
+                    shutil.copyfile(_op_file, destino)
+                _met = metodos_op.get(mapa_pt[cid], {})
+                entrada.update(
+                    origem=_met.get("metodo") or "original-vodafone",
+                    metodo=_met.get("metodo", ""),
+                    fonte="pacote Vodafone operadoras",
+                    nome_texto="",
+                    nota="logótipo original da Vodafone")
+            elif os.path.exists(destino) and anterior.get("origem") in (
                     "criado", "criado-numerado") and \
                     anterior.get("nome_texto") != nome:
                 # logótipo de texto desenhado com outro nome (por
