@@ -947,9 +947,9 @@ def main():
             if _suf0 not in _cobertos:
                 _ordem.append((f"canais .{_suf0}", [_suf0]))
         for _pais, _suf in _ordem:
-            # paragem no limite de publicação: nenhum país é
-            # aligeirado além do necessário para caber nos 100 MB
-            if os.path.getsize(final_candidato) <= 100 * 1024 * 1024:
+            # paragem nos 99 MB: margem de segurança face ao
+            # limite de 100 MB, sem aligeirar além do necessário
+            if os.path.getsize(final_candidato) <= 99_000_000:
                 break
             _aligeirar(_suf)
             falhas_globais.append(
@@ -959,14 +959,14 @@ def main():
                              f"fixada"})
             print(f"::warning::EPG único acima de 95 MB; canais "
                   f"{_pais} aligeirados", flush=True)
-        if os.path.getsize(final_candidato) > 100 * 1024 * 1024:
+        if os.path.getsize(final_candidato) > 99_000_000:
             # Passagem funda de recurso antes de qualquer corte
             # de resumos: sem sub-título nem número de episódio
             # e sem espaços de formatação, pela mesma ordem,
             # com portugueses sempre completos.
             for _pais, _suf in _ordem:
                 if os.path.getsize(final_candidato) <= \
-                        100 * 1024 * 1024:
+                        99_000_000:
                     break
                 _aligeirar(_suf, profundo=True)
                 falhas_globais.append(
@@ -977,7 +977,7 @@ def main():
                 print(f"::warning::EPG único acima de 100 MB; "
                       f"canais {_pais} aligeirados em passagem "
                       f"funda", flush=True)
-        if os.path.getsize(final_candidato) > 100 * 1024 * 1024:
+        if os.path.getsize(final_candidato) > 99_000_000:
             # Corte de recurso: resumos a 120 caracteres por
             # fronteira de palavra, só perante excesso real do
             # limite de 100 MB depois do aligeiramento de todos
@@ -985,7 +985,7 @@ def main():
             # com portugueses sempre completos.
             for _pais, _suf in _ordem:
                 if os.path.getsize(final_candidato) <= \
-                        100 * 1024 * 1024:
+                        99_000_000:
                     break
                 _aligeirar(_suf, cortar_desc=True)
                 falhas_globais.append(
@@ -996,7 +996,7 @@ def main():
                 print(f"::warning::EPG único acima de 100 MB; "
                       f"resumos {_pais} cortados por palavra",
                       flush=True)
-        if os.path.getsize(final_candidato) > 100 * 1024 * 1024:
+        if os.path.getsize(final_candidato) > 99_000_000:
             falhas_globais.append(
                 {"etapa": "tamanho-epg-unico", "rc": 1,
                  "mensagem": "EPG único acima de 100 MB mesmo "
