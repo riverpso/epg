@@ -79,23 +79,32 @@ file_of = {}
 nome_of = {}
 # leitura por elementos XML: cobre display-name vazio ou
 # auto-fechado e blocos de canal em várias linhas
+_lidos = []
 with gzip.open(a.pluto_epg, 'rb') as f:
     for _ev, el in ET.iterparse(f, events=('end',)):
         if el.tag == 'channel':
             cid = el.get('id') or ''
             ic = el.find('icon')
             src = ic.get('src') if ic is not None else ''
-            file_of[cid] = src.rsplit('/', 1)[-1] if src.endswith('.png') else cid + '.png'
             dn = el.find('display-name')
-            _nome = limpar_nome_exibicao(dn.text if dn is not None else '', cid)
-            # canal com identificador interno hexadecimal e sem
-            # nome derivável: nome da API Pluto
-            if not _nome:
-                _nome = limpar_nome_exibicao(buscar_nome_api(cid), cid)
-            nome_of[cid] = _nome
+            _lidos.append((cid, src, dn.text if dn is not None else ''))
             el.clear()
         elif el.tag == 'programme':
             el.clear()
+_sem_nome = []
+for cid, src, texto in _lidos:
+    file_of[cid] = src.rsplit('/', 1)[-1] if src.endswith('.png') else cid + '.png'
+    nome_of[cid] = limpar_nome_exibicao(texto, cid)
+    if not nome_of[cid]:
+        _sem_nome.append(cid)
+# canais com identificador interno hexadecimal e sem nome
+# derivável: nomes da API Pluto em paralelo
+if _sem_nome:
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=8) as _ex:
+        list(_ex.map(buscar_nome_api, _sem_nome))
+    for cid in _sem_nome:
+        nome_of[cid] = limpar_nome_exibicao(buscar_nome_api(cid), cid)
 files = sorted(set(file_of.values()))
 grupos = {}
 for cid, fn in file_of.items():
