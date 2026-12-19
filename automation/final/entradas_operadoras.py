@@ -616,11 +616,34 @@ def main():
     for cid, _fn in _ficheiro_pluto.items():
         _novo_pluto[cid] = _mapa_pluto[_fn]
 
+    def icone_operadora(cid):
+        """Canais base com sufixo de operadora no identificador
+        (ex.: SIC.nos.pt, SIC.Replay.NOS.pt) são entradas de
+        operadora: logótipo a cores da operadora, não o branco
+        Vodafone da entrada principal."""
+        for op in ("nos", "digi", "claro", "oi", "sky"):
+            sufixo = ".pt" if op in OPS_PT else ".br"
+            for marca in (f".{op}{sufixo}", f".{op.upper()}{sufixo}"):
+                if cid.endswith(marca):
+                    base = cid[: -len(marca)] + sufixo
+                    if op == "nos" and base in sic_nos:
+                        return RAW + "nos/" + sic_nos[base]
+                    ocid = inv.get(op, {}).get(base)
+                    if ocid:
+                        return logo_operadora_url(op, ocid)
+                    return RAW + op + "/" + base + ".png"
+        return None
+
     for cid in order:
         nome = canais[cid]["nome"]
         if cid in pluto_ids:
             icones[cid] = RAW + "pluto-branco/" + _novo_pluto[cid]
             origens["branco-pluto"] += 1
+            continue
+        _op_url = icone_operadora(cid)
+        if _op_url:
+            icones[cid] = _op_url
+            origens["cores-operadora-base"] += 1
             continue
         if cid.endswith(".pt"):
             icones[cid] = canais[cid]["url"]
