@@ -16,11 +16,54 @@ epg-pluto.xml.gz reescrito aponta para logos/pluto-branco com os
 nomes novos e ganha ícone nos canais que o traziam em falta.
 """
 import argparse, gzip, json, os, re, shutil, sys, urllib.request
+import xml.etree.ElementTree as ET
 from PIL import Image
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pluto_nomes import mapa_nomes, nome_de_cid # noqa: E402
+
+HEX24 = re.compile(r'[0-9a-f]{24}')
+
+def limpar_nome_exibicao(nome, cid=''):
+    """Nome de exibição com o nome do canal: marca Pluto TV fora
+    em qualquer posição, com ou sem by, on ou x, e qualidade
+    final fora. Perante nome vazio ou igual ao identificador
+    técnico, deriva do identificador."""
+    n = (nome or '').strip()
+    if not n or n == cid:
+        n = nome_de_cid(cid) or n
+    n = re.sub(r'(?i)\bby\s+pluto\s*tv\b', ' ', n)
+    n = re.sub(r'(?i)\bby\s+pluto\b', ' ', n)
+    n = re.sub(r'(?i)\bon\s+pluto\s*tv\b', ' ', n)
+    n = re.sub(r'(?i)\bx\s+pluto\s*tv\b', ' ', n)
+    n = re.sub(r'(?i)\bpluto\s*tv\b', ' ', n)
+    n = re.sub(r'(?i)\bplutotv\b', ' ', n)
+    n = re.sub(r'(?i)\bpluto\b', ' ', n)
+    n = re.sub(r'(?i)plutotv(?=[A-Z])', '', n)
+    n = re.sub(r'\s+(HD|SD|UHD|4K|FHD)\s*$', '', n, flags=re.I)
+    n = re.sub(r'\s+', ' ', n).strip(' -|·')
+    return n or nome_de_cid(cid)
+
+_nomes_api = {}
+
+def buscar_nome_api(cid):
+    """Nome do canal na API Pluto para canais com identificador
+    interno hexadecimal e sem nome derivável."""
+    m = HEX24.match(cid or '')
+    if not m:
+        return ''
+    hexid = m.group(0)
+    if hexid not in _nomes_api:
+        try:
+            req = urllib.request.Request(
+                f'https://api.pluto.tv/v2/channels/{hexid}',
+                headers={'User-Agent': 'Mozilla/5.0'})
+            d = json.load(urllib.request.urlopen(req, timeout=60))
+            _nomes_api[hexid] = (d.get('name') or '').strip()
+        except Exception:
+            _nomes_api[hexid] = ''
+    return _nomes_api[hexid]
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--pluto-epg', required=True)
@@ -34,19 +77,25 @@ a = ap.parse_args()
 RAW = 'https://raw.githubusercontent.com/riverpso/epg/main/logos'
 file_of = {}
 nome_of = {}
-with gzip.open(a.pluto_epg, 'rt', encoding='utf-8', errors='ignore') as f:
-    for line in f:
-        m = re.search(r'<channel id="([^"]+)">', line)
-        if m:
-            im = re.search(r'<icon src="([^"]+)"', line)
-            dn = re.search(r'<display-name[^>]*>([^<]*)', line)
-            file_of[m.group(1)] = im.group(1).rsplit('/', 1)[-1] if im and im.group(1).endswith('.png') else m.group(1) + '.png'
-            _nome = dn.group(1).strip() if dn else ''
-            # nome vazio ou técnico não serve de nome de
-            # ficheiro: deriva do identificador do canal
-            if not _nome or _nome == m.group(1):
-                _nome = nome_de_cid(m.group(1)) or _nome
-            nome_of[m.group(1)] = _nome
+# leitura por elementos XML: cobre display-name vazio ou
+# auto-fechado e blocos de canal em várias linhas
+with gzip.open(a.pluto_epg, 'rb') as f:
+    for _ev, el in ET.iterparse(f, events=('end',)):
+        if el.tag == 'channel':
+            cid = el.get('id') or ''
+            ic = el.find('icon')
+            src = ic.get('src') if ic is not None else ''
+            file_of[cid] = src.rsplit('/', 1)[-1] if src.endswith('.png') else cid + '.png'
+            dn = el.find('display-name')
+            _nome = limpar_nome_exibicao(dn.text if dn is not None else '', cid)
+            # canal com identificador interno hexadecimal e sem
+            # nome derivável: nome da API Pluto
+            if not _nome:
+                _nome = limpar_nome_exibicao(buscar_nome_api(cid), cid)
+            nome_of[cid] = _nome
+            el.clear()
+        elif el.tag == 'programme':
+            el.clear()
 files = sorted(set(file_of.values()))
 grupos = {}
 for cid, fn in file_of.items():
@@ -179,32 +228,43 @@ def reescrever_icones(destino, pasta):
             _canonico[_fn] = _can
     tmp = destino + '.tmp'
     n = 0
-    with gzip.open(a.pluto_epg, 'rt', encoding='utf-8', errors='ignore') as f, \
+    restaurados = 0
+    # reescrita por elementos XML: títulos, resumos, categorias
+    # e créditos dos programas passam intactos; o clear fica só
+    # nos elementos channel e programme depois da escrita
+    with gzip.open(a.pluto_epg, 'rb') as f, \
          gzip.open(tmp, 'wt', encoding='utf-8', compresslevel=9) as o:
-        for line in f:
-            m = re.search(r'<channel id="([^"]+)">', line)
-            if m and m.group(1) in novo_de:
-                cid = m.group(1)
-                url = f'{RAW}/{pasta}/{_canonico.get(novo_de[cid], novo_de[cid])}'
-                if '<icon ' in line:
-                    line = re.sub(r'<icon src="[^"]+"', f'<icon src="{url}"', line)
-                else:
-                    line = line.replace('</display-name>', f'</display-name><icon src="{url}"/>')
-                # nome de exibição restaurado perante nome vazio
-                # ou igual ao identificador técnico
-                _dn = re.search(r'<display-name[^>]*>([^<]*)', line)
-                _actual = _dn.group(1).strip() if _dn else ''
-                if not _actual or _actual == cid:
-                    _novo = nome_of.get(cid) or nome_de_cid(cid)
-                    if _novo:
-                        _esc = _novo.replace('&', '&amp;').replace('<', '&lt;')
-                        if '<display-name' in line:
-                            line = re.sub(r'(<display-name[^>]*>)[^<]*(</display-name>)', r'\g<1>' + _esc + r'\g<2>', line, count=1)
-                        else:
-                            line = re.sub(r'(<channel[^>]*>)', r'\g<1><display-name>' + _esc + '</display-name>', line, count=1)
-                n += 1
-            o.write(line)
+        o.write('<?xml version="1.0" encoding="UTF-8"?>\n')
+        o.write('<tv generator-info-name="EPG Pluto TV" generator-info-url="https://github.com/riverpso/epg">\n')
+        for _ev, el in ET.iterparse(f, events=('end',)):
+            if el.tag == 'channel':
+                cid = el.get('id') or ''
+                if cid in novo_de:
+                    url = f'{RAW}/{pasta}/{_canonico.get(novo_de[cid], novo_de[cid])}'
+                    ic = el.find('icon')
+                    if ic is None:
+                        ic = ET.SubElement(el, 'icon')
+                    ic.set('src', url)
+                    dn = el.find('display-name')
+                    _actual = (dn.text or '').strip() if dn is not None else ''
+                    _novo = nome_of.get(cid) or limpar_nome_exibicao(_actual, cid) \
+                        or limpar_nome_exibicao(buscar_nome_api(cid), cid)
+                    if _novo and _novo != _actual:
+                        restaurados += 1
+                    if dn is None:
+                        dn = ET.Element('display-name')
+                        el.insert(0, dn)
+                    dn.text = _novo
+                    n += 1
+                o.write(ET.tostring(el, encoding='unicode') + '\n')
+                el.clear()
+            elif el.tag == 'programme':
+                o.write(ET.tostring(el, encoding='unicode') + '\n')
+                el.clear()
+        o.write('</tv>\n')
     os.replace(tmp, destino)
+    stats.setdefault('nomes_restaurados', 0)
+    stats['nomes_restaurados'] += restaurados
     return n
 
 stats['epg_cores_canais'] = reescrever_icones(a.out_epg, 'pluto-cores')
