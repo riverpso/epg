@@ -883,6 +883,14 @@ def main():
         el.tail = None
         return el
 
+    # programas portugueses: só os elementos que o
+    # TiviMate mostra, title, sub-title, desc, category,
+    # episode-num, date e rating; icon de programa e
+    # restantes elementos sem uso saem. O icon do canal
+    # fica, escrito em xml_canal.
+    _ELEMENTOS_PT = {"title", "sub-title", "desc", "category",
+                     "episode-num", "date", "rating"}
+
     def xml_prog(xml_bytes, novo_cid=None):
         el = ET.fromstring(xml_bytes)
         if novo_cid is not None:
@@ -891,6 +899,11 @@ def main():
         # escrita: preenche o resumo em falta a partir de
         # entrada equivalente do mesmo canal
         _fundir_unico(el, novo_cid or el.get("channel"))
+        _cid_final = novo_cid or el.get("channel") or ""
+        if _cid_final.endswith(".pt"):
+            for _filho in list(el):
+                if _filho.tag not in _ELEMENTOS_PT:
+                    el.remove(_filho)
         return ET.tostring(_sem_espacos(el), encoding="utf-8")
 
     # Fusão de segurança na escrita das entradas de
