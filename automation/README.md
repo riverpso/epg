@@ -42,6 +42,19 @@ caracteres e retira sub-título e número de episódio nesses
 países. Se mesmo assim passar de 100 MB, o EPG
 único não publica e o ficheiro bom anterior fica.
 
+## FIFA+
+
+O canal FIFA+ de Portugal traz títulos e resumos em português
+da fonte Rakuten Portugal, com os identificadores FIFAPlus.uk
+e fifa-plus-pt-new para casar com as listas M3UPT e Rakuten. Os
+canais FIFA+ dos outros países trazem títulos em inglês com o
+jogo no título e resumo específico do jogo, por enxerto da
+fonte Samsung TV Plus por episódio e hora, com subtítulo,
+número de episódio e categoria da fonte Pluto TV. Nos
+programas FIFA+ ficam só os elementos com uso no TiviMate:
+title, sub-title, desc, category, episode-num, date e rating.
+O icon do canal fica.
+
 ## Operadoras a cores dos outros países
 
 Regras registadas na automação publicada neste repositório e
