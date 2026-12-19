@@ -413,22 +413,6 @@ def _intervalo_sobreposto(lst, start, stop):
     return None, i
 
 
-ELEMENTOS_TIVIMATE = {"title", "sub-title", "desc", "category",
-                      "episode-num", "date", "rating"}
-
-
-def _canal_usca(cid):
-    return cid.endswith((".us", ".us2", ".us_locals1", ".ca", ".ca2"))
-
-
-def _filtrar_tivimate(p):
-    """Nos canais US/CA ficam só os elementos que o TiviMate
-    mostra; icon de programa e restantes elementos saem."""
-    for child in list(p):
-        if child.tag not in ELEMENTOS_TIVIMATE:
-            p.remove(child)
-
-
 def add_programme(pr, new_id, skip_placeholders=False):
     start = parse_dt(pr.get("start", ""))
     stop = parse_dt(pr.get("stop", ""))
@@ -463,8 +447,6 @@ def add_programme(pr, new_id, skip_placeholders=False):
         seen.add(key)
         p = copy.deepcopy(pr)
         p.set("channel", new_id)
-        if _canal_usca(new_id):
-            _filtrar_tivimate(p)
         programmes.append((new_id, pr.get("start", ""), ET.tostring(p, encoding="utf-8")))
         filler_by_interval.setdefault(new_id, {})[(start, stop)] = len(programmes) - 1
         return 1
@@ -473,10 +455,7 @@ def add_programme(pr, new_id, skip_placeholders=False):
         if kept_idx is not None:
             kept = ET.fromstring(programmes[kept_idx][2])
             changed = _substituir_desc_prefixo(kept, pr)
-            tags_dador = ("category", "sub-title", "episode-num", "date", "icon")
-            if _canal_usca(new_id):
-                tags_dador = ("category", "sub-title", "episode-num", "date")
-            for tag in tags_dador:
+            for tag in ("category", "sub-title", "episode-num", "date", "icon"):
                 if kept.find(tag) is None and pr.find(tag) is not None:
                     kept.append(copy.deepcopy(pr.find(tag)))
                     changed = True
@@ -487,11 +466,6 @@ def add_programme(pr, new_id, skip_placeholders=False):
                 nt = (new_title.text or "").strip()
                 if kt in ("VT", "Programa", "") and len(nt) > len(kt):
                     kept_title.text = nt
-                    changed = True
-            if _canal_usca(new_id):
-                antes = ET.tostring(kept, encoding="utf-8")
-                _filtrar_tivimate(kept)
-                if ET.tostring(kept, encoding="utf-8") != antes:
                     changed = True
             if changed:
                 programmes[kept_idx] = (programmes[kept_idx][0], programmes[kept_idx][1], ET.tostring(kept, encoding="utf-8"))
@@ -507,8 +481,6 @@ def add_programme(pr, new_id, skip_placeholders=False):
     for desc_el in p.findall("desc"):
         if _norm_simples(desc_el.text) in DESC_PREENCHIMENTO:
             p.remove(desc_el)
-    if _canal_usca(new_id):
-        _filtrar_tivimate(p)
     programmes.append((new_id, pr.get("start", ""), ET.tostring(p, encoding="utf-8")))
     kept_by_interval.setdefault(new_id, {})[(start, stop)] = len(programmes) - 1
     return 1
@@ -1790,7 +1762,6 @@ US_MAP = {
     "Charge.us": {"display": "Charge!", "sources": [["US2", "CHARGE!.us2"]], "aliases": ["CHARGE!.us2"]},
     "Charming.China.us": {"display": "Charming China", "sources": [["US2", "Charming.China.us2"]], "aliases": ["Charming.China.us2"]},
     "Chasing.Criminals.us": {"display": "Chasing Criminals", "sources": [["US2", "Chasing.Criminals.us2"]], "aliases": ["Chasing.Criminals.us2"]},
-    "Cheddar.News.us": {"display": "Cheddar News", "sources": [["US2", "Cheddar.us2"]], "aliases": []},
     "Cheddar.us": {"display": "Cheddar", "sources": [["US2", "Cheddar.us2"], ["PLEX1", "plex.tv.Cheddar.plex"]], "aliases": ["Cheddar.us2", "plex.tv.Cheddar.plex"]},
     "Chicago.Sports.Network.us": {"display": "Chicago Sports Network (CHSN)", "sources": [["US2", "CHSN.Chicago.Sports.Network.us2"]], "aliases": ["CHSN.Chicago.Sports.Network.us2"]},
     "China.Global.Television.Network.us": {"display": "China Global Television Network", "sources": [["US2", "China.Global.Television.Network.us2"]], "aliases": ["China.Global.Television.Network.us2"]},
@@ -6719,6 +6690,147 @@ def _rebuild_interval_state():
         seen.add((cid, el.get("start"), el.get("stop")))
     for cid in intervals: intervals[cid].sort()
     for cid in filler_intervals: filler_intervals[cid].sort()
+
+
+# ===== Camada francesa: alternativas com resumos reais =====
+# FR_MAP: final_id -> [(fonte, id_origem), ...] por ordem de
+# preferência. Fontes provadas a 19 de Dezembro de 2026 com
+# títulos reais e mais resumos do que a FR1. A FR1 preenche
+# falhas no fim. Programas limitados aos elementos que o
+# TiviMate mostra.
+FR_SOURCES = {
+    "XMLTVFR": "https://xmltvfr.fr/xmltv/xmltv.xml.gz",
+    "ORANGE_FR": "https://raw.githubusercontent.com/riverpso/epg/main/epg-orange.fr.xml.gz",
+    "CANAL_PLUS": "https://raw.githubusercontent.com/riverpso/epg/main/epg-canal-plus.fr.xml.gz",
+    "PLUTO": "https://raw.githubusercontent.com/riverpso/epg/main/epg-pluto.xml.gz",
+    "NOS": "https://raw.githubusercontent.com/riverpso/epg/main/epg-nos.pt.xml.gz",
+    "VODAFONE": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+    "ORANGE_ES": "https://raw.githubusercontent.com/riverpso/epg/main/epg-orange.es.xml.gz",
+    "MOVISTAR": "https://raw.githubusercontent.com/riverpso/epg/main/epg-movistar.es.xml.gz",
+    "SKY_IT": "https://raw.githubusercontent.com/riverpso/epg/main/epg-sky.it.xml.gz",
+    "FR1": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
+}
+
+FR_MAP = {
+    "Télénantes.fr": [("XMLTVFR", "Telenantes.fr")],
+    "TV.RENNES.35.fr": [("XMLTVFR", "TVRennes35Bretagne.fr")],
+    "Men's.Up.TV.fr": [("XMLTVFR", "MensUpTV.fr")],
+    "TL7.fr": [("XMLTVFR", "TL7SaintEtienne.fr")],
+    "Canal.32.fr": [("XMLTVFR", "Canal32.fr")],
+    "TV.Vendée.fr": [("XMLTVFR", "TVVendee.fr")],
+    "Val.de.Loire.TV.fr": [("XMLTVFR", "TVTours.fr")],
+    "Pulaagu.fr": [("XMLTVFR", "Pulaagu.fr")],
+    "BBC.NEWS.fr": [("XMLTVFR", "BBCWorldNews.uk")],
+    "A.BOLA.TV.fr": [("XMLTVFR", "ABOLATV.pt")],
+    "2M.Maroc.fr": [("XMLTVFR", "2MMonde.fr")],
+    "Canal.Q.fr": [("XMLTVFR", "CanalQ.pt")],
+    "Vosges.tv.fr": [("XMLTVFR", "VosgesTV.fr")],
+    "CHERIFLA.TV.fr": [("XMLTVFR", "CheriflaTV.af")],
+    "Mezzo.Live.HD.fr": [("XMLTVFR", "MezzoLiveHD.fr")],
+    "Mezzo.fr": [("XMLTVFR", "Mezzo.fr")],
+    "BFM.Business.fr": [("XMLTVFR", "BFMBusiness.fr")],
+    "BBLACK.Caribbean.fr": [("XMLTVFR", "BBlackCaribbean.fr")],
+    "CRTV.fr": [("XMLTVFR", "CRTV.af")],
+    "2STV.fr": [("XMLTVFR", "2STV.sn")],
+    "CDIRECT.fr": [("XMLTVFR", "Cdirect.af")],
+    "Trace.Toca.fr": [("XMLTVFR", "TraceToca.fr")],
+    "Equidia.fr": [("XMLTVFR", "Equidia.fr")],
+    "Melody.d'Afrique.fr": [("XMLTVFR", "MelodyDAfrique.af")],
+    "France.3.-.Corse.fr": [("XMLTVFR", "France3CorseViaStella.fr")],
+    "BFM.Grand.Lille.fr": [("XMLTVFR", "BFMGrandLille.fr")],
+    "BFM.TV.fr": [("XMLTVFR", "BFMTV.fr")],
+    "Arte.Allemand.fr": [("XMLTVFR", "Arte.de")],
+    "TV8.Moselle-Est.fr": [("XMLTVFR", "TV8MoselleEst.fr")],
+    "Fashion.TV.fr": [("XMLTVFR", "FashionTV.fr")],
+    "RTI.1.fr": [("XMLTVFR", "RTI1.ci")],
+    "CANAL+LIVE.4.fr": [("XMLTVFR", "CanalPlusLive4.fr")],
+    "CANAL+LIVE.6.fr": [("XMLTVFR", "CanalPlusLive6.fr")],
+    "beIN.SPORTS.MAX.10.fr": [("XMLTVFR", "beINSPORTSMAX10.fr")],
+    "BFM.Lyon.fr": [("XMLTVFR", "TeleLyonMetropole.fr")],
+    "TECH.and.CO.fr": [("XMLTVFR", "01TV.fr")],
+    "France.24.Anglais.fr": [("ORANGE_FR", "France24.fr@English")],
+    "i24.news.fr": [("CANAL_PLUS", "i24NEWSFrench.il@SD"), ("XMLTVFR", "I24news.fr")],
+    "CNBC.Europe.fr": [("ORANGE_FR", "CNBCEurope.uk@SD")],
+    "RFM.TV.fr": [("CANAL_PLUS", "RFMTV.fr@SD")],
+    "NRJ.Hits.fr": [("CANAL_PLUS", "NRJHits.fr@SD")],
+    "beIN.SPORTS.MAX.8.fr": [("CANAL_PLUS", "beINSportsMax8.qa@France")],
+    "beIN.SPORTS.MAX.9.fr": [("CANAL_PLUS", "beINSportsMax9.qa@France")],
+    "EXPLORE.fr": [("PLUTO", "PlutoTVExplore.de")],
+    "Record.News.fr": [("PLUTO", "PlutoTVRecordNews.br")],
+    "CNN.International.fr": [("PLUTO", "CNNInternational.de")],
+    "24h.fr": [("ORANGE_ES", "24Horas.es@SD"), ("NOS", "24Horas.pt")],
+    "TVE.fr": [("NOS", "TVEInternacionalEuropeAsia.pt"), ("VODAFONE", "TVEInternacional.pt")],
+    "Benfica.TV.fr": [("NOS", "BenficaTV.pt")],
+    "Rai.Uno.fr": [("VODAFONE", "Rai1.pt"), ("SKY_IT", "Rai1.it@HD")],
+    "ANDALUCIA.TV.fr": [("ORANGE_ES", "11200")],
+    "TVG.EUROPA.fr": [("MOVISTAR", "GaliciaTVEuropa.es@SD")],
+    "franceinfo:.fr": [("FR1", "France.info.fr")],
+}
+
+_FR_MANTER = {"title", "sub-title", "desc", "category", "episode-num", "date", "rating"}
+
+def _fr_limpar(el):
+    for child in list(el):
+        if child.tag not in _FR_MANTER:
+            el.remove(child)
+    return el
+
+def add_fr_layer():
+    src_channels = {}
+    progs = {}
+    needed = {code for lst in FR_MAP.values() for code, _sid in lst}
+    needed.add("FR1")
+    for code in sorted(needed):
+        url = FR_SOURCES[code]
+        try:
+            chs, prs = load_source_bytes(fetch(url))
+        except Exception as e:
+            print(f"FALHA FR {code} {url}: {e}", file=sys.stderr)
+            continue
+        src_channels[code] = chs
+        for chid, lst in prs.items():
+            progs[(code, chid)] = lst
+        gc.collect()
+    # Só finais com programas dadores são limpos e repostos;
+    # restantes mantêm a grelha FR1 da base.
+    finals = set()
+    for final_id, lst in FR_MAP.items():
+        for code, src_id in lst:
+            if progs.get((code, src_id)):
+                finals.add(final_id)
+                break
+    print(f"FR com programas dadores em {len(finals)} finais; restantes mantêm a grelha anterior")
+    if not finals:
+        return
+    programmes[:] = [p for p in programmes if p[0] not in finals]
+    _rebuild_interval_state()
+    for final_id, lst in FR_MAP.items():
+        if final_id not in finals:
+            continue
+        display = _display_canal(final_id) or final_id[:-3].replace(".", " ")
+        first_src_ch = None
+        for code, src_id in lst:
+            if first_src_ch is None:
+                first_src_ch = src_channels.get(code, {}).get(src_id)
+        ensure_channel(final_id, display, first_src_ch)
+        total = 0
+        for code, src_id in lst:
+            n = 0
+            for prb in progs.get((code, src_id), []):
+                n += add_programme(_fr_limpar(ET.fromstring(prb)), final_id, skip_placeholders=True)
+            total += n
+            report.append((final_id, f"FR:{code}:{src_id}", n))
+        # FR1 preenche falhas com a mesma limpeza de elementos.
+        if final_id != "franceinfo:.fr":
+            n = 0
+            for prb in progs.get(("FR1", final_id), []):
+                n += add_programme(_fr_limpar(ET.fromstring(prb)), final_id, skip_placeholders=True)
+            total += n
+            report.append((final_id, f"FR:FR1:{final_id}", n))
+        print(f"FR {final_id}: {total} programas")
+
+add_fr_layer()
+
 
 def add_nos_layer():
     import json as _json
