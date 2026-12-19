@@ -626,6 +626,8 @@ def main():
             for marca in (f".{op}{sufixo}", f".{op.upper()}{sufixo}"):
                 if cid.endswith(marca):
                     base = cid[: -len(marca)] + sufixo
+                    if base not in canais:
+                        return None  # canal com nome da operadora
                     if op == "nos" and base in sic_nos:
                         return RAW + "nos/" + sic_nos[base]
                     ocid = inv.get(op, {}).get(base)
