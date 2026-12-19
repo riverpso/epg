@@ -3,7 +3,8 @@
 
 Categorias, creditos e resumos completos apenas nos canais
 portugueses (.pt). Os restantes paises ficam na forma leve:
-titulo e resumo cortado a 90 caracteres. Compressao zopfli
+titulo e resumo integral da fonte, sem corte de resumos.
+Compressao zopfli
 quando disponivel. Guarda de tamanho: acima de 41,5 MB o
 ficheiro nao e substituido e o passo falha sem publicar.
 """
@@ -52,10 +53,8 @@ def transforma(src, dst):
                             continue
                         if 'lang' in filho.attrib:
                             del filho.attrib['lang']
-                        if filho.tag == 'desc' and filho.text and \
-                                len(filho.text) > 90:
-                            corte = filho.text[:90].rsplit(' ', 1)[0]
-                            filho.text = corte + '…'
+                        # Resumos integrais da fonte em todos
+                        # os países: sem corte de resumos.
                 fout.write(ET.tostring(el, encoding='utf-8'))
                 fout.write(b'\n')
                 el.clear()

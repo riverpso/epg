@@ -17,6 +17,17 @@ normalizado. O resumo só entra se for mais longo que o actual; a
 categoria e os créditos só entram se o programa ainda não os tiver.
 Horários, títulos e canais não mudam.
 
+Fonte secundária verificada: perante correspondência exacta sem
+melhoria de resumo, um programa do pool em canal equivalente
+(mesma chave de identificador ou de nome de exibição), com título
+normalizado igual, início a até 5 minutos e fim igual ou
+sobreposição maioritária (sobreposição acima de metade da
+duração do programa de destino) serve de fonte. O desempate é por menor
+diferença de início e, depois, por maior riqueza (resumo mais
+longo, mais categorias, créditos presentes). O resumo só entra
+se for mais longo que o actual; horários, títulos e canais do
+destino não mudam; nenhum texto é gerado.
+
 Variáveis de ambiente:
   EPG_OP_DIR   pasta dos ficheiros de operadora (por omissão,
                EPG_OP_WORK)
@@ -33,6 +44,8 @@ import json
 import os
 import re
 import unicodedata
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
 from xml.sax.saxutils import escape
 
 FULL = os.environ.get("EPG_FULL") or os.environ.get("EPG_BASE_POOL", "")
@@ -90,6 +103,139 @@ def unesc(s):
              .replace("&amp;", "&"))
 
 
+# ---------- fonte secundária verificada ----------
+TOLERANCIA_INICIO_S = 5 * 60
+prog_re_full = re.compile(
+    r'<programme start="([^"]+)" stop="([^"]+)" '
+    r'channel="([^"]+)"')
+
+
+def _dt(s):
+    s = (s or "").strip()
+    try:
+        return datetime.strptime(s, "%Y%m%d%H%M%S %z").astimezone(
+            timezone.utc)
+    except Exception:
+        pass
+    try:
+        return datetime.strptime(s[:14], "%Y%m%d%H%M%S").replace(
+            tzinfo=timezone.utc)
+    except Exception:
+        return None
+
+
+def _chave_canal(s):
+    return re.sub(r"[^a-z0-9]", "", norm(s))
+
+
+def _riqueza(desc, cats, credits):
+    return (len((desc or "").strip()), len(cats or []),
+            1 if credits else 0)
+
+
+def indexar_pool_tolerancia(path):
+    """chave de canal equivalente -> [(inicio, fim,
+    titulo_norm, desc, cats, credits)] do pool, só programas
+    com resumo, categorias ou créditos. Canal equivalente:
+    mesma chave de identificador ou de nome de exibição."""
+    canais = {}
+    por_canal = {}
+    with gzip.open(path, "rb") as f:
+        for _ev, el in ET.iterparse(f, events=("end",)):
+            if el.tag == "channel":
+                if el.get("id"):
+                    canais[el.get("id")] = \
+                        el.findtext("display-name") or ""
+                el.clear()
+            elif el.tag == "programme":
+                st = _dt(el.get("start"))
+                if st is not None:
+                    sp = _dt(el.get("stop"))
+                    titulo = el.findtext("title") or ""
+                    desc = ""
+                    for d in el.findall("desc"):
+                        if (d.text or "").strip():
+                            desc = d.text
+                            break
+                    cats = [(c.text or "") for c in
+                            el.findall("category")
+                            if (c.text or "").strip()]
+                    cel = el.find("credits")
+                    credits = (ET.tostring(cel, encoding="unicode")
+                               if cel is not None else "")
+                    if desc.strip() or cats or credits:
+                        por_canal.setdefault(
+                            el.get("channel"), []).append(
+                            (st, sp, norm(titulo), desc, cats,
+                             credits))
+                el.clear()
+    indice = {}
+    for cid, progs in por_canal.items():
+        for chave in {_chave_canal(cid),
+                      _chave_canal(canais.get(cid, ""))}:
+            if chave:
+                indice.setdefault(chave, []).extend(progs)
+    for chave in indice:
+        indice[chave].sort(key=lambda p: p[0])
+    return indice
+
+
+def ler_canais_destino(path):
+    """id -> nome de exibição do ficheiro de destino."""
+    canais = {}
+    with gzip.open(path, "rb") as f:
+        for _ev, el in ET.iterparse(f, events=("end",)):
+            if el.tag == "channel":
+                if el.get("id"):
+                    canais[el.get("id")] = \
+                        el.findtext("display-name") or ""
+                el.clear()
+            elif el.tag == "programme":
+                el.clear()
+    return canais
+
+
+def melhor_fonte_secundaria(indice, chaves, inicio, fim,
+                            titulo_norm):
+    """Melhor programa do pool em canal equivalente com título
+    normalizado igual, início a até 5 minutos e fim igual ou
+    sobreposição maioritária. Desempate: menor diferença de
+    início, depois maior riqueza. Devolve (desc, cats,
+    credits) ou None."""
+    if inicio is None or not titulo_norm:
+        return None
+    candidatos = []
+    vistos = set()
+    for chave in chaves:
+        for prog in indice.get(chave, []):
+            if id(prog) in vistos:
+                continue
+            vistos.add(id(prog))
+            st, sp, tit, desc, cats, credits = prog
+            if tit != titulo_norm:
+                continue
+            dif = abs((st - inicio).total_seconds())
+            if dif > TOLERANCIA_INICIO_S:
+                continue
+            if fim is not None and sp is not None:
+                if sp != fim:
+                    sobre = (min(sp, fim) - max(st, inicio)
+                             ).total_seconds()
+                    dur_destino = (fim - inicio).total_seconds()
+                    if sobre * 2 <= dur_destino:
+                        continue
+            elif sp != fim:
+                continue
+            candidatos.append((dif, _riqueza(desc, cats, credits),
+                               desc, cats, credits))
+    if not candidatos:
+        return None
+    candidatos.sort(key=lambda c: (c[0],
+                                   tuple(-v for v in c[1])))
+    _dif, _riq, desc, cats, credits = candidatos[0]
+    return desc, cats, credits
+
+
 def process_block(txt, by_chan, by_title):
     m = prog_re.search(txt)
     if not m:
@@ -134,6 +280,11 @@ def main():
                     inprog = False
     print("canal+inicio:", len(by_chan), "inicio+titulo:",
           len(by_title), flush=True)
+    print("a indexar a fonte secundária verificada...",
+          flush=True)
+    tol_indice = indexar_pool_tolerancia(FULL)
+    print("canais equivalentes na fonte secundária:",
+          len(tol_indice), flush=True)
 
     stats = {}
     for op in OPS:
@@ -149,45 +300,74 @@ def main():
             continue
         raw = gzip.open(src, "rt", encoding="utf-8",
                         errors="ignore").read()
+        dest_canais = ler_canais_destino(src)
         st = {"ficheiro_saida": SAIDA[op],
               "programas": 0, "com_resumo": 0, "resumo_melhorado": 0,
               "com_categoria": 0, "categoria_adicionada": 0,
               "com_creditos": 0, "creditos_adicionados": 0,
-              "correspondencias": 0}
+              "correspondencias": 0,
+              "correspondencias_tolerancia": 0,
+              "resumo_melhorado_tolerancia": 0}
 
         def repl(mo, st=st):
             txt = mo.group(0)
             st["programas"] += 1
             m = prog_re.search(txt)
             tm = re.search(r"<title[^>]*>(.*?)</title>", txt, re.S)
+
+            def aplicar(fdesc, fcats, fcredits, tolerancia=False):
+                nonlocal txt
+                melhorou = False
+                dm = re.search(r"<desc[^>]*>(.*?)</desc>", txt,
+                               re.S)
+                cur = unesc(dm.group(1)) if dm else ""
+                if fdesc and fdesc.strip() and \
+                        len(fdesc.strip()) > len(cur.strip()):
+                    nd = f'<desc lang="pt">{escape(fdesc)}</desc>'
+                    txt = (txt[:dm.start()] + nd + txt[dm.end():]) \
+                        if dm else txt.replace(
+                            "</title>", "</title>" + nd, 1)
+                    st["resumo_melhorado"] += 1
+                    if tolerancia:
+                        st["resumo_melhorado_tolerancia"] += 1
+                    melhorou = True
+                if fcats and "<category" not in txt:
+                    txt = txt.replace(
+                        "</programme>",
+                        "".join(f'<category lang="pt">'
+                                f"{escape(c)}</category>"
+                                for c in fcats[:4])
+                        + "</programme>", 1)
+                    st["categoria_adicionada"] += 1
+                if fcredits and "<credits>" not in txt:
+                    txt = txt.replace("</programme>",
+                                      fcredits + "</programme>", 1)
+                    st["creditos_adicionados"] += 1
+                return melhorou
+
             if m and tm:
+                titulo_norm = norm(unesc(tm.group(1)))
                 hit = by_chan.get((nchan(m.group(3)), m.group(1))) or \
-                    by_title.get((m.group(1),
-                                  norm(unesc(tm.group(1)))))
+                    by_title.get((m.group(1), titulo_norm))
+                melhorou = False
                 if hit:
                     st["correspondencias"] += 1
-                    fdesc, fcats, fcredits = hit
-                    dm = re.search(r"<desc[^>]*>(.*?)</desc>", txt,
-                                   re.S)
-                    cur = unesc(dm.group(1)) if dm else ""
-                    if fdesc and len(fdesc) > len(cur):
-                        nd = f'<desc lang="pt">{escape(fdesc)}</desc>'
-                        txt = (txt[:dm.start()] + nd + txt[dm.end():]) \
-                            if dm else txt.replace(
-                                "</title>", "</title>" + nd, 1)
-                        st["resumo_melhorado"] += 1
-                    if fcats and "<category" not in txt:
-                        txt = txt.replace(
-                            "</programme>",
-                            "".join(f'<category lang="pt">'
-                                    f"{escape(c)}</category>"
-                                    for c in fcats[:4])
-                            + "</programme>", 1)
-                        st["categoria_adicionada"] += 1
-                    if fcredits and "<credits>" not in txt:
-                        txt = txt.replace("</programme>",
-                                          fcredits + "</programme>", 1)
-                        st["creditos_adicionados"] += 1
+                    melhorou = aplicar(*hit)
+                if not melhorou or "<category" not in txt or \
+                        "<credits>" not in txt:
+                    mf = prog_re_full.search(txt)
+                    if mf:
+                        ocid = mf.group(3)
+                        chaves = {_chave_canal(ocid),
+                                  _chave_canal(
+                                      dest_canais.get(ocid, ""))}
+                        sec = melhor_fonte_secundaria(
+                            tol_indice, chaves,
+                            _dt(mf.group(1)), _dt(mf.group(2)),
+                            titulo_norm)
+                        if sec:
+                            st["correspondencias_tolerancia"] += 1
+                            aplicar(*sec, tolerancia=True)
             if "<desc" in txt:
                 st["com_resumo"] += 1
             if "<category" in txt:

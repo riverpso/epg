@@ -38,7 +38,7 @@
   predefinida.
   e a pendência fica no relatório.
 """
-import argparse, gzip, hashlib, json, os, re, shutil, sys, unicodedata
+import argparse, copy, gzip, hashlib, json, os, re, shutil, sys, unicodedata
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 
@@ -112,6 +112,47 @@ OPS_PAISES = {
     "directv": {"sufixo": ".us", "predefinida": "branco", "forma": "completa"},
     "xfinity": {"sufixo": ".us", "predefinida": "branco", "forma": "completa"},
 }
+
+# Entradas de operadora restauradas da versão anterior entram
+# no ficheiro base com o padrão base.<op>.<país>. Sem exclusão,
+# os conjuntos de canais base incluem essas entradas, a
+# criação fresca salta os identificadores já presentes e a
+# reconstrução principal reescreve os canais só com os
+# programas restaurados, sem fusão com o completo da
+# operadora. A exclusão só atinge o identificador quando o
+# identificador base resultante existe em canais, para não
+# atingir canais genuínos com nome de operadora, como
+# Canal.NOS.pt sem Canal.pt correspondente.
+_OPS_ENTRADA_PT = ("nos", "digi")
+_OPS_ENTRADA_BR = ("claro", "oi", "sky")
+
+
+def base_de_entrada_operadora(cid):
+    """Identificador base de uma entrada de operadora no
+    padrão base.<op>.<país>, com op em nos, digi, claro, oi,
+    sky e slugs de OPS_PAISES, incluindo a forma .NOS.pt.
+    Devolve None perante outro padrão."""
+    baixo = (cid or "").lower()
+    for op in _OPS_ENTRADA_PT:
+        marca = f".{op}.pt"
+        if baixo.endswith(marca) and len(cid) > len(marca):
+            return cid[: -len(marca)] + ".pt"
+    for op in _OPS_ENTRADA_BR:
+        marca = f".{op}.br"
+        if baixo.endswith(marca) and len(cid) > len(marca):
+            return cid[: -len(marca)] + ".br"
+    for slug, cfg in OPS_PAISES.items():
+        marca = f".{slug}{cfg['sufixo']}"
+        if baixo.endswith(marca) and len(cid) > len(marca):
+            return cid[: -len(marca)] + cfg["sufixo"]
+    return None
+
+
+def eh_entrada_operadora(cid, canais):
+    """Entrada de operadora restaurada: padrão de operadora
+    com identificador base existente em canais."""
+    base = base_de_entrada_operadora(cid)
+    return base is not None and base in canais
 
 _QUALIDADE = {"hd", "sd", "uhd", "4k", "fhd"}
 _OPERADORAS_SEG = {"vodafone", "nos", "digi", "vivo", "claro", "oi",
@@ -306,8 +347,15 @@ def main():
         exacts[op], mapas[op] = bc.mapa_operadora(op)
     mapa_orig = bc.mapa_original()
 
-    pt_pool = {c: canais[c]["nome"] for c in order if c.endswith(".pt")}
-    br_pool = {c: canais[c]["nome"] for c in order if c.endswith(".br")}
+    # conjuntos base sem entradas de operadora restauradas:
+    # essas entradas são recriadas frescas a partir do
+    # completo da operadora, com a base como referência
+    pt_pool = {c: canais[c]["nome"] for c in order
+               if c.endswith(".pt")
+               and not eh_entrada_operadora(c, canais)}
+    br_pool = {c: canais[c]["nome"] for c in order
+               if c.endswith(".br")
+               and not eh_entrada_operadora(c, canais)}
     op_canais = {}
     op_mapa = {}
     op_sem = {}
@@ -347,7 +395,8 @@ def main():
         oc, _ = bc.ler_canais(caminho_op)
         op_canais[op] = oc
         pool_pais = {c: canais[c]["nome"] for c in order
-                     if c.endswith(cfg["sufixo"])}
+                     if c.endswith(cfg["sufixo"])
+                     and not eh_entrada_operadora(c, canais)}
         op_mapa[op], op_sem[op] = mapear(
             {c: i["nome"] for c, i in oc.items()}, pool_pais)
         op_progs[op] = carregar_programas(caminho_op)
@@ -365,7 +414,6 @@ def main():
     novos_canais = {} # cid -> {nome, url}
     novos_progs = defaultdict(list)
     contagens = Counter()
-    faltas_logos = []
     # inverso base -> operadora cid
     inv = {op: {} for op in OPS_PT + OPS_BR}
     for op in OPS_PT + OPS_BR:
@@ -398,30 +446,41 @@ def main():
                 # técnico original da fonte Vodafone, o endereço
                 # fica o do original; com desenho diferente, o
                 # ficheiro novo fica <nome>.pt.alt.png.
-                # Desenho final: leitura apenas. Sem conversão nem
-                # criação: ficheiro branco guardado, ou ficheiro
-                # principal guardado do mesmo canal, ou endereço
-                # do ficheiro guardado da operadora.
                 caminho = exacts[op].get(ocid)
                 destino = os.path.join(args.branco_pack, base + ".png")
-                ocid_vdf = inv["vodafone"].get(base)
-                principal = (ocid_vdf + ".png") if ocid_vdf else None
-                caminho_principal = (os.path.join(
-                    args.branco_pack, principal) if principal else None)
-                if os.path.exists(destino):
-                    url = RAW + "vodafone/" + base + ".png"
-                elif caminho_principal and os.path.exists(
-                        caminho_principal):
-                    url = RAW + "vodafone/" + principal
+                url = RAW + "vodafone/" + base + ".png"
+                if caminho and not os.path.exists(destino):
+                    sys.path.insert(0, os.environ.get(
+                        "EPG_OP_SCRIPTS", OP_DIR))
+                    from conversao_branco import converter
+                    img, _m, _d = converter(Image.open(caminho).convert("RGBA"))
+                    ocid_vdf = inv["vodafone"].get(base)
+                    principal = (ocid_vdf + ".png") if ocid_vdf else None
+                    caminho_principal = (os.path.join(
+                        args.branco_pack, principal)
+                        if principal else None)
+                    if caminho_principal and os.path.exists(
+                            caminho_principal) and principal != base + ".png":
+                        import io as _io
+                        _buf = _io.BytesIO()
+                        img.save(_buf, format="PNG")
+                        _h_novo = hashlib.sha256(
+                            _buf.getvalue()).hexdigest()
+                        _h_principal = hashlib.sha256(open(
+                            caminho_principal, "rb").read()).hexdigest()
+                        if _h_novo == _h_principal:
+                            url = RAW + "vodafone/" + principal
+                        else:
+                            alt = ocid_vdf + ".alt.png"
+                            destino_alt = os.path.join(
+                                args.branco_pack, alt)
+                            if not os.path.exists(destino_alt):
+                                img.save(destino_alt)
+                            url = RAW + "vodafone/" + alt
+                    else:
+                        img.save(destino)
                 elif caminho:
-                    url = logo_operadora_url(op, ocid)
-                    faltas_logos.append({
-                        "canal_id": base, "nome_exibicao": nome,
-                        "pacote": "vodafone", "pais": "PT",
-                        "ficheiro_esperado": base + ".png",
-                        "guia": "epg.xml.gz",
-                        "razao": "sem ficheiro branco guardado; "
-                                 "endereço da operadora mantido"})
+                    pass
                 else:
                     url = logo_operadora_url(op, ocid)
                 novos_canais[base] = {"nome": nome, "url": url}
@@ -433,18 +492,19 @@ def main():
                 ficheiro = bc.fname_for(base, {})
                 vb_pack = os.path.join(os.path.dirname(args.cores_pack),
                                        "vivo-branco")
+                os.makedirs(vb_pack, exist_ok=True)
                 destino = os.path.join(vb_pack, ficheiro)
                 if os.path.exists(destino):
                     url = RAW + "vivo-branco/" + ficheiro
+                elif caminho:
+                    sys.path.insert(0, os.environ.get(
+                    "EPG_OP_SCRIPTS", OP_DIR))
+                    from conversao_branco import converter as _conv
+                    img, _m, _d = _conv(Image.open(caminho).convert("RGBA"))
+                    img.save(destino)
+                    url = RAW + "vivo-branco/" + ficheiro
                 else:
                     url = logo_operadora_url(op, ocid)
-                    faltas_logos.append({
-                        "canal_id": base, "nome_exibicao": nome,
-                        "pacote": "vivo-branco", "pais": "BR",
-                        "ficheiro_esperado": ficheiro,
-                        "guia": "epg.xml.gz",
-                        "razao": "sem ficheiro branco Vivo guardado; "
-                                 "endereço da operadora mantido"})
                 novos_canais[base] = {"nome": nome, "url": url}
                 contagens["principais_novos_br"] += 1
             novos_progs[base] = list(op_progs[op].get(ocid, []))
@@ -458,8 +518,14 @@ def main():
         for ocid in op_canais[op]:
             base = base_de(op, ocid)
             novo_id = base[: -len(sufixo)] + f".{op}" + sufixo
-            if novo_id in canais or novo_id in entradas_op:
+            if novo_id in entradas_op:
                 continue
+            # identificador pré-existente em canais é entrada
+            # restaurada: o registo fresco substitui os
+            # programas restaurados, com marcação para não
+            # duplicar o canal em todos_canais nem escrever
+            # os programas restaurados na passagem base
+            preexistente = novo_id in canais
             nome_base = (canais.get(base) or novos_canais.get(base) or
                          {"nome": op_canais[op][ocid]["nome"]})["nome"]
             # Correcção: nome de exibição só
@@ -468,8 +534,11 @@ def main():
             entradas_op[novo_id] = {
                 "nome": nome_base,
                 "url": logo_operadora_url(op, ocid),
-                "op": op, "base": base, "ocid": ocid}
+                "op": op, "base": base, "ocid": ocid,
+                "preexistente": preexistente}
             contagens[f"entradas_{op}"] += 1
+            if preexistente:
+                contagens["entradas_preexistentes"] += 1
 
     # Entradas genéricas dos países novos: identificador
     # técnico base.<slug><sufixo>, logótipo a cores próprio da
@@ -487,13 +556,21 @@ def main():
                 continue
             novo_id = base[: -len(sufixo)] + f".{op}" + sufixo \
                 if base.endswith(sufixo) else base + f".{op}"
-            if novo_id in canais or novo_id in entradas_op:
+            if novo_id in entradas_op:
                 continue
+            # mesmo registo fresco perante identificador
+            # pré-existente, com a mesma marcação de não
+            # duplicação das entradas portuguesas e
+            # brasileiras
+            preexistente = novo_id in canais
             entradas_op[novo_id] = {
                 "nome": canais[base]["nome"],
                 "url": logo_operadora_url(op, ocid),
-                "op": op, "base": base, "ocid": ocid}
+                "op": op, "base": base, "ocid": ocid,
+                "preexistente": preexistente}
             contagens[f"entradas_{op}"] += 1
+            if preexistente:
+                contagens["entradas_preexistentes"] += 1
 
     # SIC Replay e SIC Alta Definição: canais NOS sem entrada na
     # grelha NOS recolhida. Por decisão, a predefinida branca é a versão Vodafone
@@ -511,27 +588,46 @@ def main():
         if base not in canais:
             continue
         novo_id = base[:-len(".pt")] + ".NOS.pt"
-        if novo_id in canais or novo_id in entradas_op:
+        if novo_id in entradas_op:
             continue
+        # entrada SIC restaurada com .NOS.pt: registo fresco
+        # com programas_base mantido, sem duplicação do canal
+        # nem dos programas restaurados
+        preexistente_sic = novo_id in canais
         destino_nos = os.path.join(nos_pack, ficheiro_nos)
-        if os.path.exists(destino_nos):
-            url_nos = RAW + "nos/" + ficheiro_nos
-        else:
-            url_nos = ""
-            faltas_logos.append({
-                "canal_id": novo_id,
-                "nome_exibicao": canais[base]["nome"],
-                "pacote": "nos", "pais": "PT",
-                "ficheiro_esperado": ficheiro_nos,
-                "guia": "epg.xml.gz",
-                "razao": "ficheiro em falta na pasta"})
+        if not os.path.exists(destino_nos):
+            os.makedirs(nos_pack, exist_ok=True)
+            criado = False
+            caminho = bc.procurar(mapa_orig, base,
+                                  canais[base]["nome"])
+            if caminho:
+                bc.normalizar(Image.open(caminho)).save(destino_nos)
+                criado = True
+            if not criado:
+                url_fonte = manifest.get(base, {}).get("fonte") or ""
+                if url_fonte.startswith("http"):
+                    try:
+                        bc.normalizar(
+                            fontes.img(url_fonte)).save(destino_nos)
+                        criado = True
+                    except Exception:  # noqa: BLE001
+                        pass
+            if not criado:
+                branco = os.path.join(
+                    args.branco_pack,
+                    manifest.get(base, {}).get("ficheiro", ""))
+                if os.path.exists(branco):
+                    shutil.copyfile(branco, destino_nos)
         entradas_op[novo_id] = {
             "nome": canais[base]["nome"],
-            "url": url_nos,
+            "url": RAW + "nos/" + ficheiro_nos,
             "op": "nos", "base": base, "ocid": base,
-            "programas_base": True}
+            "programas_base": True,
+            "preexistente": preexistente_sic}
         contagens["entradas_nos"] += 1
         contagens["entradas_nos_sic"] += 1
+        if preexistente_sic:
+            contagens["entradas_preexistentes"] += 1
 
     # programação principal PT com prioridade Vodafone
     pt_main_progs = {}
@@ -610,39 +706,65 @@ def main():
         return None
 
     def oficial_cor(cid, nome):
-        # Leitura apenas: endereço do ficheiro guardado no pacote
-        # original perante existência; sem criação nem conversão.
         caminho = bc.procurar(mapa_orig, cid, nome)
         if caminho:
-            return RAW + "original/" + os.path.basename(caminho), \
-                "cores-original"
-        raise ValueError("sem ficheiro guardado no pacote original")
+            return bc.normalizar(Image.open(caminho)), "cores-original"
+        url = fonte_url(cid)
+        if url:
+            return bc.normalizar(fontes.img(url)), "cores-fonte"
+        raise ValueError("sem fonte oficial a cores")
 
     used = {}
     icones = {}
     origens = Counter()
     falhas = []
-    # Sem pré-recolha nem descarregamento: a construção diária lê
-    # apenas os ficheiros guardados nas pastas.
+    # pré-recolha paralela
+    urls = {fonte_url(c) for c in order if c not in pluto_ids}
+    urls.discard(None)
+    from concurrent.futures import ThreadPoolExecutor
+    def _baixar(u):
+        try:
+            fontes.img(u)
+        except Exception:
+            pass
+    with ThreadPoolExecutor(max_workers=16) as ex:
+        list(ex.map(_baixar, urls))
+
     vivo_branco_pack = os.path.join(os.path.dirname(args.cores_pack),
                                     "vivo-branco")
+    os.makedirs(vivo_branco_pack, exist_ok=True)
+    sys.path.insert(0, os.environ.get(
+                    "EPG_OP_SCRIPTS", OP_DIR))
+    from conversao_branco import converter as converter_branco
 
     def vivo_branco(cid, nome):
-        """Endereço do branco Vivo guardado. Perante ficheiro em
-        falta levanta ValueError e o chamador mantém o endereço
-        actual do canal, com a falta registada: nenhuma conversão
-        é feita na construção diária."""
+        """Versão branca e monocromática da Vivo para a entrada
+        base brasileira: conversão do logótipo a cores da Vivo
+        quando existe; senão do oficial a cores do canal."""
         ficheiro = bc.fname_for(cid, {})
         destino = os.path.join(vivo_branco_pack, ficheiro)
         if os.path.exists(destino):
-            return RAW + "vivo-branco/" + ficheiro, \
-                "vivo-branco-existente"
-        faltas_logos.append({
-            "canal_id": cid, "nome_exibicao": nome,
-            "pacote": "vivo-branco", "pais": "BR",
-            "ficheiro_esperado": ficheiro, "guia": "epg.xml.gz",
-            "razao": "ficheiro em falta na pasta"})
-        raise ValueError("sem ficheiro branco Vivo guardado")
+            return RAW + "vivo-branco/" + ficheiro, "vivo-branco-existente"
+        ocid_v = inv["vivo"].get(cid)
+        caminho = exacts["vivo"].get(ocid_v) if ocid_v else None
+        if caminho:
+            src = Image.open(caminho).convert("RGBA")
+            origem = "vivo-branco"
+        else:
+            caminho2 = bc.procurar(mapa_orig, cid, nome)
+            if caminho2:
+                src = Image.open(caminho2).convert("RGBA")
+            else:
+                url = fonte_url(cid)
+                if not url:
+                    raise ValueError("sem fonte para branco Vivo")
+                src = fontes.img(url)
+            origem = "vivo-branco-fonte-oficial"
+        img, _m, _d = converter_branco(src)
+        if img is None or not bc.margem_ok(img):
+            raise ValueError("conversão branca Vivo sem margem")
+        img.save(destino)
+        return RAW + "vivo-branco/" + ficheiro, origem
 
     # Nomes dos ficheiros Pluto TV pelo nome do canal e código do
     # país: no EPG único, os ícones
@@ -729,12 +851,24 @@ def main():
 
     # escrita
     todos_canais = []
+    _pos_canal = {}
     for cid in order:
+        _pos_canal[cid] = len(todos_canais)
         todos_canais.append((cid, canais[cid]["nome"], icones[cid]))
     for cid, info in novos_canais.items():
-        todos_canais.append((cid, info["nome"], info["url"]))
+        if cid not in _pos_canal:
+            _pos_canal[cid] = len(todos_canais)
+            todos_canais.append((cid, info["nome"], info["url"]))
     for cid, info in entradas_op.items():
-        todos_canais.append((cid, info["nome"], info["url"]))
+        if info.get("preexistente") and cid in _pos_canal:
+            # canal já presente pela entrada restaurada:
+            # fica uma só entrada, com nome e logótipo
+            # frescos da operadora
+            todos_canais[_pos_canal[cid]] = (
+                cid, info["nome"], info["url"])
+        elif cid not in _pos_canal:
+            _pos_canal[cid] = len(todos_canais)
+            todos_canais.append((cid, info["nome"], info["url"]))
 
     def xml_canal(cid, nome, url):
         el = ET.Element("channel", {"id": cid})
@@ -755,7 +889,457 @@ def main():
         el = ET.fromstring(xml_bytes)
         if novo_cid is not None:
             el.set("channel", novo_cid)
+        # _fundir_unico fica definido abaixo, antes da
+        # escrita: preenche o resumo em falta a partir de
+        # entrada equivalente do mesmo canal
+        _fundir_unico(el, novo_cid or el.get("channel"))
         return ET.tostring(_sem_espacos(el), encoding="utf-8")
+
+    # Fusão de segurança na escrita das entradas de
+    # operadora: programa da operadora sem resumo procura
+    # na entrada base, em pt_main_progs ou br_main_progs, o
+    # mesmo início e título normalizado, ou o mesmo início
+    # e fim, e copia o resumo e as categorias e créditos
+    # em falta, sem alterar horário, título nem canal.
+    _indice_base_cache = {}
+
+    def _titulos_norm(el):
+        return {norm(t.text or "") for t in el.findall("title")
+                if (t.text or "").strip()}
+
+    def _indice_base(base):
+        if base in _indice_base_cache:
+            return _indice_base_cache[base]
+        if base.endswith(".pt"):
+            fonte = pt_main_progs.get(base, [])
+        elif base.endswith(".br"):
+            fonte = br_main_progs.get(base, [])
+        else:
+            fonte = []
+        por_inicio = defaultdict(list)
+        for (_s, _e, _xml) in fonte:
+            try:
+                _el = ET.fromstring(_xml)
+            except ET.ParseError:
+                continue
+            por_inicio[_el.get("start") or ""].append(
+                (_el.get("stop") or "", _titulos_norm(_el), _el))
+        _indice_base_cache[base] = por_inicio
+        return por_inicio
+
+    def _sem_resumo(el):
+        descs = el.findall("desc")
+        return not descs or all(
+            not (d.text or "").strip() for d in descs)
+
+    def _pos_apos_titulos(el):
+        pos = 0
+        for i, filho in enumerate(list(el)):
+            if filho.tag in ("title", "sub-title"):
+                pos = i + 1
+        return pos
+
+    def fundir_resumo(xml_bytes, base):
+        """Cópia de resumo, categorias e créditos em falta
+        a partir do programa correspondente da entrada
+        base. Devolve (xml_bytes, fundido)."""
+        try:
+            el = ET.fromstring(xml_bytes)
+        except ET.ParseError:
+            return xml_bytes, False
+        if not _sem_resumo(el):
+            return xml_bytes, False
+        candidatos = _indice_base(base).get(
+            el.get("start") or "", [])
+        if not candidatos:
+            return xml_bytes, False
+        titulos = _titulos_norm(el)
+        fim = el.get("stop") or ""
+        correspondente = None
+        for (_fim, _titulos, _el) in candidatos:
+            if titulos and titulos & _titulos:
+                correspondente = _el
+                break
+        if correspondente is None:
+            for (_fim, _titulos, _el) in candidatos:
+                if fim and _fim == fim:
+                    correspondente = _el
+                    break
+        if correspondente is None:
+            return xml_bytes, False
+        descs_base = [d for d in correspondente.findall("desc")
+                      if (d.text or "").strip()]
+        if not descs_base:
+            return xml_bytes, False
+        for d in el.findall("desc"):
+            el.remove(d)
+        pos = _pos_apos_titulos(el)
+        for d in descs_base:
+            el.insert(pos, copy.deepcopy(d))
+            pos += 1
+        cats_existentes = {
+            ((c.text or "").strip(), c.get("lang") or "")
+            for c in el.findall("category")}
+        for c in correspondente.findall("category"):
+            chave = ((c.text or "").strip(),
+                     c.get("lang") or "")
+            if chave not in cats_existentes:
+                el.insert(pos, copy.deepcopy(c))
+                pos += 1
+                cats_existentes.add(chave)
+        creditos_base = correspondente.find("credits")
+        if creditos_base is not None:
+            creditos = el.find("credits")
+            if creditos is None:
+                el.insert(pos, copy.deepcopy(creditos_base))
+            else:
+                existentes = {
+                    (f.tag, (f.text or "").strip())
+                    for f in list(creditos)}
+                for f in list(creditos_base):
+                    chave = (f.tag, (f.text or "").strip())
+                    if chave not in existentes:
+                        creditos.append(copy.deepcopy(f))
+                        existentes.add(chave)
+        return ET.tostring(el, encoding="utf-8"), True
+
+    # Fusão de resumos entre entradas equivalentes do mesmo
+    # canal no EPG único, em todos os países: entradas
+    # duplicadas do mesmo canal (base, numeradas de grelha e
+    # de operadora) partilham o resumo do programa
+    # correspondente. Equivalência por chave principal de
+    # identificador e por entrada de operadora ligada à
+    # base; candidatas por nome e por tronco sem número
+    # final só ficam equivalentes com programas partilhados
+    # verificados. Correspondência verificada programa a
+    # programa: mesmo grupo de canal equivalente, título
+    # normalizado igual e instante de início igual com
+    # conversão de fuso; perante vários dadores, prefere-se
+    # o de fim igual e resumo mais longo. A versão sem
+    # resumo recebe a cópia do resumo da versão enriquecida,
+    # sem texto inventado e sem alterar horários, títulos
+    # nem canais. Casos provados: Sky.Uno.+..it recebe de
+    # Sky.Uno.+.it e Rai1.it recebe de Rai.1.HD..101.it nos
+    # boletins sem resumo da entrada base.
+    from datetime import datetime as _dt_fusao
+    from datetime import timezone as _tz_fusao
+
+    _OPS_SEG_FUSAO = _OPERADORAS_SEG | set(OPS_PAISES) | {
+        "nos", "digi", "vivo", "claro", "oi", "sky",
+        "vodafone"}
+    _DESC_SEM_VALOR = {
+        "seminformacao", "semdescricao", "nodescription",
+        "noinformationavailable", "informacaonaodisponibilizada"}
+
+    def _pais_cid(cid):
+        partes = (cid or "").split("@", 1)[0].split(".")
+        if partes and partes[-1].lower() in _PAISES_SEG:
+            return partes[-1].lower()
+        return ""
+
+    def _segmentos_id(cid):
+        partes = [p for p in (cid or "").split("@", 1)[0].split(".")
+                  if p]
+        while partes and partes[-1].lower() in _PAISES_SEG:
+            partes.pop()
+        return [p for p in partes
+                if p.lower() not in _QUALIDADE
+                and p.lower() not in _OPS_SEG_FUSAO]
+
+    def _juntar_segmentos(partes):
+        return "".join(
+            re.sub(r"[^a-z0-9+]", "", p.lower()) for p in partes)
+
+    def _chave_id(cid):
+        # chave principal: números mantidos; segmentos
+        # vazios, qualidade, operadora e país fora. Igualdade
+        # nesta chave é o mesmo canal com outra grafia de
+        # identificador, como Sky.Uno.+..it e Sky.Uno.+.it
+        return _juntar_segmentos(_segmentos_id(cid))
+
+    def _chave_id_tronco(cid):
+        # chave candidata: número final fora, para
+        # Rai.1.HD..101.it candidatar-se a Rai1.it. Só vira
+        # equivalência com verificação de programas
+        # partilhados, para TNT Sports 1 e TNT Sports 2 e
+        # Sky Sport 251 e Sky Sport 252 ficarem distintos
+        partes = _segmentos_id(cid)
+        if len(partes) >= 2 and partes[-1].isdigit():
+            partes = partes[:-1]
+        return _juntar_segmentos(partes)
+
+    def _chave_nome(cid, nome):
+        # nome cru normalizado, sem retirar marcas de
+        # empresa: São Paulo/SP AMC e São Paulo/SP Band
+        # ficam distintos. O sinal + distingue o canal
+        # desfasado (Sky Uno +) do directo (Sky Uno)
+        chave = norm(nome)
+        if "+" in (nome or "") or "+" in (cid or ""):
+            chave += "+"
+        return chave
+
+    def _chave_nome_tronco(cid, nome):
+        # nome candidato sem o número final, para
+        # Rai 1 HD 101 candidatar-se a Rai1
+        tokens = [t for t in re.split(
+            r"[^A-Za-zÀ-ÿ0-9+]+", nome or "") if t]
+        if len(tokens) >= 2 and tokens[-1].isdigit():
+            tokens = tokens[:-1]
+        chave = norm(" ".join(tokens))
+        if "+" in (nome or "") or "+" in (cid or ""):
+            chave += "+"
+        return chave
+
+    def _raiz_em(pai, cid):
+        pai.setdefault(cid, cid)
+        raiz = cid
+        while pai[raiz] != raiz:
+            raiz = pai[raiz]
+        while pai[cid] != raiz:
+            pai[cid], cid = raiz, pai[cid]
+        return raiz
+
+    def _unir_em(pai, a, b):
+        ra, rb = _raiz_em(pai, a), _raiz_em(pai, b)
+        if ra != rb:
+            pai[max(ra, rb)] = min(ra, rb)
+
+    _pai_fusao = {}
+    _pai_cand = {}
+
+    def _unir_fusao(a, b):
+        _unir_em(_pai_fusao, a, b)
+        _unir_em(_pai_cand, a, b)
+
+    _nomes_fusao = {}
+    for _cid, _nome, _url in todos_canais:
+        _nomes_fusao[_cid] = _nome
+    _por_chave_id = defaultdict(list)
+    _por_chave_cand = defaultdict(list)
+    for _cid, _nome in _nomes_fusao.items():
+        _pais = _pais_cid(_cid)
+        _kid = _chave_id(_cid)
+        if _kid:
+            _por_chave_id[(_pais, _kid)].append(_cid)
+        for _chave in ((_pais, "nome",
+                        _chave_nome(_cid, _nome)),
+                       (_pais, "tronco-id",
+                        _chave_id_tronco(_cid)),
+                       (_pais, "tronco-nome",
+                        _chave_nome_tronco(_cid, _nome))):
+            if _chave[2]:
+                _por_chave_cand[_chave].append(_cid)
+    for _cids in _por_chave_id.values():
+        for _cid in _cids[1:]:
+            _unir_fusao(_cids[0], _cid)
+    for _novo_id, _info in entradas_op.items():
+        if _info.get("base") in _nomes_fusao:
+            _unir_fusao(_novo_id, _info["base"])
+    for _cids in _por_chave_cand.values():
+        for _cid in _cids[1:]:
+            _unir_em(_pai_cand, _cids[0], _cid)
+    _componentes_cand = defaultdict(list)
+    for _cid in _nomes_fusao:
+        _componentes_cand[_raiz_em(_pai_cand, _cid)].append(_cid)
+    _candidatos = {c for v in _componentes_cand.values()
+                   if len(v) >= 2 for c in v}
+
+    def _instante_fusao(txt):
+        txt = (txt or "").strip()
+        if not txt:
+            return None
+        try:
+            return int(_dt_fusao.strptime(
+                txt, "%Y%m%d%H%M%S %z").timestamp())
+        except Exception:
+            pass
+        try:
+            return int(_dt_fusao.strptime(
+                txt[:14], "%Y%m%d%H%M%S").replace(
+                    tzinfo=_tz_fusao.utc).timestamp())
+        except Exception:
+            return None
+
+    def _titulo_norm_fusao(el):
+        t = el.find("title")
+        return norm(t.text or "") if t is not None else ""
+
+    # (raiz, título normalizado, início) -> dadores
+    # (fim, -comprimento, cid, [desc em bytes])
+    _dadores = defaultdict(list)
+
+    def _registar_dador(el, raiz, cid_dador):
+        descs = [d for d in el.findall("desc")
+                 if (d.text or "").strip()
+                 and norm(d.text) not in _DESC_SEM_VALOR]
+        if not descs:
+            return
+        titulo = _titulo_norm_fusao(el)
+        inicio = _instante_fusao(el.get("start"))
+        if not titulo or inicio is None:
+            return
+        fim = _instante_fusao(el.get("stop"))
+        comp = sum(len((d.text or "").strip()) for d in descs)
+        _dadores[(raiz, titulo, inicio)].append(
+            (fim, -comp, cid_dador,
+             [ET.tostring(d, encoding="utf-8") for d in descs]))
+
+    def _registar_lista(progs, raiz, cid_dador):
+        if raiz is None:
+            return
+        for (_s, _e, _xml) in progs:
+            try:
+                _el = ET.fromstring(_xml)
+            except ET.ParseError:
+                continue
+            _registar_dador(_el, raiz, cid_dador)
+
+    # verificação das candidatas: duas entradas candidatas
+    # só ficam equivalentes com programas partilhados de
+    # título normalizado e instante iguais em número e
+    # proporção bastantes. Sem programas de um dos lados,
+    # não há verificação e não há equivalência candidata
+    _assinaturas = defaultdict(set)
+
+    def _assinar_lista(progs, cid):
+        if cid not in _candidatos:
+            return
+        for (_s, _e, _xml) in progs:
+            try:
+                _el = ET.fromstring(_xml)
+            except ET.ParseError:
+                continue
+            _titulo = _titulo_norm_fusao(_el)
+            _inicio = _instante_fusao(_el.get("start"))
+            if _titulo and _inicio is not None:
+                _assinaturas[cid].add((_titulo, _inicio))
+
+    _base_candidatos = {}
+    _alvo_cand = {c for c in _candidatos if c in canais}
+    if _alvo_cand:
+        _base_candidatos = carregar_programas(args.epg, _alvo_cand)
+        for _cid, _progs in _base_candidatos.items():
+            _assinar_lista(_progs, _cid)
+    for _bcid, _progs in pt_main_progs.items():
+        _assinar_lista(_progs, _bcid)
+    for _bcid, _progs in br_main_progs.items():
+        _assinar_lista(_progs, _bcid)
+    for _cid, _progs in novos_progs.items():
+        _assinar_lista(_progs, _cid)
+    for _novo_id, _info in entradas_op.items():
+        if _info.get("programas_base"):
+            continue
+        _assinar_lista(
+            op_progs[_info["op"]].get(_info["ocid"], []), _novo_id)
+
+    def _equivalentes_verificados(a, b, partilhados):
+        menor = min(len(_assinaturas.get(a, ())),
+                    len(_assinaturas.get(b, ())))
+        if menor <= 0:
+            return False
+        if menor <= 2:
+            # assinaturas mínimas: todos os programas
+            # partilhados e pelo menos um título com
+            # substância, para títulos genéricos sozinhos
+            # não ligarem canais distintos; TG1 ao lado de
+            # Che tempo fa continua a verificar Rai 1
+            titulos = {t for (t, _i) in
+                       _assinaturas[a] & _assinaturas[b]}
+            return partilhados == menor and any(
+                len(t) >= 5 for t in titulos)
+        if menor < 12:
+            return partilhados >= 2 and partilhados * 2 >= menor
+        # limiar de 10%: RaiStoria.it e Rai.Storia..5054.it
+        # partilham 21 de 148 programas (14%) com grelhas de
+        # granularidade distinta entre fontes; canais
+        # distintos da mesma família, como TNT Sports 1 e
+        # 2, ficam abaixo por títulos de eventos diferentes
+        return partilhados >= 3 and partilhados * 10 >= menor
+
+    _ligacoes_verificadas = 0
+    for _componente in _componentes_cand.values():
+        if len(_componente) < 2:
+            continue
+        _indice_pares = defaultdict(list)
+        for _cid in _componente:
+            for _chave_prog in _assinaturas.get(_cid, ()):
+                _indice_pares[_chave_prog].append(_cid)
+        _contagem_pares = Counter()
+        for _cids_prog in _indice_pares.values():
+            if len(_cids_prog) < 2:
+                continue
+            _ordenados = sorted(set(_cids_prog))
+            for _i in range(len(_ordenados)):
+                for _j in range(_i + 1, len(_ordenados)):
+                    _contagem_pares[(_ordenados[_i],
+                                     _ordenados[_j])] += 1
+        for (_a, _b), _partilhados in _contagem_pares.items():
+            if _equivalentes_verificados(_a, _b, _partilhados):
+                _unir_em(_pai_fusao, _a, _b)
+                _ligacoes_verificadas += 1
+    _grupos_fusao = defaultdict(list)
+    for _cid in _nomes_fusao:
+        _grupos_fusao[_raiz_em(_pai_fusao, _cid)].append(_cid)
+    _grupo_por_cid = {}
+    for _raiz, _cids in _grupos_fusao.items():
+        if len(_cids) >= 2:
+            for _cid in _cids:
+                _grupo_por_cid[_cid] = _raiz
+    print(f"fusão único: "
+          f"{sum(1 for v in _grupos_fusao.values() if len(v) >= 2)} "
+          f"grupos com duplicados, {len(_grupo_por_cid)} canais, "
+          f"{_ligacoes_verificadas} ligações verificadas",
+          flush=True)
+
+    # dadores da base: programas dos canais em grupos com
+    # duplicados, incluindo as entradas numeradas de grelha;
+    # a leitura de candidatas já traz esses programas
+    for _cid, _progs in _base_candidatos.items():
+        if _cid in _grupo_por_cid:
+            _registar_lista(_progs, _grupo_por_cid[_cid], _cid)
+    for _bcid, _progs in pt_main_progs.items():
+        _registar_lista(_progs, _grupo_por_cid.get(_bcid), _bcid)
+    for _bcid, _progs in br_main_progs.items():
+        _registar_lista(_progs, _grupo_por_cid.get(_bcid), _bcid)
+    for _cid, _progs in novos_progs.items():
+        _registar_lista(_progs, _grupo_por_cid.get(_cid), _cid)
+    for _novo_id, _info in entradas_op.items():
+        if _info.get("programas_base"):
+            continue
+        _registar_lista(
+            op_progs[_info["op"]].get(_info["ocid"], []),
+            _grupo_por_cid.get(_novo_id), _novo_id)
+
+    _fusao_unico_contagens = Counter()
+
+    def _fundir_unico(el, cid):
+        raiz = _grupo_por_cid.get(cid)
+        if raiz is None or not _sem_resumo(el):
+            return False
+        titulo = _titulo_norm_fusao(el)
+        inicio = _instante_fusao(el.get("start"))
+        if not titulo or inicio is None:
+            return False
+        candidatos = _dadores.get((raiz, titulo, inicio))
+        if not candidatos:
+            return False
+        fim = _instante_fusao(el.get("stop"))
+        # fim igual primeiro; depois resumo mais longo
+        candidatos = sorted(
+            candidatos,
+            key=lambda c: (0 if (fim is not None and c[0] == fim)
+                           else 1, c[1], c[2]))
+        _fim_d, _neg, _cid_d, descs = candidatos[0]
+        for d in el.findall("desc"):
+            el.remove(d)
+        pos = _pos_apos_titulos(el)
+        for d_bytes in descs:
+            el.insert(pos, ET.fromstring(d_bytes))
+            pos += 1
+        _fusao_unico_contagens[cid] += 1
+        _fusao_unico_contagens["_total"] += 1
+        return True
+    # fim da fusão de resumos entre entradas equivalentes
 
     total_progs = 0
     with gzip.open(args.out, "wb") as fout:
@@ -768,8 +1352,14 @@ def main():
                 if el.tag == "programme":
                     reparar_stop(el)
                     cid = el.get("channel")
+                    # entradas de operadora recriadas frescas
+                    # não escrevem os programas restaurados
+                    # nesta passagem: a escrita fresca da
+                    # operadora substitui-os por completo
                     if cid not in pt_pool and cid not in br_pool \
-                            and cid not in pools_activos:
+                            and cid not in pools_activos \
+                            and cid not in entradas_op:
+                        _fundir_unico(el, cid)
                         fout.write(ET.tostring(_sem_espacos(el), encoding="utf-8") + b"\n")
                         total_progs += 1
                     el.clear()
@@ -797,6 +1387,11 @@ def main():
             else:
                 fonte_progs = op_progs[info["op"]].get(info["ocid"], [])
             for (_s, _e, xml) in fonte_progs:
+                if not info.get("programas_base"):
+                    xml, _fundido = fundir_resumo(
+                        xml, info["base"])
+                    if _fundido:
+                        contagens["fusao_resumos"] += 1
                 fout.write(xml_prog(xml, novo_id) + b"\n")
                 total_progs += 1
         fout.write(b"</tv>\n")
@@ -808,12 +1403,26 @@ def main():
         "entradas_por_operadora": {op: contagens[f"entradas_{op}"]
                                    for op in ("nos", "digi", "claro",
                                               "oi", "sky")},
+        "entradas_preexistentes": contagens[
+            "entradas_preexistentes"],
+        "fusao_resumos": contagens["fusao_resumos"],
+        "fusao_unico": {
+            "grupos_com_duplicados": sum(
+                1 for v in _grupos_fusao.values() if len(v) >= 2),
+            "canais_em_grupos": len(_grupo_por_cid),
+            "ligacoes_verificadas": _ligacoes_verificadas,
+            "programas_preenchidos": _fusao_unico_contagens[
+                "_total"],
+            "por_canal": {
+                c: n for c, n in sorted(
+                    _fusao_unico_contagens.items())
+                if c != "_total"},
+        },
         "principais_pt_por_fonte": dict(fonte_pt),
         "principais_br_por_fonte": dict(fonte_br),
         "principais_novos_pt": contagens["principais_novos_pt"],
         "principais_novos_br": contagens["principais_novos_br"],
         "origens_icones": dict(origens),
-        "faltas_logos": faltas_logos,
         "pluto_canais": len(pluto_ids),
         "falhas": falhas,
         "sem_mapa": {op: op_sem[op] for op in OPS_PT + OPS_BR},

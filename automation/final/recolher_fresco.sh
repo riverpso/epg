@@ -121,6 +121,146 @@ grab us-thesportplus-com us-thesportplus-com.channels.xml guide-us-thesportplus-
 wait
 echo "=== us por sitio terminado $(date -u +%H:%M:%S) ===" | tee -a "$LOGD/recolhas.log"
 
+# --- verificação US Pluto (frente F): início ---
+# Verificação da recolha Pluto US: regista os canais sem
+# programas reais (só programa de preenchimento ou sem
+# programas) e, perante canais nessa situação, repete a
+# recolha uma vez com fusão por substituição de canal: os
+# programas da repetição substituem os do canal na guia
+# principal apenas perante programas reais na repetição.
+verificar_us_pluto() {
+  local guia="guides/guide-us-pluto-tv.xml"
+  local verif="$REC/us-pluto-verificacao.json"
+  if [ ! -f "$guia" ]; then
+    echo "us-pluto verificacao: guia ausente" | tee -a "$LOGD/recolhas.log"
+    python3 -c "
+import json,sys
+json.dump({'guia':'guide-us-pluto-tv.xml','erro':'guia ausente','canais_sem_programas_reais':[]},open(sys.argv[1],'w'),ensure_ascii=False,indent=1)
+" "$verif"
+    return 0
+  fi
+  local sem_reais
+  sem_reais=$(python3 - "$guia" "$verif" <<'PYEOF'
+import json, re, sys
+import xml.etree.ElementTree as ET
+from datetime import datetime
+TITULOS = {"Channel No Longer Available", "Canal no disponible", "Pck Preview",
+           "COMUNICADO IMPORTANTE", "Canal Não Disponível",
+           "Informação Não Disponibilizada Pelo Canal"}
+def norm(s):
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", (s or "").lower())).strip()
+def dt(s):
+    try:
+        return datetime.strptime((s or "")[:14], "%Y%m%d%H%M%S")
+    except Exception:
+        return None
+def reais_por_canal(path):
+    root = ET.parse(path).getroot()
+    displays = {c.get("id"): (c.findtext("display-name") or "") for c in root.findall("channel")}
+    reais = {cid: 0 for cid in displays}
+    total = 0
+    for pr in root.findall("programme"):
+        total += 1
+        cid = pr.get("channel")
+        titulo = (pr.findtext("title") or "").strip()
+        desc = pr.find("desc")
+        desc_txt = norm(desc.text if desc is not None else "")
+        fill = titulo in TITULOS
+        if not fill and desc_txt in ("no info available", "no information available"):
+            s, e = dt(pr.get("start")), dt(pr.get("stop"))
+            longo = bool(s and e and (e - s).total_seconds() >= 24 * 3600)
+            fill = longo or norm(titulo) == norm(displays.get(cid, ""))
+        if not fill:
+            reais[cid] = reais.get(cid, 0) + 1
+    return displays, reais, total
+guia, verif = sys.argv[1], sys.argv[2]
+displays, reais, total = reais_por_canal(guia)
+sem = sorted(cid for cid, n in reais.items() if n == 0)
+json.dump({"guia": "guide-us-pluto-tv.xml", "canais": len(displays),
+           "programas": total, "programas_reais": sum(reais.values()),
+           "canais_sem_programas_reais": sem, "repeticao": False},
+          open(verif, "w"), ensure_ascii=False, indent=1)
+print(len(sem))
+PYEOF
+)
+  echo "us-pluto verificacao: canais sem programas reais=$sem_reais" | tee -a "$LOGD/recolhas.log"
+  if [ "$sem_reais" != "" ] && [ "$sem_reais" -gt 0 ] 2>/dev/null; then
+    grab us-pluto-tv-repeticao us-pluto-tv.channels.xml guide-us-pluto-tv-repeticao.xml --maxConnections=5 --delay=100 --timeout=45000
+    if [ -f guides/guide-us-pluto-tv-repeticao.xml ]; then
+      python3 - "$guia" guides/guide-us-pluto-tv-repeticao.xml "$verif" <<'PYEOF' | tee -a "$LOGD/recolhas.log"
+import copy, json, re, sys
+import xml.etree.ElementTree as ET
+from datetime import datetime
+TITULOS = {"Channel No Longer Available", "Canal no disponible", "Pck Preview",
+           "COMUNICADO IMPORTANTE", "Canal Não Disponível",
+           "Informação Não Disponibilizada Pelo Canal"}
+def norm(s):
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", (s or "").lower())).strip()
+def dt(s):
+    try:
+        return datetime.strptime((s or "")[:14], "%Y%m%d%H%M%S")
+    except Exception:
+        return None
+def eh_real(pr, displays):
+    titulo = (pr.findtext("title") or "").strip()
+    if titulo in TITULOS:
+        return False
+    desc = pr.find("desc")
+    if norm(desc.text if desc is not None else "") in ("no info available", "no information available"):
+        s, e = dt(pr.get("start")), dt(pr.get("stop"))
+        longo = bool(s and e and (e - s).total_seconds() >= 24 * 3600)
+        if longo or norm(titulo) == norm(displays.get(pr.get("channel"), "")):
+            return False
+    return True
+guia, repeticao, verif = sys.argv[1], sys.argv[2], sys.argv[3]
+main = ET.parse(guia); mroot = main.getroot()
+rep = ET.parse(repeticao).getroot()
+mdisp = {c.get("id"): (c.findtext("display-name") or "") for c in mroot.findall("channel")}
+rdisp = {c.get("id"): (c.findtext("display-name") or "") for c in rep.findall("channel")}
+rep_progs = {}
+for pr in rep.findall("programme"):
+    rep_progs.setdefault(pr.get("channel"), []).append(pr)
+substituidos = []
+for cid, progs in rep_progs.items():
+    if not any(eh_real(pr, rdisp) for pr in progs):
+        continue
+    for pr in [p for p in mroot.findall("programme") if p.get("channel") == cid]:
+        mroot.remove(pr)
+    if cid not in mdisp:
+        ch = rep.find(f"channel[@id='{cid}']")
+        if ch is not None:
+            mroot.insert(0, copy.deepcopy(ch))
+    for pr in progs:
+        mroot.append(copy.deepcopy(pr))
+    substituidos.append(cid)
+progs = mroot.findall("programme")
+for pr in progs:
+    mroot.remove(pr)
+for pr in sorted(progs, key=lambda p: (p.get("channel") or "", p.get("start") or "")):
+    mroot.append(pr)
+main.write(guia, encoding="utf-8", xml_declaration=True)
+displays = {c.get("id"): (c.findtext("display-name") or "") for c in mroot.findall("channel")}
+reais = {cid: 0 for cid in displays}
+for pr in mroot.findall("programme"):
+    if eh_real(pr, displays):
+        reais[pr.get("channel")] = reais.get(pr.get("channel"), 0) + 1
+sem = sorted(cid for cid, n in reais.items() if n == 0)
+json.dump({"guia": "guide-us-pluto-tv.xml", "canais": len(displays),
+           "programas": len(mroot.findall("programme")),
+           "programas_reais": sum(reais.values()),
+           "canais_sem_programas_reais": sem, "repeticao": True,
+           "canais_substituidos": sorted(substituidos)},
+          open(verif, "w"), ensure_ascii=False, indent=1)
+print(f"us-pluto repeticao: canais substituidos={len(substituidos)} canais sem programas reais={len(sem)}")
+PYEOF
+    fi
+  fi
+  local counts; counts=$(count_progs "$guia")
+  record guide-us-pluto-tv.xml ok "$(echo $counts|awk '{print $1}')" "$(echo $counts|awk '{print $2}')" "verificacao US Pluto: canais sem programas reais registados em us-pluto-verificacao.json"
+}
+# --- verificação US Pluto (frente F): fim ---
+verificar_us_pluto
+
 python3 - <<'PYEOF' > "$LOGD/merge-us.log" 2>&1
 import xml.etree.ElementTree as ET, os
 BASE=os.environ["EPG_IPTV_GUIDES"]

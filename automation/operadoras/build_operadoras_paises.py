@@ -51,6 +51,23 @@ Fontes de programas por operadora:
 - TIMvision pela lista de canais registada (Wikipédia
   italiana/TIM, em grelhas-paises/mapa-paises.json) com programas
   do pool.
+- Locale das fontes (correcção de 19 de Dezembro de 2026): a
+  fonte de programas de cada canal é a do país da operadora com
+  resumo. Perante fonte de país errado (sufixo de país diferente
+  do país do ficheiro com grelha localizada de outro país, como
+  CNN.International.br, TGCOM24.fr e Discovery.br na TIMvision),
+  o mapeamento passa para a fonte do país com resumo e
+  identificador no espaço do país (LOCALE_REMAP). Perante canal
+  localizado sem fonte do país com resumo no pool, a fonte de
+  país errado sai e o canal fica registado como ausência de
+  fonte do país no relatório (LOCALE_SEM_FONTE, campo
+  ausencias_fonte_pais), sem texto inventado. Canais
+  genuinamente estrangeiros e feeds internacionais idênticos
+  mantêm a fonte do canal (avisos_locale regista os sufixos
+  estrangeiros restantes para revisão). Nas operadoras de
+  grelha com recolha fresca do sítio da operadora, programas do
+  pool com sufixo de país estrangeiro não entram perante
+  recolha fresca presente.
 
 Saída intermédia interna: EPG_OP_WORK/epg-<slug>-sem-logos.xml.gz
 (nome intermédio mantido) e EPG_OP_WORK/<slug>-fontes.json. Os
@@ -110,6 +127,192 @@ LANG = {"sky-uk": "en", "virgin-media": "en", "movistar": "es",
         "orange-es": "es", "canal-plus": "fr", "orange-fr": "fr",
         "sky-it": "it", "timvision": "it", "bell": "en",
         "rogers": "en", "directv": "en", "xfinity": "en"}
+
+# País do ficheiro publicado por slug (espaço de identificadores
+# da fonte de programas).
+PAIS = {"sky-uk": "uk", "virgin-media": "uk", "movistar": "es",
+        "orange-es": "es", "canal-plus": "fr", "orange-fr": "fr",
+        "sky-it": "it", "timvision": "it", "bell": "ca",
+        "rogers": "ca", "directv": "us", "xfinity": "us"}
+
+# Correcção de locale de 19 de Dezembro de 2026, com prova por
+# canal no pool publicado dessa data (programas/resumos e língua
+# dos títulos e resumos). LOCALE_REMAP: (slug, pool_id antigo) ->
+# pool_id do país da operadora com resumo (em Bell/Rogers o
+# identificador de saída acompanha o pool_id, como em
+# ca-us.json; na TIMvision o xmltv_id acompanha quando igual ao
+# pool_id antigo). LOCALE_SEM_FONTE: (slug, pool_id antigo) ->
+# fonte removida; canal localizado sem fonte do país com resumo
+# no pool fica registado como ausência de fonte do país.
+# LOCALE_SEM_FONTE_NOMES: (slug, nome da grelha) -> fonte
+# removida, para Bell/Rogers, onde a ausência se regista por
+# nome em ca-us.json (chave fora do mapa).
+LOCALE_REMAP = {
+    ("timvision", "Discovery.br"): "Discovery.Channel.it",
+    ("timvision", "TGCOM24.fr"): "TGCom.it",
+    ("timvision", "CNN.International.br"): "CNN.Intl..it",
+    ("sky-it", "TGCOM24.fr"): "TGCom.it",
+    ("canal-plus", "CNBC.pt"): "CNBC.Europe.fr",
+    ("canal-plus", "Bloomberg.uk"): "Bloomberg.PAN-European.fr",
+    ("orange-fr", "CNBC.pt"): "CNBC.Europe.fr",
+    ("orange-fr", "Bloomberg.TV.us"): "Bloomberg.PAN-European.fr",
+    ("orange-fr", "DW.br"): "DW-TV.fr",
+    ("orange-fr", "E.br"): "E!.Entertainment.fr",
+    ("orange-fr", "Mediaset.Italia.us"):
+        "Mediaset.Italia.-.Europa.e.Africa.it",
+    ("orange-fr", "TV.Correio.br"): "CMTV.HD.pt",
+    ("bell", "Disney.Channel.us"): "Disney.Channel.Canada.ca2",
+    ("bell", "KCPQ131.us"): "KCPQ-DT.ca2",
+    ("rogers", "Disney.Channel.us"): "Disney.Channel.Canada.ca2",
+    ("rogers", "HBO.2.br"): "HBO.Canada.West.ca2",
+    ("rogers", "TGCOM24.fr"): "TGCom.it",
+    ("rogers", "Rai.News.24.us"): "Rai.News.24..508.it",
+    ("rogers", "Rai.Premium.us"): "Rai.Premium..5025.it",
+    ("rogers", "FailArmy.us"): "62bdb5500c21270007218ce1.ca",
+    ("rogers", "KCPQ131.us"): "KCPQ-DT.ca2",
+    ("rogers", "ATN.Cricket.Plus.us"): "Willow.us",
+}
+LOCALE_SEM_FONTE = {
+    ("timvision", "Discovery.Turbo.br"): "Discovery.Turbo.br",
+    ("sky-it", "Discovery.Turbo.br"): "Discovery.Turbo.br",
+    ("sky-it", "DAZN.3.es"): "DAZN.3.es",
+    ("sky-it", "DAZN.4.es"): "DAZN.4.es",
+    ("canal-plus", "Eurosport.1.es"): "Eurosport.1.es",
+    ("canal-plus", "Eurosport.2.es"): "Eurosport.2.es",
+    ("canal-plus", "BET.us"): "BET.us",
+    ("canal-plus", "Paramount.Network.us"): "Paramount.Network.us",
+    ("orange-fr", "Disney.Channel.br"): "Disney.Channel.br",
+    ("orange-fr", "EuroChannel.pt"): "EuroChannel.pt",
+    ("orange-fr", "Food.Network.us"): "Food.Network.us",
+    ("orange-fr", "Nat.Geo.uk"): "Nat.Geo.uk",
+    ("orange-fr", "Paramount.Network.us"): "Paramount.Network.us",
+    ("orange-fr", "Stingray.Classica.es"): "Stingray.Classica.es",
+    ("orange-fr", "Travel.Channel.us"): "Travel.Channel.us",
+    ("orange-fr", "TVT.br"): "TVT.br",
+    ("orange-fr", "BET.us"): "BET.us",
+}
+LOCALE_SEM_FONTE_NOMES = {
+    ("bell", "Discovery Science"): "Discovery.Science.uk",
+    ("bell", "Animal Planet"): "Animal.Planet.us",
+    ("bell", "OWN Canada"): "OWN.us",
+    ("bell", "Nickelodeon"): "Nickelodeon.us",
+    ("bell", "MTV"): "MTV.us",
+    ("bell", "BET"): "BET.us",
+    ("bell", "Cooking Channel Canada"): "Cooking.Channel.us",
+    ("bell", "The Paramount Network"): "Paramount.Network.us",
+    ("bell", "CCTV-9 Documentary"): "CGTN.pt",
+    ("bell", "Discovery Velocity"): "MotorTrend.us",
+    ("bell", "Disney Junior English"): "Disney.Junior.us",
+    ("bell", "Disney XD"): "Disney.XD.us",
+    ("bell", "IFC"): "IFC.us",
+    ("bell", "Sundance"): "Sundance.TV.us",
+    ("bell", "Fashion Television Channel"): "Fashion.TV.fr",
+    ("bell", "CCTV-Français"): "CGTN-Français.fr",
+    ("rogers", "AXS TV Canada"): "AXS.TV.us",
+    ("rogers", "Nickelodeon"): "Nickelodeon.us",
+    ("rogers", "OWN"): "OWN.us",
+    ("rogers", "FilmRise Classic TV Canada"): "FilmRise.us",
+    ("rogers", "Zee Cinema Canada"): "Zee.Cinema.uk",
+    ("rogers", "Action"): "Action.fr",
+    ("rogers", "Al Arabiya"): "AL.ARABIYA.fr",
+    ("rogers", "Beijing TV"): "Beijing.TV.fr",
+    ("rogers", "CCTV Entertainment"): "CCTV.YuLe.fr",
+    ("rogers", "CMC TV"): "CMC.fr",
+    ("rogers", "DMC"): "DMC.fr",
+    ("rogers", "DMC Drama"): "DMC.Drama.fr",
+    ("rogers", "Dragon TV"): "Dragon.TV.fr",
+    ("rogers", "Hunan TV"): "Hunan.TV.fr",
+    ("rogers", "LBC International"): "LBC.Sat.fr",
+    ("rogers", "Rotana Cinema"): "Rotana.Cinema.fr",
+    ("rogers", "Rotana Classic"): "Rotana.Classic.fr",
+    ("rogers", "Rotana Kids"): "Rotana.Kids.fr",
+    ("rogers", "ON TV"): "ON.TV.fr",
+    ("rogers", "ART Aflam 2"): "ART.AFLAM.2.fr",
+    ("rogers", "i24 News"): "i24.news.fr",
+}
+
+
+# Fonte removida por nome, para entradas de mapa-paises.json já
+# marcadas via sem-fonte-pais (recon_id null no ficheiro).
+FONTE_REMOVIDA_POR_NOME = {
+    ("timvision", "Discovery Turbo"): "Discovery.Turbo.br",
+    ("sky-it", "Discovery Turbo"): "Discovery.Turbo.br",
+    ("sky-it", "DAZN3"): "DAZN.3.es",
+    ("sky-it", "DAZN4"): "DAZN.4.es",
+    ("canal-plus", "EUROSPORT 1"): "Eurosport.1.es",
+    ("canal-plus", "EUROSPORT 2"): "Eurosport.2.es",
+    ("canal-plus", "BET"): "BET.us",
+    ("canal-plus", "PARAMOUNT NETWORK"): "Paramount.Network.us",
+    ("orange-fr", "DISNEY CHANNEL"): "Disney.Channel.br",
+    ("orange-fr", "EUROCHANNEL"): "EuroChannel.pt",
+    ("orange-fr", "FOOD NETWORK"): "Food.Network.us",
+    ("orange-fr", "NATIONAL GEOGRAPHIC"): "Nat.Geo.uk",
+    ("orange-fr", "PARAMOUNT NETWORK"): "Paramount.Network.us",
+    ("orange-fr", "STINGRAY CLASSICA"): "Stingray.Classica.es",
+    ("orange-fr", "TRAVEL CHANNEL"): "Travel.Channel.us",
+    ("orange-fr", "TVT"): "TVT.br",
+    ("orange-fr", "BET"): "BET.us",
+}
+
+
+def suf_pais(cid):
+    """Sufixo de país de um identificador do pool ou da grelha:
+    último token de país da base (ca2/us2 contam como ca/us;
+    sub-sufixos de operadora como .digi.pt contam como pt)."""
+    base = (cid or "").split("@")[0]
+    m = re.search(r"\.(ca2|us2)$", base)
+    if m:
+        return m.group(1)[:2]
+    m = re.search(r"\.([a-z]{2})$", base)
+    return m.group(1) if m else ""
+
+
+def aplicar_locale(slug, entradas):
+    """Aplica LOCALE_REMAP e LOCALE_SEM_FONTE às entradas e
+    devolve (ausencias, avisos). Ausência: canal localizado sem
+    fonte do país com resumo; pool_id sai e a razão fica
+    registada. Aviso: pool_id com sufixo estrangeiro fora das
+    tabelas (canal genuinamente estrangeiro ou feed
+    internacional idêntico, mantido para revisão)."""
+    ausencias = []
+    avisos = []
+    pais = PAIS.get(slug, "")
+    for e in entradas:
+        pid = e.get("pool_id")
+        chave_nome = (slug, e.get("nome"))
+        if chave_nome in LOCALE_SEM_FONTE_NOMES and \
+                (not pid or pid == LOCALE_SEM_FONTE_NOMES[chave_nome]):
+            e["pool_id"] = None
+            e["via"] = "sem-fonte-pais"
+            e["fonte_removida"] = LOCALE_SEM_FONTE_NOMES[chave_nome]
+            ausencias.append({"canal": e["nome"], "id": e.get("id", ""),
+                              "fonte_removida": e["fonte_removida"]})
+            continue
+        if pid and (slug, pid) in LOCALE_SEM_FONTE:
+            e["pool_id"] = None
+            e["via"] = "sem-fonte-pais"
+            e["fonte_removida"] = LOCALE_SEM_FONTE[(slug, pid)]
+            ausencias.append({"canal": e["nome"], "id": e.get("id", ""),
+                              "fonte_removida": e["fonte_removida"]})
+            continue
+        if e.get("via") == "sem-fonte-pais":
+            if not e.get("fonte_removida"):
+                e["fonte_removida"] = FONTE_REMOVIDA_POR_NOME.get(
+                    chave_nome, "")
+            ausencias.append({"canal": e["nome"], "id": e.get("id", ""),
+                              "fonte_removida": e["fonte_removida"]})
+            continue
+        if pid and (slug, pid) in LOCALE_REMAP:
+            novo = LOCALE_REMAP[(slug, pid)]
+            if slug in SLUGS_CAUS or \
+                    (slug == "timvision" and e.get("id") == pid):
+                e["id"] = novo
+            e["pool_id"] = novo
+            pid = novo
+        if pid and pais and suf_pais(pid) not in ("", pais):
+            avisos.append({"canal": e["nome"], "id": e.get("id", ""),
+                           "pool_id": pid})
+    return ausencias, avisos
 
 # Guias frescas por operadora (nomes em EPG_IPTV_GUIDES). A recolha
 # da DirecTV já corre como guide-us-directv-com.xml.
@@ -430,10 +633,17 @@ def construir(slug):
         for nome in dados["grelha"]:
             cid = dados["mapa"].get(nome)
             if not cid:
+                via = "sem-correspondencia"
+                fonte_removida = ""
+                if (slug, nome) in LOCALE_SEM_FONTE_NOMES:
+                    via = "sem-fonte-pais"
+                    fonte_removida = \
+                        LOCALE_SEM_FONTE_NOMES[(slug, nome)]
                 entradas.append({"id": "", "nome": nome,
                                  "nome_grelha": nome,
                                  "lang": LANG[slug], "pool_id": None,
-                                 "via": "sem-correspondencia"})
+                                 "via": via,
+                                 "fonte_removida": fonte_removida})
                 continue
             if cid in vistos:
                 continue
@@ -441,6 +651,8 @@ def construir(slug):
             entradas.append({"id": cid, "nome": nome,
                              "nome_grelha": nome, "lang": LANG[slug],
                              "pool_id": cid})
+
+    ausencias_locale, avisos_locale = aplicar_locale(slug, entradas)
 
     cids_pool = {e["pool_id"] for e in entradas if e.get("pool_id")}
     pool_progs, pool_nomes = carregar_pool(cids_pool)
@@ -461,9 +673,17 @@ def construir(slug):
     for e in entradas:
         cid = e["id"]
         if not cid:
-            fora.append({"canal": e["nome"], "id": "",
-                         "razao": "sem xmltv_id nem correspondência "
-                                  "na grelha registada"})
+            if e.get("via") == "sem-fonte-pais":
+                fora.append({"canal": e["nome"], "id": "",
+                             "razao": "sem fonte do país da "
+                                      "operadora com resumo no pool "
+                                      "reconstruído; fonte de país "
+                                      "errado removida "
+                                      f"({e.get('fonte_removida', '')})"})
+            else:
+                fora.append({"canal": e["nome"], "id": "",
+                             "razao": "sem xmltv_id nem correspondência "
+                                      "na grelha registada"})
             continue
         if e.get("via") == "duplicado-xmltv-id":
             fora.append({"canal": e["nome"], "id": cid,
@@ -473,6 +693,11 @@ def construir(slug):
         frescos = list(guias_progs.get(cid, []))
         do_pool = list(pool_progs.get(e["pool_id"], [])) \
             if e.get("pool_id") else []
+        if slug in SLUGS_GRELHA and frescos and do_pool and \
+                suf_pais(e.get("pool_id")) not in ("", PAIS[slug]):
+            # recolha do sítio da operadora presente: programas do
+            # pool com sufixo de país estrangeiro não entram
+            do_pool = []
         if slug == "canal-plus" or slug in SLUGS_GRELHA:
             # pool traz resumos/categorias/créditos completos; a
             # recolha fresca preenche canais e dias sem pool
@@ -513,14 +738,24 @@ def construir(slug):
         if not limpos:
             razao = ("sem programas datados na recolha fresca nem "
                      "no pool reconstruído na janela de 8 dias")
-            if not e.get("pool_id"):
+            if e.get("via") == "sem-fonte-pais":
+                razao = ("sem fonte do país da operadora com resumo "
+                         "no pool reconstruído; fonte de país errado "
+                         f"removida ({e.get('fonte_removida', '')}) "
+                         "e " + razao)
+            elif not e.get("pool_id"):
                 razao = ("sem correspondência no pool reconstruído "
                          "e " + razao)
             fora.append({"canal": e["nome"], "id": cid,
                          "razao": razao})
             continue
-        nome = nome_exibicao(
-            pool_nomes.get(e.get("pool_id") or "") or e["nome"], cid) \
+        nome_pool = pool_nomes.get(e.get("pool_id") or "") or e["nome"]
+        if re.search(r"\d", e["nome"]) and \
+                not re.search(r"\d", nome_pool):
+            # nome do pool sem o número do canal (TGCom por
+            # TGcom24): fica o nome da grelha
+            nome_pool = e["nome"]
+        nome = nome_exibicao(nome_pool, cid) \
             if slug != "timvision" else nome_exibicao(e["nome"], cid)
         canais_finais.append({"id": cid, "nome": nome,
                               "nome_grelha": e["nome_grelha"],
@@ -553,6 +788,8 @@ def construir(slug):
         "com_categoria": stats["com_categoria"],
         "com_creditos": stats["com_creditos"],
         "guias_frescas_usadas": guias_usadas,
+        "ausencias_fonte_pais": ausencias_locale,
+        "avisos_locale": avisos_locale,
         "fonte_por_canal": fonte_por_canal,
         "fontes_contadas": dict(Counter(fonte_por_canal.values())),
         "canais_fora": fora,

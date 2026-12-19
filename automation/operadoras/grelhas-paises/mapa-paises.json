@@ -1757,8 +1757,8 @@
    "xmltv_id": "BET.fr@SD",
    "nome": "BET",
    "lang": "fr",
-   "recon_id": "BET.us",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "#645",
@@ -1781,8 +1781,8 @@
    "xmltv_id": "BloombergTV.us@Europe",
    "nome": "BLOOMBERG TV",
    "lang": "fr",
-   "recon_id": "Bloomberg.uk",
-   "via": "nome"
+   "recon_id": "Bloomberg.PAN-European.fr",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "#893",
@@ -1933,8 +1933,8 @@
    "xmltv_id": "CNBCEurope.uk@SD",
    "nome": "CNBC",
    "lang": "fr",
-   "recon_id": "CNBC.pt",
-   "via": "nome"
+   "recon_id": "CNBC.Europe.fr",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "#480",
@@ -2021,16 +2021,16 @@
    "xmltv_id": "Eurosport1.fr@France",
    "nome": "EUROSPORT 1",
    "lang": "fr",
-   "recon_id": "Eurosport.1.es",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "#436",
    "xmltv_id": "Eurosport2.fr@France",
    "nome": "EUROSPORT 2",
    "lang": "fr",
-   "recon_id": "Eurosport.2.es",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "#635",
@@ -2661,8 +2661,8 @@
    "xmltv_id": "ParamountChannel.fr@SD",
    "nome": "PARAMOUNT NETWORK",
    "lang": "fr",
-   "recon_id": "Paramount.Network.us",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "#294",
@@ -2967,16 +2967,16 @@
    "xmltv_id": "BloombergTV.us@Europe",
    "nome": "BLOOMBERG EUROPE",
    "lang": "en",
-   "recon_id": "Bloomberg.TV.us",
-   "via": "id-base"
+   "recon_id": "Bloomberg.PAN-European.fr",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "51",
    "xmltv_id": "CNBCEurope.uk@SD",
    "nome": "CNBC",
    "lang": "en",
-   "recon_id": "CNBC.pt",
-   "via": "nome"
+   "recon_id": "CNBC.Europe.fr",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "53",
@@ -3927,8 +3927,8 @@
    "xmltv_id": "BET.fr@SD",
    "nome": "BET",
    "lang": "fr",
-   "recon_id": "BET.us",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "90500",
@@ -4271,8 +4271,8 @@
    "xmltv_id": "DisneyChannel.fr@SD",
    "nome": "DISNEY CHANNEL",
    "lang": "fr",
-   "recon_id": "Disney.Channel.br",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "90557",
@@ -4303,16 +4303,16 @@
    "xmltv_id": "DW.de@English",
    "nome": "DEUTSCHE WELLE",
    "lang": "fr",
-   "recon_id": "DW.br",
-   "via": "nome"
+   "recon_id": "DW-TV.fr",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "405",
    "xmltv_id": "E.fr@SD",
    "nome": "E!",
    "lang": "fr",
-   "recon_id": "E.br",
-   "via": "nome"
+   "recon_id": "E!.Entertainment.fr",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "90520",
@@ -4391,8 +4391,8 @@
    "xmltv_id": "Eurochannel.uk@SD",
    "nome": "EUROCHANNEL",
    "lang": "fr",
-   "recon_id": "EuroChannel.pt",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "140",
@@ -4415,8 +4415,8 @@
    "xmltv_id": "FoodNetwork.us@East",
    "nome": "FOOD NETWORK",
    "lang": "fr",
-   "recon_id": "Food.Network.us",
-   "via": "id-base"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "4",
@@ -4991,8 +4991,8 @@
    "xmltv_id": "MediasetItalia.it@SD",
    "nome": "MEDIASET ITALIA",
    "lang": "fr",
-   "recon_id": "Mediaset.Italia.us",
-   "via": "nome"
+   "recon_id": "Mediaset.Italia.-.Europa.e.Africa.it",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "265",
@@ -5095,8 +5095,8 @@
    "xmltv_id": "NationalGeographic.fr@SD",
    "nome": "NATIONAL GEOGRAPHIC",
    "lang": "fr",
-   "recon_id": "Nat.Geo.uk",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "2913",
@@ -5215,8 +5215,8 @@
    "xmltv_id": "ParamountChannel.fr@SD",
    "nome": "PARAMOUNT NETWORK",
    "lang": "fr",
-   "recon_id": "Paramount.Network.us",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "2072",
@@ -5591,8 +5591,8 @@
    "xmltv_id": "StingrayClassica.ca@SD",
    "nome": "STINGRAY CLASSICA",
    "lang": "fr",
-   "recon_id": "Stingray.Classica.es",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "2908",
@@ -5863,8 +5863,8 @@
    "xmltv_id": "TravelChannel.us@East",
    "nome": "TRAVEL CHANNEL",
    "lang": "fr",
-   "recon_id": "Travel.Channel.us",
-   "via": "id-base"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "90246",
@@ -5935,8 +5935,8 @@
    "xmltv_id": "TVCorreio.br@SD",
    "nome": "CORREIO DA MANHA TV",
    "lang": "fr",
-   "recon_id": "TV.Correio.br",
-   "via": "id-base"
+   "recon_id": "CMTV.HD.pt",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "90435",
@@ -6015,8 +6015,8 @@
    "xmltv_id": "TVT.mx@SD",
    "nome": "TVT",
    "lang": "fr",
-   "recon_id": "TVT.br",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "90361",
@@ -6881,8 +6881,8 @@
    "xmltv_id": "TGCom24.it@HD",
    "nome": "TgCom24 HD",
    "lang": "it",
-   "recon_id": "TGCOM24.fr",
-   "via": "nome"
+   "recon_id": "TGCom.it",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "DTH#10515",
@@ -7137,16 +7137,16 @@
    "xmltv_id": "ZonaDAZN3.it@SD",
    "nome": "DAZN3",
    "lang": "it",
-   "recon_id": "DAZN.3.es",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "DTH#11850",
    "xmltv_id": "ZonaDAZN4.it@SD",
    "nome": "DAZN4",
    "lang": "it",
-   "recon_id": "DAZN.4.es",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "DTH#11889",
@@ -7233,8 +7233,8 @@
    "xmltv_id": "DiscoveryTurbo.it@SD",
    "nome": "Discovery Turbo",
    "lang": "it",
-   "recon_id": "Discovery.Turbo.br",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "DTH#12123",
@@ -7392,11 +7392,11 @@
   },
   {
    "site_id": "",
-   "xmltv_id": "Discovery.br",
+   "xmltv_id": "Discovery.Channel.it",
    "nome": "Discovery",
    "lang": "it",
-   "recon_id": "Discovery.br",
-   "via": "nome"
+   "recon_id": "Discovery.Channel.it",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "",
@@ -7440,11 +7440,11 @@
   },
   {
    "site_id": "",
-   "xmltv_id": "TGCOM24.fr",
+   "xmltv_id": "TGCom.it",
    "nome": "TGcom24",
    "lang": "it",
-   "recon_id": "TGCOM24.fr",
-   "via": "nome"
+   "recon_id": "TGCom.it",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "",
@@ -7472,19 +7472,19 @@
   },
   {
    "site_id": "",
-   "xmltv_id": "Discovery.Turbo.br",
+   "xmltv_id": "",
    "nome": "Discovery Turbo",
    "lang": "it",
-   "recon_id": "Discovery.Turbo.br",
-   "via": "nome"
+   "recon_id": null,
+   "via": "sem-fonte-pais"
   },
   {
    "site_id": "",
-   "xmltv_id": "CNN.International.br",
+   "xmltv_id": "CNN.Intl..it",
    "nome": "CNN International",
    "lang": "it",
-   "recon_id": "CNN.International.br",
-   "via": "nome"
+   "recon_id": "CNN.Intl..it",
+   "via": "locale-pais-corrigido"
   },
   {
    "site_id": "",

@@ -309,6 +309,15 @@ def ensure_channel(new_id, display, src_ch=None):
 
 intervals = {}
 kept_by_interval = {}
+# Programas de preenchimento têm registo separado: nunca bloqueiam
+# um programa real sobreposto e nunca fornecem elementos a um
+# programa real. Um preenchimento só fica no ficheiro perante
+# ausência de programa real sobreposto (limpeza final).
+filler_intervals = {}
+filler_by_interval = {}
+# Identificadores finais de canais Pluto (camadas Pluto e guia
+# Pluto US), para contagem de desc_255_restantes.
+PLUTO_FINAIS = set()
 PLACEHOLDER_TITLES = {
     "Channel No Longer Available",
     "Canal no disponible",
@@ -319,13 +328,92 @@ PLACEHOLDER_TITLES = {
     "Informação Não Disponibilizada Pelo Canal",
     "Des journaux, des reportages, des bulletins sur les affaires et la finance internationale",
 }
+# Texto de preenchimento provado nas guias Pluto da recolha:
+# desc «no info available» com título igual ao nome do canal ou
+# com duração longa (programa único a cobrir a janela).
+DESC_PREENCHIMENTO = {"no info available", "no information available"}
+DURACAO_PREENCHIMENTO_LONGO = timedelta(hours=24)
+
+
+def _norm_simples(s):
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", (s or "").lower())).strip()
+
+
+def _display_canal(cid):
+    ch = channels.get(cid)
+    if ch is None:
+        return ""
+    dn = ch.find("display-name")
+    return (dn.text or "").strip() if dn is not None else ""
+
+
+def _eh_preenchimento_el(pr, display=""):
+    title_el = pr.find("title")
+    title_text = ((title_el.text if title_el is not None else "") or "").strip()
+    if title_text in PLACEHOLDER_TITLES:
+        return True
+    desc_el = pr.find("desc")
+    desc_text = _norm_simples(desc_el.text if desc_el is not None else "")
+    if desc_text not in DESC_PREENCHIMENTO:
+        return False
+    if display and _norm_simples(title_text) == _norm_simples(display):
+        return True
+    start = parse_dt(pr.get("start", ""))
+    stop = parse_dt(pr.get("stop", ""))
+    if start is not None and stop is not None and stop - start >= DURACAO_PREENCHIMENTO_LONGO:
+        return True
+    return False
+
+
+def _desc_texto(el):
+    return (el.text or "") if el is not None else ""
+
+
+def _substituir_desc_prefixo(kept, donor):
+    """Substitui o desc mantido pelo desc dador perante prefixo
+    estrito mais longo, por língua. Desc mantido vazio ou só com
+    espaços recebe o desc dador. Devolve True perante alteração."""
+    changed = False
+    for new_desc in donor.findall("desc"):
+        nt = _desc_texto(new_desc)
+        if not nt.strip():
+            continue
+        lang = new_desc.get("lang")
+        kept_desc = None
+        for cand in kept.findall("desc"):
+            if cand.get("lang") == lang:
+                kept_desc = cand
+                break
+        if kept_desc is None:
+            kept.append(copy.deepcopy(new_desc))
+            changed = True
+            continue
+        kt = _desc_texto(kept_desc)
+        if not kt.strip():
+            idx = list(kept).index(kept_desc)
+            kept.remove(kept_desc)
+            kept.insert(idx, copy.deepcopy(new_desc))
+            changed = True
+        elif len(nt) > len(kt) and nt.startswith(kt):
+            idx = list(kept).index(kept_desc)
+            kept.remove(kept_desc)
+            kept.insert(idx, copy.deepcopy(new_desc))
+            changed = True
+    return changed
+
+
+def _intervalo_sobreposto(lst, start, stop):
+    import bisect
+    starts = [iv[0] for iv in lst]
+    i = bisect.bisect_right(starts, start)
+    if i > 0 and start < lst[i - 1][1]:
+        return lst[i - 1], i
+    if i < len(lst) and stop > lst[i][0]:
+        return lst[i], i
+    return None, i
+
 
 def add_programme(pr, new_id, skip_placeholders=False):
-    if skip_placeholders:
-        title_el = pr.find("title")
-        title_text = ((title_el.text if title_el is not None else "") or "").strip()
-        if title_text in PLACEHOLDER_TITLES:
-            return 0
     start = parse_dt(pr.get("start", ""))
     stop = parse_dt(pr.get("stop", ""))
     if start is None or not (win_start <= start <= win_end):
@@ -333,24 +421,41 @@ def add_programme(pr, new_id, skip_placeholders=False):
     if stop is None or stop <= start:
         stop = start + timedelta(minutes=30)
     key = (new_id, pr.get("start"), pr.get("stop"))
-    if key in seen:
-        return 0
-    # First source wins: skip programmes overlapping one already kept.
-    import bisect
+    # A chave vista não bloqueia a fusão: um dador com o mesmo
+    # início e fim ainda enriquece o programa mantido (prefixo
+    # estrito mais longo). A chave só evita inserção duplicada.
+    eh_fill = _eh_preenchimento_el(pr, _display_canal(new_id))
+    if skip_placeholders:
+        # semântica anterior preservada nas vias mapeadas:
+        # títulos de preenchimento declarados saem por completo
+        title_el = pr.find("title")
+        title_text = ((title_el.text if title_el is not None else "") or "").strip()
+        if title_text in PLACEHOLDER_TITLES:
+            return 0
     lst = intervals.setdefault(new_id, [])
-    starts = [iv[0] for iv in lst]
-    i = bisect.bisect_right(starts, start)
-    overlap_iv = None
-    if i > 0 and start < lst[i - 1][1]:
-        overlap_iv = lst[i - 1]
-    elif i < len(lst) and stop > lst[i][0]:
-        overlap_iv = lst[i]
+    overlap_iv, i = _intervalo_sobreposto(lst, start, stop)
+    if eh_fill:
+        # Preenchimento nunca bloqueia nem fornece elementos:
+        # perante programa real sobreposto, sai sem doar nada.
+        if overlap_iv is not None:
+            return 0
+        flst = filler_intervals.setdefault(new_id, [])
+        f_overlap, fi = _intervalo_sobreposto(flst, start, stop)
+        if f_overlap is not None:
+            return 0
+        flst.insert(fi, (start, stop))
+        seen.add(key)
+        p = copy.deepcopy(pr)
+        p.set("channel", new_id)
+        programmes.append((new_id, pr.get("start", ""), ET.tostring(p, encoding="utf-8")))
+        filler_by_interval.setdefault(new_id, {})[(start, stop)] = len(programmes) - 1
+        return 1
     if overlap_iv is not None:
         kept_idx = kept_by_interval.get(new_id, {}).get(overlap_iv)
         if kept_idx is not None:
             kept = ET.fromstring(programmes[kept_idx][2])
-            changed = False
-            for tag in ("desc", "category", "sub-title", "episode-num", "date", "icon"):
+            changed = _substituir_desc_prefixo(kept, pr)
+            for tag in ("category", "sub-title", "episode-num", "date", "icon"):
                 if kept.find(tag) is None and pr.find(tag) is not None:
                     kept.append(copy.deepcopy(pr.find(tag)))
                     changed = True
@@ -365,13 +470,138 @@ def add_programme(pr, new_id, skip_placeholders=False):
             if changed:
                 programmes[kept_idx] = (programmes[kept_idx][0], programmes[kept_idx][1], ET.tostring(kept, encoding="utf-8"))
         return 0
+    if key in seen:
+        return 0
     lst.insert(i, (start, stop))
     seen.add(key)
     p = copy.deepcopy(pr)
     p.set("channel", new_id)
+    # Programa real com desc de preenchimento: o desc sai para
+    # um dador posterior poder preencher o resumo em falta.
+    for desc_el in p.findall("desc"):
+        if _norm_simples(desc_el.text) in DESC_PREENCHIMENTO:
+            p.remove(desc_el)
     programmes.append((new_id, pr.get("start", ""), ET.tostring(p, encoding="utf-8")))
     kept_by_interval.setdefault(new_id, {})[(start, stop)] = len(programmes) - 1
     return 1
+
+
+def _remover_preenchimento_sobreposto():
+    """Retira preenchimentos sobrepostos a programas reais do
+    mesmo canal. Preenchimento sem programa real sobreposto fica."""
+    remover = set()
+    for cid, fmap in filler_by_interval.items():
+        reais = intervals.get(cid, [])
+        if not reais:
+            continue
+        for (fs, fe), idx in fmap.items():
+            if any(fs < re_ and fe > rs for rs, re_ in reais):
+                remover.add(idx)
+    if remover:
+        programmes[:] = [p for j, p in enumerate(programmes) if j not in remover]
+    return len(remover)
+
+
+# Consulta à API Pluto perante resumo a 255 caracteres (tecto
+# provado na fonte v2). Sem texto integral provado noutro
+# endpoint, o resumo fica e entra em desc_255_restantes.
+PLUTO_API_URL_TEMPLATE = os.environ.get(
+    "PLUTO_API_URL_TEMPLATE", "https://api.pluto.tv/v2/channels/{id}")
+_HEX24 = re.compile(r"([0-9a-f]{24})")
+
+
+def _candidatos_api_pluto(dados):
+    linhas = []
+    if not isinstance(dados, dict):
+        return linhas
+    timelines = dados.get("timelines") or dados.get("timeline") or []
+    if isinstance(timelines, dict):
+        timelines = [timelines]
+    for tl in timelines:
+        if not isinstance(tl, dict):
+            continue
+        ep = tl.get("episode") or {}
+        if not isinstance(ep, dict):
+            ep = {}
+        desc = (ep.get("description") or tl.get("description")
+                or ep.get("summary") or tl.get("summary") or "")
+        titulo = (ep.get("name") or tl.get("title") or ep.get("title") or "")
+        inicio = (tl.get("start") or tl.get("startTime") or ep.get("start") or "")
+        if desc:
+            linhas.append((str(inicio), str(titulo), str(desc)))
+    return linhas
+
+
+def _consultar_api_pluto(hexid, fetcher=None):
+    url = PLUTO_API_URL_TEMPLATE.format(id=hexid)
+    try:
+        bruto = fetcher(url) if fetcher is not None else fetch_text(url)
+        dados = bruto if isinstance(bruto, dict) else __import__("json").loads(bruto)
+    except Exception:
+        return []
+    return _candidatos_api_pluto(dados)
+
+
+def _desc_api_mais_longo(desc_actual, candidatos, titulo=""):
+    actual = desc_actual or ""
+    if not actual.strip():
+        return None
+    titulo_norm = _norm_simples(titulo)
+    melhor = None
+    for _inicio, cand_titulo, cand_desc in candidatos:
+        if len(cand_desc) <= len(actual):
+            continue
+        if not cand_desc.startswith(actual):
+            continue
+        if titulo_norm and _norm_simples(cand_titulo) == titulo_norm:
+            return cand_desc
+        if melhor is None:
+            melhor = cand_desc
+    return melhor
+
+
+def _enriquecer_pluto_api(fetcher=None):
+    """Enriquece resumos Pluto a 255 caracteres pela API e
+    devolve (enriquecidos, desc_255_restantes)."""
+    por_canal = {}
+    for idx, (cid, _start_s, blob) in enumerate(programmes):
+        m = _HEX24.match(cid or "")
+        if not m:
+            continue
+        el = ET.fromstring(blob)
+        for desc_el in el.findall("desc"):
+            if len(desc_el.text or "") == 255:
+                por_canal.setdefault(m.group(1), []).append(idx)
+                break
+    enriquecidos = 0
+    for hexid, idxs in por_canal.items():
+        candidatos = _consultar_api_pluto(hexid, fetcher=fetcher)
+        if not candidatos:
+            continue
+        for idx in idxs:
+            cid, start_s, blob = programmes[idx]
+            el = ET.fromstring(blob)
+            titulo_el = el.find("title")
+            titulo = (titulo_el.text or "") if titulo_el is not None else ""
+            changed = False
+            for desc_el in el.findall("desc"):
+                if len(desc_el.text or "") != 255:
+                    continue
+                novo = _desc_api_mais_longo(desc_el.text or "", candidatos, titulo)
+                if novo:
+                    desc_el.text = novo
+                    changed = True
+            if changed:
+                programmes[idx] = (cid, start_s, ET.tostring(el, encoding="utf-8"))
+                enriquecidos += 1
+    restantes = 0
+    for cid, _start_s, blob in programmes:
+        if cid not in PLUTO_FINAIS and not _HEX24.match(cid or ""):
+            continue
+        el = ET.fromstring(blob)
+        if any(len(d.text or "") == 255 for d in el.findall("desc")):
+            restantes += 1
+    return enriquecidos, restantes
 
 
 def stream_items(data):
@@ -5139,6 +5369,18 @@ def add_us_guide():
         if not display:
             display = final_id[:-3].replace(".", " ")
         id_map[cid] = [(final_id, display)]
+    # canais Pluto US para a contagem de desc_255_restantes
+    _pluto_us_path = os.path.join(os.path.dirname(guide_path), "guide-us-pluto-tv.xml")
+    if os.path.exists(_pluto_us_path):
+        try:
+            for _kind, _el in stream_items(_pluto_us_path):
+                if _kind == "channel" and _el.get("id") in id_map:
+                    for _fid, _disp in id_map[_el.get("id")]:
+                        PLUTO_FINAIS.add(_fid)
+                elif _kind == "programme":
+                    break
+        except Exception:
+            pass
     n = add_mapped(guide_path, id_map, "guide-us.xml")
     print("guide-us.xml programas mapeados:", n)
 
@@ -6088,17 +6330,23 @@ import re as _re
 GUIDE_DIR_FINAL = os.environ.get("EPG_IPTV_GUIDES") or next((d for d in GUIDE_DIRS if d and os.path.isdir(d)), "")
 
 def _rebuild_interval_state():
-    global intervals, kept_by_interval, seen
+    global intervals, kept_by_interval, seen, filler_intervals, filler_by_interval
     intervals = {}; kept_by_interval = {}; seen = set()
+    filler_intervals = {}; filler_by_interval = {}
     for idx, (cid, start_s, blob) in enumerate(programmes):
         el = ET.fromstring(blob)
         st = parse_dt(el.get("start", "")); sp = parse_dt(el.get("stop", ""))
         if st is None: continue
         if sp is None or sp <= st: sp = st + timedelta(minutes=30)
-        intervals.setdefault(cid, []).append((st, sp))
-        kept_by_interval.setdefault(cid, {})[(st, sp)] = idx
+        if _eh_preenchimento_el(el, _display_canal(cid)):
+            filler_intervals.setdefault(cid, []).append((st, sp))
+            filler_by_interval.setdefault(cid, {})[(st, sp)] = idx
+        else:
+            intervals.setdefault(cid, []).append((st, sp))
+            kept_by_interval.setdefault(cid, {})[(st, sp)] = idx
         seen.add((cid, el.get("start"), el.get("stop")))
     for cid in intervals: intervals[cid].sort()
+    for cid in filler_intervals: filler_intervals[cid].sort()
 
 def add_nos_layer():
     import json as _json
@@ -6220,12 +6468,20 @@ def add_pluto_layers():
                     core = _re.sub(r"\.[a-z]{2}$", "", core) + "." + sfx
                 if not display: display = core[:-(len(sfx)+1)].replace(".", " ")
                 id_map[cid] = [(core, display)]; created += 1
+        for _tgts in id_map.values():
+            for _fid, _disp in _tgts:
+                PLUTO_FINAIS.add(_fid)
         n = add_mapped(path, id_map, f"pluto-{cc}")
         print(f"PLUTO {cc}: {n} programas, {merged} fundidos em canais existentes, {created} canais próprios")
 
 add_nos_layer()
 add_brazil_alt_guides()
 add_pluto_layers()
+# Enriquecimento Pluto pela API perante resumos a 255 caracteres;
+# o enriquecimento a partir das guias da recolha entra na fusão
+# de add_programme por substituição perante prefixo estrito.
+_pluto_api_enriquecidos, _pluto_desc_255 = _enriquecer_pluto_api()
+print(f"PLUTO API: {_pluto_api_enriquecidos} programas enriquecidos; desc_255_restantes={_pluto_desc_255}")
 
 # Remoção de canais britânicos extintos com grelha residual nas fontes
 for _dead, _why in (("London.Live.uk", "encerrado a 19/01/2025, substituído pelo London TV"),
@@ -6447,6 +6703,19 @@ def add_tudonumclick(slug, new_id, display, category):
 
 add_tudonumclick("kanuca-tv", "Kanuca.TV.pt", "Kanuca TV", "Infantil")
 add_tudonumclick("tv-brasil-int", "TV.Brasil.Internacional.pt", "TV Brasil Internacional", "Generalista")
+
+# Preenchimento sobreposto a programa real sai; preenchimento
+# sem programa real sobreposto fica no ficheiro.
+_fill_removidos = _remover_preenchimento_sobreposto()
+print(f"Preenchimentos removidos por sobreposição a programas reais: {_fill_removidos}")
+_desc_255_restantes = 0
+for _cid255, _s255, _blob255 in programmes:
+    if _cid255 not in PLUTO_FINAIS and not _HEX24.match(_cid255 or ""):
+        continue
+    _el255 = ET.fromstring(_blob255)
+    if any(len(d.text or "") == 255 for d in _el255.findall("desc")):
+        _desc_255_restantes += 1
+print(f"desc_255_restantes={_desc_255_restantes}")
 
 # Drop channels with no programmes in window
 with_prog = {p[0] for p in programmes}

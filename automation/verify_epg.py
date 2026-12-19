@@ -13,6 +13,13 @@ Uso:
 Sai com código 1 quando uma regra de segurança falha: ficheiro vazio,
 canais sem programas, sobreposições, queda de canais acima do limite
 ou ícones sem ficheiro correspondente.
+
+Guarda de paridade de resumos (--paridade-op-dir <pasta>): no EPG
+único, programa de entrada de operadora sem resumo (desc ausente
+ou só com espaços) com resumo presente no mesmo programa da
+entrada base ou do ficheiro completo da operadora recusa a
+publicação, com relatório por canal. Ausência genuína de fonte,
+sem resumo em nenhuma via, não bloqueia.
 """
 import argparse
 import gzip
@@ -21,6 +28,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
@@ -144,6 +152,176 @@ def analisar(path):
     }
 
 
+# ---------- guarda de paridade de resumos ----------
+# Entrada de operadora: padrão base.<op>.<país> com identificador
+# base existente em canais, com cobertura das formas com
+# operadora em caixa alta e dos formatos com país no tronco.
+# Canal genuíno com nome de operadora sem base correspondente
+# não é entrada de operadora.
+_OPS_ENTRADA = {
+    "nos": {"pt"}, "digi": {"pt"},
+    "claro": {"br"}, "oi": {"br"}, "sky": {"br"},
+    "sky-uk": {"uk"}, "virgin-media": {"uk"},
+    "movistar": {"es"}, "orange-es": {"es"},
+    "canal-plus": {"fr"}, "orange-fr": {"fr"},
+    "sky-it": {"it"}, "timvision": {"it"},
+    "bell": {"ca"}, "rogers": {"ca"},
+    "directv": {"us"}, "xfinity": {"us"},
+}
+_PAISES_SEG = {"pt", "br", "uk", "us", "us2", "ca", "ca2", "es",
+               "fr", "it", "de", "dk", "fi", "no", "se", "au",
+               "mx", "ie", "in", "plex", "us_locals1"}
+
+
+def _chave(s):
+    s = unicodedata.normalize("NFKD", s or "")
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def _candidatos_base_entrada(cid):
+    segs = [s for s in (cid or "").split(".") if s]
+    if len(segs) >= 3:
+        pais = segs[-1].lower()
+        op = segs[-2].lower()
+        if op in _OPS_ENTRADA and pais in _OPS_ENTRADA[op]:
+            tronco = ".".join(segs[:-2])
+            candidatos = [(tronco + "." + pais, op)]
+            if segs[-1] != pais:
+                candidatos.append((tronco + "." + segs[-1], op))
+            if segs[-3].lower() in _PAISES_SEG:
+                candidatos.append((tronco, op))
+            return candidatos
+    if len(segs) >= 2:
+        op = segs[-1].lower()
+        if op in _OPS_ENTRADA and segs[-2].lower() in _PAISES_SEG:
+            return [(".".join(segs[:-1]), op)]
+    return []
+
+
+def _entrada_operadora(cid, canais):
+    """(base, slug) de uma entrada de operadora com base
+    existente em canais; None perante outro padrão."""
+    for candidato, slug in _candidatos_base_entrada(cid):
+        if candidato in canais:
+            return candidato, slug
+    return None
+
+
+def _ler_programas(path):
+    """(canais id->nome, programas id->[(inicio, fim,
+    titulo_norm, titulo, inicio_txt, tem_resumo)]). Resumo
+    presente exige desc com texto além de espaços."""
+    canais = {}
+    progs = {}
+    with gzip.open(path, "rb") as f:
+        for _ev, el in ET.iterparse(f, events=("end",)):
+            if el.tag == "channel":
+                if el.get("id"):
+                    canais[el.get("id")] = \
+                        el.findtext("display-name") or ""
+                el.clear()
+            elif el.tag == "programme":
+                st = parse_dt(el.get("start"))
+                if st is not None:
+                    sp = parse_dt(el.get("stop"))
+                    titulo = el.findtext("title") or ""
+                    tem = any((d.text or "").strip()
+                              for d in el.findall("desc"))
+                    progs.setdefault(el.get("channel"),
+                                     []).append(
+                        (st, sp, _chave(titulo), titulo,
+                         el.get("start") or "", tem))
+                el.clear()
+    return canais, progs
+
+
+def _indices_com_resumo(programas):
+    """Índices de programas com resumo: por início e título
+    normalizado, e por início e fim."""
+    por_titulo = set()
+    por_fim = set()
+    for st, sp, tit, _t, _s, tem in programas:
+        if tem:
+            por_titulo.add((st, tit))
+            por_fim.add((st, sp))
+    return por_titulo, por_fim
+
+
+def guarda_paridade(caminho, op_dir):
+    """Perda de resumo em entradas de operadora: programa sem
+    resumo com resumo no mesmo programa (início e título
+    normalizado, ou início e fim) da entrada base ou do
+    ficheiro completo da operadora. Devolve relatório por
+    canal; ausência sem resumo em nenhuma via não conta."""
+    canais, progs = _ler_programas(caminho)
+    relatorio = {"programas_perdidos": 0, "canais": [],
+                 "completos_ausentes": []}
+    entradas = {}
+    for cid in canais:
+        r = _entrada_operadora(cid, canais)
+        if r:
+            entradas[cid] = r
+    if not entradas:
+        return relatorio
+    base_idx = {}
+    for base, _slug in entradas.values():
+        if base not in base_idx:
+            base_idx[base] = _indices_com_resumo(
+                progs.get(base, []))
+    comp_idx = {}
+    for slug in sorted({s for _b, s in entradas.values()}):
+        path = os.path.join(op_dir,
+                            f"epg-{slug}-completo.xml.gz")
+        if not os.path.exists(path):
+            relatorio["completos_ausentes"].append(slug)
+            comp_idx[slug] = {}
+            continue
+        ccanais, cprogs = _ler_programas(path)
+        por_chave = {}
+        for ccid, nome in ccanais.items():
+            idx = _indices_com_resumo(cprogs.get(ccid, []))
+            for chave in {_chave(ccid), _chave(nome)}:
+                if not chave:
+                    continue
+                a, b = por_chave.get(chave, (set(), set()))
+                a |= idx[0]
+                b |= idx[1]
+                por_chave[chave] = (a, b)
+        comp_idx[slug] = por_chave
+    for cid in sorted(entradas):
+        base, slug = entradas[cid]
+        bt, bf = base_idx[base]
+        ct, cf = set(), set()
+        for chave in {_chave(base),
+                      _chave(canais.get(base, ""))}:
+            if chave in comp_idx.get(slug, {}):
+                a, b = comp_idx[slug][chave]
+                ct |= a
+                cf |= b
+        perdidos = []
+        for st, sp, tit, titulo, st_txt, tem in \
+                progs.get(cid, []):
+            if tem:
+                continue
+            fonte = None
+            if (st, tit) in bt or (st, sp) in bf:
+                fonte = "base"
+            elif (st, tit) in ct or (st, sp) in cf:
+                fonte = "completo"
+            if fonte:
+                perdidos.append({"inicio": st_txt,
+                                 "titulo": titulo,
+                                 "fonte": fonte})
+        if perdidos:
+            relatorio["programas_perdidos"] += len(perdidos)
+            relatorio["canais"].append({
+                "canal": cid, "base": base, "operadora": slug,
+                "programas": len(perdidos),
+                "exemplos": perdidos[:5]})
+    return relatorio
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ficheiro")
@@ -154,9 +332,10 @@ def main():
     ap.add_argument("--max-drop", type=float, default=0.20)
     ap.add_argument("--logos-dir", default=None)
     ap.add_argument("--raw-prefix", default=None)
-    ap.add_argument("--manifest", default=None,
-                    help="manifesto de logótipos para avisos de "
-                         "qualidade da auditoria mensal (sem recusa)")
+    ap.add_argument("--paridade-op-dir", default=None,
+                    help="pasta dos ficheiros completos das "
+                         "operadoras; activa a guarda de "
+                         "paridade de resumos do EPG único")
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
@@ -232,6 +411,25 @@ def main():
         falhas.append(
             f"{len(_ops_errados)} entradas de operadora sem o "
             f"logótipo a cores da operadora")
+    if args.paridade_op_dir:
+        try:
+            _paridade = guarda_paridade(args.ficheiro,
+                                        args.paridade_op_dir)
+        except Exception as exc:  # noqa: BLE001
+            _paridade = {"programas_perdidos": 0, "canais": [],
+                         "completos_ausentes": [],
+                         "erro": f"{type(exc).__name__}: {exc}"}
+            falhas.append(
+                f"guarda de paridade de resumos falhou: "
+                f"{type(exc).__name__}: {exc}")
+        res["paridade_operadoras"] = _paridade
+        if _paridade["programas_perdidos"] > 0:
+            falhas.append(
+                f"paridade de resumos: "
+                f"{_paridade['programas_perdidos']} programas "
+                f"de entradas de operadora sem resumo com "
+                f"resumo na base ou no completo, em "
+                f"{len(_paridade['canais'])} canais")
     # Nomes de exibição sem HD, SD ou UHD final em todos os
     # ficheiros; nos ficheiros Pluto, nomes restaurados com o
     # nome do canal e ícones com nomes de canais, sem
@@ -260,8 +458,8 @@ def main():
             if re.match(r"(?i)[0-9a-f]{24}([.][a-z]{2})?[.]png$",
                         _fn):
                 _pluto_hex.append(_cid)
-            if _v.get("icone") and \
-                    f"/logos/{_pacote_pluto}/" not in _v["icone"]:
+            if f"/logos/{_pacote_pluto}/" not in (_v.get("icone")
+                                                  or ""):
                 _pluto_pacote.append(_cid)
     res["nomes_com_qualidade_final"] = len(_qualidade)
     res["pluto_nomes_vazios"] = len(_pluto_vazios)
@@ -326,32 +524,8 @@ def main():
                                  "razao": "ficheiro em falta"})
         res["icones_em_falta"] = len(em_falta)
         res["exemplos_icones_em_falta"] = em_falta[:10]
-        # Desenho final: logótipo em falta não recusa a publicação
-        # do guia. A falta regista-se como aviso e entra no campo
-        # logos_em_falta do relatório da execução.
-        res["avisos"] = res.get("avisos", [])
         if em_falta:
-            res["avisos"].append(
-                f"{len(em_falta)} ícones sem ficheiro guardado: "
-                f"canais sem ícone no guia, falta registada")
-    res["canais_sem_icone"] = sum(
-        1 for _v in canais.values() if not _v.get("icone"))
-    if args.manifest and os.path.exists(args.manifest):
-        try:
-            sys.path.insert(0, os.path.dirname(
-                os.path.abspath(__file__)))
-            import logos_mecanico as _lm
-            _manifest = json.load(open(args.manifest,
-                                       encoding="utf-8"))
-            _nomes = {c: v.get("nome", "") for c, v in canais.items()}
-            res["avisos_auditoria_mensal"] = \
-                _lm.flags_qualidade_manifest(
-                    _manifest, _nomes, logos_dir=args.logos_dir)
-        except Exception as exc:  # noqa: BLE001
-            res["avisos_auditoria_mensal"] = []
-            res.setdefault("avisos", []).append(
-                f"avisos de qualidade por calcular: "
-                f"{type(exc).__name__}: {exc}")
+            falhas.append(f"{len(em_falta)} ícones sem ficheiro")
     if args.janela_inicio and ant_programas:
         res["queda_programas_pct"] = round(
             (ant_programas - res["programas"]) / ant_programas * 100, 2)
