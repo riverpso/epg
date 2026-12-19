@@ -46,7 +46,7 @@ OVERLAY = os.path.join(AUT, "iptv-org-overlay")
 RAW_BASE = "https://raw.githubusercontent.com/riverpso/epg/main/logos"
 
 OPERADORAS_PT_BR = ["vodafone", "nos", "digi", "vivo", "claro",
-                    "oi", "sky", "mi-tv"]
+                    "oi", "sky"]
 # Operadoras a cores dos outros países: Sky UK, Virgin Media,
 # Movistar Plus+,
 # Orange TV ES, Canal+, Orange FR, Sky Italia, TIMvision, Bell,
@@ -58,7 +58,7 @@ OPERADORAS_PAISES = ["sky-uk", "virgin-media", "movistar",
                      "sky-it", "timvision", "bell", "rogers",
                      "directv", "xfinity"]
 OPERADORAS = OPERADORAS_PT_BR + OPERADORAS_PAISES
-# 23 ficheiros: EPG único, 20 de operadora, Pluto TV separado e
+# 22 ficheiros: EPG único, 19 de operadora, Pluto TV separado e
 # Pluto TV a cores
 FICHEIROS = ["epg.xml.gz"] + [f"epg-{op}.xml.gz" for op in OPERADORAS] + ["epg-pluto.xml.gz", "epg-plutotv-cores.xml.gz"]
 
@@ -292,16 +292,6 @@ def main():
     for op in ("vivo", "claro", "oi", "sky"):
         etapas_ok[op] = br_ok
 
-    # mi.tv Brasil: canais brasileiros fora das grelhas Vivo,
-    # Claro, Oi e Sky, com variantes regionais só do Rio de
-    # Janeiro cidade e de São Paulo. Em falha, o ficheiro
-    # publicado anterior fica.
-    etapas_ok["mi-tv"] = correr(
-        "operadoras-mi-tv",
-        [sys.executable, os.path.join(
-            AUT, "operadoras", "build_mi_tv.py")],
-        env=env, cwd=os.path.join(AUT, "operadoras"))
-
     # Operadoras a cores dos outros países: uma etapa por slug,
     # com etapas_ok próprio. Em falha de uma operadora, só o
     # ficheiro dela mantém o publicado anterior; as recusas das
@@ -479,10 +469,14 @@ def main():
     # versão a cores na entrada NOS. As entradas dos países
     # novos seguem o mesmo mecanismo genérico, em forma
     # completa: sem cortes de resumos, sem retirar créditos nem
-    # categorias. A operadora predefinida de cada país novo
-    # continua decisão pendente (ver
-    # final/entradas_operadoras.py e o README), sem decisão
-    # inventada. Perante falha desta etapa, o EPG único não
+    # categorias. Decisão registada: as entradas base de
+    # todos os países são as brancas, com os desenhos
+    # white-logos existentes e sem alterações; as entradas
+    # de operadora a cores são adicionais, com
+    # identificadores próprios, sem dependência de
+    # operadora predefinida (ver
+    # final/entradas_operadoras.py e o README). Perante
+    # falha desta etapa, o EPG único não
     # publica.
     entradas_ok = False
     if final_logos_ok and os.path.exists(final_candidato):

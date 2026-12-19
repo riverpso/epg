@@ -92,11 +92,11 @@ Orange FR (`orange-fr`), Sky Italia (`sky-it`), TIMvision
   cortes de resumos, sem retirar créditos nem categorias em
   nenhum país, com aligeiramento só perante excesso de
   100 MB na ordem italianos, franceses, espanhóis. A operadora
-  predefinida de cada país novo continua decisão pendente: o
-  mecanismo genérico está escrito em
-  `automation/final/entradas_operadoras.py` e nenhuma entrada
-  nova é criada enquanto essa decisão estiver pendente, sem
-  decisão inventada.
+  decisão registada: as entradas base de todos os países são
+  as brancas, com os desenhos white-logos existentes e sem
+  alterações; as entradas de operadora a cores são
+  adicionais, com identificadores próprios, sem dependência
+  de operadora predefinida.
 
 Fontes de programas por operadora: recolha fresca do sítio da
 operadora onde acessível (sky.com, virgintvgo.virginmedia.com,

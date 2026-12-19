@@ -30,9 +30,12 @@
   distinto, nomes de exibição sem operadora. O mecanismo genérico
   está escrito abaixo (OPS_PAISES). A forma das entradas novas é
   completa: sem cortes de resumos, sem retirar créditos nem
-  categorias em nenhum país. A operadora predefinida de cada
-  país novo continua decisão pendente, sem decisão inventada:
-  enquanto a predefinida for None, nenhuma entrada nova é criada
+  categorias em nenhum país. Decisão registada: no EPG único
+  as entradas base de todos os países são as brancas, com os
+  desenhos white-logos existentes e sem alterações; as
+  entradas de operadora a cores são adicionais, com
+  identificadores próprios, sem dependência de operadora
+  predefinida.
   e a pendência fica no relatório.
 """
 import argparse, gzip, hashlib, json, os, re, shutil, sys, unicodedata
@@ -51,28 +54,29 @@ OPS_BR = ("vivo", "claro", "oi", "sky")
 OP_NOME = {"vodafone": "Vodafone", "nos": "NOS", "digi": "DIGI",
            "vivo": "Vivo", "claro": "Claro", "oi": "Oi", "sky": "Sky"}
 
-# Mecanismo genérico das entradas dos países novos. "predefinida"
-# é o slug da operadora predefinida do país (entrada base branca,
-# prioridade de programação); None = decisão pendente, registada
+# Mecanismo genérico das entradas dos países novos.
+# "predefinida" fica "branco": a entrada base de todos os
+# países é a branca, com os desenhos white-logos existentes;
+# nenhuma operadora é a entrada base.
 # no relatório sem entradas criadas. "forma" é completa: sem
 # cortes de resumos, sem retirar créditos nem categorias.
 OPS_PAISES = {
-    "sky-uk": {"sufixo": ".uk", "predefinida": None, "forma": "completa"},
-    "virgin-media": {"sufixo": ".uk", "predefinida": None,
+    "sky-uk": {"sufixo": ".uk", "predefinida": "branco", "forma": "completa"},
+    "virgin-media": {"sufixo": ".uk", "predefinida": "branco",
                      "forma": "completa"},
-    "movistar": {"sufixo": ".es", "predefinida": None, "forma": "completa"},
-    "orange-es": {"sufixo": ".es", "predefinida": None, "forma": "completa"},
-    "canal-plus": {"sufixo": ".fr", "predefinida": None,
+    "movistar": {"sufixo": ".es", "predefinida": "branco", "forma": "completa"},
+    "orange-es": {"sufixo": ".es", "predefinida": "branco", "forma": "completa"},
+    "canal-plus": {"sufixo": ".fr", "predefinida": "branco",
                    "forma": "completa"},
-    "orange-fr": {"sufixo": ".fr", "predefinida": None,
+    "orange-fr": {"sufixo": ".fr", "predefinida": "branco",
                   "forma": "completa"},
-    "sky-it": {"sufixo": ".it", "predefinida": None, "forma": "completa"},
-    "timvision": {"sufixo": ".it", "predefinida": None,
+    "sky-it": {"sufixo": ".it", "predefinida": "branco", "forma": "completa"},
+    "timvision": {"sufixo": ".it", "predefinida": "branco",
                   "forma": "completa"},
-    "bell": {"sufixo": ".ca", "predefinida": None, "forma": "completa"},
-    "rogers": {"sufixo": ".ca", "predefinida": None, "forma": "completa"},
-    "directv": {"sufixo": ".us", "predefinida": None, "forma": "completa"},
-    "xfinity": {"sufixo": ".us", "predefinida": None, "forma": "completa"},
+    "bell": {"sufixo": ".ca", "predefinida": "branco", "forma": "completa"},
+    "rogers": {"sufixo": ".ca", "predefinida": "branco", "forma": "completa"},
+    "directv": {"sufixo": ".us", "predefinida": "branco", "forma": "completa"},
+    "xfinity": {"sufixo": ".us", "predefinida": "branco", "forma": "completa"},
 }
 
 def norm(s):
@@ -305,15 +309,13 @@ def main():
         op_progs[op] = carregar_programas(caminho_op)
         print(op, "mapeados", len(op_mapa[op]), "sem mapa",
               len(op_sem[op]), flush=True)
-        if cfg["predefinida"] is None:
-            paises_pendentes[op] = {
-                "razao": "operadora predefinida do país por "
-                         "decidir; forma das entradas novas: "
-                         "completa, sem cortes de resumos, sem "
-                         "retirar créditos nem categorias",
-                "predefinida": None, "forma": cfg["forma"]}
-        else:
-            paises_activos[op] = cfg
+        # decisão registada: entradas base brancas em todos
+        # os países novos, com os desenhos white-logos
+        # existentes e sem alterações; as entradas de
+        # operadora a cores são adicionais, com
+        # identificadores próprios, sem dependência de
+        # operadora predefinida
+        paises_activos[op] = cfg
 
     # canais novos (principais) a partir de operadoras sem mapa
     novos_canais = {} # cid -> {nome, url}
@@ -436,15 +438,16 @@ def main():
                 "op": op, "base": base, "ocid": ocid}
             contagens[f"entradas_{op}"] += 1
 
-    # Entradas genéricas dos países novos com predefinida decidida:
-    # identificador técnico base.<slug><sufixo>, logótipo a cores
-    # próprio da pasta da operadora, nome de exibição só com o
-    # nome do canal. A predefinida é a entrada base, sem entrada
-    # própria duplicada.
+    # Entradas genéricas dos países novos: identificador
+    # técnico base.<slug><sufixo>, logótipo a cores próprio da
+    # pasta da operadora, nome de exibição só com o nome do
+    # canal. Decisão registada: a entrada base de todos os
+    # países é a branca, com os desenhos white-logos
+    # existentes e sem alterações; nenhuma operadora é a
+    # entrada base, e todas as entradas de operadora a cores
+    # são adicionais.
     for op, cfg in paises_activos.items():
         sufixo = cfg["sufixo"]
-        if op == cfg["predefinida"]:
-            continue
         for ocid in op_canais[op]:
             base = op_mapa[op].get(ocid)
             if not base:
@@ -565,41 +568,12 @@ def main():
         br_main_progs[bcid] = limpos
     print("fontes BR principais:", dict(fonte_br), flush=True)
 
-    # programação principal dos países novos com predefinida
-    # decidida: prioridade da predefinida e preenchimento pela
-    # base sem sobreposição, como no Brasil
+    # programação das entradas base dos países novos: fica a
+    # programação base, sem prioridade de operadora; as
+    # entradas de operadora a cores levam a programação
+    # completa da própria operadora
     pais_main_progs = {}
-    fonte_pais = Counter()
     pools_activos = set()
-    for op, cfg in paises_activos.items():
-        pred = cfg["predefinida"]
-        if pred not in op_progs:
-            continue
-        pool_pais = {c for c in order if c.endswith(cfg["sufixo"])}
-        pools_activos |= pool_pais
-        base_pais = carregar_programas(args.epg, pool_pais)
-        for bcid in pool_pais:
-            progs = []
-            ocupados = []
-            ocid_p = inv.get(pred, {}).get(bcid)
-            if ocid_p:
-                progs = list(op_progs[pred].get(ocid_p, []))
-                ocupados = [(s, e) for (s, e, _x) in progs]
-                fonte_pais[f"{pred}"] += 1
-            resto = sem_sobreposicao(base_pais.get(bcid, []),
-                                     ocupados)
-            progs = sorted(progs + resto)
-            limpos = []
-            occ = []
-            for (s, e, xml) in progs:
-                if any(s < e2 and s2 < e for (s2, e2) in occ):
-                    continue
-                limpos.append((s, e, xml))
-                occ.append((s, e))
-            pais_main_progs[bcid] = limpos
-    if pais_main_progs:
-        print("fontes principais países novos:", dict(fonte_pais),
-              flush=True)
 
     # ícones dos canais principais e restantes países
     def fonte_url(cid):
@@ -750,9 +724,16 @@ def main():
                 icones[cid] = canais[cid]["url"]
                 origens["branco-sem-fonte-vivo"] += 1
             continue
-        # restantes países: entrada base com logótipo branco no
-        # estilo Vodafone, o actual, intacto
-        icones[cid] = canais[cid]["url"]
+        # restantes países: entrada base branca com os
+        # desenhos white-logos existentes, sem alterações
+        _url_b = canais[cid]["url"] or ""
+        _fn_b = _url_b.rsplit("/", 1)[-1] if _url_b else cid + ".png"
+        _wl = os.path.join(os.path.dirname(args.branco_pack),
+                           "white-logos", _fn_b)
+        if "/white-logos/" in _url_b or os.path.exists(_wl):
+            icones[cid] = RAW + "white-logos/" + _fn_b
+        else:
+            icones[cid] = _url_b
         origens["branco-base"] += 1
 
     # escrita
