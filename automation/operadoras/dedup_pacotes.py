@@ -394,7 +394,10 @@ def main():
     pasta = os.path.join(os.environ.get('EPG_LOGOS_DIR', os.path.join(BASE, 'logos')), 'original')
     hashes = defaultdict(list)
     for f in sorted(os.listdir(pasta)):
-        h = hashlib.sha256(open(os.path.join(pasta, f), 'rb').read())
+        _caminho = os.path.join(pasta, f)
+        if not os.path.isfile(_caminho):
+            continue
+        h = hashlib.sha256(open(_caminho, 'rb').read())
         hashes[h.hexdigest()].append(f)
     mapa_original = {}
     for h, fs in hashes.items():
