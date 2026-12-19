@@ -657,8 +657,9 @@ def main():
                  "mensagem": "EPG único acima de 100 MB mesmo "
                              "depois do aligeiramento IT, FR e ES: "
                              "não publica"})
-            print("::error::EPG único acima de 100 MB; não "
-                  "publica", flush=True)
+            print(f"::error::EPG único acima de 100 MB "
+                  f"({os.path.getsize(final_candidato)} bytes); "
+                  f"não publica", flush=True)
             final_logos_ok = False
 
     # garantia de ícones: nenhum candidato referencia ficheiro
