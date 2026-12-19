@@ -207,9 +207,6 @@ def main():
         _ic = _v.get("icone") or ""
         _m = re.search(r"\.(nos|digi|claro|oi|sky)\.(pt|br)$",
                        _cid, re.IGNORECASE)
-        if _m and _cid[: -len(_m.group(0))] + "." + _m.group(2) \
-                not in canais:
-            _m = None  # canal com nome da operadora (ex.: Canal NOS)
         if _m:
             if f"/logos/{_m.group(1).lower()}/" not in _ic:
                 _ops_errados.append(_cid)
@@ -224,6 +221,51 @@ def main():
         falhas.append(
             f"{len(_ops_errados)} entradas de operadora sem o "
             f"logótipo a cores da operadora")
+    # Nomes de exibição sem HD, SD ou UHD final em todos os
+    # ficheiros; nos ficheiros Pluto, nomes restaurados com o
+    # nome do canal e ícones com nomes de canais, sem
+    # identificador interno hexadecimal.
+    _qualidade = []
+    _pluto_vazios = []
+    _pluto_hex = []
+    _pluto_pacote = []
+    _e_pluto = res["ficheiro"] in ("epg-pluto.xml.gz",
+                                   "epg-plutotv-cores.xml.gz")
+    _pacote_pluto = ("pluto-cores"
+                     if res["ficheiro"] == "epg-plutotv-cores.xml.gz"
+                     else "pluto-branco")
+    for _cid, _v in canais.items():
+        _nome = (_v.get("nome") or "").strip()
+        if re.search(r"(?i)\b(HD|SD|UHD)\s*$", _nome) or (
+                _nome == _cid and
+                re.search(r"(?i)[.](HD|SD|UHD)[.]", _nome)):
+            _qualidade.append(_cid)
+        if _e_pluto:
+            if not _nome or _nome == _cid:
+                _pluto_vazios.append(_cid)
+            _fn = (_v.get("icone") or "").rsplit("/", 1)[-1]
+            if re.match(r"(?i)[0-9a-f]{24}([.][a-z]{2})?[.]png$",
+                        _fn):
+                _pluto_hex.append(_cid)
+            if f"/logos/{_pacote_pluto}/" not in (_v.get("icone")
+                                                  or ""):
+                _pluto_pacote.append(_cid)
+    res["nomes_com_qualidade_final"] = len(_qualidade)
+    res["pluto_nomes_vazios"] = len(_pluto_vazios)
+    res["pluto_icones_hex"] = len(_pluto_hex)
+    res["pluto_icones_pacote_errado"] = len(_pluto_pacote)
+    if _qualidade:
+        falhas.append(f"{len(_qualidade)} nomes de exibição com "
+                      f"HD, SD ou UHD final")
+    if _pluto_vazios:
+        falhas.append(f"{len(_pluto_vazios)} canais Pluto com "
+                      f"nome de exibição vazio ou técnico")
+    if _pluto_hex:
+        falhas.append(f"{len(_pluto_hex)} ícones Pluto com "
+                      f"identificador interno hexadecimal")
+    if _pluto_pacote:
+        falhas.append(f"{len(_pluto_pacote)} ícones Pluto fora "
+                      f"de logos/{_pacote_pluto}")
     if res["programas_stop_invalido"] > 0:
         falhas.append(f"{res['programas_stop_invalido']} programas com "
                       f"stop inválido")

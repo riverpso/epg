@@ -81,6 +81,44 @@ def norm(s):
     s = re.sub(r"\b(hd|sd|uhd|4k|fhd)\b", " ", s.lower())
     return re.sub(r"[^a-z0-9]", "", s)
 
+_QUALIDADE = {"hd", "sd", "uhd", "4k", "fhd"}
+_OPERADORAS_SEG = {"vodafone", "nos", "digi", "vivo", "claro", "oi",
+                   "sky"}
+_PAISES_SEG = {"pt", "br", "uk", "us", "us2", "ca", "ca2", "es",
+               "fr", "it", "de", "dk", "fi", "no", "se", "au", "mx",
+               "ie", "in", "plex", "us_locals1"}
+_RENOMEACOES_NOME = {"RTP.Internacional.pt": "RTP Mundo"}
+
+
+def limpar_nome_exibicao(cid, nome):
+    """Nome de exibição apenas com o nome do canal: sem
+    operadora, sem identificador técnico e sem HD, SD ou UHD
+    final. Perante nome igual ao identificador ou em forma
+    técnica, o nome deriva do identificador sem sufixo de país,
+    sem segmento de operadora e sem segmentos de qualidade."""
+    if cid in _RENOMEACOES_NOME:
+        return _RENOMEACOES_NOME[cid]
+    nome = (nome or "").strip()
+    tecnico = nome == cid or (
+        "." in nome and " " not in nome and
+        (nome.rsplit(".", 1)[-1].lower() in _PAISES_SEG or
+         "@" in nome))
+    if tecnico:
+        base = cid.split("@", 1)[0]
+        partes = [p for p in base.split(".") if p]
+        while partes and partes[-1].lower() in _PAISES_SEG:
+            partes.pop()
+        partes = [p for p in partes
+                  if p.lower() not in _OPERADORAS_SEG
+                  and p.lower() not in _QUALIDADE]
+        nome = " ".join(partes).strip() or nome
+    nome = re.sub(r"\s+(HD|SD|UHD|4K|FHD)(\s+\S{1,2})?\s*$", "",
+                  nome, flags=re.I)
+    nome = re.sub(r"[.\s]+(HD|SD|UHD|4K|FHD)\s*$", "", nome,
+                  flags=re.I)
+    return nome.strip() or (cid or "")
+
+
 def parse_ts(s):
     return s or ""
 
@@ -599,6 +637,12 @@ def main():
     _novo_pluto = {}
     if args.pluto_epg and os.path.exists(args.pluto_epg):
         _pc, _po = bc.ler_canais(args.pluto_epg)
+        # canais Pluto do ficheiro separado entram no conjunto
+        # Pluto do EPG único: logótipo em logos/pluto-branco,
+        # sem excepções por canal fundido em linear
+        for _cid in _pc:
+            if _cid in canais and _cid not in pluto_ids:
+                pluto_ids[_cid] = _cid.rsplit(".", 1)[-1]
         for _cid, _info in _pc.items():
             _u = _info.get("url") or ""
             if "/logos/pluto-branco/" in _u and _u.endswith(".png"):
@@ -626,8 +670,6 @@ def main():
             for marca in (f".{op}{sufixo}", f".{op.upper()}{sufixo}"):
                 if cid.endswith(marca):
                     base = cid[: -len(marca)] + sufixo
-                    if base not in canais:
-                        return None  # canal com nome da operadora
                     if op == "nos" and base in sic_nos:
                         return RAW + "nos/" + sic_nos[base]
                     ocid = inv.get(op, {}).get(base)
@@ -678,7 +720,7 @@ def main():
     def xml_canal(cid, nome, url):
         el = ET.Element("channel", {"id": cid})
         dn = ET.SubElement(el, "display-name")
-        dn.text = nome
+        dn.text = limpar_nome_exibicao(cid, nome)
         if url:
             ic = ET.SubElement(el, "icon", {"src": url})
         return ET.tostring(el, encoding="utf-8")

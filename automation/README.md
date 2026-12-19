@@ -198,6 +198,16 @@ Regras registadas. A automação aplica-as sem as reabrir:
   palavras Pluto no desenho por OCR e zero problemas de margem,
   cantos e tamanho, com folhas de verificação em fundo escuro e
   claro guardadas no relatório do trabalho.
+- Nomes de exibição Pluto com o nome do canal, sem marca Pluto
+  TV e sem nomes vazios: perante nome vazio ou igual ao
+  identificador, o nome restaura-se da guia Pluto ou deriva do
+  identificador do canal. Referências de ícone Pluto com nomes
+  de ficheiro de canais e código do país nas pastas
+  `logos/pluto-branco` e `logos/pluto-cores`, sem
+  identificadores internos hexadecimais, sem alteração dos
+  desenhos guardados. A verificação reprova nomes Pluto vazios,
+  ícones com identificador interno e ícones fora da pasta do
+  ficheiro.
 
 ## Regras de segurança
 

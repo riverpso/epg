@@ -486,7 +486,10 @@ def escreve(caminho, resultado, gerador):
         for cid in sorted(canais):
             ch = ET.Element('channel', {'id': cid})
             dn = ET.SubElement(ch, 'display-name', {'lang': 'pt'})
-            dn.text = canais[cid]['nome']
+            # nome de exibição sem HD, SD ou UHD final
+            dn.text = re.sub(r'\s+(HD|SD|UHD|4K|FHD)\s*$', '',
+                             canais[cid]['nome'] or '',
+                             flags=re.I).strip() or canais[cid]['nome']
             f.write(ET.tostring(ch, encoding='utf-8') + b'\n')
         for cid in sorted(canais):
             for p in canais[cid]['progs']:

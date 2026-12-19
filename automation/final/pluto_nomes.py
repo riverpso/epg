@@ -37,6 +37,30 @@ def _pais(cid):
     return cid.rsplit('.', 1)[-1]
 
 
+def nome_de_cid(cid):
+    """Nome de exibição derivado do identificador do canal:
+    sem prefixo Pluto TV, sem sufixo de país e sem segmentos de
+    qualidade. Identificador interno hexadecimal sem nome
+    derivável devolve vazio."""
+    base = cid.split('@', 1)[0]
+    partes = [p for p in base.split('.') if p]
+    while partes and partes[-1].lower() in (
+            'pt', 'br', 'uk', 'us', 'us2', 'ca', 'ca2', 'es', 'fr',
+            'it', 'de', 'dk', 'fi', 'no', 'se', 'au', 'mx', 'ie',
+            'in', 'plex'):
+        partes.pop()
+    partes = [p for p in partes
+              if p.lower() not in ('hd', 'sd', 'uhd', '4k', 'fhd')]
+    texto = ' '.join(partes)
+    texto = re.sub(r'(?i)^pluto\s*tv\s*', '', texto)
+    texto = re.sub(r'(?i)^plutotv', '', texto)
+    texto = re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', texto)
+    texto = re.sub(r'\s+', ' ', texto).strip()
+    if not texto or HEX24.fullmatch(texto.replace(' ', '')):
+        return ''
+    return texto
+
+
 def nome_novo(ficheiro_antigo, canais):
     """canais: lista de (cid, nome_de_exibicao) que usam o ficheiro."""
     base = ficheiro_antigo[:-4] if ficheiro_antigo.endswith('.png') else ficheiro_antigo
@@ -62,9 +86,21 @@ def nome_novo(ficheiro_antigo, canais):
     if canonico is None:
         canonico = sorted(canais)[0]
     cid, nome = canonico
+    # nome vazio ou técnico não serve de nome de ficheiro: usa
+    # outro canal do grupo com nome real ou deriva do
+    # identificador, sem identificador interno hexadecimal
+    if not (nome or '').strip() or nome.strip() == cid:
+        for _c, _n in canais:
+            if (_n or '').strip() and _n.strip() != _c:
+                nome = _n
+                break
+        else:
+            nome = nome_de_cid(cid)
     stem = _sanitizar(nome)
-    if not stem:
-        stem = cid.rsplit('.', 1)[0]
+    if not stem or HEX24.fullmatch(stem):
+        stem = _sanitizar(nome_de_cid(cid))
+    if not stem or HEX24.fullmatch(stem):
+        stem = _sanitizar(cid.rsplit('.', 1)[0])
     return f'{stem}.{_pais(cid)}.png'
 
 

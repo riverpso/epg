@@ -20,7 +20,7 @@ from PIL import Image
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from pluto_nomes import mapa_nomes # noqa: E402
+from pluto_nomes import mapa_nomes, nome_de_cid # noqa: E402
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--pluto-epg', required=True)
@@ -41,7 +41,12 @@ with gzip.open(a.pluto_epg, 'rt', encoding='utf-8', errors='ignore') as f:
             im = re.search(r'<icon src="([^"]+)"', line)
             dn = re.search(r'<display-name[^>]*>([^<]*)', line)
             file_of[m.group(1)] = im.group(1).rsplit('/', 1)[-1] if im and im.group(1).endswith('.png') else m.group(1) + '.png'
-            nome_of[m.group(1)] = dn.group(1) if dn else m.group(1)
+            _nome = dn.group(1).strip() if dn else ''
+            # nome vazio ou técnico não serve de nome de
+            # ficheiro: deriva do identificador do canal
+            if not _nome or _nome == m.group(1):
+                _nome = nome_de_cid(m.group(1)) or _nome
+            nome_of[m.group(1)] = _nome
 files = sorted(set(file_of.values()))
 grupos = {}
 for cid, fn in file_of.items():
@@ -185,6 +190,18 @@ def reescrever_icones(destino, pasta):
                     line = re.sub(r'<icon src="[^"]+"', f'<icon src="{url}"', line)
                 else:
                     line = line.replace('</display-name>', f'</display-name><icon src="{url}"/>')
+                # nome de exibição restaurado perante nome vazio
+                # ou igual ao identificador técnico
+                _dn = re.search(r'<display-name[^>]*>([^<]*)', line)
+                _actual = _dn.group(1).strip() if _dn else ''
+                if not _actual or _actual == cid:
+                    _novo = nome_of.get(cid) or nome_de_cid(cid)
+                    if _novo:
+                        _esc = _novo.replace('&', '&amp;').replace('<', '&lt;')
+                        if '<display-name' in line:
+                            line = re.sub(r'(<display-name[^>]*>)[^<]*(</display-name>)', r'\g<1>' + _esc + r'\g<2>', line, count=1)
+                        else:
+                            line = re.sub(r'(<channel[^>]*>)', r'\g<1><display-name>' + _esc + '</display-name>', line, count=1)
                 n += 1
             o.write(line)
     os.replace(tmp, destino)

@@ -51,6 +51,7 @@ def display_of(line):
 
 # 2) conjunto Pluto: réplica da lógica de add_pluto_layers (só canais próprios)
 pluto_ids = {} # id -> país
+nomes_guia = {} # id -> nome de exibição da guia Pluto
 merged = []
 for cc, sfx in PLUTO_COUNTRIES:
     path = os.path.join(GUIDES, f'guide-pluto-{cc}.xml')
@@ -72,6 +73,8 @@ for cc, sfx in PLUTO_COUNTRIES:
         core = cid.split('@')[0]
         if not core.endswith('.' + sfx):
             core = re.sub(r'\.[a-z]{2}$', '', core) + '.' + sfx
+        if display:
+            nomes_guia.setdefault(core, display)
         key = norm(display)
         if key and key in existing and existing[key] != core and core not in channels:
             merged.append((existing[key], cc))
@@ -97,16 +100,38 @@ if os.path.exists(us_guide):
 
 print(f'canais Pluto próprios: {len(pluto_ids)}; fundidos em lineares (fora): {len(set(m[0] for m in merged))}')
 
+def nome_de_cid(cid):
+    base = cid.split('@', 1)[0]
+    partes = [p for p in base.split('.') if p]
+    while partes and partes[-1].lower() in (
+            'pt', 'br', 'uk', 'us', 'us2', 'ca', 'ca2', 'es', 'fr',
+            'it', 'de', 'dk', 'fi', 'no', 'se', 'au', 'mx', 'ie',
+            'in', 'plex'):
+        partes.pop()
+    partes = [p for p in partes
+              if p.lower() not in ('hd', 'sd', 'uhd', '4k', 'fhd')]
+    texto = ' '.join(partes)
+    texto = re.sub(r'(?i)^pluto\s*tv\s*', '', texto)
+    texto = re.sub(r'(?i)^plutotv', '', texto)
+    texto = re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', texto)
+    return re.sub(r'\s+', ' ', texto).strip()
+
+
 def clean_name(name, cid):
-    n = name
+    # nome de exibição com o nome do canal, sem marca Pluto TV:
+    # perante nome vazio ou igual ao identificador, restaura o
+    # nome da guia Pluto ou deriva do identificador
+    n = (name or '').strip()
+    if not n or n == cid:
+        n = nomes_guia.get(cid, '') or nome_de_cid(cid) or n
     n = re.sub(r'\s*[|·\-–]?\s*by\s+Pluto\s*TV\b', '', n, flags=re.I)
     n = re.sub(r'\s+on\s+Pluto\b', '', n, flags=re.I)
     n = re.sub(r'\s*x\s+Pluto\s*TV\b', '', n, flags=re.I)
     n = re.sub(r'\s*Pluto\s*TV\b', '', n, flags=re.I)
     n = re.sub(r'\s+Pluto\b', '', n, flags=re.I)
-    n = re.sub(r'\s+HD$', '', n)
+    n = re.sub(r'\s+(HD|SD|UHD|4K|FHD)\s*$', '', n, flags=re.I)
     n = re.sub(r'\s+', ' ', n).strip(' -|·')
-    return n or name
+    return n or nome_de_cid(cid) or cid
 
 # 3) programas dos canais Pluto, janela do ficheiro completo
 progs = []
@@ -182,7 +207,11 @@ with gzip.open(OUT, 'wt', encoding='utf-8', compresslevel=9) as out:
         new = clean_name(dn, cid)
         if new != dn:
             renames += 1
-            line = re.sub(r'(<display-name[^>]*>)[^<]*(</display-name>)', r'\g<1>' + new.replace('&', '&amp;') + r'\g<2>', line, count=1)
+            esc = new.replace('&', '&amp;').replace('<', '&lt;')
+            if '<display-name' in line:
+                line = re.sub(r'(<display-name[^>]*>)[^<]*(</display-name>)', r'\g<1>' + esc + r'\g<2>', line, count=1)
+            else:
+                line = re.sub(r'(<channel[^>]*>)', r'\g<1><display-name>' + esc + '</display-name>', line, count=1)
         out.write(line + '\n')
     for line in progs:
         out.write(line + '\n')
