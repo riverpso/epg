@@ -52,15 +52,48 @@ OPERADORAS_PT_BR = ["vodafone", "nos", "digi", "vivo", "claro",
 # Orange TV ES, Canal+, Orange FR, Sky Italia, TIMvision, Bell,
 # Rogers, DirecTV e Xfinity. Cada uma tem grelha própria datada,
 # logótipos a cores em logos/<operadora> e ficheiro completo
-# epg-<operadora>.xml.gz.
+# epg-<operadora>.<país>.xml.gz (ver SAIDA_POR_OPERADORA).
 OPERADORAS_PAISES = ["sky-uk", "virgin-media", "movistar",
                      "orange-es", "canal-plus", "orange-fr",
                      "sky-it", "timvision", "bell", "rogers",
                      "directv", "xfinity"]
 OPERADORAS = OPERADORAS_PT_BR + OPERADORAS_PAISES
+# Nome do ficheiro de saída publicado por slug de operadora: o
+# nome inclui o código do país. O slug continua a ser o
+# identificador interno (etapas, pastas de logótipos e
+# resolvido_ok); só o nome de saída muda. Slugs com país no
+# próprio slug (sky-uk, orange-es, orange-fr e sky-it) perdem
+# esse sufixo no nome: epg-sky.uk.xml.gz, epg-orange.es.xml.gz,
+# epg-orange.fr.xml.gz e epg-sky.it.xml.gz.
+SAIDA_POR_OPERADORA = {
+    "vodafone": "epg-vodafone.pt.xml.gz",
+    "nos": "epg-nos.pt.xml.gz",
+    "digi": "epg-digi.pt.xml.gz",
+    "vivo": "epg-vivo.br.xml.gz",
+    "claro": "epg-claro.br.xml.gz",
+    "oi": "epg-oi.br.xml.gz",
+    "sky": "epg-sky.br.xml.gz",
+    "mi-tv": "epg-mi-tv.br.xml.gz",
+    "sky-uk": "epg-sky.uk.xml.gz",
+    "virgin-media": "epg-virgin-media.uk.xml.gz",
+    "movistar": "epg-movistar.es.xml.gz",
+    "orange-es": "epg-orange.es.xml.gz",
+    "canal-plus": "epg-canal-plus.fr.xml.gz",
+    "orange-fr": "epg-orange.fr.xml.gz",
+    "sky-it": "epg-sky.it.xml.gz",
+    "timvision": "epg-timvision.it.xml.gz",
+    "bell": "epg-bell.ca.xml.gz",
+    "rogers": "epg-rogers.ca.xml.gz",
+    "directv": "epg-directv.us.xml.gz",
+    "xfinity": "epg-xfinity.us.xml.gz",
+}
+# Mapa inverso: do nome de saída publicado para o slug interno.
+# Substitui a antiga extracção por corte do nome do ficheiro,
+# que com o código do país já não devolve o slug.
+OPERADORA_POR_SAIDA = {v: k for k, v in SAIDA_POR_OPERADORA.items()}
 # 22 ficheiros: EPG único, 19 de operadora, Pluto TV separado e
 # Pluto TV a cores
-FICHEIROS = ["epg.xml.gz"] + [f"epg-{op}.xml.gz" for op in OPERADORAS] + ["epg-pluto.xml.gz", "epg-plutotv-cores.xml.gz"]
+FICHEIROS = ["epg.xml.gz"] + [SAIDA_POR_OPERADORA[op] for op in OPERADORAS] + ["epg-pluto.xml.gz", "epg-plutotv-cores.xml.gz"]
 
 falhas_globais = []
 
@@ -336,12 +369,13 @@ def main():
         sys.path.insert(0, os.path.join(AUT, "operadoras"))
         os.environ.update(env)
         import pacotes_logos as _pl # noqa: E402
-        _pl.reescreve(vf_res, os.path.join(OPW, "epg-vodafone.xml.gz"),
-                      "vodafone")
+        _pl.reescreve(vf_res, os.path.join(
+            OPW, SAIDA_POR_OPERADORA["vodafone"]), "vodafone")
     correr("garantir-icones-vodafone",
            [sys.executable, os.path.join(
                AUT, "operadoras", "garantir_icones_vodafone.py"),
-            "--epg", os.path.join(OPW, "epg-vodafone.xml.gz"),
+            "--epg", os.path.join(OPW,
+                                  SAIDA_POR_OPERADORA["vodafone"]),
             "--logos-dir", LOGOS,
             "--backup", os.path.join(LOGOS_BACKUP, "vodafone")],
            env=env, cwd=os.path.join(AUT, "operadoras"))
@@ -404,9 +438,9 @@ def main():
     correr("filmbox-festival",
            [sys.executable, os.path.join(AUT, "operadoras",
                                          "filmbox_festival.py"),
-            os.path.join(OPW, "epg-digi.xml.gz"),
-            os.path.join(OPW, "epg-vodafone.xml.gz"),
-            os.path.join(OPW, "epg-claro.xml.gz"),
+            os.path.join(OPW, SAIDA_POR_OPERADORA["digi"]),
+            os.path.join(OPW, SAIDA_POR_OPERADORA["vodafone"]),
+            os.path.join(OPW, SAIDA_POR_OPERADORA["claro"]),
             final_candidato],
            env=env, cwd=os.path.join(AUT, "operadoras"))
 
@@ -418,7 +452,8 @@ def main():
     # ficheiros resolvidos das 19 operadoras (e depois do FilmBox+
     # Festival), com a lista completa; escreve
     # epg-<operadora>-completo.xml.gz para as entradas do EPG
-    # único e o mesmo conteúdo sobre epg-<operadora>.xml.gz.
+    # único e o mesmo conteúdo sobre o ficheiro de saída da
+    # operadora (SAIDA_POR_OPERADORA).
     env_enriq = dict(env, EPG_FULL=final_candidato, EPG_OP_DIR=OPW)
     if correr("operadoras-completas",
               [sys.executable, os.path.join(
@@ -427,8 +462,8 @@ def main():
         for _op in OPERADORAS:
             _completo = os.path.join(OPW, f"epg-{_op}-completo.xml.gz")
             if os.path.exists(_completo):
-                shutil.copyfile(_completo,
-                                os.path.join(OPW, f"epg-{_op}.xml.gz"))
+                shutil.copyfile(_completo, os.path.join(
+                    OPW, SAIDA_POR_OPERADORA[_op]))
 
     # Pastas Pluto TV branco e cores e EPG Pluto TV a cores:
     # logos/pluto-branco com os brancos corrigidos,
@@ -696,7 +731,7 @@ def main():
                         os.path.join(BUILD, "epg-pluto.xml.gz"),
                         os.path.join(BUILD,
                                      "epg-plutotv-cores.xml.gz")] + \
-                [os.path.join(OPW, f"epg-{_op}.xml.gz")
+                [os.path.join(OPW, SAIDA_POR_OPERADORA[_op])
                  for _op in OPERADORAS]:
             if not os.path.exists(_cand_c):
                 continue
@@ -733,8 +768,8 @@ def main():
                   "epg-plutotv-cores.xml.gz": os.path.join(
                       BUILD, "epg-plutotv-cores.xml.gz")}
     for op in OPERADORAS:
-        candidatos[f"epg-{op}.xml.gz"] = os.path.join(
-            OPW, f"epg-{op}.xml.gz")
+        candidatos[SAIDA_POR_OPERADORA[op]] = os.path.join(
+            OPW, SAIDA_POR_OPERADORA[op])
     publicados = []
     for nome in FICHEIROS:
         prev = os.path.join(REPO, nome)
@@ -759,7 +794,7 @@ def main():
                                      "falhou")
         if nome not in ("epg.xml.gz", "epg-pluto.xml.gz",
                         "epg-plutotv-cores.xml.gz"):
-            op = nome[4:-7]
+            op = OPERADORA_POR_SAIDA[nome]
             if not resolvido_ok.get(op):
                 pronto = False
                 entrada["falhas"].append("recolha ou resolução de "
@@ -782,7 +817,7 @@ def main():
             # pluto-branco.
             # Repetidos entre operadoras diferentes são regra de
             # Registam-se sem bloquear.
-            pacote = "pluto-cores" if nome == "epg-plutotv-cores.xml.gz" else "pluto-branco" if nome == "epg-pluto.xml.gz" else "vodafone" if nome == "epg.xml.gz" else nome[4:-7]
+            pacote = "pluto-cores" if nome == "epg-plutotv-cores.xml.gz" else "pluto-branco" if nome == "epg-pluto.xml.gz" else "vodafone" if nome == "epg.xml.gz" else OPERADORA_POR_SAIDA[nome]
             refs = icones_referenciados(cand, pacote)
             dups = duplicados_pack(os.path.join(LOGOS, pacote), refs)
             if dups:
@@ -834,7 +869,7 @@ def main():
                 "pluto-cores" if nome == "epg-plutotv-cores.xml.gz"
                 else "pluto-branco" if nome == "epg-pluto.xml.gz"
                 else "vodafone" if nome == "epg.xml.gz"
-                else nome[4:-7])
+                else OPERADORA_POR_SAIDA[nome])
         if "epg-pluto.xml.gz" in publicados or \
                 "epg-plutotv-cores.xml.gz" in publicados:
             pacotes_publicados.add("pluto-branco")

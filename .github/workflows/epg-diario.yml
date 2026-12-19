@@ -157,9 +157,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # 22 ficheiros: EPG único, 19 de operadora (7 PT/BR e 12 a cores
+          # 23 ficheiros: EPG único, 20 de operadora (8 PT/BR e 12 a cores
           # dos outros países), Pluto TV separado e Pluto TV a cores
-          git add -A epg.xml.gz epg-vodafone.xml.gz epg-nos.xml.gz epg-digi.xml.gz epg-vivo.xml.gz epg-claro.xml.gz epg-oi.xml.gz epg-sky.xml.gz epg-sky-uk.xml.gz epg-virgin-media.xml.gz epg-movistar.xml.gz epg-orange-es.xml.gz epg-canal-plus.xml.gz epg-orange-fr.xml.gz epg-sky-it.xml.gz epg-timvision.xml.gz epg-bell.xml.gz epg-rogers.xml.gz epg-directv.xml.gz epg-xfinity.xml.gz epg-pluto.xml.gz epg-plutotv-cores.xml.gz logos automation
+          git add -A epg.xml.gz epg-vodafone.pt.xml.gz epg-nos.pt.xml.gz epg-digi.pt.xml.gz epg-vivo.br.xml.gz epg-claro.br.xml.gz epg-oi.br.xml.gz epg-sky.br.xml.gz epg-mi-tv.br.xml.gz epg-sky.uk.xml.gz epg-virgin-media.uk.xml.gz epg-movistar.es.xml.gz epg-orange.es.xml.gz epg-canal-plus.fr.xml.gz epg-orange.fr.xml.gz epg-sky.it.xml.gz epg-timvision.it.xml.gz epg-bell.ca.xml.gz epg-rogers.ca.xml.gz epg-directv.us.xml.gz epg-xfinity.us.xml.gz epg-pluto.xml.gz epg-plutotv-cores.xml.gz logos automation
           if git diff --cached --quiet; then
             echo "sem alterações para publicar"
             exit 0
@@ -214,17 +214,17 @@ jobs:
                   if len(urls) >= 4000:
                       break
           amostra = urls[::max(1, len(urls) // 5)][:5] if urls else []
-          # um logótipo de cada ficheiro de operadora (19 slugs)
+          # um logótipo de cada ficheiro de operadora (20 ficheiros)
           # e um do Pluto TV separado
-          for op in ("vodafone", "nos", "digi", "vivo", "claro", "oi", "sky", "sky-uk", "virgin-media", "movistar", "orange-es", "canal-plus", "orange-fr", "sky-it", "timvision", "bell", "rogers", "directv", "xfinity"):
+          for ficheiro_op in ("epg-vodafone.pt.xml.gz", "epg-nos.pt.xml.gz", "epg-digi.pt.xml.gz", "epg-vivo.br.xml.gz", "epg-claro.br.xml.gz", "epg-oi.br.xml.gz", "epg-sky.br.xml.gz", "epg-mi-tv.br.xml.gz", "epg-sky.uk.xml.gz", "epg-virgin-media.uk.xml.gz", "epg-movistar.es.xml.gz", "epg-orange.es.xml.gz", "epg-canal-plus.fr.xml.gz", "epg-orange.fr.xml.gz", "epg-sky.it.xml.gz", "epg-timvision.it.xml.gz", "epg-bell.ca.xml.gz", "epg-rogers.ca.xml.gz", "epg-directv.us.xml.gz", "epg-xfinity.us.xml.gz"):
               try:
-                  with gzip.open(f"epg-{op}.xml.gz", "rt", encoding="utf-8", errors="ignore") as f:
+                  with gzip.open(ficheiro_op, "rt", encoding="utf-8", errors="ignore") as f:
                       for linha in f:
                           m = re.search(r'<icon src="(https://raw\.githubusercontent\.com/[^"]+)"', linha)
                           if m:
                               amostra.append(m.group(1)); break
               except Exception as e:
-                  erros.append(f"epg-{op}: {e}")
+                  erros.append(f"{ficheiro_op}: {e}")
           try:
               with gzip.open("epg-pluto.xml.gz", "rt", encoding="utf-8", errors="ignore") as f:
                   for linha in f:

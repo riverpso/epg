@@ -53,21 +53,21 @@ from PIL import Image, ImageDraw, ImageFont
 from conversao_branco import converter
 
 BASE = os.environ.get('EPG_OP_WORK', os.path.dirname(os.path.abspath(__file__)))
-PACOTES = {'nos': 'epg-nos.xml.gz', 'digi': 'epg-digi.xml.gz',
-           'vivo': 'epg-vivo.xml.gz', 'claro': 'epg-claro.xml.gz',
-           'oi': 'epg-oi.xml.gz', 'sky': 'epg-sky.xml.gz',
-           'sky-uk': 'epg-sky-uk.xml.gz',
-           'virgin-media': 'epg-virgin-media.xml.gz',
-           'movistar': 'epg-movistar.xml.gz',
-           'orange-es': 'epg-orange-es.xml.gz',
-           'canal-plus': 'epg-canal-plus.xml.gz',
-           'orange-fr': 'epg-orange-fr.xml.gz',
-           'sky-it': 'epg-sky-it.xml.gz',
-           'timvision': 'epg-timvision.xml.gz',
-           'bell': 'epg-bell.xml.gz',
-           'rogers': 'epg-rogers.xml.gz',
-           'directv': 'epg-directv.xml.gz',
-           'xfinity': 'epg-xfinity.xml.gz'}
+PACOTES = {'nos': 'epg-nos.pt.xml.gz', 'digi': 'epg-digi.pt.xml.gz',
+           'vivo': 'epg-vivo.br.xml.gz', 'claro': 'epg-claro.br.xml.gz',
+           'oi': 'epg-oi.br.xml.gz', 'sky': 'epg-sky.br.xml.gz',
+           'sky-uk': 'epg-sky.uk.xml.gz',
+           'virgin-media': 'epg-virgin-media.uk.xml.gz',
+           'movistar': 'epg-movistar.es.xml.gz',
+           'orange-es': 'epg-orange.es.xml.gz',
+           'canal-plus': 'epg-canal-plus.fr.xml.gz',
+           'orange-fr': 'epg-orange.fr.xml.gz',
+           'sky-it': 'epg-sky.it.xml.gz',
+           'timvision': 'epg-timvision.it.xml.gz',
+           'bell': 'epg-bell.ca.xml.gz',
+           'rogers': 'epg-rogers.ca.xml.gz',
+           'directv': 'epg-directv.us.xml.gz',
+           'xfinity': 'epg-xfinity.us.xml.gz'}
 PAISES = ('sky-uk', 'virgin-media', 'movistar', 'orange-es',
           'canal-plus', 'orange-fr', 'sky-it', 'timvision', 'bell',
           'rogers', 'directv', 'xfinity')
@@ -372,9 +372,9 @@ def main():
         os.replace(_tmp, caminho)
         relatorio[pacote]['epg_reescrito'] = epg_ficheiro
     # Vodafone: SPORTTV1 partilha SPORTTV
-    caminho = os.path.join(BASE, 'epg-vodafone.xml.gz')
+    caminho = os.path.join(BASE, 'epg-vodafone.pt.xml.gz')
     if not os.path.exists(caminho):
-        relatorio['vodafone'] = {'epg_ausente': 'epg-vodafone.xml.gz'}
+        relatorio['vodafone'] = {'epg_ausente': 'epg-vodafone.pt.xml.gz'}
         caminho = None
     tree = ET.parse(gzip.open(caminho, 'rb')) if caminho else None
     if tree is not None:

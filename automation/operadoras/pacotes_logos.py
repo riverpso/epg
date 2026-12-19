@@ -516,25 +516,25 @@ def folha_contacto(pacote, ids, nomes, destino, mapa_ficheiros=None):
 
 def main():
     operadoras = {
-        'vodafone': ('epg-vodafone', 'vodafone'),
-        'nos': ('epg-nos', 'nos'),
-        'digi': ('epg-digi', 'digi'),
-        'vivo': ('epg-vivo', 'vivo'),
-        'claro': ('epg-claro', 'claro'),
-        'oi': ('epg-oi', 'oi'),
-        'sky': ('epg-sky', 'sky'),
-        'sky-uk': ('epg-sky-uk', 'sky-uk'),
-        'virgin-media': ('epg-virgin-media', 'virgin-media'),
-        'movistar': ('epg-movistar', 'movistar'),
-        'orange-es': ('epg-orange-es', 'orange-es'),
-        'canal-plus': ('epg-canal-plus', 'canal-plus'),
-        'orange-fr': ('epg-orange-fr', 'orange-fr'),
-        'sky-it': ('epg-sky-it', 'sky-it'),
-        'timvision': ('epg-timvision', 'timvision'),
-        'bell': ('epg-bell', 'bell'),
-        'rogers': ('epg-rogers', 'rogers'),
-        'directv': ('epg-directv', 'directv'),
-        'xfinity': ('epg-xfinity', 'xfinity'),
+        'vodafone': ('epg-vodafone.pt', 'vodafone'),
+        'nos': ('epg-nos.pt', 'nos'),
+        'digi': ('epg-digi.pt', 'digi'),
+        'vivo': ('epg-vivo.br', 'vivo'),
+        'claro': ('epg-claro.br', 'claro'),
+        'oi': ('epg-oi.br', 'oi'),
+        'sky': ('epg-sky.br', 'sky'),
+        'sky-uk': ('epg-sky.uk', 'sky-uk'),
+        'virgin-media': ('epg-virgin-media.uk', 'virgin-media'),
+        'movistar': ('epg-movistar.es', 'movistar'),
+        'orange-es': ('epg-orange.es', 'orange-es'),
+        'canal-plus': ('epg-canal-plus.fr', 'canal-plus'),
+        'orange-fr': ('epg-orange.fr', 'orange-fr'),
+        'sky-it': ('epg-sky.it', 'sky-it'),
+        'timvision': ('epg-timvision.it', 'timvision'),
+        'bell': ('epg-bell.ca', 'bell'),
+        'rogers': ('epg-rogers.ca', 'rogers'),
+        'directv': ('epg-directv.us', 'directv'),
+        'xfinity': ('epg-xfinity.us', 'xfinity'),
     }
     # Pacotes corrigidos a cores por operadora dos países novos
     # (logos-<slug>-corrigidos, quando existirem): prioridade
@@ -586,7 +586,11 @@ def main():
     todos = {}
 
     for op, (base_ficheiro, pacote) in operadoras.items():
-        resolvido = f'{BASE}/{base_ficheiro}-resolvido.xml.gz'
+        # Intermédio resolvido com o slug interno
+        # (epg-<slug>-resolvido.xml.gz, escrito por run_daily);
+        # só o ficheiro publicado leva o código do país
+        # (base_ficheiro).
+        resolvido = f'{BASE}/epg-{op}-resolvido.xml.gz'
         if not os.path.exists(resolvido):
             print(op, 'sem resolvido: pacote mantido', flush=True)
             continue
@@ -735,7 +739,7 @@ def main():
     origens['original'] = {}
     oficial_todos = {}
     for op, (base_ficheiro, _pacote) in operadoras.items():
-        _res = f'{BASE}/{base_ficheiro}-resolvido.xml.gz'
+        _res = f'{BASE}/epg-{op}-resolvido.xml.gz'
         if os.path.exists(_res):
             oficial_todos.update(icones_resolvedor(_res))
     for cid, nome in todos.items():

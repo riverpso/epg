@@ -28,6 +28,18 @@ from build_operadoras_br import ( # noqa: E402
 GUIDES = os.environ.get('EPG_IPTV_GUIDES', '')
 V4 = os.environ.get('EPG_BASE_POOL', '')
 
+# Nomes finais publicados por operadora, com código de país.
+# O slug (chave) mantém-se como identificador interno, por
+# exemplo nas chaves de estatísticas; os ficheiros intermédios
+# sem logótipos mantêm o nome histórico.
+SAIDA_FINAL = {
+    'vivo': 'epg-vivo.br.xml.gz',
+    'claro': 'epg-claro.br.xml.gz',
+    'oi': 'epg-oi.br.xml.gz',
+    'sky': 'epg-sky.br.xml.gz',
+}
+SEM_LOGOS = {slug: f'epg-{slug}-sem-logos.xml.gz' for slug in SAIDA_FINAL}
+
 
 def parse_dt(s):
     m = re.match(r'(\d{14})\s*([+-]\d{4})?', s or '')
@@ -426,7 +438,7 @@ def main():
     for v in vivo.values():
         if v['progs']:
             enriquece(v['progs'], desc_pool)
-    canais = escreve(f'{BASE}/epg-vivo-sem-logos.xml.gz', vivo,
+    canais = escreve(f"{BASE}/{SEM_LOGOS['vivo']}", vivo,
                      'EPG Vivo Brasil')
     stats['vivo'] = stats_de(vivo, len(vivo_lista))
     stats['vivo']['em_falta'] = [
@@ -482,7 +494,7 @@ def main():
     for v in claro.values():
         if v['progs']:
             enriquece(v['progs'], desc_pool)
-    canais = escreve(f'{BASE}/epg-claro-sem-logos.xml.gz', claro,
+    canais = escreve(f"{BASE}/{SEM_LOGOS['claro']}", claro,
                      'EPG Claro Brasil')
     stats['claro'] = stats_de(claro, len(ctv) + len(so_claro))
     stats['claro']['em_falta'] = [
@@ -495,7 +507,7 @@ def main():
                                   ('sky', grelha_sky(), 'EPG Sky Brasil')]:
         print(rotulo + '...', flush=True)
         resultado = monta(grelha, pool, desc_pool, chave)
-        canais = escreve(f'{BASE}/epg-{chave}-sem-logos.xml.gz', resultado,
+        canais = escreve(f'{BASE}/{SEM_LOGOS[chave]}', resultado,
                          rotulo)
         stats[chave] = stats_de(resultado, len(grelha))
         print(json.dumps(stats[chave], ensure_ascii=False)[:400], flush=True)

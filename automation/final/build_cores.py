@@ -239,9 +239,32 @@ def pluto_sem_marca_cor(img):
     return img, len(resto) == 0
 
 # ---------- mapas das operadoras ----------
+# Nome do ficheiro publicado por slug interno, nas operadoras
+# lidas por mapa_operadora. O slug fica como identificador
+# interno (pastas logos/<slug> e relatórios). O ficheiro lido
+# aqui é o intermédio interno epg-<slug>-completo.xml.gz, com o
+# nome mantido e partilhado com enriquecer_operadoras.py; o nome
+# publicado correspondente é SAIDA[<slug>].
+SAIDA = {
+    "vodafone": "epg-vodafone.pt.xml.gz",
+    "nos": "epg-nos.pt.xml.gz",
+    "digi": "epg-digi.pt.xml.gz",
+    "vivo": "epg-vivo.br.xml.gz",
+    "claro": "epg-claro.br.xml.gz",
+    "oi": "epg-oi.br.xml.gz",
+    "sky": "epg-sky.br.xml.gz",
+}
+
+
+def caminho_completo(op):
+    """Intermédio interno completo da operadora (nome mantido);
+    o ficheiro publicado da mesma operadora é SAIDA[op]."""
+    return os.path.join(OP_DIR, f"epg-{op}-completo.xml.gz")
+
+
 def mapa_operadora(op):
     """(exact: id -> caminho, norm: norm(id/nome) -> caminho)."""
-    epg = os.path.join(OP_DIR, f"epg-{op}-completo.xml.gz")
+    epg = caminho_completo(op)
     pack = os.path.join(os.environ.get("EPG_LOGOS_DIR", os.path.join(OP_DIR, "logos")), op)
     exact = {}
     mapa = {}
@@ -629,6 +652,7 @@ def main():
                     if v.get("origem_pre_partilha", v["origem"])
                     == f"cores-{op}")
             for op in ("nos", "digi", "vivo", "claro", "oi", "sky")},
+        "ficheiros_saida_operadoras": dict(SAIDA),
         "branco_vodafone_intacto": sum(
             1 for v in novo.values() if v["origem"] == "branco-vodafone"),
         "branco_pluto_intacto": sum(

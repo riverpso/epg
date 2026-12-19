@@ -54,6 +54,40 @@ OPS_BR = ("vivo", "claro", "oi", "sky")
 OP_NOME = {"vodafone": "Vodafone", "nos": "NOS", "digi": "DIGI",
            "vivo": "Vivo", "claro": "Claro", "oi": "Oi", "sky": "Sky"}
 
+# Nome do ficheiro publicado por slug interno. O slug fica como
+# identificador interno (pastas logos/<slug>, identificadores
+# técnicos e relatórios). Esta etapa lê o intermédio interno
+# epg-<slug>-completo.xml.gz, com o nome mantido e partilhado com
+# enriquecer_operadoras.py; o nome publicado correspondente é
+# SAIDA[<slug>].
+SAIDA = {
+    "vodafone": "epg-vodafone.pt.xml.gz",
+    "nos": "epg-nos.pt.xml.gz",
+    "digi": "epg-digi.pt.xml.gz",
+    "vivo": "epg-vivo.br.xml.gz",
+    "claro": "epg-claro.br.xml.gz",
+    "oi": "epg-oi.br.xml.gz",
+    "sky": "epg-sky.br.xml.gz",
+    "sky-uk": "epg-sky.uk.xml.gz",
+    "virgin-media": "epg-virgin-media.uk.xml.gz",
+    "movistar": "epg-movistar.es.xml.gz",
+    "orange-es": "epg-orange.es.xml.gz",
+    "canal-plus": "epg-canal-plus.fr.xml.gz",
+    "orange-fr": "epg-orange.fr.xml.gz",
+    "sky-it": "epg-sky.it.xml.gz",
+    "timvision": "epg-timvision.it.xml.gz",
+    "bell": "epg-bell.ca.xml.gz",
+    "rogers": "epg-rogers.ca.xml.gz",
+    "directv": "epg-directv.us.xml.gz",
+    "xfinity": "epg-xfinity.us.xml.gz",
+}
+
+
+def caminho_completo(op):
+    """Intermédio interno completo da operadora (nome mantido);
+    o ficheiro publicado da mesma operadora é SAIDA[op]."""
+    return os.path.join(OP_DIR, f"epg-{op}-completo.xml.gz")
+
 # Mecanismo genérico das entradas dos países novos.
 # "predefinida" fica "branco": a entrada base de todos os
 # países é a branca, com os desenhos white-logos existentes;
@@ -278,12 +312,12 @@ def main():
     op_mapa = {}
     op_sem = {}
     for op in OPS_PT:
-        oc, _ = bc.ler_canais(os.path.join(OP_DIR, f"epg-{op}-completo.xml.gz"))
+        oc, _ = bc.ler_canais(caminho_completo(op))
         op_canais[op] = oc
         op_mapa[op], op_sem[op] = mapear(
             {c: i["nome"] for c, i in oc.items()}, pt_pool)
     for op in OPS_BR:
-        oc, _ = bc.ler_canais(os.path.join(OP_DIR, f"epg-{op}-completo.xml.gz"))
+        oc, _ = bc.ler_canais(caminho_completo(op))
         op_canais[op] = oc
         op_mapa[op], op_sem[op] = mapear(
             {c: i["nome"] for c, i in oc.items()}, br_pool)
@@ -294,8 +328,7 @@ def main():
     base_pt_progs = carregar_programas(args.epg, set(pt_pool) | set(br_pool))
     op_progs = {}
     for op in OPS_PT + OPS_BR:
-        op_progs[op] = carregar_programas(
-            os.path.join(OP_DIR, f"epg-{op}-completo.xml.gz"))
+        op_progs[op] = carregar_programas(caminho_completo(op))
         print(op, "programas", sum(len(v) for v in op_progs[op].values()), flush=True)
 
     # operadoras dos países novos: canais e programas completos,
@@ -303,7 +336,7 @@ def main():
     paises_pendentes = {}
     paises_activos = {}
     for op, cfg in OPS_PAISES.items():
-        caminho_op = os.path.join(OP_DIR, f"epg-{op}-completo.xml.gz")
+        caminho_op = caminho_completo(op)
         if not os.path.exists(caminho_op):
             paises_pendentes[op] = {
                 "razao": "sem ficheiro completo da operadora nesta "
@@ -834,6 +867,9 @@ def main():
         "sem_mapa": {op: op_sem[op] for op in OPS_PT + OPS_BR},
         "entradas_paises": {op: contagens[f"entradas_{op}"]
                             for op in paises_activos},
+        "ficheiros_saida_operadoras": {
+            op: SAIDA[op] for op in OPS_PT + OPS_BR
+            + tuple(paises_activos)},
         "paises_decisoes_pendentes": paises_pendentes,
     }
     with open(args.relatorio, "w", encoding="utf-8") as f:

@@ -9,7 +9,9 @@ bell (Bell), rogers (Rogers), directv (DirecTV) e xfinity (Xfinity).
 Regras registadas na automação e no README:
 
 - Cada operadora tem grelha própria datada, logótipos a cores em
-  logos/<operadora> e ficheiro epg-<operadora>.xml.gz completo
+  logos/<slug> e ficheiro publicado com o código do país no nome
+  (mapa SAIDA abaixo: epg-sky.uk.xml.gz, epg-orange.es.xml.gz,
+  epg-sky.it.xml.gz e restantes) completo
   (resumos completos sem corte, categorias e créditos onde a fonte
   os traz). Operadora sem fonte datada fica registada com razão,
   sem ficheiro inventado. Canal sem programas datados fica fora,
@@ -50,9 +52,12 @@ Fontes de programas por operadora:
   italiana/TIM, em grelhas-paises/mapa-paises.json) com programas
   do pool.
 
-Saída: EPG_OP_WORK/epg-<slug>-sem-logos.xml.gz e
-EPG_OP_WORK/<slug>-fontes.json. Os logótipos entram depois, no
-resolvedor e em pacotes_logos.py.
+Saída intermédia interna: EPG_OP_WORK/epg-<slug>-sem-logos.xml.gz
+(nome intermédio mantido) e EPG_OP_WORK/<slug>-fontes.json. Os
+logótipos entram depois, no resolvedor e em pacotes_logos.py; o
+ficheiro publicado de cada operadora é SAIDA[<slug>], com o slug
+interno mantido como identificador em grelhas, pastas de logótipos
+e ficheiros intermédios.
 
 Uso: build_operadoras_paises.py <slug> | --todos
 """
@@ -81,6 +86,25 @@ SLUGS_GRELHA = ("sky-uk", "virgin-media", "movistar", "orange-es",
 SLUGS_MAPA = ("canal-plus", "orange-fr", "sky-it", "timvision")
 SLUGS_CAUS = ("bell", "rogers", "xfinity")
 SLUGS = SLUGS_GRELHA + SLUGS_MAPA + SLUGS_CAUS
+
+# Nome do ficheiro publicado por slug interno. O slug fica como
+# identificador interno (grelhas, logos/<slug>, intermédios
+# epg-<slug>-sem-logos.xml.gz e <slug>-fontes.json); só o nome de
+# saída publicado leva o código do país.
+SAIDA = {
+    "sky-uk": "epg-sky.uk.xml.gz",
+    "virgin-media": "epg-virgin-media.uk.xml.gz",
+    "movistar": "epg-movistar.es.xml.gz",
+    "orange-es": "epg-orange.es.xml.gz",
+    "canal-plus": "epg-canal-plus.fr.xml.gz",
+    "orange-fr": "epg-orange.fr.xml.gz",
+    "sky-it": "epg-sky.it.xml.gz",
+    "timvision": "epg-timvision.it.xml.gz",
+    "bell": "epg-bell.ca.xml.gz",
+    "rogers": "epg-rogers.ca.xml.gz",
+    "directv": "epg-directv.us.xml.gz",
+    "xfinity": "epg-xfinity.us.xml.gz",
+}
 
 LANG = {"sky-uk": "en", "virgin-media": "en", "movistar": "es",
         "orange-es": "es", "canal-plus": "fr", "orange-fr": "fr",
@@ -520,6 +544,7 @@ def construir(slug):
 
     fontes = {
         "operadora": slug,
+        "ficheiro_saida": SAIDA[slug],
         "janela": {"inicio": START.date().isoformat(), "dias": 8},
         "canais_grelha": len(entradas),
         "canais_com_programas": len(canais_finais),
@@ -546,7 +571,8 @@ def construir(slug):
               flush=True)
         return False
 
-    tv = ET.Element("tv", {"generator-info-name": f"epg-{slug}",
+    tv = ET.Element("tv", {"generator-info-name":
+                           SAIDA[slug][:-len(".xml.gz")],
                            "generator-info-url":
                            "https://github.com/riverpso/epg"})
     for c in canais_finais:
@@ -560,6 +586,7 @@ def construir(slug):
             q.set("start", fmt_dt(st))
             q.set("stop", fmt_dt(sp))
             tv.append(q)
+    # intermédio interno, nome mantido; o publicado é SAIDA[slug]
     destino = os.path.join(OPW, f"epg-{slug}-sem-logos.xml.gz")
     with gzip.open(destino, "wb") as f:
         f.write(ET.tostring(tv, encoding="utf-8",

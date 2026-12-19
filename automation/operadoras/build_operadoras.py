@@ -34,6 +34,16 @@ DAYS = [datetime(_HOJE.year, _HOJE.month, _HOJE.day,
 
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; tv_grab_pt_operadoras)'}
 
+# Nomes finais publicados por operadora, com código de país.
+# O slug mantém-se como identificador interno; os ficheiros
+# intermédios sem logótipos mantêm o nome histórico.
+SAIDA_FINAL = {
+    'vodafone': 'epg-vodafone.pt.xml.gz',
+    'nos': 'epg-nos.pt.xml.gz',
+    'digi': 'epg-digi.pt.xml.gz',
+}
+SEM_LOGOS = {slug: f'epg-{slug}-sem-logos.xml.gz' for slug in SAIDA_FINAL}
+
 
 def canon(nome):
     s = unicodedata.normalize('NFKD', nome or '')
@@ -432,9 +442,9 @@ def recolhe_digi(vodafone, nos):
     pool_nos = {canon(v['nome']): v['progs'] for v in nos.values()
                 if v['progs']}
     if not pool_vdf:
-        pool_vdf = pool_ficheiro(f'{BASE}/epg-vodafone-sem-logos.xml.gz')
+        pool_vdf = pool_ficheiro(f"{BASE}/{SEM_LOGOS['vodafone']}")
     if not pool_nos:
-        pool_nos = pool_ficheiro(f'{BASE}/epg-nos-sem-logos.xml.gz')
+        pool_nos = pool_ficheiro(f"{BASE}/{SEM_LOGOS['nos']}")
     ro1 = pool_ro1()
     v3 = pool_v3()
     # correspondências de nome DIGI -> nome nas fontes
@@ -586,7 +596,7 @@ def main():
     if etapa in ('all', 'vodafone'):
         print('Vodafone...', flush=True)
         vdf = recolhe_vodafone()
-        canais = escreve(f'{BASE}/epg-vodafone-sem-logos.xml.gz', vdf,
+        canais = escreve(f"{BASE}/{SEM_LOGOS['vodafone']}", vdf,
                          'EPG Vodafone Portugal')
         stats['vodafone'] = {
             'grelha': len(vdf), 'canais': len(canais),
@@ -607,7 +617,7 @@ def main():
     if etapa in ('all', 'nos', 'digi'):
         print('NOS...', flush=True)
         nos, lista_nos = recolhe_nos()
-        canais = escreve(f'{BASE}/epg-nos-sem-logos.xml.gz', nos,
+        canais = escreve(f"{BASE}/{SEM_LOGOS['nos']}", nos,
                          'EPG NOS Portugal')
         stats['nos'] = {
             'grelha': len(lista_nos), 'canais': len(canais),
@@ -623,7 +633,7 @@ def main():
     if etapa in ('all', 'digi', 'digi-solo'):
         print('DIGI...', flush=True)
         digi, grelha = recolhe_digi(vdf, nos)
-        canais = escreve(f'{BASE}/epg-digi-sem-logos.xml.gz', digi,
+        canais = escreve(f"{BASE}/{SEM_LOGOS['digi']}", digi,
                          'EPG DIGI Portugal')
         stats['digi'] = {
             'grelha': len(grelha), 'canais': len(canais),

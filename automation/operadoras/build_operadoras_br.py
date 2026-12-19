@@ -24,6 +24,15 @@ from build_operadoras import (  # noqa: E402
 SITES = os.environ.get('EPG_IPTV_SITES', os.path.join(os.environ.get('EPG_IPTV_DIR', ''), 'sites'))
 SP = timezone(timedelta(hours=-3))
 
+# Nomes finais publicados por operadora, com código de país.
+# O slug mantém-se como identificador interno; os ficheiros
+# intermédios sem logótipos mantêm o nome histórico.
+SAIDA_FINAL = {
+    'vivo': 'epg-vivo.br.xml.gz',
+    'claro': 'epg-claro.br.xml.gz',
+}
+SEM_LOGOS = {slug: f'epg-{slug}-sem-logos.xml.gz' for slug in SAIDA_FINAL}
+
 
 def slug_br(nome):
     import unicodedata
@@ -292,7 +301,7 @@ def main():
     stats = {}
     print('Vivo...', flush=True)
     vivo, lista_vivo = recolhe_vivo()
-    canais = escreve(f'{BASE}/epg-vivo-sem-logos.xml.gz', vivo,
+    canais = escreve(f"{BASE}/{SEM_LOGOS['vivo']}", vivo,
                      'EPG Vivo Brasil')
     stats['vivo'] = {
         'grelha': len(lista_vivo), 'canais': len(canais),
@@ -313,7 +322,7 @@ def main():
         if v['progs'] and cid not in claro:
             claro[cid] = v
     grelha_claro = len(canais_xml('clarotvmais.com.br')) + len(gk)
-    canais = escreve(f'{BASE}/epg-claro-sem-logos.xml.gz', claro,
+    canais = escreve(f"{BASE}/{SEM_LOGOS['claro']}", claro,
                      'EPG Claro Brasil')
     stats['claro'] = {
         'grelha': grelha_claro, 'canais': len(canais),

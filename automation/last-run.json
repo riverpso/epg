@@ -20,7 +20,7 @@
    "sha256_publicado": "f659d00d76563c8a0dd1e5a2f968feb3da438670e839378a1cb6e0dbf61a01bc",
    "git_blob_sha_publicado": "7c249d81a9abe0eec985468d3a3e2f82639b342d"
   },
-  "epg-vodafone.xml.gz": {
+  "epg-vodafone.pt.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 161,
@@ -39,7 +39,7 @@
    "sha256_publicado": "b87d518a5bca6a8d0ff1dbcaf286864a6635df4ae3fbb88147bfc3b7bb3ada3f",
    "git_blob_sha_publicado": "ef6f6e2b862f871b742ce407a08c280bcf27b645"
   },
-  "epg-nos.xml.gz": {
+  "epg-nos.pt.xml.gz": {
    "estado": "mantido",
    "falhas": [
     "164 entradas de operadora sem o logótipo a cores da operadora"
@@ -60,7 +60,7 @@
    "sha256_publicado": "d6c59abae40b57ea16c36bd8c339740728a233267eb6ada24e42c05709cd733f",
    "git_blob_sha_publicado": "7613b65ce384c516e20832b7b5cadfea0acc32c1"
   },
-  "epg-digi.xml.gz": {
+  "epg-digi.pt.xml.gz": {
    "estado": "mantido",
    "falhas": [
     "88 entradas de operadora sem o logótipo a cores da operadora"
@@ -81,7 +81,7 @@
    "sha256_publicado": "78ff814532b6756f9e48364dd9a409f19405facc6489ee28200cc6451ad92912",
    "git_blob_sha_publicado": "b29ef15171bb6dbeb7131bc2593d48dd0885e24c"
   },
-  "epg-vivo.xml.gz": {
+  "epg-vivo.br.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 166,
@@ -100,7 +100,7 @@
    "sha256_publicado": "af59eccaece3f5bbe1844529522f8933e12446ca89475ca352e5f69cd7a503e6",
    "git_blob_sha_publicado": "e6db4fc2a9a06f0600fd95e69be0bfaec4d50bbc"
   },
-  "epg-claro.xml.gz": {
+  "epg-claro.br.xml.gz": {
    "estado": "mantido",
    "falhas": [
     "249 entradas de operadora sem o logótipo a cores da operadora"
@@ -121,7 +121,7 @@
    "sha256_publicado": "ff5aeea82ada6ac95398f2975199309fc30e4f2dea964588a68c0f6d19dc80c6",
    "git_blob_sha_publicado": "18a62d499e08cafed395f3dcb7849464cd495f23"
   },
-  "epg-oi.xml.gz": {
+  "epg-oi.br.xml.gz": {
    "estado": "mantido",
    "falhas": [
     "150 entradas de operadora sem o logótipo a cores da operadora"
@@ -142,7 +142,7 @@
    "sha256_publicado": "1183b513bd8ca5c370fd0280339daf6f54c359489c7854b44bc9a3f01dff74d7",
    "git_blob_sha_publicado": "e0cc40f775e9742207ba571f36e01877915e9f34"
   },
-  "epg-sky.xml.gz": {
+  "epg-sky.br.xml.gz": {
    "estado": "mantido",
    "falhas": [
     "175 entradas de operadora sem o logótipo a cores da operadora"
@@ -163,7 +163,7 @@
    "sha256_publicado": "6c37f9cdd35cac084200b2a3a71845991eaffbc28f2a66400b5fba76dc80c29f",
    "git_blob_sha_publicado": "0276572620e42496a8db098e4814a9a5a8bc35e3"
   },
-  "epg-sky-uk.xml.gz": {
+  "epg-sky.uk.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 466,
@@ -182,7 +182,7 @@
    "sha256_publicado": "7a265947175ed68034475fbdda7ba506446938295bd9d12505dd8db33024eea9",
    "git_blob_sha_publicado": "073f6e75c049aaa8b73ab2c5d47bfbf5a2be12f2"
   },
-  "epg-virgin-media.xml.gz": {
+  "epg-virgin-media.uk.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 194,
@@ -201,7 +201,7 @@
    "sha256_publicado": "e975544737e093802dca9457503f68a650cb4f8499728280a0deb2f1342dc5eb",
    "git_blob_sha_publicado": "eeccf52aa8e1b69631610faf3ff04a1a0d4130e7"
   },
-  "epg-movistar.xml.gz": {
+  "epg-movistar.es.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 137,
@@ -220,7 +220,7 @@
    "sha256_publicado": "a430ce17997cc1406a4aab5c3a3c3181babd44302486b7502e50263d55ed9110",
    "git_blob_sha_publicado": "13c21ab3888fbf479b815fd35771f22476251a0f"
   },
-  "epg-orange-es.xml.gz": {
+  "epg-orange.es.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 208,
@@ -239,7 +239,7 @@
    "sha256_publicado": "f5311fdb79a73803f618cfc12d7d9cfd179d1d83469e285a378dc9311a7b1652",
    "git_blob_sha_publicado": "cfa67b2ce242bf3a557d5a5e104929a883c25288"
   },
-  "epg-canal-plus.xml.gz": {
+  "epg-canal-plus.fr.xml.gz": {
    "estado": "mantido",
    "falhas": [
     "queda de canais de 23.3% acima do limite de 20%"
@@ -260,7 +260,7 @@
    "sha256_publicado": "f8488db672ebc82f2d2ef84b5f9c0f3e359c75d1df94601a99ce4839408ca0f1",
    "git_blob_sha_publicado": "8f8162a078d34501d6528262adf971539b88baf9"
   },
-  "epg-orange-fr.xml.gz": {
+  "epg-orange.fr.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 217,
@@ -279,7 +279,7 @@
    "sha256_publicado": "d5c5e1348ea329f3568591205af15358e7a0d32410c8b3e82842e40d5e66d39d",
    "git_blob_sha_publicado": "501b9832241a70a8fdb81b81285180eb548ff570"
   },
-  "epg-sky-it.xml.gz": {
+  "epg-sky.it.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 131,
@@ -298,7 +298,7 @@
    "sha256_publicado": "972f5218010e05a4749f00a95875acf0e97bed02fac816fb7ccf905d209400c0",
    "git_blob_sha_publicado": "32d22536c1c10b94bb48688c87a86ab45b011149"
   },
-  "epg-timvision.xml.gz": {
+  "epg-timvision.it.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 27,
@@ -317,7 +317,7 @@
    "sha256_publicado": "d60df1458cbbce7e941242f403bd89cf158b8fe163b2b3a2414be4cd0fac2185",
    "git_blob_sha_publicado": "0759603041d3c3979c0bbd26d23c2a27ac0967a9"
   },
-  "epg-bell.xml.gz": {
+  "epg-bell.ca.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 209,
@@ -336,7 +336,7 @@
    "sha256_publicado": "40eb6e8751694c1855317910173c1bd4ffbf199fd4ad6483540deec44168dc93",
    "git_blob_sha_publicado": "211c3772b5288a0f73b9c72aa2c9ffba5b0b6480"
   },
-  "epg-rogers.xml.gz": {
+  "epg-rogers.ca.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 361,
@@ -355,7 +355,7 @@
    "sha256_publicado": "eebf8eb6fb2d337be0be99491bb6a1c9c07c4a8b017fec000ae49ddafad73a98",
    "git_blob_sha_publicado": "756b9a8ff4a831709fd7d87c9a88aa5cd1a16da1"
   },
-  "epg-directv.xml.gz": {
+  "epg-directv.us.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 326,
@@ -374,7 +374,7 @@
    "sha256_publicado": "a763175cde81cd73180bb41c965dd19288388811a35aa975678ca256f44e65f0",
    "git_blob_sha_publicado": "5f4f345e941893abab848397a4845401dda8cab1"
   },
-  "epg-xfinity.xml.gz": {
+  "epg-xfinity.us.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 192,
@@ -415,19 +415,19 @@
   }
  },
  "publicados": [
-  "epg-vodafone.xml.gz",
-  "epg-vivo.xml.gz",
-  "epg-sky-uk.xml.gz",
-  "epg-virgin-media.xml.gz",
-  "epg-movistar.xml.gz",
-  "epg-orange-es.xml.gz",
-  "epg-orange-fr.xml.gz",
-  "epg-sky-it.xml.gz",
-  "epg-timvision.xml.gz",
-  "epg-bell.xml.gz",
-  "epg-rogers.xml.gz",
-  "epg-directv.xml.gz",
-  "epg-xfinity.xml.gz"
+  "epg-vodafone.pt.xml.gz",
+  "epg-vivo.br.xml.gz",
+  "epg-sky.uk.xml.gz",
+  "epg-virgin-media.uk.xml.gz",
+  "epg-movistar.es.xml.gz",
+  "epg-orange.es.xml.gz",
+  "epg-orange.fr.xml.gz",
+  "epg-sky.it.xml.gz",
+  "epg-timvision.it.xml.gz",
+  "epg-bell.ca.xml.gz",
+  "epg-rogers.ca.xml.gz",
+  "epg-directv.us.xml.gz",
+  "epg-xfinity.us.xml.gz"
  ],
  "recolhas": [
   {

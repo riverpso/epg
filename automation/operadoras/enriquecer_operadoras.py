@@ -4,9 +4,13 @@
 Regra: os ficheiros de operadora
 levam resumos completos sem corte, categorias e créditos onde a
 fonte os traz. Esta etapa corre depois de pacotes_logos.py escrever
-os ficheiros resolvidos epg-<operadora>.xml.gz, com a lista
+os ficheiros resolvidos com o nome publicado de cada operadora
+(mapa SAIDA abaixo, com o código do país: epg-vodafone.pt.xml.gz,
+epg-sky.br.xml.gz, epg-sky.uk.xml.gz e restantes), com a lista
 completa das 19 operadoras, e enriquece cada programa a partir da
-versão completa reconstruída dessa execução (pool).
+versão completa reconstruída dessa execução (pool). O slug de OPS
+fica como identificador interno; só o nome do ficheiro publicado
+muda.
 
 Correspondência por canal+início e, em falta, por início+título
 normalizado. O resumo só entra se for mais longo que o actual; a
@@ -19,9 +23,10 @@ Variáveis de ambiente:
   EPG_FULL     pool completo reconstruído (por omissão,
                EPG_BASE_POOL)
 
-Saídas: epg-<operadora>-completo.xml.gz (lido por
-final/entradas_operadoras.py) e o mesmo conteúdo sobre
-epg-<operadora>.xml.gz; registo em operadoras-completas-stats.json.
+Saídas: epg-<slug>-completo.xml.gz (intermédio interno, nome
+mantido; lido por final/entradas_operadoras.py) e o mesmo conteúdo
+sobre o ficheiro publicado SAIDA[<slug>]; registo em
+operadoras-completas-stats.json.
 """
 import gzip
 import json
@@ -38,6 +43,31 @@ OPS = ["vodafone", "nos", "digi", "vivo", "claro", "oi", "sky",
        "sky-uk", "virgin-media", "movistar", "orange-es",
        "canal-plus", "orange-fr", "sky-it", "timvision", "bell",
        "rogers", "directv", "xfinity"]
+
+# Nome do ficheiro publicado por slug interno de OPS. O slug fica
+# como identificador interno; o intermédio
+# epg-<slug>-completo.xml.gz mantém o nome.
+SAIDA = {
+    "vodafone": "epg-vodafone.pt.xml.gz",
+    "nos": "epg-nos.pt.xml.gz",
+    "digi": "epg-digi.pt.xml.gz",
+    "vivo": "epg-vivo.br.xml.gz",
+    "claro": "epg-claro.br.xml.gz",
+    "oi": "epg-oi.br.xml.gz",
+    "sky": "epg-sky.br.xml.gz",
+    "sky-uk": "epg-sky.uk.xml.gz",
+    "virgin-media": "epg-virgin-media.uk.xml.gz",
+    "movistar": "epg-movistar.es.xml.gz",
+    "orange-es": "epg-orange.es.xml.gz",
+    "canal-plus": "epg-canal-plus.fr.xml.gz",
+    "orange-fr": "epg-orange.fr.xml.gz",
+    "sky-it": "epg-sky.it.xml.gz",
+    "timvision": "epg-timvision.it.xml.gz",
+    "bell": "epg-bell.ca.xml.gz",
+    "rogers": "epg-rogers.ca.xml.gz",
+    "directv": "epg-directv.us.xml.gz",
+    "xfinity": "epg-xfinity.us.xml.gz",
+}
 
 prog_re = re.compile(
     r'<programme start="(\d{14})[^"]*" stop="(\d{14})[^"]*" '
@@ -107,16 +137,20 @@ def main():
 
     stats = {}
     for op in OPS:
-        src = f"{BASE}/epg-{op}.xml.gz"
+        # src é o ficheiro publicado SAIDA[op]; dst é o intermédio
+        # interno completo, com o nome mantido
+        src = f"{BASE}/{SAIDA[op]}"
         dst = f"{BASE}/epg-{op}-completo.xml.gz"
         if not os.path.exists(src):
-            stats[op] = {"estado": "sem-ficheiro-resolvido"}
+            stats[op] = {"estado": "sem-ficheiro-resolvido",
+                         "ficheiro_saida": SAIDA[op]}
             print(op, "sem ficheiro resolvido: fica o publicado "
                       "anterior", flush=True)
             continue
         raw = gzip.open(src, "rt", encoding="utf-8",
                         errors="ignore").read()
-        st = {"programas": 0, "com_resumo": 0, "resumo_melhorado": 0,
+        st = {"ficheiro_saida": SAIDA[op],
+              "programas": 0, "com_resumo": 0, "resumo_melhorado": 0,
               "com_categoria": 0, "categoria_adicionada": 0,
               "com_creditos": 0, "creditos_adicionados": 0,
               "correspondencias": 0}

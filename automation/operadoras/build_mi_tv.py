@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Construção diária do EPG mi.tv Brasil (epg-mi-tv.xml.gz).
+"""Construção diária do EPG mi.tv Brasil (epg-mi-tv.br.xml.gz).
 
 Fonte: guia mi.tv Brasil (mi.tv/br), endereço assíncrono público
 por canal e data. Âmbito: canais brasileiros que as operadoras
@@ -83,8 +83,20 @@ mi_unique = list(by_norm.values())
 print(f'mi.tv: {len(mi)} entradas, {len(mi_unique)} únicas', flush=True)
 
 # canais das operadoras brasileiras publicadas
+# Nomes finais publicados por operadora, com código de país.
+# O slug mantém-se como identificador interno; o ficheiro
+# intermédio sem logótipos mantém o nome histórico.
+SAIDA_FINAL = {
+    'vivo': 'epg-vivo.br.xml.gz',
+    'claro': 'epg-claro.br.xml.gz',
+    'oi': 'epg-oi.br.xml.gz',
+    'sky': 'epg-sky.br.xml.gz',
+    'mi-tv': 'epg-mi-tv.br.xml.gz',
+}
+SEM_LOGOS = {slug: f'epg-{slug}-sem-logos.xml.gz' for slug in SAIDA_FINAL}
 op_sets = set()
-for f in ('epg-vivo.xml.gz', 'epg-claro.xml.gz', 'epg-oi.xml.gz', 'epg-sky.xml.gz'):
+for slug in ('vivo', 'claro', 'oi', 'sky'):
+    f = SAIDA_FINAL[slug]
     try:
         raw = gzip.decompress(fetch(f'{RAW}/{f}', binary=True, timeout=60)).decode('utf-8', 'ignore')
     except Exception as e:
@@ -315,7 +327,7 @@ for c in sorted(final, key=lambda x: x['id']):
         lines.append(''.join(parts))
         nprog += 1
 lines.append('</tv>')
-out = os.path.join(OPW, 'epg-mi-tv-sem-logos.xml.gz')
+out = os.path.join(OPW, SEM_LOGOS['mi-tv'])
 with gzip.open(out, 'wt', encoding='utf-8') as fh:
     fh.write('\n'.join(lines))
 print(f'escrito {out}: {len(final)} canais, {nprog} programas', flush=True)
