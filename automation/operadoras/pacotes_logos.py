@@ -629,6 +629,7 @@ def main():
                 mapa_ficheiros[cid] = ficheiro_pais(cid, usados_p)
             for cid, nome in canais.items():
                 destino = f'{LOGOS}/{pacote}/{mapa_ficheiros[cid]}'
+                os.makedirs(os.path.dirname(destino), exist_ok=True)
                 img = corrigidos_paises.get((op, cid))
                 if img is not None:
                     img.save(destino)
@@ -678,6 +679,7 @@ def main():
             continue
         for cid, nome in canais.items():
             destino = f'{LOGOS}/{pacote}/{cid}.png'
+            os.makedirs(os.path.dirname(destino), exist_ok=True)
             if os.path.exists(destino):
                 # logótipo guardado na pasta pública: fica como está
                 cont['guardado'] += 1
@@ -738,6 +740,7 @@ def main():
             oficial_todos.update(icones_resolvedor(_res))
     for cid, nome in todos.items():
         destino = f'{LOGOS}/original/{cid}.png'
+        os.makedirs(os.path.dirname(destino), exist_ok=True)
         if os.path.exists(destino):
             cont['guardado'] += 1
             origens['original'][cid] = origens_ant.get(
