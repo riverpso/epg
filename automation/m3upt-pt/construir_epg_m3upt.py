@@ -349,6 +349,8 @@ def main():
                 continue
             fonte_progs = cache_fontes[url].get(item["canal_na_fonte"], [])
             usados = set()
+            # Primeira passagem: título correspondente com sobreposição
+            # ou início a 3600 segundos ou menos.
             for pr in candidatos:
                 p_ini = parse_data(pr.get("start"))
                 p_fim = parse_data(pr.get("stop")) or p_ini
@@ -366,6 +368,33 @@ def main():
                             metricas["resumos_aplicados"] += 1
                             usados.add(j)
                         break
+            # Segunda passagem: correspondência por sobreposição dominante
+            # (metade ou mais da duração mais curta, início a 3600
+            # segundos ou menos), para títulos com sufixos de edição.
+            for pr in candidatos:
+                if tem_desc(pr):
+                    continue
+                p_ini = parse_data(pr.get("start"))
+                p_fim = parse_data(pr.get("stop")) or p_ini
+                melhor, melhor_sobreposicao = None, 0.0
+                for j, fp in enumerate(fonte_progs):
+                    if j in usados or not tem_desc(fp):
+                        continue
+                    f_ini = parse_data(fp.get("start"))
+                    f_fim = parse_data(fp.get("stop")) or f_ini
+                    if not f_ini or abs((p_ini - f_ini).total_seconds()) > 3600:
+                        continue
+                    sobreposicao = (min(p_fim, f_fim) - max(p_ini, f_ini)).total_seconds()
+                    duracao_curta = min((p_fim - p_ini).total_seconds(),
+                                        (f_fim - f_ini).total_seconds())
+                    if duracao_curta > 0 and sobreposicao >= 0.5 * duracao_curta \
+                            and sobreposicao > melhor_sobreposicao:
+                        melhor, melhor_sobreposicao = j, sobreposicao
+                if melhor is not None and completar_resumo(pr, fonte_progs[melhor]):
+                    metricas["resumos_aplicados"] += 1
+                    metricas["resumos_por_sobreposicao"] = \
+                        metricas.get("resumos_por_sobreposicao", 0) + 1
+                    usados.add(melhor)
 
     finais = {tid: limpar_canal(programas[tid], metricas) for tid in ordem}
     metricas["canais_com_programas"] = sum(1 for tid in ordem if finais[tid])
