@@ -114,12 +114,15 @@ Orange FR (`orange-fr`), Sky Italia (`sky-it`), TIMvision
   as mesmas regras das portuguesas e brasileiras (entrada
   predefinida branca, entradas de operadora a cores com
   identificador técnico distinto, nomes de exibição sem
-  operadora). A operadora predefinida de cada país novo e a
-  forma completa ou leve das entradas novas ficam registadas
-  como decisão pendente: o mecanismo genérico está
-  escrito em `automation/final/entradas_operadoras.py` e nenhuma
-  entrada nova é criada enquanto a decisão estiver pendente,
-  sem decisão inventada.
+  operadora). Decisão registada: as entradas base de todos os
+  países são as brancas, com os desenhos white-logos
+  existentes e sem alterações; as entradas de operadora a
+  cores são adicionais, com identificadores próprios, sem
+  dependência de operadora predefinida. A forma das entradas
+  novas é completa: sem cortes de resumos, sem retirar
+  créditos nem categorias em nenhum país. O mecanismo
+  genérico está escrito em
+  `automation/final/entradas_operadoras.py`.
 
 Fontes de programas por operadora: recolha fresca do sítio da
 operadora onde acessível (sky.com, virgintvgo.virginmedia.com,
@@ -146,7 +149,12 @@ Regras que a automação aplica sem as reabrir:
   branca; no Brasil a predefinição é a Vivo, com os brancos do
   EPG único brasileiro nas versões brancas e monocromáticas da
   Vivo, na pasta `logos/vivo-branco`. Nos restantes países a
-  entrada base fica com o logótipo branco no estilo Vodafone.
+  entrada base fica com o logótipo branco no estilo Vodafone,
+  na pasta `logos/white-logos`, com os desenhos existentes e
+  sem alterações. Entrada base fora de Portugal nunca
+  referencia a pasta `logos/vodafone` nem pasta a cores; a
+  verificação de publicação reprova entrada base sem logótipo
+  branco em `logos/white-logos` ou `logos/pluto-branco`.
 - A predefinida tem prioridade de programação: a Vodafone manda
   nos canais portugueses e a Vivo nos brasileiros. As outras
   operadoras preenchem apenas canais e programas em falta na

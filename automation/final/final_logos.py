@@ -3,6 +3,13 @@
 
 Os logótipos vivem nas pastas públicas logos: canais .pt em
 logos/vodafone e os restantes países em logos/white-logos.
+Regra das entradas base brancas: no EPG único, a entrada
+base de todos os países usa logótipo branco, logos/vodafone
+em Portugal e logos/white-logos nos países sem Vodafone,
+sem alteração dos desenhos guardados. As entradas de
+operadora a cores são adicionais, com identificadores
+técnicos próprios e logótipos próprios, tratadas em
+entradas_operadoras.py.
 Este passo lê os logótipos directamente dessas pastas e só
 cria logótipo para canal novo sem logótipo na pasta ou
 perante ficheiro em falta. Logótipo guardado fica como está,
@@ -608,6 +615,41 @@ def main():
             for cid, v in novo.items():
                 if v["ficheiro"] == f:
                     v["ficheiro"] = novo_nome
+
+    # Regra das entradas base brancas: canal base fora de
+    # Portugal referencia logos/white-logos, nunca a pasta
+    # Vodafone nem pasta a cores. Perante ficheiro partilhado
+    # .pt.png vindo da deduplicação exacta, o desenho copia-se
+    # sem alteração de píxeis para white-logos com o nome do
+    # país do canal, ou reutiliza-se o ficheiro branco com o
+    # mesmo hash já existente na pasta. Desenhos guardados não
+    # se alteram.
+    _brancos_hash = {}
+    for _f in sorted(os.listdir(branco_dir)):
+        if _f.endswith(".png"):
+            _brancos_hash.setdefault(
+                hashlib.sha256(open(os.path.join(
+                    branco_dir, _f), "rb").read()).hexdigest(), _f)
+    _used_branco = {v["ficheiro"]: cid for cid, v in novo.items()}
+    for cid, v in novo.items():
+        if cid.endswith(".pt") or not v["ficheiro"].endswith(".pt.png"):
+            continue
+        _origem = os.path.join(args.pack, v["ficheiro"])
+        if not os.path.exists(_origem):
+            continue
+        _h = hashlib.sha256(open(_origem, "rb").read()).hexdigest()
+        if _h in _brancos_hash:
+            v["ficheiro"] = _brancos_hash[_h]
+        else:
+            _novo_nome = fname_for(cid, _used_branco)
+            shutil.copyfile(_origem,
+                            os.path.join(branco_dir, _novo_nome))
+            _brancos_hash[_h] = _novo_nome
+            v["ficheiro"] = _novo_nome
+        v["canonico"] = ""
+        v["nota"] = (v.get("nota", "") +
+                     "; referência base branca em "
+                     "white-logos").strip("; ")
 
     # ficheiros referenciados pelo EPG Vodafone com o nome técnico
     # original ficam preservados

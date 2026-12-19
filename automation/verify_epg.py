@@ -221,6 +221,39 @@ def main():
         falhas.append(
             f"{len(_ops_errados)} entradas de operadora sem o "
             f"logótipo a cores da operadora")
+    # Entradas base brancas no EPG único: a entrada base fora
+    # de Portugal e do Brasil referencia logótipo branco de
+    # logos/white-logos ou logos/pluto-branco, nunca pasta a
+    # cores nem a pasta Vodafone. As entradas de operadora a
+    # cores, com identificador técnico próprio, ficam fora
+    # desta guarda.
+    _base_sem_branco = []
+    if res["ficheiro"] == "epg.xml.gz":
+        _ops_paises = ("sky-uk", "virgin-media", "movistar",
+                       "orange-es", "canal-plus", "orange-fr",
+                       "sky-it", "timvision", "bell", "rogers",
+                       "directv", "xfinity")
+        _re_op_pais = re.compile(
+            r"\.(" + "|".join(_ops_paises) +
+            r")\.(uk|es|fr|it|ca|us)$", re.IGNORECASE)
+        _re_op_ptbr = re.compile(
+            r"\.(nos|digi)\.pt$|\.(claro|oi|sky|vivo)\.br$",
+            re.IGNORECASE)
+        for _cid, _v in canais.items():
+            if _cid.endswith((".pt", ".br")):
+                continue
+            if _re_op_pais.search(_cid) or _re_op_ptbr.search(_cid):
+                continue
+            _ic = _v.get("icone") or ""
+            if "/logos/white-logos/" not in _ic and \
+                    "/logos/pluto-branco/" not in _ic:
+                _base_sem_branco.append(_cid)
+    res["entradas_base_sem_branco"] = len(_base_sem_branco)
+    res["exemplos_base_sem_branco"] = _base_sem_branco[:10]
+    if _base_sem_branco:
+        falhas.append(
+            f"{len(_base_sem_branco)} entradas base sem "
+            f"logótipo branco em white-logos ou pluto-branco")
     # Nomes de exibição sem HD, SD ou UHD final em todos os
     # ficheiros; nos ficheiros Pluto, nomes restaurados com o
     # nome do canal e ícones com nomes de canais, sem
