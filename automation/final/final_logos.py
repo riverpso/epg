@@ -398,12 +398,24 @@ def main():
         entrada = {"ficheiro": ficheiro, "origem": "", "fonte": url or "",
                    "metodo": "", "canonico": "", "nota": ""}
         try:
-            if os.path.exists(destino):
+            if os.path.exists(destino) and anterior.get("origem") in (
+                    "criado", "criado-numerado") and \
+                    anterior.get("nome_texto") != nome:
+                # logótipo de texto desenhado com outro nome (por
+                # exemplo o identificador técnico): redesenhar com
+                # o nome de exibição actual
+                texto_logo(nome).save(destino)
+                entrada.update(origem="criado", nome_texto=nome,
+                               nota="texto redesenhado com o nome "
+                                    "de exibição actual")
+                criados.add(cid)
+            elif os.path.exists(destino):
                 entrada.update(
                     origem=anterior.get("origem", "guardado"),
                     metodo=anterior.get("metodo", ""),
                     fonte=anterior.get("fonte") or url or "",
                     canonico=anterior.get("canonico", ""),
+                    nome_texto=anterior.get("nome_texto", ""),
                     nota="logótipo guardado na pasta pública, "
                          "mantido como está")
             elif cid in mapa_pt:
@@ -449,14 +461,15 @@ def main():
                 img, metodo, diag = converter(src)
                 if not legivel(diag, metodo) or not margem_ok(img):
                     texto_logo(nome).save(destino)
-                    entrada.update(origem="criado",
+                    entrada.update(origem="criado", nome_texto=nome,
                                    nota="conversão sem letras legíveis")
                 else:
                     img.save(destino)
                     entrada.update(origem="convertido", metodo=metodo)
             else:
                 texto_logo(nome).save(destino)
-                entrada.update(origem="criado", nota="sem fonte de "
+                entrada.update(origem="criado", nome_texto=nome,
+                               nota="sem fonte de "
                                "logótipo resolvida")
         except Exception as e: # noqa: BLE001
             falhas.append([cid, f"{type(e).__name__}: {e}"[:200]])
@@ -466,7 +479,7 @@ def main():
                                     "logótipo anterior mantido")
             else:
                 texto_logo(nome).save(destino)
-                entrada.update(origem="criado",
+                entrada.update(origem="criado", nome_texto=nome,
                                nota="fonte inacessível; texto criado")
         if entrada["origem"] in ("convertido", "criado"):
             criados.add(cid)
