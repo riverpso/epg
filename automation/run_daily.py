@@ -947,7 +947,9 @@ def main():
             if _suf0 not in _cobertos:
                 _ordem.append((f"canais .{_suf0}", [_suf0]))
         for _pais, _suf in _ordem:
-            if os.path.getsize(final_candidato) <= LIMITE:
+            # paragem no limite de publicação: nenhum país é
+            # aligeirado além do necessário para caber nos 100 MB
+            if os.path.getsize(final_candidato) <= 100 * 1024 * 1024:
                 break
             _aligeirar(_suf)
             falhas_globais.append(
