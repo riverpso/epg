@@ -236,9 +236,9 @@ def main():
                      else "pluto-branco")
     for _cid, _v in canais.items():
         _nome = (_v.get("nome") or "").strip()
-        if re.search(r"(?i)\b(HD|SD|UHD)\s*$", _nome) or (
+        if re.search(r"(?i)\b(HD|SD|UHD|4K|FHD)\s*$", _nome) or (
                 _nome == _cid and
-                re.search(r"(?i)[.](HD|SD|UHD)[.]", _nome)):
+                re.search(r"(?i)[.](HD|SD|UHD|4K|FHD)[.]", _nome)):
             _qualidade.append(_cid)
         if _e_pluto:
             if not _nome or _nome == _cid:
@@ -258,7 +258,7 @@ def main():
     res["pluto_icones_pacote_errado"] = len(_pluto_pacote)
     if _qualidade:
         falhas.append(f"{len(_qualidade)} nomes de exibição com "
-                      f"HD, SD ou UHD final")
+                      f"HD, SD, UHD ou 4K final")
     if _pluto_vazios:
         falhas.append(f"{len(_pluto_vazios)} canais Pluto com "
                       f"nome de exibição vazio, técnico ou com "
