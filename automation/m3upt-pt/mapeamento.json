@@ -1,0 +1,860 @@
+{
+  "descricao": "Mapeamento de fontes do EPG M3UPT corrigido, extraido da recolha fechada de 2026-12-19.",
+  "variantes_guia_m3upt": {
+    "ArirangTv.kr": "ArirangTV.kr",
+    "LA1.es": "La1.es",
+    "LA2.es": "La2.es",
+    "4fun.pl": "4FunTV.pl"
+  },
+  "canais_fontes": [
+    {
+      "tvg_id": "FUELTV.at",
+      "fonte_nome": "riverpso epg-vodafone.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "FuelTV.pt"
+    },
+    {
+      "tvg_id": "CanalFutura.br",
+      "fonte_nome": "riverpso epg-vivo.br",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vivo.br.xml.gz",
+      "canal_na_fonte": "Futura.HD.br"
+    },
+    {
+      "tvg_id": "savoir.ca",
+      "fonte_nome": "riverpso epg-bell.ca",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-bell.ca.xml.gz",
+      "canal_na_fonte": "Savoir.média.ca2"
+    },
+    {
+      "tvg_id": "CGTNEspanol.cn",
+      "fonte_nome": "riverpso epg-movistar.es",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-movistar.es.xml.gz",
+      "canal_na_fonte": "CGTNSpanish.cn@SD"
+    },
+    {
+      "tvg_id": "CGTNFrancais.cn",
+      "fonte_nome": "riverpso epg-orange.fr",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-orange.fr.xml.gz",
+      "canal_na_fonte": "CGTNFrench.cn@SD"
+    },
+    {
+      "tvg_id": "ArirangTv.kr",
+      "fonte_nome": "Guia M3UPT (identificador variante na guia)",
+      "fonte_url": "https://m3upt.com/epg",
+      "canal_na_fonte": "ArirangTV.kr"
+    },
+    {
+      "tvg_id": "EBSEnglish.kr",
+      "fonte_nome": "epgshare KR1",
+      "fonte_url": "https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz",
+      "canal_na_fonte": "EBS.English.kr"
+    },
+    {
+      "tvg_id": "EBSPlus1.kr",
+      "fonte_nome": "epgshare KR1",
+      "fonte_url": "https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz",
+      "canal_na_fonte": "EBS플러스1.kr"
+    },
+    {
+      "tvg_id": "EBSPlus2.kr",
+      "fonte_nome": "epgshare KR1",
+      "fonte_url": "https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz",
+      "canal_na_fonte": "EBS플러스2.kr"
+    },
+    {
+      "tvg_id": "RakutenTVTopMovies.es",
+      "fonte_nome": "Rakuten PT EPG (listas-portugal)",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/listas-portugal/main/rakuten-pt-epg.xml.gz",
+      "canal_na_fonte": "top-movies-rakuten-tv"
+    },
+    {
+      "tvg_id": "RakutenViki.es",
+      "fonte_nome": "Rakuten PT EPG (listas-portugal)",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/listas-portugal/main/rakuten-pt-epg.xml.gz",
+      "canal_na_fonte": "rakuten-viki-new"
+    },
+    {
+      "tvg_id": "LA1.es",
+      "fonte_nome": "Guia M3UPT (identificador variante na guia)",
+      "fonte_url": "https://m3upt.com/epg",
+      "canal_na_fonte": "La1.es"
+    },
+    {
+      "tvg_id": "LA2.es",
+      "fonte_nome": "Guia M3UPT (identificador variante na guia)",
+      "fonte_url": "https://m3upt.com/epg",
+      "canal_na_fonte": "La2.es"
+    },
+    {
+      "tvg_id": "RakutenTVFamilyMovies.es",
+      "fonte_nome": "Rakuten PT EPG (listas-portugal)",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/listas-portugal/main/rakuten-pt-epg.xml.gz",
+      "canal_na_fonte": "family-rakuten-tv"
+    },
+    {
+      "tvg_id": "RealWild.us",
+      "fonte_nome": "mjh Plex us (fresco)",
+      "fonte_url": "https://i.mjh.nz/Plex/us.xml.gz",
+      "canal_na_fonte": "6a1610bebdf296985fd95603-63584a0cf8e2be1350f802a4"
+    },
+    {
+      "tvg_id": "TastemadeInternational.us",
+      "fonte_nome": "LG MX EPG (local)",
+      "fonte_url": "https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_MX.xml",
+      "canal_na_fonte": "tastemadeenespanol_amg27441c5_mx",
+      "fonte_url_original_local": "local: lg-mx.xml"
+    },
+    {
+      "tvg_id": "France24Arabic.fr",
+      "fonte_nome": "riverpso epg principal (fresco)",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg.xml.gz",
+      "canal_na_fonte": "France.24.Arabe.fr"
+    },
+    {
+      "tvg_id": "TraceAfrica.fr",
+      "fonte_nome": "riverpso epg-orange.fr",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-orange.fr.xml.gz",
+      "canal_na_fonte": "TraceAfrica.fr@SD"
+    },
+    {
+      "tvg_id": "TraceBrasil.fr",
+      "fonte_nome": "riverpso epg-nos.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-nos.pt.xml.gz",
+      "canal_na_fonte": "TraceBrazuca.pt"
+    },
+    {
+      "tvg_id": "TraceGospel.fr",
+      "fonte_nome": "riverpso epg-orange.fr",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-orange.fr.xml.gz",
+      "canal_na_fonte": "TraceGospel.fr@SD"
+    },
+    {
+      "tvg_id": "PressTV.ir",
+      "fonte_nome": "epgshare AE1",
+      "fonte_url": "https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz",
+      "canal_na_fonte": "Press.TV.HD.ae"
+    },
+    {
+      "tvg_id": "myDeejay.it",
+      "fonte_nome": "riverpso epg-sky.it",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-sky.it.xml.gz",
+      "canal_na_fonte": "DeejayTV.it@SD"
+    },
+    {
+      "tvg_id": "Canal22.mx",
+      "fonte_nome": "epgshare MX1",
+      "fonte_url": "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz",
+      "canal_na_fonte": "Canal.22.de.México.mx"
+    },
+    {
+      "tvg_id": "4fun.pl",
+      "fonte_nome": "Guia M3UPT (identificador variante na guia)",
+      "fonte_url": "https://m3upt.com/epg",
+      "canal_na_fonte": "4FunTV.pl"
+    },
+    {
+      "tvg_id": "KuriakosCine.pt",
+      "fonte_nome": "riverpso epg principal (fresco)",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg.xml.gz",
+      "canal_na_fonte": "Kuriakos.Cine.pt"
+    },
+    {
+      "tvg_id": "TraceUK.uk",
+      "fonte_nome": "mjh Plex gb (fresco)",
+      "fonte_url": "https://i.mjh.nz/Plex/gb.xml.gz",
+      "canal_na_fonte": "64305451fc3be5947773c339-66be8cd4871131188099527e"
+    }
+  ],
+  "canais_guia_sem_programas": [
+    {
+      "tvg_id": "DW.de@Arabic",
+      "fonte_nome": "riverpso epg principal (cópia de auditoria)",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg.xml.gz",
+      "canal_na_fonte": "DW.pt"
+    },
+    {
+      "tvg_id": "ICITele.ca",
+      "fonte_nome": "riverpso epg principal (fresco)",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg.xml.gz",
+      "canal_na_fonte": "ICITele.ca"
+    },
+    {
+      "tvg_id": "EBS1TV.kr",
+      "fonte_nome": "epgshare KR1",
+      "fonte_url": "https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz",
+      "canal_na_fonte": "EBS.kr"
+    },
+    {
+      "tvg_id": "ETB2.es",
+      "fonte_nome": "riverpso epg principal (fresco)",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg.xml.gz",
+      "canal_na_fonte": "ETB.2.es"
+    },
+    {
+      "tvg_id": "FreeSpeechTV.us",
+      "fonte_nome": "riverpso epg-directv.us",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-directv.us.xml.gz",
+      "canal_na_fonte": "FreeSpeechTV.us@SD"
+    },
+    {
+      "tvg_id": "ABCNewsLive.us",
+      "fonte_nome": "riverpso epg-directv.us",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-directv.us.xml.gz",
+      "canal_na_fonte": "ABCNewsLive.us@SD"
+    },
+    {
+      "tvg_id": "NTDTVEnglish.us",
+      "fonte_nome": "Rakuten GB EPG (local)",
+      "fonte_url": "https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml",
+      "canal_na_fonte": "ntd-tv",
+      "fonte_url_original_local": "local: rakuten-gb-epg.xml"
+    }
+  ],
+  "resumos_fontes": [
+    {
+      "tvg_id": "ARTV.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "ARTV.pt",
+      "fonte_nome": "riverpso epg-vodafone.pt"
+    },
+    {
+      "tvg_id": "BFMBusiness.fr",
+      "fonte_url": "https://i.mjh.nz/SamsungTVPlus/fr.xml.gz",
+      "canal_na_fonte": "FRBD4100006OC",
+      "fonte_nome": "mjh SamsungTVPlus fr (fresco)"
+    },
+    {
+      "tvg_id": "BFMBusiness.fr",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-canal-plus.fr.xml.gz",
+      "canal_na_fonte": "BFMBusiness.fr@SD",
+      "fonte_nome": "riverpso epg-canal-plus.fr"
+    },
+    {
+      "tvg_id": "BFMTV.fr",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-canal-plus.fr.xml.gz",
+      "canal_na_fonte": "BFMTV.fr@SD",
+      "fonte_nome": "riverpso epg-canal-plus.fr"
+    },
+    {
+      "tvg_id": "CNNInternational.us",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-directv.us.xml.gz",
+      "canal_na_fonte": "CNNInternational.us@NorthAmerica",
+      "fonte_nome": "riverpso epg-directv.us"
+    },
+    {
+      "tvg_id": "CNNPortugal.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "CNNPortugal.pt",
+      "fonte_nome": "riverpso epg-vodafone.pt"
+    },
+    {
+      "tvg_id": "Canal11.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "Canal11.pt",
+      "fonte_nome": "riverpso epg-vodafone.pt"
+    },
+    {
+      "tvg_id": "France24English.fr",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-virgin-media.uk.xml.gz",
+      "canal_na_fonte": "France24.fr@EnglishHD",
+      "fonte_nome": "riverpso epg-virgin-media.uk"
+    },
+    {
+      "tvg_id": "GaliciaTVEuropa.es",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-orange.es.xml.gz",
+      "canal_na_fonte": "GaliciaTVEuropa.es@SD",
+      "fonte_nome": "riverpso epg-orange.es"
+    },
+    {
+      "tvg_id": "Gulli.fr",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg.xml.gz",
+      "canal_na_fonte": "Gulli.es",
+      "fonte_nome": "riverpso epg principal (fresco)"
+    },
+    {
+      "tvg_id": "KBSWorld.kr",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "KBSWorld.pt",
+      "fonte_nome": "riverpso epg-vodafone.pt"
+    },
+    {
+      "tvg_id": "NHKWorldJapan.jp",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-rogers.ca.xml.gz",
+      "canal_na_fonte": "NHK.World.TV.us",
+      "fonte_nome": "riverpso epg-rogers.ca"
+    },
+    {
+      "tvg_id": "NHKWorldJapan.jp",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-sky.uk.xml.gz",
+      "canal_na_fonte": "NHKWorldJapan.jp@SD",
+      "fonte_nome": "riverpso epg-sky.uk"
+    },
+    {
+      "tvg_id": "NHKWorldJapan.jp",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "NHKWorldJapan.pt",
+      "fonte_nome": "riverpso epg-vodafone.pt"
+    },
+    {
+      "tvg_id": "NauticalChannel.it",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "NauticalChannel.pt",
+      "fonte_nome": "riverpso epg-vodafone.pt"
+    },
+    {
+      "tvg_id": "NauticalChannel.it",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg.xml.gz",
+      "canal_na_fonte": "Nautical.Channel.pt",
+      "fonte_nome": "riverpso epg principal (fresco)"
+    },
+    {
+      "tvg_id": "RTPAcores.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "RTPAcores.pt",
+      "fonte_nome": "riverpso epg-vodafone.pt"
+    },
+    {
+      "tvg_id": "RTPMadeira.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "RTPMadeira.pt",
+      "fonte_nome": "riverpso epg-vodafone.pt"
+    },
+    {
+      "tvg_id": "TVCancaoNova.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "CancaoNova.pt",
+      "fonte_nome": "riverpso epg-vodafone.pt"
+    },
+    {
+      "tvg_id": "TVE24h.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "TVE24h.pt",
+      "fonte_nome": "riverpso epg-vodafone.pt"
+    },
+    {
+      "tvg_id": "TVIFiccao.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-orange.fr.xml.gz",
+      "canal_na_fonte": "TVIFiccao.pt@SD",
+      "fonte_nome": "riverpso epg-orange.fr"
+    },
+    {
+      "tvg_id": "TVIInternacional.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-orange.fr.xml.gz",
+      "canal_na_fonte": "TVIInternacional.pt@SD",
+      "fonte_nome": "riverpso epg-orange.fr"
+    },
+    {
+      "tvg_id": "VPlusTVI.pt",
+      "fonte_url": "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz",
+      "canal_na_fonte": "VTVI.pt",
+      "fonte_nome": "riverpso epg-vodafone.pt"
+    },
+    {
+      "tvg_id": "beINSPORTSXTRAenEspanol.us",
+      "fonte_url": "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+      "canal_na_fonte": "plex.tv.beIN.Sports.Xtra.en.Español.plex",
+      "fonte_nome": "epgshare PLEX1"
+    },
+    {
+      "tvg_id": "beINSPORTSXTRAenEspanol.us",
+      "fonte_url": "https://i.mjh.nz/Plex/us.xml.gz",
+      "canal_na_fonte": "6a1610bebdf296985fd95603-64a8903d273b89c4e7396553",
+      "fonte_nome": "mjh Plex us (fresco)"
+    }
+  ],
+  "sem_fonte": [
+    {
+      "tvg_id": "DWDeutsch.de",
+      "canal": "Deutsche Welle Deutsch",
+      "pais": "Alemanha",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados.",
+      "seccao": "guia sem programas"
+    },
+    {
+      "tvg_id": "MuzangalaTV.ao",
+      "canal": "Muzangala TV",
+      "pais": "Angola",
+      "razao": "Canal web angolano de música e cultura sem grelha datada pública nas fontes consultadas."
+    },
+    {
+      "tvg_id": "Locomotion.ar",
+      "canal": "Locomotion",
+      "pais": "Argentina",
+      "razao": "Canal original encerrado a 31 de Julho de 2005. A guia Locomotion declarada no cabeçalho da lista M3UPT tem 144 programas de 12 a 14 de Janeiro de 2026, sem janela actual. Sem grelha datada actual nas restantes fontes consultadas."
+    },
+    {
+      "tvg_id": "FUELTV.at",
+      "canal": "Fuel TV BR",
+      "pais": "Áustria",
+      "razao": "Sinal BR sem grelha datada própria nas fontes consultadas. A grelha EMEA corresponde à entrada Fuel TV e não cobre a variante BR."
+    },
+    {
+      "tvg_id": "AgroBrasilTV.br",
+      "canal": "AgroBrasil TV",
+      "pais": "Brasil",
+      "razao": "Sem grelha datada nas fontes XMLTV consultadas. O sítio oficial publica blocos de programas com horários fixos, sem grelha datada completa recolhida nesta passagem. Os canais AgroMais e Agro+ presentes nas fontes são canais distintos."
+    },
+    {
+      "tvg_id": "ForaTedioTV.br",
+      "canal": "Fora Tedio TV",
+      "pais": "Brasil",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "TVBRICSPortuguese.br",
+      "canal": "TV BRICS Portuguese",
+      "pais": "Brasil",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "RetroCartoon.br",
+      "canal": "Retrô Cartoon",
+      "pais": "Brasil",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "AnimeTV.br",
+      "canal": "Anime TV",
+      "pais": "Brasil",
+      "razao": "Sem grelha datada nas fontes consultadas. Os canais de anime presentes nas fontes são canais distintos, como o AMC Anime."
+    },
+    {
+      "tvg_id": "Geekdot.br",
+      "canal": "Geekdot",
+      "pais": "Brasil",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "KpopTVPlay.br",
+      "canal": "KpopTV Play",
+      "pais": "Brasil",
+      "razao": "Sem grelha datada nas fontes consultadas. O canal NEW KPOP presente nas fontes Samsung é um canal distinto do KpopTV Play."
+    },
+    {
+      "tvg_id": "RadioTVSalOne.cv",
+      "canal": "Rádio TV Sal One",
+      "pais": "Cabo Verde",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "CamoesTV.ca",
+      "canal": "Camões TV",
+      "pais": "Canadá",
+      "razao": "Sem grelha datada nas fontes consultadas. O canal não consta das grelhas Bell CA e Rogers CA recolhidas."
+    },
+    {
+      "tvg_id": "EBS2TV.kr",
+      "canal": "EBS 2",
+      "pais": "Coreia do Sul",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados.",
+      "seccao": "guia sem programas"
+    },
+    {
+      "tvg_id": "EBSKids.kr",
+      "canal": "EBS Kids",
+      "pais": "Coreia do Sul",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados.",
+      "seccao": "guia sem programas"
+    },
+    {
+      "tvg_id": "ColosalTV.cr",
+      "canal": "Colosal TV",
+      "pais": "Costa Rica",
+      "razao": "Canal local de cabo da Zona Sul da Costa Rica sem grelha datada nas fontes consultadas."
+    },
+    {
+      "tvg_id": "DubaiOne.ae",
+      "canal": "Dubai One",
+      "pais": "Emirados Árabes Unidos",
+      "razao": "Sem grelha datada do Dubai One nas fontes consultadas. O epgshare AE1 tem a Dubai TV em árabe, sinal distinto do Dubai One em inglês."
+    },
+    {
+      "tvg_id": "7NN.es",
+      "canal": "7NN Noticias",
+      "pais": "Espanha",
+      "razao": "Canal 7NN encerrado a 31 de Março de 2023 e substituído por Canal RED. Sem grelha actual possível nas fontes consultadas."
+    },
+    {
+      "tvg_id": "CanalMalagaRTV.es",
+      "canal": "Canal Málaga",
+      "pais": "Espanha",
+      "razao": "Sem grelha datada nas fontes XMLTV consultadas. A grelha oficial do Canal Málaga foi identificada, sem recolha datada completa nesta passagem."
+    },
+    {
+      "tvg_id": "BraziTV.us",
+      "canal": "BraziTV",
+      "pais": "Estados Unidos",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "CaliforniaMusicChannel.us",
+      "canal": "California Music Channel",
+      "pais": "Estados Unidos",
+      "razao": "Emissão musical contínua de 24 horas sem grelha datada pública nas fontes consultadas."
+    },
+    {
+      "tvg_id": "Akaku53.us",
+      "canal": "Akaku 53",
+      "pais": "Estados Unidos",
+      "razao": "Canal comunitário de Maui com emissão ligada a reuniões do condado, sem grelha datada completa nas fontes consultadas."
+    },
+    {
+      "tvg_id": "Akaku54.us",
+      "canal": "Akaku 54",
+      "pais": "Estados Unidos",
+      "razao": "Canal comunitário de Maui com vídeos submetidos pela comunidade, sem grelha fixa datada nas fontes consultadas."
+    },
+    {
+      "tvg_id": "Akaku55.us",
+      "canal": "Akaku 55",
+      "pais": "Estados Unidos",
+      "razao": "Canal comunitário de Maui sem grelha datada completa nas fontes consultadas."
+    },
+    {
+      "tvg_id": "RTFrance.fr",
+      "canal": "RT en français",
+      "pais": "França",
+      "razao": "Sem grelha datada nas fontes XMLTV consultadas. O sinal RT presente nas operadoras portuguesas é o RT International em inglês, distinto do RT en français."
+    },
+    {
+      "tvg_id": "TraceNaija.fr",
+      "canal": "Trace Naija",
+      "pais": "França",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "TraceKitoko.fr",
+      "canal": "Trace Kitoko",
+      "pais": "França",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "TraceMiziki.fr",
+      "canal": "Trace Miziki",
+      "pais": "França",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "NRG91.gr",
+      "canal": "NRG 91 TV",
+      "pais": "Grécia",
+      "razao": "Estação grega de rádio com televisão musical, sem grelha datada nas fontes consultadas."
+    },
+    {
+      "tvg_id": "VH1.it",
+      "canal": "VH1 Italia",
+      "pais": "Itália",
+      "razao": "Canal encerrado definitivamente a 7 de Janeiro de 2024. Sem grelha actual possível nas fontes consultadas."
+    },
+    {
+      "tvg_id": "FMITALIA.it",
+      "canal": "FM Italia TV",
+      "pais": "Itália",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "LotusTV.mo",
+      "canal": "Lotus Macau",
+      "pais": "Macau",
+      "razao": "Emissão contínua sem grelha datada pública nas fontes consultadas."
+    },
+    {
+      "tvg_id": "TDMMacauSatellite.mo",
+      "canal": "TDM - Teledifusão de Macau (CN)",
+      "pais": "Macau",
+      "razao": "Sem grelha datada do sinal chinês nas fontes consultadas. As fontes têm o Canal Macau em português, sinal distinto. A grelha oficial da TDM foi identificada, sem recolha datada completa nesta passagem."
+    },
+    {
+      "tvg_id": "TVM.mz",
+      "canal": "TVM",
+      "pais": "Moçambique",
+      "razao": "Sem grelha datada da TVM nacional nas fontes XMLTV consultadas. A TVM Internacional é um sinal distinto. A grelha oficial da TVM foi identificada, sem recolha datada completa nesta passagem."
+    },
+    {
+      "tvg_id": "TVManaMocambique.mz",
+      "canal": "TV Maná Moçambique",
+      "pais": "Moçambique",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "Famatv.pt",
+      "canal": "Fama TV",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "TDS.pt",
+      "canal": "TDS",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "NMTTV.pt",
+      "canal": "NMT TV",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "RFPtv.pt",
+      "canal": "RFPtv",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "AssimePortugal.pt",
+      "canal": "Assim é Portugal",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "ONFM.pt",
+      "canal": "On FM Portugal",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "RadioSines.pt",
+      "canal": "Rádio Sines",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "KuriakosKids.pt",
+      "canal": "Kuriakos Kids",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "KuriakosMusic.pt",
+      "canal": "Kuriakos Music",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "TVMana1.pt",
+      "canal": "TV Maná 1",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "TVMana2.pt",
+      "canal": "TV Maná 2",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "TVManaBrasil.pt",
+      "canal": "TV Maná Brasil",
+      "pais": "Portugal",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "RTenEspanol.ru",
+      "canal": "RT en español",
+      "pais": "Rússia",
+      "razao": "Sem grelha datada nas fontes XMLTV consultadas. O sinal RT presente nas operadoras portuguesas é o RT International em inglês, distinto do RT en español."
+    },
+    {
+      "tvg_id": "1HDMusicTelevision.ru",
+      "canal": "1HD Music",
+      "pais": "Rússia",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    },
+    {
+      "tvg_id": "WorldFashionChannel.ru",
+      "canal": "World Fashion Channel",
+      "pais": "Rússia",
+      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
+    }
+  ],
+  "logotipos_pacote": [
+    "1HDMusicTelevision.ru",
+    "3CatInfo.es",
+    "4fun.pl",
+    "7NN.es",
+    "ABCNewsLive.us",
+    "ARTV.pt",
+    "AfricanewsEnglish.fr",
+    "AgroBrasilTV.br",
+    "Akaku53.us",
+    "Akaku54.us",
+    "Akaku55.us",
+    "AlJazeera.qa",
+    "AnimeTV.br",
+    "AragonTVInternacional.es",
+    "ArirangTv.kr",
+    "AssimePortugal.pt",
+    "AztecaInternacional.mx",
+    "BBCNews.uk",
+    "BFMBusiness.fr",
+    "BFMGrandLille.fr",
+    "BFMGrandLittoral.fr",
+    "BFMTV.fr",
+    "BloombergTV.us",
+    "BraziTV.us",
+    "CBSNews247.us",
+    "CGTN.cn",
+    "CGTNDocumentary.cn",
+    "CGTNEspanol.cn",
+    "CGTNFrancais.cn",
+    "CNAInternational.sg",
+    "CNNBrasil.br",
+    "CNNInternational.us",
+    "CNNPortugal.pt",
+    "CaliforniaMusicChannel.us",
+    "CamoesTV.ca",
+    "Canal11.pt",
+    "Canal22.mx",
+    "CanalExtremaduraSatelite.es",
+    "CanalFutura.br",
+    "CanalMacau.mo",
+    "CanalMalagaRTV.es",
+    "ClubbingTV.us",
+    "ColosalTV.cr",
+    "ConecTVAlgarve.pt",
+    "CubavisionInternacional.cu",
+    "DW.de@Arabic",
+    "DW.de@Espanol",
+    "DWDeutsch.de",
+    "DWEnglish.de",
+    "DasErste.de",
+    "DocuBox.pt",
+    "DubaiOne.ae",
+    "EBS1TV.kr",
+    "EBS2TV.kr",
+    "EBSEnglish.kr",
+    "EBSKids.kr",
+    "EBSPlus1.kr",
+    "EBSPlus2.kr",
+    "ETB1.es",
+    "ETB2.es",
+    "EuronewsEnglish.fr",
+    "EuronewsFrench.fr",
+    "EuronewsGerman.fr",
+    "EuronewsItalian.fr",
+    "EuronewsPortuguese.fr",
+    "EuronewsSpanish.fr",
+    "FIFAPlus.uk",
+    "FMITALIA.it",
+    "FUELTV.at",
+    "Famatv.pt",
+    "FashionTVEurope.fr",
+    "ForaTedioTV.br",
+    "FoxNewsChannel.us",
+    "France24Arabic.fr",
+    "France24English.fr",
+    "France24Espanol.fr",
+    "France24French.fr",
+    "FreeSpeechTV.us",
+    "GaliciaTVEuropa.es",
+    "Geekdot.br",
+    "Gulli.fr",
+    "HispanTV.ir",
+    "ICITele.ca",
+    "ItalianFishingTV.it",
+    "KBSWorld.kr",
+    "KpopTVPlay.br",
+    "KuriakosCine.pt",
+    "KuriakosKids.pt",
+    "KuriakosMusic.pt",
+    "KuriakosTV.pt",
+    "LA1.es",
+    "LA2.es",
+    "LiveNOWfromFOX.us",
+    "Locomotion.ar",
+    "LotusTV.mo",
+    "LoveNature.ca",
+    "Motorvision.de",
+    "MovieSphere.us",
+    "MuzangalaTV.ao",
+    "MyTimeMovieNetwork.br",
+    "NBCNewsNOW.us",
+    "NHKWorldJapan.jp",
+    "NMTTV.pt",
+    "NRG91.gr",
+    "NTDTVEnglish.us",
+    "NauticalChannel.it",
+    "ONFM.pt",
+    "ORFSportPlus.at",
+    "PBSAmerica.uk",
+    "PortoCanal.pt",
+    "PressTV.ir",
+    "RFPtv.pt",
+    "RT.ru",
+    "RTFrance.fr",
+    "RTP1.pt",
+    "RTP2.pt",
+    "RTPAcores.pt",
+    "RTPAfrica.pt",
+    "RTPMadeira.pt",
+    "RTPMemoria.pt",
+    "RTPMundo.pt",
+    "RTPNoticias.pt",
+    "RTenEspanol.ru",
+    "RadioSines.pt",
+    "RadioTVSalOne.cv",
+    "RaiNews24.it",
+    "RakutenTVFamilyMovies.es",
+    "RakutenTVTopMovies.es",
+    "RakutenViki.es",
+    "RealMadridTV.es",
+    "RealWild.us",
+    "RecordTVEuropa.pt",
+    "RedBullTV.at",
+    "RedeBrasil.br",
+    "RetroCartoon.br",
+    "SIC.pt",
+    "SICAltaDefinicao.pt",
+    "SICNoticias.pt",
+    "SICReplay.pt",
+    "ShemarooBollywood.us",
+    "SkyNewsInternational.uk",
+    "SuperTennis.it",
+    "TDMMacauSatellite.mo",
+    "TDS.pt",
+    "TRTWorld.tr",
+    "TV3CAT.es",
+    "TV5Monde.fr",
+    "TVBRICSPortuguese.br",
+    "TVBrasil.br",
+    "TVBrasilInternacional.br",
+    "TVCamara.br",
+    "TVCancaoNova.pt",
+    "TVCultura.br",
+    "TVE24h.pt",
+    "TVI.pt",
+    "TVIFiccao.pt",
+    "TVIInternacional.pt",
+    "TVIReality.pt",
+    "TVM.mz",
+    "TVMInternacional.mz",
+    "TVMana1.pt",
+    "TVMana2.pt",
+    "TVManaBrasil.pt",
+    "TVManaMocambique.mz",
+    "TVZimbo.ao",
+    "TastemadeInternational.us",
+    "Telesur.ve",
+    "TheJamieOliverChannel.us",
+    "TraceAfrica.fr",
+    "TraceBrasil.fr",
+    "TraceGospel.fr",
+    "TraceKitoko.fr",
+    "TraceLatina.fr",
+    "TraceMiziki.fr",
+    "TraceNaija.fr",
+    "TraceToca.fr",
+    "TraceUK.uk",
+    "TraceUrban.fr",
+    "Travelxp.in",
+    "VH1.it",
+    "VPlusTVI.pt",
+    "WorldFashionChannel.ru",
+    "XITE.nl",
+    "beINSPORTSXTRA.us",
+    "beINSPORTSXTRAenEspanol.us",
+    "myDeejay.it",
+    "savoir.ca"
+  ],
+  "nota_fontes_locais": "As copias locais lg-mx.xml e rakuten-gb-epg.xml da recolha foram substituidas pelas fontes vivas equivalentes do BuddyChewChew com o mesmo canal_na_fonte, verificadas a 2026-12-19."
+}
