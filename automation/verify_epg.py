@@ -207,6 +207,9 @@ def main():
         _ic = _v.get("icone") or ""
         _m = re.search(r"\.(nos|digi|claro|oi|sky)\.(pt|br)$",
                        _cid, re.IGNORECASE)
+        if _m and _cid[: -len(_m.group(0))] + "." + _m.group(2) \
+                not in canais:
+            _m = None  # canal com nome da operadora (ex.: Canal NOS)
         if _m:
             if f"/logos/{_m.group(1).lower()}/" not in _ic:
                 _ops_errados.append(_cid)
