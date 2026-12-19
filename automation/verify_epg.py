@@ -19,6 +19,7 @@ import gzip
 import hashlib
 import json
 import os
+import re
 import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -201,6 +202,20 @@ def main():
                 f"{res['nomes_exibicao_tecnicos']} canais com nome de "
                 f"exibição técnico ({tecnicos_pct * 100:.1f}% acima "
                 f"do limite de 30%)")
+    _ops_errados = []
+    for _cid, _v in canais.items():
+        _m = re.search(r"\.(nos|digi|claro|oi|sky)\.(pt|br)$",
+                       _cid, re.IGNORECASE)
+        if _m:
+            _ic = _v.get("icone") or ""
+            if f"/logos/{_m.group(1).lower()}/" not in _ic:
+                _ops_errados.append(_cid)
+    res["entradas_operadora_icone_errado"] = len(_ops_errados)
+    res["exemplos_icone_errado"] = _ops_errados[:10]
+    if _ops_errados:
+        falhas.append(
+            f"{len(_ops_errados)} entradas de operadora sem o "
+            f"logótipo a cores da operadora")
     if res["programas_stop_invalido"] > 0:
         falhas.append(f"{res['programas_stop_invalido']} programas com "
                       f"stop inválido")
