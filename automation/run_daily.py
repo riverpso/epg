@@ -1066,6 +1066,58 @@ def main():
     for op in OPERADORAS:
         candidatos[SAIDA_POR_OPERADORA[op]] = os.path.join(
             OPW, SAIDA_POR_OPERADORA[op])
+    # Limpeza de nomes de exibição em todos os candidatos: HD, SD,
+    # UHD e 4K finais fora dos nomes, com reconstrução do nome
+    # limpo nos casos com fragmentos do identificador e excepção
+    # registada FashionTV HD. Corre antes da verificação; a guarda
+    # em verify_epg.py recusa publicar perante símbolo final
+    # restante fora das excepções.
+
+    nomes_limpos_stats = {}
+
+    sys.path.insert(0, AUT)
+
+    try:
+
+        from limpar_nomes import limpar_ficheiro as _limpar_nomes
+
+    except Exception as _e_limpar:  # noqa: BLE001
+
+        _limpar_nomes = None
+
+        falhas_globais.append(
+            {"etapa": "limpar-nomes", "rc": 1,
+             "mensagem": f"módulo de limpeza indisponível: "
+                         f"{type(_e_limpar).__name__}: {_e_limpar}"[:300]})
+
+    if _limpar_nomes is not None:
+
+        for _nome_cand, _cand_n in candidatos.items():
+
+            if not os.path.exists(_cand_n):
+
+                continue
+
+            try:
+
+                _res_n = _limpar_nomes(_cand_n)
+
+            except Exception as _e_n:  # noqa: BLE001
+
+                falhas_globais.append(
+                    {"etapa": "limpar-nomes", "rc": 1,
+                     "mensagem": f"{_nome_cand}: "
+                                 f"{type(_e_n).__name__}: {_e_n}"[:300]})
+
+                continue
+
+            nomes_limpos_stats[_nome_cand] = _res_n["nomes_alterados"]
+
+            if _res_n["nomes_alterados"]:
+
+                log(f"nomes limpos em {_nome_cand}: "
+                    f"{_res_n['nomes_alterados']}")
+
 
     # Par Pluto atómico: branco e cores publicam apenas em
     # conjunto, perante verificações aprovadas nos dois
@@ -1210,6 +1262,8 @@ def main():
                     "sha256", "git_blob_sha", "queda_canais_pct",
                     "icones_em_falta", "canais_sem_icone",
                     "avisos_auditoria_mensal",
+                    "nomes_com_qualidade_final",
+                    "exemplos_nomes_qualidade",
                     "exemplos_icones_em_falta",
                     "paridade_operadoras") if k in v})
                 entrada["falhas"].extend(v.get("falhas", []))
@@ -1433,6 +1487,7 @@ def main():
         "canais_restaurados": len(pos_rel.get(
             "canais_restaurados_fonte_falhada", [])),
         "falhas_etapas": falhas_globais,
+        "nomes_hd_limpos": nomes_limpos_stats,
         "logos_restaurados": restaurados,
         "logos_alteracoes_evitadas": logos_alteracoes_evitadas,
         "logos_novos": logos_novos,

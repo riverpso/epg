@@ -94,6 +94,8 @@ def analisar(path):
                     nomes_tecnicos += 1
                 canais[el.get("id")] = {
                     "nome": _nome or el.get("id"),
+                    "nomes": [(d.text or "") for d in
+                              el.findall("display-name")],
                     "icone": ic.get("src") if ic is not None else None,
                 }
                 el.clear()
@@ -433,11 +435,27 @@ def main():
                 f"de entradas de operadora sem resumo com "
                 f"resumo na base ou no completo, em "
                 f"{len(_paridade['canais'])} canais")
-    # Nomes de exibição sem HD, SD ou UHD final em todos os
-    # ficheiros; nos ficheiros Pluto, nomes restaurados com o
-    # nome do canal e ícones com nomes de canais, sem
-    # identificador interno hexadecimal.
+    # Nomes de exibição sem HD, SD, UHD ou 4K final em todos os
+    # ficheiros, separado ou colado ao nome, em todos os nomes de
+    # exibição do canal; excepção registada FashionTV HD
+    # (identificador FashionTV.HD.br). Nos ficheiros Pluto, nomes
+    # restaurados com o nome do canal e ícones com nomes de
+    # canais, sem identificador interno hexadecimal.
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from limpar_nomes import nome_afectado as _nome_afectado
+    except Exception:
+        def _nome_afectado(_n, _c=""):
+            _n = (_n or "").strip()
+            if not _n or _c == "FashionTV.HD.br" or _n == "FashionTV HD":
+                return False
+            return bool(
+                re.search(r"(?i)(?:^|[\s\-–—/\(\[])(?:UHD|FHD|HD|SD|4K)"
+                          r"[\s\)\]\.]*$", _n)
+                or re.search(r"(?<=[A-Za-z0-9À-ÿ])(?:UHD|FHD|HD|SD|4K)"
+                             r"[\s\)\]\.]*$", _n))
     _qualidade = []
+    _qualidade_exemplos = []
     _pluto_vazios = []
     _pluto_hex = []
     _pluto_pacote = []
@@ -448,10 +466,14 @@ def main():
                      else "pluto-branco")
     for _cid, _v in canais.items():
         _nome = (_v.get("nome") or "").strip()
-        if re.search(r"(?i)\b(HD|SD|UHD|4K|FHD)\s*$", _nome) or (
+        _nomes_todos = _v.get("nomes") or [_nome]
+        if any(_nome_afectado(_n, _cid) for _n in _nomes_todos) or (
                 _nome == _cid and
                 re.search(r"(?i)[.](HD|SD|UHD|4K|FHD)[.]", _nome)):
             _qualidade.append(_cid)
+            if len(_qualidade_exemplos) < 10:
+                _qualidade_exemplos.append(
+                    {"id": _cid, "nome": _nome})
         if _e_pluto:
             if not _nome or _nome == _cid:
                 _pluto_vazios.append(_cid)
@@ -465,6 +487,7 @@ def main():
                     f"/logos/{_pacote_pluto}/" not in _v["icone"]:
                 _pluto_pacote.append(_cid)
     res["nomes_com_qualidade_final"] = len(_qualidade)
+    res["exemplos_nomes_qualidade"] = _qualidade_exemplos
     res["pluto_nomes_vazios"] = len(_pluto_vazios)
     res["pluto_icones_hex"] = len(_pluto_hex)
     res["pluto_icones_pacote_errado"] = len(_pluto_pacote)
