@@ -379,6 +379,87 @@ def main():
         op_progs[op] = carregar_programas(caminho_completo(op))
         print(op, "programas", sum(len(v) for v in op_progs[op].values()), flush=True)
 
+    # fontes brasileiras extra com resumos e títulos de
+    # episódio reais: lima vivoplay (Box Kids e infantis) e
+    # marcos mitv (ZooMoo, Boa Vontade TV, TV Cultura e
+    # Band). Entram como dadores de resumos e preenchimento
+    # dos principais brasileiros, com mapeamento por nome
+    # normalizado para a base .br. Perante falha de
+    # descarregamento, a fonte fica de fora sem parar a
+    # construção.
+    def _abrir_xml_extra(caminho):
+        with open(caminho, "rb") as _f:
+            _magia = _f.read(2)
+        if _magia == b"\x1f\x8b":
+            return gzip.open(caminho, "rb")
+        return open(caminho, "rb")
+
+    def _ler_canais_extra(caminho):
+        _canais = {}
+        with _abrir_xml_extra(caminho) as _f:
+            for _ev, _el in ET.iterparse(_f, events=("end",)):
+                if _el.tag == "channel":
+                    _dn = _el.find("display-name")
+                    _canais[_el.get("id")] = {
+                        "nome": ((_dn.text or "").strip()
+                                 if _dn is not None else "")}
+                    _el.clear()
+                elif _el.tag == "programme":
+                    _el.clear()
+                    break
+        return _canais
+
+    def _carregar_programas_extra(caminho):
+        _progs = defaultdict(list)
+        with _abrir_xml_extra(caminho) as _f:
+            for _ev, _el in ET.iterparse(_f, events=("end",)):
+                if _el.tag == "programme":
+                    reparar_stop(_el)
+                    _progs[_el.get("channel")].append(
+                        (_el.get("start") or "",
+                         _el.get("stop") or "",
+                         ET.tostring(_el, encoding="utf-8")))
+                    _el.clear()
+                elif _el.tag == "channel":
+                    _el.clear()
+        return _progs
+
+    _FONTES_EXTRA_BR = {
+        "vivoplay": "https://raw.githubusercontent.com/"
+                    "limaalef/BrazilTVEPG/main/vivoplay.xml",
+        "mitv": "https://github.com/marcoshimselfxd/"
+                "EPG-Scrapper-BR/raw/main/epg_mitv.xml",
+    }
+    extra_br_progs = {}  # base cid -> [(start, stop, xml)]
+    for _nome_extra, _url_extra in _FONTES_EXTRA_BR.items():
+        try:
+            import urllib.request as _urlreq
+            os.makedirs(args.fontes_cache, exist_ok=True)
+            _caminho_extra = os.path.join(
+                args.fontes_cache, f"br-{_nome_extra}.xml")
+            _req = _urlreq.Request(
+                _url_extra, headers={"User-Agent": "Mozilla/5.0"})
+            with _urlreq.urlopen(_req, timeout=180) as _resp:
+                _dados = _resp.read()
+            with open(_caminho_extra, "wb") as _f:
+                _f.write(_dados)
+            _oc_extra = _ler_canais_extra(_caminho_extra)
+            _mapa_extra, _sem_extra = mapear(
+                {c: i["nome"] for c, i in _oc_extra.items()},
+                br_pool)
+            _progs_extra = _carregar_programas_extra(
+                _caminho_extra)
+            for _ocid_extra, _bcid_extra in _mapa_extra.items():
+                extra_br_progs.setdefault(
+                    _bcid_extra, []).extend(
+                        _progs_extra.get(_ocid_extra, []))
+            print("fonte extra BR", _nome_extra, "mapeados",
+                  len(_mapa_extra), "sem mapa",
+                  len(_sem_extra), flush=True)
+        except Exception as _e_extra: # noqa: BLE001
+            print("fonte extra BR", _nome_extra, "falhou:",
+                  _e_extra, flush=True)
+
     # operadoras dos países novos: canais e programas completos,
     # quando o ficheiro da execução existe
     paises_pendentes = {}
@@ -528,18 +609,24 @@ def main():
                 # base: os programas da entrada vêm da
                 # variante com mais resumos no candidato
                 # completo da operadora; identificador,
-                # nome e logótipo ficam os da primeira
-                if op in OPS_PT:
-                    _actual = entradas_op[novo_id]
-                    _com_a, _tot_a = _cobertura_desc(
-                        op_progs[op].get(_actual["ocid"], []))
-                    _com_n, _tot_n = _cobertura_desc(
-                        op_progs[op].get(ocid, []))
-                    _frac_a = _com_a / _tot_a if _tot_a else 0
-                    _frac_n = _com_n / _tot_n if _tot_n else 0
-                    if (_frac_n, _com_n) > (_frac_a, _com_a):
-                        _actual["ocid"] = ocid
-                        contagens["variante_rica_pt"] += 1
+                # nome e logótipo ficam os da primeira.
+                # Vale para Portugal e para o Brasil: as
+                # entradas .claro.br, .oi.br e .sky.br levam
+                # os programas do candidato de operadora
+                # brasileiro rico, com o mapeamento
+                # .br para .operadora.br.
+                _actual = entradas_op[novo_id]
+                _com_a, _tot_a = _cobertura_desc(
+                    op_progs[op].get(_actual["ocid"], []))
+                _com_n, _tot_n = _cobertura_desc(
+                    op_progs[op].get(ocid, []))
+                _frac_a = _com_a / _tot_a if _tot_a else 0
+                _frac_n = _com_n / _tot_n if _tot_n else 0
+                if (_frac_n, _com_n) > (_frac_a, _com_a):
+                    _actual["ocid"] = ocid
+                    contagens[
+                        "variante_rica_pt" if op in OPS_PT
+                        else "variante_rica_br"] += 1
                 continue
             # identificador pré-existente em canais é entrada
             # restaurada: o registo fresco substitui os
@@ -699,6 +786,29 @@ def main():
         elif not ocid_v:
             fonte_br["sem_vivo_base"] += 1
         progs = sorted(progs + resto)
+        # preenchimento adicional pelos candidatos completos
+        # Claro, Oi e Sky mapeados para a mesma base, sem
+        # sobreposição, e pelas fontes brasileiras extra
+        # vivoplay e mitv: o principal brasileiro prefere a
+        # fonte com programas e resumos reais, como o
+        # principal português com NOS e DIGI
+        ocupados = [(s, e) for (s, e, _x) in progs]
+        for _op_br in ("claro", "oi", "sky"):
+            _ocid_br = inv[_op_br].get(bcid)
+            if not _ocid_br:
+                continue
+            _resto_br = sem_sobreposicao(
+                op_progs[_op_br].get(_ocid_br, []), ocupados)
+            if _resto_br:
+                progs = sorted(progs + _resto_br)
+                ocupados = [(s, e) for (s, e, _x) in progs]
+                fonte_br[f"preenchimento_{_op_br}"] += 1
+        _resto_extra = sem_sobreposicao(
+            extra_br_progs.get(bcid, []), ocupados)
+        if _resto_extra:
+            progs = sorted(progs + _resto_extra)
+            ocupados = [(s, e) for (s, e, _x) in progs]
+            fonte_br["preenchimento_extra"] += 1
         limpos = []
         occ = []
         for (s, e, xml) in progs:
@@ -883,13 +993,14 @@ def main():
         el.tail = None
         return el
 
-    # programas portugueses: só os elementos que o
-    # TiviMate mostra, title, sub-title, desc, category,
-    # episode-num, date e rating; icon de programa e
-    # restantes elementos sem uso saem. O icon do canal
-    # fica, escrito em xml_canal.
-    _ELEMENTOS_PT = {"title", "sub-title", "desc", "category",
-                     "episode-num", "date", "rating"}
+    # programas portugueses e brasileiros: só os
+    # elementos que o TiviMate mostra, title, sub-title,
+    # desc, category, episode-num, date e rating; icon
+    # de programa e restantes elementos sem uso saem. O
+    # icon do canal fica, escrito em xml_canal.
+    _ELEMENTOS_TIVIMATE = {"title", "sub-title", "desc",
+                           "category", "episode-num",
+                           "date", "rating"}
 
     def xml_prog(xml_bytes, novo_cid=None):
         el = ET.fromstring(xml_bytes)
@@ -900,9 +1011,9 @@ def main():
         # entrada equivalente do mesmo canal
         _fundir_unico(el, novo_cid or el.get("channel"))
         _cid_final = novo_cid or el.get("channel") or ""
-        if _cid_final.endswith(".pt"):
+        if _cid_final.endswith((".pt", ".br")):
             for _filho in list(el):
-                if _filho.tag not in _ELEMENTOS_PT:
+                if _filho.tag not in _ELEMENTOS_TIVIMATE:
                     el.remove(_filho)
         return ET.tostring(_sem_espacos(el), encoding="utf-8")
 
@@ -917,6 +1028,34 @@ def main():
     def _titulos_norm(el):
         return {norm(t.text or "") for t in el.findall("title")
                 if (t.text or "").strip()}
+
+    def _instante_base(txt):
+        # instante de início com conversão de fuso: fontes
+        # brasileiras extra escrevem -0300 e os candidatos
+        # de operadora +0000; a correspondência de dadores
+        # faz-se pelo instante, não pela cadeia crua
+        from datetime import datetime as _dt_b
+        from datetime import timezone as _tz_b
+        txt = (txt or "").strip()
+        if not txt:
+            return None
+        try:
+            return int(_dt_b.strptime(
+                txt, "%Y%m%d%H%M%S %z").timestamp())
+        except Exception:
+            pass
+        try:
+            return int(_dt_b.strptime(
+                txt[:14], "%Y%m%d%H%M%S").replace(
+                    tzinfo=_tz_b.utc).timestamp())
+        except Exception:
+            return None
+
+    def _chave_inicio(el):
+        instante = _instante_base(el.get("start"))
+        if instante is not None:
+            return instante
+        return el.get("start") or ""
 
     def _indice_base(base):
         if base in _indice_base_cache:
@@ -934,7 +1073,21 @@ def main():
                     fonte.extend(
                         op_progs[_op_pt].get(_ocid_pt, []))
         elif base.endswith(".br"):
-            fonte = br_main_progs.get(base, [])
+            fonte = list(br_main_progs.get(base, []))
+            # candidatos completos das operadoras
+            # brasileiras mapeados para a mesma base e
+            # fontes extra vivoplay e mitv entram no
+            # índice de dadores: as entradas .claro.br,
+            # .oi.br e .sky.br e o principal brasileiro
+            # recebem resumos, categorias e títulos de
+            # episódio reais do candidato de operadora
+            # rico, com o texto inteiro
+            for _op_br in OPS_BR:
+                _ocid_br = inv[_op_br].get(base)
+                if _ocid_br:
+                    fonte.extend(
+                        op_progs[_op_br].get(_ocid_br, []))
+            fonte.extend(extra_br_progs.get(base, []))
         else:
             fonte = []
         por_inicio = defaultdict(list)
@@ -943,7 +1096,7 @@ def main():
                 _el = ET.fromstring(_xml)
             except ET.ParseError:
                 continue
-            por_inicio[_el.get("start") or ""].append(
+            por_inicio[_chave_inicio(_el)].append(
                 (_el.get("stop") or "", _titulos_norm(_el), _el))
         _indice_base_cache[base] = por_inicio
         return por_inicio
@@ -963,19 +1116,23 @@ def main():
     def fundir_resumo(xml_bytes, base):
         """Cópia de resumo, categorias e créditos em falta
         a partir do programa correspondente da entrada
-        base. Devolve (xml_bytes, fundido)."""
+        base. Resumo cortado que é prefixo estrito do
+        resumo dador da mesma língua fica substituído
+        pelo texto inteiro do dador. Sub-título e número
+        de episódio em falta copiam-se do dador, com os
+        títulos de episódio reais das fontes ricas.
+        Devolve (xml_bytes, fundido)."""
         try:
             el = ET.fromstring(xml_bytes)
         except ET.ParseError:
             return xml_bytes, False
-        if not _sem_resumo(el):
-            return xml_bytes, False
         candidatos = _indice_base(base).get(
-            el.get("start") or "", [])
+            _chave_inicio(el), [])
         if not candidatos:
             return xml_bytes, False
         titulos = _titulos_norm(el)
         fim = el.get("stop") or ""
+        fim_instante = _instante_base(fim)
         correspondente = None
         for (_fim, _titulos, _el) in candidatos:
             if titulos and titulos & _titulos:
@@ -983,7 +1140,10 @@ def main():
                 break
         if correspondente is None:
             for (_fim, _titulos, _el) in candidatos:
-                if fim and _fim == fim:
+                if fim and (_fim == fim or
+                            (fim_instante is not None and
+                             _instante_base(_fim) ==
+                             fim_instante)):
                     correspondente = _el
                     break
         if correspondente is None:
@@ -992,12 +1152,48 @@ def main():
                       if (d.text or "").strip()]
         if not descs_base:
             return xml_bytes, False
-        for d in el.findall("desc"):
-            el.remove(d)
-        pos = _pos_apos_titulos(el)
-        for d in descs_base:
-            el.insert(pos, copy.deepcopy(d))
-            pos += 1
+        alterado = False
+        if _sem_resumo(el):
+            for d in el.findall("desc"):
+                el.remove(d)
+            pos = _pos_apos_titulos(el)
+            for d in descs_base:
+                el.insert(pos, copy.deepcopy(d))
+                pos += 1
+            alterado = True
+        else:
+            # texto inteiro em vez do corte: resumo actual
+            # prefixo estrito do dador da mesma língua sai
+            # e entra o resumo completo do dador
+            pos = _pos_apos_titulos(el)
+            for d in list(el.findall("desc")):
+                texto = (d.text or "").strip()
+                if not texto:
+                    continue
+                for d_base in descs_base:
+                    texto_base = (d_base.text or "").strip()
+                    if (d_base.get("lang") or "") == \
+                            (d.get("lang") or "") and \
+                            len(texto_base) > len(texto) and \
+                            texto_base.startswith(texto):
+                        idx = list(el).index(d)
+                        el.remove(d)
+                        el.insert(idx, copy.deepcopy(d_base))
+                        alterado = True
+                        break
+            pos = _pos_apos_titulos(el)
+            for d in el.findall("desc"):
+                pos = list(el).index(d) + 1
+        # títulos de episódio reais: sub-título e número
+        # de episódio em falta vêm do dador
+        for _tag_ep in ("sub-title", "episode-num"):
+            if el.find(_tag_ep) is None:
+                _ep_base = correspondente.find(_tag_ep)
+                if _ep_base is not None and \
+                        (_ep_base.text or "").strip():
+                    el.insert(pos, copy.deepcopy(_ep_base))
+                    pos += 1
+                    alterado = True
         cats_existentes = {
             ((c.text or "").strip(), c.get("lang") or "")
             for c in el.findall("category")}
@@ -1008,11 +1204,13 @@ def main():
                 el.insert(pos, copy.deepcopy(c))
                 pos += 1
                 cats_existentes.add(chave)
+                alterado = True
         creditos_base = correspondente.find("credits")
         if creditos_base is not None:
             creditos = el.find("credits")
             if creditos is None:
                 el.insert(pos, copy.deepcopy(creditos_base))
+                alterado = True
             else:
                 existentes = {
                     (f.tag, (f.text or "").strip())
@@ -1022,6 +1220,9 @@ def main():
                     if chave not in existentes:
                         creditos.append(copy.deepcopy(f))
                         existentes.add(chave)
+                        alterado = True
+        if not alterado:
+            return xml_bytes, False
         return ET.tostring(el, encoding="utf-8"), True
 
     # Fusão de resumos entre entradas equivalentes do mesmo
@@ -1330,12 +1531,17 @@ def main():
         _registar_lista(
             op_progs[_info["op"]].get(_info["ocid"], []),
             _grupo_por_cid.get(_novo_id), _novo_id)
+    # fontes brasileiras extra como dadoras dos grupos
+    # brasileiros equivalentes
+    for _bcid, _progs in extra_br_progs.items():
+        _registar_lista(_progs, _grupo_por_cid.get(_bcid),
+                        _bcid)
 
     _fusao_unico_contagens = Counter()
 
     def _fundir_unico(el, cid):
         raiz = _grupo_por_cid.get(cid)
-        if raiz is None or not _sem_resumo(el):
+        if raiz is None:
             return False
         titulo = _titulo_norm_fusao(el)
         inicio = _instante_fusao(el.get("start"))
@@ -1351,15 +1557,41 @@ def main():
             key=lambda c: (0 if (fim is not None and c[0] == fim)
                            else 1, c[1], c[2]))
         _fim_d, _neg, _cid_d, descs = candidatos[0]
-        for d in el.findall("desc"):
-            el.remove(d)
-        pos = _pos_apos_titulos(el)
-        for d_bytes in descs:
-            el.insert(pos, ET.fromstring(d_bytes))
-            pos += 1
-        _fusao_unico_contagens[cid] += 1
-        _fusao_unico_contagens["_total"] += 1
-        return True
+        if _sem_resumo(el):
+            for d in el.findall("desc"):
+                el.remove(d)
+            pos = _pos_apos_titulos(el)
+            for d_bytes in descs:
+                el.insert(pos, ET.fromstring(d_bytes))
+                pos += 1
+            _fusao_unico_contagens[cid] += 1
+            _fusao_unico_contagens["_total"] += 1
+            return True
+        # texto inteiro em vez do corte: resumo actual
+        # prefixo estrito do dador da mesma língua fica
+        # substituído pelo resumo completo do dador
+        alterado = False
+        for d in list(el.findall("desc")):
+            texto = (d.text or "").strip()
+            if not texto:
+                continue
+            for d_bytes in descs:
+                d_dador = ET.fromstring(d_bytes)
+                texto_dador = (d_dador.text or "").strip()
+                if (d_dador.get("lang") or "") == \
+                        (d.get("lang") or "") and \
+                        len(texto_dador) > len(texto) and \
+                        texto_dador.startswith(texto):
+                    idx = list(el).index(d)
+                    el.remove(d)
+                    el.insert(idx, d_dador)
+                    alterado = True
+                    break
+        if alterado:
+            _fusao_unico_contagens[cid] += 1
+            _fusao_unico_contagens["_total"] += 1
+            _fusao_unico_contagens["_prefixos"] += 1
+        return alterado
     # fim da fusão de resumos entre entradas equivalentes
 
     total_progs = 0
@@ -1395,6 +1627,9 @@ def main():
                 total_progs += 1
         for bcid, progs in br_main_progs.items():
             for (_s, _e, xml) in progs:
+                xml, _fundido_br = fundir_resumo(xml, bcid)
+                if _fundido_br:
+                    contagens["fusao_resumos_br_principal"] += 1
                 fout.write(xml_prog(xml, bcid) + b"\n")
                 total_progs += 1
         for bcid, progs in pais_main_progs.items():
@@ -1433,6 +1668,9 @@ def main():
         "fusao_resumos_pt_principal": contagens[
             "fusao_resumos_pt_principal"],
         "variante_rica_pt": contagens["variante_rica_pt"],
+        "variante_rica_br": contagens["variante_rica_br"],
+        "fusao_resumos_br_principal": contagens[
+            "fusao_resumos_br_principal"],
         "fusao_unico": {
             "grupos_com_duplicados": sum(
                 1 for v in _grupos_fusao.values() if len(v) >= 2),
