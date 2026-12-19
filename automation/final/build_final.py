@@ -603,6 +603,349 @@ def _enriquecer_pluto_api(fetcher=None):
             restantes += 1
     return enriquecidos, restantes
 
+# --- Enriquecimento Pluto: fonte original e elementos TiviMate ---
+# Fonte original: API oficial Pluto TV por região, com títulos de
+# episódio, resumos, género, classificação e data reais. Os guias
+# i.mjh.nz derivam da mesma API, sem uso como fonte. Nos
+# programas Pluto ficam só os elementos que o TiviMate mostra:
+# title, sub-title, desc, category, episode-num, date e rating,
+# mais credits perante dúvida registada. Elementos sem uso no
+# TiviMate saem: icon de programa, previously-shown, premiere,
+# new, subtitles, audio, video, length, url, country, language,
+# orig-language, star-rating, review e restantes fora da lista.
+_PLUTO_MANTER = {"title", "sub-title", "desc", "credits", "date",
+                 "category", "episode-num", "rating"}
+_PLUTO_REGIOES = {
+    "au": "203.10.1.1", "br": "200.160.1.1", "ca": "142.115.1.1",
+    "de": "85.214.1.1", "dk": "87.72.1.1", "es": "83.55.1.1",
+    "fi": "91.155.10.1", "fr": "90.1.1.1", "gb": "86.1.1.1",
+    "it": "93.45.1.1", "mx": "189.200.1.1", "no": "88.88.1.1",
+    "se": "83.249.1.1", "us": "8.8.8.8",
+}
+_MJH_PLUTO_PAISES = ("br", "ca", "de", "dk", "es", "fr", "gb",
+                     "it", "mx", "no", "se", "us")
+
+def _fetch_retry(url, headers=None, tentativas=3):
+    ultimo = None
+    for _t in range(tentativas):
+        try:
+            req = urllib.request.Request(
+                url, headers=headers or {"User-Agent": "Mozilla/5.0 EPG-builder"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                dados = r.read()
+            if url.endswith(".gz") or dados[:2] == b"\x1f\x8b":
+                dados = gzip.decompress(dados)
+            return dados
+        except Exception as e:
+            ultimo = e
+    raise ultimo
+
+def _chave14(texto):
+    return re.sub(r"\D", "", texto or "")[:14]
+
+def _dador_pluto_vazio():
+    return {"titulo": "", "epnome": "", "serie": "", "season": None,
+            "number": None, "desc": "", "desc_alt": "", "categorias": [],
+            "rating": "", "data": "", "ep_onscreen": ""}
+
+def _boot_pluto(ip):
+    """Sessão oficial Pluto TV com região confirmada no boot."""
+    import json as _json
+    url = ("https://boot.pluto.tv/v4/start?appName=web&appVersion=9.0.0"
+           "&deviceVersion=120.0.0&deviceModel=web&deviceMake=chrome"
+           "&deviceType=web&clientID=00000000-0000-4000-8000-000000000001"
+           "&clientModelNumber=1.0.0")
+    bruto = _fetch_retry(url, headers={
+        "User-Agent": "Mozilla/5.0 EPG-builder", "X-Forwarded-For": ip})
+    boot = _json.loads(bruto)
+    sessao = boot.get("session") or {}
+    pais = (boot.get("countryCode") or sessao.get("countryCode")
+            or sessao.get("country") or "")
+    return str(pais).upper(), boot.get("sessionToken") or ""
+
+def _indice_pluto_api():
+    """Índice de dadores da API oficial Pluto TV por região, com
+    região confirmada no boot e janelas diárias sobre a janela
+    da construção: hash -> lista ordenada de (inicio14, fim14,
+    dador). Fonte única Pluto: sem guias de terceiros."""
+    import json as _json
+    indice = {}
+    vistos = set()
+    for cc, ip in _PLUTO_REGIOES.items():
+        try:
+            pais, token = _boot_pluto(ip)
+        except Exception as e:
+            print(f"PLUTO API boot ausente {cc}: {e}", file=sys.stderr)
+            continue
+        if pais and pais != cc.upper():
+            print(f"PLUTO API regiao {cc}: boot devolveu {pais}", file=sys.stderr)
+        cabecalhos = {"User-Agent": "Mozilla/5.0 EPG-builder",
+                      "X-Forwarded-For": ip}
+        if token:
+            cabecalhos["Authorization"] = "Bearer " + token
+        n = 0
+        dia = win_start
+        while dia < win_end:
+            ini_s = dia.strftime("%Y-%m-%dT%H:%M:%SZ")
+            fim_s = (dia + timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            url = f"https://api.pluto.tv/v2/channels?start={ini_s}&stop={fim_s}"
+            try:
+                bruto = _fetch_retry(url, headers=cabecalhos)
+                canais = _json.loads(bruto)
+            except Exception as e:
+                print(f"PLUTO API janela ausente {cc} {ini_s}: {e}", file=sys.stderr)
+                dia += timedelta(days=1)
+                continue
+            if isinstance(canais, dict):
+                canais = canais.get("channels") or []
+            for canal in canais:
+                if not isinstance(canal, dict):
+                    continue
+                hexid = canal.get("_id") or ""
+                if not _HEX24.match(hexid):
+                    continue
+                for tl in canal.get("timelines") or []:
+                    if not isinstance(tl, dict):
+                        continue
+                    inicio14 = _chave14(str(tl.get("start") or ""))
+                    if not inicio14 or (hexid, inicio14) in vistos:
+                        continue
+                    vistos.add((hexid, inicio14))
+                    ep = tl.get("episode") or {}
+                    if not isinstance(ep, dict):
+                        ep = {}
+                    serie = ep.get("series") or {}
+                    if not isinstance(serie, dict):
+                        serie = {}
+                    d = _dador_pluto_vazio()
+                    d["titulo"] = str(tl.get("title") or "").strip()
+                    d["epnome"] = str(ep.get("name") or "").strip()
+                    d["serie"] = str(serie.get("name") or d["titulo"]).strip()
+                    try:
+                        d["season"] = int(ep.get("season"))
+                    except Exception:
+                        d["season"] = None
+                    try:
+                        d["number"] = int(ep.get("number"))
+                    except Exception:
+                        d["number"] = None
+                    d["desc"] = str(ep.get("description") or "").strip()
+                    d["desc_alt"] = str(serie.get("summary")
+                                        or serie.get("description") or "").strip()
+                    for campo in ("genre", "subGenre"):
+                        valor = str(ep.get(campo) or "").strip()
+                        if valor and valor not in d["categorias"]:
+                            d["categorias"].append(valor)
+                    d["rating"] = str(ep.get("rating") or "").strip()
+                    d["data"] = _chave14(str(ep.get("firstAired") or ""))[:8]
+                    indice.setdefault(hexid, []).append(
+                        (inicio14, _chave14(str(tl.get("stop") or "")), d))
+                    n += 1
+            dia += timedelta(days=1)
+        print(f"PLUTO API {cc} ({pais or '?'}): {n} timelines indexadas")
+    for lst in indice.values():
+        lst.sort(key=lambda t: t[0])
+    return indice
+
+def _dador_por_hora(lst, inicio14, fim14):
+    """Dador por início exacto ou por sobreposição de horário."""
+    if not lst or not inicio14:
+        return None
+    import bisect as _bisect
+    inicios = [t[0] for t in lst]
+    i = _bisect.bisect_right(inicios, inicio14)
+    if i > 0:
+        d_ini, d_fim, d = lst[i - 1]
+        if d_ini == inicio14 or (d_ini <= inicio14 < d_fim):
+            return d
+        if fim14 and d_ini < fim14 and d_fim > inicio14:
+            return d
+    if i < len(lst):
+        d_ini, d_fim, d = lst[i]
+        if fim14 and d_ini < fim14 and d_fim > inicio14:
+            return d
+    return None
+
+def _inserir_subtitulo(el, texto):
+    if not texto or el.find("sub-title") is not None:
+        return False
+    st = ET.Element("sub-title")
+    st.text = texto
+    idx = 0
+    for i, filho in enumerate(list(el)):
+        if filho.tag == "title":
+            idx = i + 1
+    el.insert(idx, st)
+    return True
+
+def _aplicar_dador_pluto(el, d, display, limpar=True):
+    """Aplica o dador ao programa mantido e retira elementos sem
+    uso no TiviMate. Devolve dict de contagens aplicadas."""
+    feitos = {"titulo": 0, "sub": 0, "desc": 0, "ep": 0, "cat": 0,
+              "data": 0, "rating": 0, "removidos": 0}
+    if d is None:
+        if limpar:
+            for filho in list(el):
+                if filho.tag not in _PLUTO_MANTER or (
+                        filho.tag == "episode-num"
+                        and (filho.get("system") or "") not in ("onscreen", "")):
+                    el.remove(filho)
+                    feitos["removidos"] += 1
+        return feitos
+    titulo_el = el.find("title")
+    actual = (titulo_el.text or "").strip() if titulo_el is not None else ""
+    serie = d.get("serie") or ""
+    epnome = d.get("epnome") or ""
+    composto = ""
+    if epnome and serie and _norm_simples(epnome) != _norm_simples(serie):
+        composto = f"{serie}: {epnome}"
+    elif d.get("titulo"):
+        composto = d["titulo"]
+    generico = (not actual or _norm_simples(actual) == _norm_simples(display)
+                or _norm_simples(actual) == _norm_simples(serie))
+    if titulo_el is not None and composto and composto != actual and (
+            generico or _norm_simples(actual) in _norm_simples(composto)):
+        titulo_el.text = composto
+        feitos["titulo"] = 1
+        actual = composto
+    sub = epnome
+    if sub and _norm_simples(sub) != _norm_simples(serie) and \
+            _norm_simples(sub) != _norm_simples(actual):
+        if _inserir_subtitulo(el, sub):
+            feitos["sub"] = 1
+    desc_el = el.find("desc")
+    desc_actual = (desc_el.text or "").strip() if desc_el is not None else ""
+    desc_dador = d.get("desc") or ""
+    if (not desc_dador or _norm_simples(desc_dador) in DESC_PREENCHIMENTO
+            or _norm_simples(desc_dador) == _norm_simples(display)):
+        alt = d.get("desc_alt") or ""
+        if alt and _norm_simples(alt) not in DESC_PREENCHIMENTO and \
+                _norm_simples(alt) != _norm_simples(display):
+            desc_dador = alt
+    if desc_dador and _norm_simples(desc_dador) not in DESC_PREENCHIMENTO:
+        trocar = (not desc_actual
+                  or _norm_simples(desc_actual) in DESC_PREENCHIMENTO
+                  or _norm_simples(desc_actual) == _norm_simples(display)
+                  or (len(desc_dador) > len(desc_actual)
+                      and desc_dador.startswith(desc_actual)))
+        if trocar and desc_dador != desc_actual:
+            if desc_el is None:
+                desc_el = ET.Element("desc")
+                idx = 0
+                for i, filho in enumerate(list(el)):
+                    if filho.tag in ("title", "sub-title"):
+                        idx = i + 1
+                el.insert(idx, desc_el)
+            desc_el.text = desc_dador
+            feitos["desc"] = 1
+    if el.find("episode-num") is None:
+        ep_txt = d.get("ep_onscreen") or ""
+        if not ep_txt and d.get("season") is not None and d.get("number") is not None:
+            ep_txt = f"S{d['season']:02d}E{d['number']:02d}"
+        if ep_txt:
+            en = ET.SubElement(el, "episode-num", {"system": "onscreen"})
+            en.text = ep_txt
+            feitos["ep"] = 1
+    if el.find("category") is None and d.get("categorias"):
+        for cat in d["categorias"]:
+            ce = ET.SubElement(el, "category")
+            ce.text = cat
+        feitos["cat"] = 1
+    if el.find("date") is None and d.get("data") and len(d["data"]) == 8:
+        de = ET.SubElement(el, "date")
+        de.text = d["data"]
+        feitos["data"] = 1
+    if el.find("rating") is None and d.get("rating"):
+        re_el = ET.SubElement(el, "rating", {"system": "pluto"})
+        ve = ET.SubElement(re_el, "value")
+        ve.text = d["rating"]
+        feitos["rating"] = 1
+    if limpar:
+        for filho in list(el):
+            if filho.tag not in _PLUTO_MANTER:
+                el.remove(filho)
+                feitos["removidos"] += 1
+            elif filho.tag == "episode-num" and (filho.get("system") or "") not in ("onscreen", ""):
+                el.remove(filho)
+                feitos["removidos"] += 1
+    return feitos
+
+def _enriquecer_pluto():
+    indice_api = _indice_pluto_api()
+    totais = {"titulo": 0, "sub": 0, "desc": 0, "ep": 0, "cat": 0,
+              "data": 0, "rating": 0, "removidos": 0, "com_dador": 0}
+    for idx, (cid, start_s, blob) in enumerate(programmes):
+        if cid not in PLUTO_FINAIS and not _HEX24.match(cid or ""):
+            continue
+        m = _HEX24.match(cid or "")
+        el = ET.fromstring(blob)
+        d = None
+        if m:
+            inicio14 = _chave14(start_s or el.get("start") or "")
+            fim14 = _chave14(el.get("stop") or "")
+            d = _dador_por_hora(indice_api.get(m.group(1)), inicio14, fim14)
+        feitos = _aplicar_dador_pluto(el, d, _display_canal(cid))
+        if d is not None:
+            totais["com_dador"] += 1
+        for k in totais:
+            if k in feitos:
+                totais[k] += feitos[k]
+        programmes[idx] = (cid, start_s, ET.tostring(el, encoding="utf-8"))
+    return totais
+
+_SAMSUNG_US_GENERICOS = {
+    "US1800010NE": "Lassie.us",
+    "US18000096O": "Saved.by.the.Bell.us",
+    "US1800014CG": "Alfred.Hitchcock.Presents.us",
+    "IN3000022R9": "Fifth.Gear.us",
+}
+
+def _enxertar_samsung_us():
+    """Sub-títulos Samsung nos genéricos US provados, por
+    correspondência de hora de início ou de sobreposição."""
+    dadores = {}
+    for cc in ("us", "in"):
+        try:
+            dados = _fetch_retry(f"https://i.mjh.nz/SamsungTVPlus/{cc}.xml.gz")
+        except Exception as e:
+            print(f"SAMSUNG MJH ausente {cc}: {e}", file=sys.stderr)
+            continue
+        for kind, el in stream_items(dados):
+            if kind != "programme":
+                continue
+            cid = el.get("channel") or ""
+            if cid not in _SAMSUNG_US_GENERICOS:
+                continue
+            d = _dador_pluto_vazio()
+            d["titulo"] = (el.findtext("title") or "").strip()
+            d["epnome"] = (el.findtext("sub-title") or "").strip()
+            d["desc"] = (el.findtext("desc") or "").strip()
+            d["categorias"] = [(c.text or "").strip()
+                               for c in el.findall("category") if (c.text or "").strip()]
+            d["data"] = _chave14(el.findtext("date") or "")[:8]
+            for en in el.findall("episode-num"):
+                if (en.get("system") or "") == "onscreen":
+                    d["ep_onscreen"] = (en.text or "").strip()
+            dadores.setdefault(_SAMSUNG_US_GENERICOS[cid], []).append(
+                (_chave14(el.get("start") or ""), _chave14(el.get("stop") or ""), d))
+    for lst in dadores.values():
+        lst.sort(key=lambda t: t[0])
+    enxertados = 0
+    for idx, (cid, start_s, blob) in enumerate(programmes):
+        if cid not in dadores:
+            continue
+        el = ET.fromstring(blob)
+        if el.find("sub-title") is not None:
+            continue
+        d = _dador_por_hora(dadores[cid], _chave14(start_s or ""),
+                            _chave14(el.get("stop") or ""))
+        if d is None:
+            continue
+        feitos = _aplicar_dador_pluto(el, d, _display_canal(cid), limpar=False)
+        if feitos["sub"] or feitos["titulo"] or feitos["desc"]:
+            programmes[idx] = (cid, start_s, ET.tostring(el, encoding="utf-8"))
+            enxertados += 1
+    return enxertados
 
 def stream_items(data):
     """Yield ('channel', el) then ('programme', el) streaming; data is bytes or path."""
@@ -6703,6 +7046,15 @@ def add_tudonumclick(slug, new_id, display, category):
 
 add_tudonumclick("kanuca-tv", "Kanuca.TV.pt", "Kanuca TV", "Infantil")
 add_tudonumclick("tv-brasil-int", "TV.Brasil.Internacional.pt", "TV Brasil Internacional", "Generalista")
+
+# Enriquecimento Pluto e genéricos US antes da limpeza final:
+# fonte original API Pluto TV por região com boot confirmado,
+# elementos limitados ao que o TiviMate mostra e sub-títulos
+# Samsung nos genéricos US.
+_pluto_totais = _enriquecer_pluto()
+print(f"PLUTO enriquecimento: {_pluto_totais}")
+_samsung_enxertos = _enxertar_samsung_us()
+print(f"SAMSUNG US enxertos: {_samsung_enxertos}")
 
 # Preenchimento sobreposto a programa real sai; preenchimento
 # sem programa real sobreposto fica no ficheiro.
