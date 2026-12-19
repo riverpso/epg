@@ -1,0 +1,188 @@
+{
+ "operadora": "timvision",
+ "janela": {
+  "inicio": "2026-12-18",
+  "dias": 8
+ },
+ "canais_grelha": 32,
+ "canais_com_programas": 0,
+ "programas": 0,
+ "com_resumo": 0,
+ "com_categoria": 0,
+ "com_creditos": 0,
+ "guias_frescas_usadas": [],
+ "fonte_por_canal": {},
+ "fontes_contadas": {},
+ "canais_fora": [
+  {
+   "canal": "TIMvision promo",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Rete 4",
+   "id": "Rete.4.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Canale 5",
+   "id": "Canale.5.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Italia 1",
+   "id": "Italia.1.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "LA7",
+   "id": "LA7.HD.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Nove",
+   "id": "Nove.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "20",
+   "id": "20.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Iris",
+   "id": "Iris.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Twentyseven",
+   "id": "27.Twentyseven.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "LA7 Cinema",
+   "id": "LA7.CINEMA.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "La5",
+   "id": "La.5.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Real Time",
+   "id": "Real.Time.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Food Network",
+   "id": "Food.Network.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Cine34",
+   "id": "Cine34.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Focus",
+   "id": "Focus.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Discovery",
+   "id": "Discovery.br",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Giallo",
+   "id": "Giallo.TV.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Top Crime",
+   "id": "Top.Crime.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "K2",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Frisbee",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Italia 2",
+   "id": "Italia.2.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TGcom24",
+   "id": "TGCOM24.fr",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "DMAX",
+   "id": "DMAX.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Mediaset Extra",
+   "id": "Mediaset.Extra.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "HGTV",
+   "id": "HGTV.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Discovery Turbo",
+   "id": "Discovery.Turbo.br",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "CNN International",
+   "id": "CNN.International.br",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Eurosport 1",
+   "id": "Eurosport.Italia.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Eurosport 2",
+   "id": "Eurosport.2.Italia.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Eurosport 360",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Eurosport 4K",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Euronews in Italiano",
+   "id": "Euronews.it",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  }
+ ],
+ "limpeza": {
+  "reparacoes_stop": 0,
+  "removidos_sobreposicao": 0,
+  "removidos_duplicados": 0,
+  "removidos_invalidos": 2712,
+  "cortados_48h": 0
+ },
+ "nomes_duplicados_resolvidos": [],
+ "recusa_registada": "",
+ "recusas_da_execucao": []
+}

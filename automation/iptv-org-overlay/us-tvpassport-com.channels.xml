@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tvpassport.com" site_id="starz-encore-westerns--eastern/1959" lang="en" xmltv_id="StarzEncoreWesterns.us@East">STARZ ENCORE Westerns</channel>
+  <channel site="tvpassport.com" site_id="starz-encore-espanol/10965" lang="en" xmltv_id="StarzEncoreEspanol.us@East">STARZ Encore Español</channel>
+  <channel site="tvpassport.com" site_id="mgm--pacific/13443" lang="en" xmltv_id="MGMPlus.us@West">MGM+ West</channel>
+  <channel site="tvpassport.com" site_id="showtime-women--pacific/2598" lang="en" xmltv_id="ShowtimeWomen.us@West">SHOWTIME WOMEN West</channel>
+  <channel site="tvpassport.com" site_id="amc--pacific-feed-hd/10757" lang="en" xmltv_id="AMC.us@West">AMC West</channel>
+  <channel site="tvpassport.com" site_id="fx-networks-west-coast/1449" lang="en" xmltv_id="FX.us@West">FX West</channel>
+  <channel site="tvpassport.com" site_id="fxx-usa--pacific/19080" lang="en" xmltv_id="FXX.us@West">FXX West</channel>
+  <channel site="tvpassport.com" site_id="usa-network--pacific/2144" lang="en" xmltv_id="USANetwork.us@West">USA Network West</channel>
+  <channel site="tvpassport.com" site_id="syfy--pacific-feed/1207" lang="en" xmltv_id="Syfy.us@West">Syfy West</channel>
+  <channel site="tvpassport.com" site_id="bravo-usa--pacific-feed/1320" lang="en" xmltv_id="Bravo.us@West">Bravo West</channel>
+  <channel site="tvpassport.com" site_id="lifetime-network-us--pacific-feed-hd/8996" lang="en" xmltv_id="Lifetime.us@West">Lifetime West</channel>
+  <channel site="tvpassport.com" site_id="mtv-usa--pacific-feed/1264" lang="en" xmltv_id="MTV.us@West">MTV West</channel>
+  <channel site="tvpassport.com" site_id="oprah-winfrey-network-usa-pacific/6125" lang="en" xmltv_id="OWN.us@West">OWN West</channel>
+  <channel site="tvpassport.com" site_id="nhl-network-usa-alternate-hd/18834" lang="en" xmltv_id="NHLNetworkAlternate.us@SD">NHL Network Alternate</channel>
+  <channel site="tvpassport.com" site_id="bein-sport-en-espanol-hd/10856" lang="en" xmltv_id="beINSportsenEspanol.qa@SD">beIN Sports en Español</channel>
+  <channel site="tvpassport.com" site_id="sportsgrid/35189" lang="en" xmltv_id="SportsGrid.us@SD">SportsGrid</channel>
+  <channel site="tvpassport.com" site_id="sec-network-alternate/13759" lang="en" xmltv_id="SECNetworkAlternate.us@SD">SEC Network Alternate</channel>
+  <channel site="tvpassport.com" site_id="bein-sports-3/37182" lang="en" xmltv_id="beINSports3.qa@USA">beIN SPORTS 3</channel>
+  <channel site="tvpassport.com" site_id="bein-sports-4/37183" lang="en" xmltv_id="beINSports4.qa@USA">beIN SPORTS 4</channel>
+  <channel site="tvpassport.com" site_id="bein-sports-5/37184" lang="en" xmltv_id="beINSports5.qa@USA">beIN SPORTS 5</channel>
+  <channel site="tvpassport.com" site_id="bein-sports-6/37185" lang="en" xmltv_id="beINSports6.qa@USA">beIN SPORTS 6</channel>
+  <channel site="tvpassport.com" site_id="bein-sports-7/37186" lang="en" xmltv_id="beINSports7.qa@USA">beIN SPORTS 7</channel>
+  <channel site="tvpassport.com" site_id="bein-sports-8/37187" lang="en" xmltv_id="beINSports8.qa@USA">beIN SPORTS 8</channel>
+  <channel site="tvpassport.com" site_id="space-city-home-network/8799" lang="en" xmltv_id="SpaceCityHomeNetwork.us@SD">Space City Home Network</channel>
+  <channel site="tvpassport.com" site_id="monumental-sports-network/1564" lang="en" xmltv_id="MonumentalSportsNetwork.us@SD">Monumental Sports Network</channel>
+  <channel site="tvpassport.com" site_id="sportsnet-pittsburgh/1084" lang="en" xmltv_id="SportsNetPittsburgh.us@SD">SportsNet Pittsburgh</channel>
+  <channel site="tvpassport.com" site_id="baby-tv/4443" lang="en" xmltv_id="BabyTV.us@SD">BabyTV</channel>
+  <channel site="tvpassport.com" site_id="smile/5275" lang="en" xmltv_id="Smile.us@SD">Smile</channel>
+  <channel site="tvpassport.com" site_id="movies/11047" lang="en" xmltv_id="Movies.us@SD">Movies!</channel>
+  <channel site="tvpassport.com" site_id="quest/32384" lang="en" xmltv_id="Quest.us@SD">Quest</channel>
+  <channel site="tvpassport.com" site_id="positiv/4456" lang="en" xmltv_id="Positiv.us@SD">Positiv</channel>
+  <channel site="tvpassport.com" site_id="great-american-faith--living/16158" lang="en" xmltv_id="GreatAmericanFaithAndLiving.us@SD">Great American Faith &amp; Living</channel>
+  <channel site="tvpassport.com" site_id="galavision-hd--pacific/9484" lang="en" xmltv_id="Galavision.us@West">Galavisión West</channel>
+  <channel site="tvpassport.com" site_id="nbc-universo--west/33060" lang="en" xmltv_id="NBCUniverso.us@West">Universo West</channel>
+  <channel site="tvpassport.com" site_id="cine-mexicano/4469" lang="en" xmltv_id="CineMexicano.us@SD">Cine Mexicano</channel>
+  <channel site="tvpassport.com" site_id="sony-cine/10967" lang="en" xmltv_id="SonyCine.us@SD">Sony Cine</channel>
+  <channel site="tvpassport.com" site_id="forotv/13637" lang="en" xmltv_id="FOROtv.us@SD">FOROtv</channel>
+  <channel site="tvpassport.com" site_id="univision-telenovelas/15013" lang="en" xmltv_id="UnivisionTelenovelas.us@SD">Univision Telenovelas</channel>
+  <channel site="tvpassport.com" site_id="v-me-kids/16215" lang="en" xmltv_id="VmeKids.us@SD">Vme Kids</channel>
+  <channel site="tvpassport.com" site_id="nuestra-tele/16214" lang="en" xmltv_id="NuestraTele.us@SD">Nuestra Tele</channel>
+  <channel site="tvpassport.com" site_id="multimedios/8896" lang="en" xmltv_id="MultimediosUSA.us@SD">Multimedios USA</channel>
+  <channel site="tvpassport.com" site_id="tct--network/3709" lang="en" xmltv_id="TCTNetwork.us@SD">TCT Network</channel>
+  <channel site="tvpassport.com" site_id="ewtn-espanol/1878" lang="en" xmltv_id="EWTNEspanol.us@SD">EWTN Español</channel>
+  <channel site="tvpassport.com" site_id="pbs-world/10214" lang="en" xmltv_id="WorldChannel.us@SD">World Channel</channel>
+  <channel site="tvpassport.com" site_id="americas-value-channel/37361" lang="en" xmltv_id="AmericasValueChannel.us@SD">America's Value Channel</channel>
+  <channel site="tvpassport.com" site_id="mnt-wphl-philadelphia-pa-hd/7168" lang="en" xmltv_id="WPHLTV651.us@HD">WPHL CW Philadelphia</channel>
+  <channel site="tvpassport.com" site_id="fox-wttg-district-of-columbia-hd/3740" lang="en" xmltv_id="WTTG51.us@HD">WTTG FOX Washington</channel>
+  <channel site="tvpassport.com" site_id="nbc-wbts-cd-nashua-nh-hd/30964" lang="en" xmltv_id="WBTS.us@HD">WBTS NBC Boston</channel>
+  <channel site="tvpassport.com" site_id="pbs-wgbh-boston-ma-hd/5897" lang="en" xmltv_id="WGBH.us@HD">WGBH PBS Boston</channel>
+  <channel site="tvpassport.com" site_id="pbs-wgtv-atlanta-ga-hd/13591" lang="en" xmltv_id="WGTV81.us@HD">WGTV PBS Atlanta</channel>
+  <channel site="tvpassport.com" site_id="nbc-king-seattle-wa-hd/2831" lang="en" xmltv_id="KINGTV51.us@HD">KING NBC Seattle</channel>
+  <channel site="tvpassport.com" site_id="pbs-kcts-seattle-wa/190" lang="en" xmltv_id="KCTSTV91.us@HD">KCTS PBS Seattle</channel>
+  <channel site="tvpassport.com" site_id="seattle-11-kstw-tacoma-wa-hd/6252" lang="en" xmltv_id="KSTW.us@HD">KSTW CW Seattle</channel>
+  <channel site="tvpassport.com" site_id="abc-wfts-tampa-bay-fl-hd/5719" lang="en" xmltv_id="WFTSTV321.us@HD">WFTS ABC Tampa</channel>
+  <channel site="tvpassport.com" site_id="nbc-wfla-tampa-bay-fl-hd/6699" lang="en" xmltv_id="WFLATV81.us@HD">WFLA NBC Tampa</channel>
+  <channel site="tvpassport.com" site_id="cbs-wtsp-tampa-bay-fl-hd/6362" lang="en" xmltv_id="WTSP101.us@HD">WTSP CBS Tampa</channel>
+  <channel site="tvpassport.com" site_id="fox-wtvt-tampa-bay-fl-hd/6736" lang="en" xmltv_id="WTVT131.us@HD">WTVT FOX Tampa</channel>
+  <channel site="tvpassport.com" site_id="pbs-wedu-tampa-fl-hd/6703" lang="en" xmltv_id="WEDU.us@HD">WEDU PBS Tampa</channel>
+  <channel site="tvpassport.com" site_id="wtog-tampa-bay-fl-hd/7623" lang="en" xmltv_id="WTOG.us@HD">WTOG CW Tampa</channel>
+  <channel site="tvpassport.com" site_id="fox-kmsp-minneapolis-mn-hd/4776" lang="en" xmltv_id="KMSPDT1.us@SD">KMSP FOX Minneapolis</channel>
+  <channel site="tvpassport.com" site_id="abc-wplg-miami-fl-hd/5722" lang="en" xmltv_id="WPLG101.us@HD">WPLG ABC Miami</channel>
+  <channel site="tvpassport.com" site_id="nbc-kusa-denver-co-hd/8024" lang="en" xmltv_id="KUSA91.us@HD">KUSA NBC Denver</channel>
+  <channel site="tvpassport.com" site_id="pbs-krma-denver-co-hd/6881" lang="en" xmltv_id="KRMA.us@HD">KRMA PBS Denver</channel>
+  <channel site="tvpassport.com" site_id="pbs-wucf-orlando-fl-hd/16263" lang="en" xmltv_id="WUCF.us@HD">WUCF PBS Orlando</channel>
+  <channel site="tvpassport.com" site_id="abc-kdnl-st-louis-mo-hd/5726" lang="en" xmltv_id="KDNLTV301.us@HD">KDNL ABC St. Louis</channel>
+  <channel site="tvpassport.com" site_id="nbc-ksdk-st-louis-mo-hd/6623" lang="en" xmltv_id="KSDK51.us@HD">KSDK NBC St. Louis</channel>
+  <channel site="tvpassport.com" site_id="cbs-kmov-st-louis-mo-hd/6619" lang="en" xmltv_id="KMOV41.us@HD">KMOV CBS St. Louis</channel>
+  <channel site="tvpassport.com" site_id="pbs-ketc-st-louis-mo-hd/6607" lang="en" xmltv_id="KETC91.us@HD">KETC PBS St. Louis</channel>
+  <channel site="tvpassport.com" site_id="cw-kplr-st-louis-mo-hd/6289" lang="en" xmltv_id="KPLRTV51.us@HD">KPLR CW St. Louis</channel>
+  </channels>

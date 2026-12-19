@@ -1,0 +1,396 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels>
+  <channel site="vivoplay.com.br" site_id="lch57" lang="pt" xmltv_id="TVGloboSaoPaulo.br@SD">Globo São Paulo</channel>
+  <channel site="clarotvmais.com.br" site_id="124" lang="pt" xmltv_id="TVGloboSaoPaulo.br@SD">Globo São Paulo</channel>
+  <channel site="vivoplay.com.br" site_id="lch3084" lang="pt" xmltv_id="TVGloboRio.br@SD">Globo Rio de Janeiro</channel>
+  <channel site="vivoplay.com.br" site_id="lch3374" lang="pt" xmltv_id="TVGloboMinas.br@SD">Globo Minas Gerais</channel>
+  <channel site="vivoplay.com.br" site_id="lch3832" lang="pt" xmltv_id="RBSTV.br@SD">RBS TV Porto Alegre (Globo RS)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3382" lang="pt" xmltv_id="TVBahia.br@SD">TV Bahia Salvador (Globo BA)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3392" lang="pt" xmltv_id="TVGloboRecife.br@SD">Globo Recife (Globo PE)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3378" lang="pt" xmltv_id="TVVerdesMares.br@SD">TV Verdes Mares Fortaleza (Globo CE)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3081" lang="pt" xmltv_id="RPC.br@SD">RPC Curitiba (Globo PR)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3149" lang="pt" xmltv_id="TVGloboBrasilia.br@SD">Globo Brasília (Globo DF)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3182" lang="pt" xmltv_id="NSCTV.br@SD">NSC TV Florianópolis (Globo SC)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3391" lang="pt" xmltv_id="TVAnhanguera.br@SD">TV Anhanguera Goiânia (Globo GO)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3848" lang="pt" xmltv_id="TVLiberal.br@SD">TV Liberal Belém (Globo PA)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3816" lang="pt" xmltv_id="RedeAmazonica.br@SD">Rede Amazônica Manaus (Globo AM)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3853" lang="pt" xmltv_id="TVMirante.br@SD">TV Mirante São Luís (Globo MA)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3828" lang="pt" xmltv_id="TVSergipe.br@SD">TV Sergipe Aracaju (Globo SE)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3477" lang="pt" xmltv_id="TVMorena.br@SD">TV Morena Campo Grande (Globo MS)</channel>
+  <channel site="vivoplay.com.br" site_id="lch95" lang="pt" xmltv_id="Record.br@SD">Record São Paulo</channel>
+  <channel site="clarotvmais.com.br" site_id="317" lang="pt" xmltv_id="Record.br@SD">Record São Paulo</channel>
+  <channel site="vivoplay.com.br" site_id="lch3085" lang="pt" xmltv_id="RecordRio.br@SD">Record Rio</channel>
+  <channel site="vivoplay.com.br" site_id="lch3377" lang="pt" xmltv_id="RecordMinas.br@SD">Record Minas</channel>
+  <channel site="vivoplay.com.br" site_id="lch3161" lang="pt" xmltv_id="RecordRS.br@SD">Record RS</channel>
+  <channel site="vivoplay.com.br" site_id="lch3384" lang="pt" xmltv_id="RecordItapoan.br@SD">Record Itapoan Salvador</channel>
+  <channel site="vivoplay.com.br" site_id="lch3849" lang="pt" xmltv_id="RecordBelem.br@SD">Record Belém</channel>
+  <channel site="vivoplay.com.br" site_id="lch3817" lang="pt" xmltv_id="RecordManaus.br@SD">Record Manaus</channel>
+  <channel site="vivoplay.com.br" site_id="lch3151" lang="pt" xmltv_id="RecordBrasilia.br@SD">Record Brasília</channel>
+  <channel site="vivoplay.com.br" site_id="lch3383" lang="pt" xmltv_id="TVGoiania.br@SD">TV Goiânia (Record GO)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3192" lang="pt" xmltv_id="TVVitoria.br@SD">TV Vitória (Record ES)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3917" lang="pt" xmltv_id="TVPajucara.br@SD">TV Pajuçara Maceió (Record AL)</channel>
+  <channel site="vivoplay.com.br" site_id="lch4132" lang="pt" xmltv_id="TVTropical.br@SD">TV Tropical Natal (Record RN)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3836" lang="pt" xmltv_id="TVAtalaia.br@SD">TV Atalaia Aracaju (Record SE)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3825" lang="pt" xmltv_id="RecordTocantins.br@SD">Record Tocantins Palmas</channel>
+  <channel site="vivoplay.com.br" site_id="lch104" lang="pt" xmltv_id="SBT.br@SD">SBT São Paulo</channel>
+  <channel site="clarotvmais.com.br" site_id="184" lang="pt" xmltv_id="SBT.br@SD">SBT São Paulo</channel>
+  <channel site="vivoplay.com.br" site_id="lch3083" lang="pt" xmltv_id="SBTRio.br@SD">SBT Rio</channel>
+  <channel site="vivoplay.com.br" site_id="lch3167" lang="pt" xmltv_id="SBTRS.br@SD">SBT RS</channel>
+  <channel site="vivoplay.com.br" site_id="lch3154" lang="pt" xmltv_id="SBTBrasilia.br@SD">SBT Brasília</channel>
+  <channel site="vivoplay.com.br" site_id="lch3847" lang="pt" xmltv_id="SBTBelem.br@SD">SBT Belém</channel>
+  <channel site="vivoplay.com.br" site_id="lch3932" lang="pt" xmltv_id="TVAlterosa.br@SD">TV Alterosa Belo Horizonte (SBT MG)</channel>
+  <channel site="vivoplay.com.br" site_id="lch4034" lang="pt" xmltv_id="RedeMassa.br@SD">Rede Massa Curitiba (SBT PR)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3180" lang="pt" xmltv_id="SCCSBT.br@SD">SCC SBT Florianópolis (SBT SC)</channel>
+  <channel site="vivoplay.com.br" site_id="lch4131" lang="pt" xmltv_id="TVPontaNegra.br@SD">TV Ponta Negra Natal (SBT RN)</channel>
+  <channel site="vivoplay.com.br" site_id="lch3813" lang="pt" xmltv_id="SBTCuiaba.br@SD">SBT Cuiabá</channel>
+  <channel site="vivoplay.com.br" site_id="lch3824" lang="pt" xmltv_id="SBTTocantins.br@SD">SBT Tocantins Palmas</channel>
+  <channel site="vivoplay.com.br" site_id="lch143" lang="pt" xmltv_id="Band.br@SD">Band São Paulo</channel>
+  <channel site="clarotvmais.com.br" site_id="174" lang="pt" xmltv_id="Band.br@SD">Band São Paulo</channel>
+  <channel site="vivoplay.com.br" site_id="lch3087" lang="pt" xmltv_id="BandRio.br@SD">Band Rio</channel>
+  <channel site="vivoplay.com.br" site_id="lch3136" lang="pt" xmltv_id="BandMinas.br@SD">Band Minas</channel>
+  <channel site="vivoplay.com.br" site_id="lch3164" lang="pt" xmltv_id="BandRS.br@SD">Band RS</channel>
+  <channel site="vivoplay.com.br" site_id="lch3171" lang="pt" xmltv_id="BandBahia.br@SD">Band Bahia</channel>
+  <channel site="vivoplay.com.br" site_id="lch3375" lang="pt" xmltv_id="BandCeara.br@SD">Band Ceará Fortaleza</channel>
+  <channel site="vivoplay.com.br" site_id="lch3145" lang="pt" xmltv_id="BandBrasilia.br@SD">Band Brasília</channel>
+  <channel site="vivoplay.com.br" site_id="lch3089" lang="pt" xmltv_id="BandCuritiba.br@SD">Band Curitiba</channel>
+  <channel site="vivoplay.com.br" site_id="lch3914" lang="pt" xmltv_id="BandMaceio.br@SD">Band Maceió</channel>
+  <channel site="vivoplay.com.br" site_id="lch4133" lang="pt" xmltv_id="BandNatal.br@SD">Band Natal</channel>
+  <channel site="vivoplay.com.br" site_id="lch3819" lang="pt" xmltv_id="BandManaus.br@SD">Band Manaus</channel>
+  <channel site="vivoplay.com.br" site_id="lch3808" lang="pt" xmltv_id="BandCuiaba.br@SD">Band Cuiabá</channel>
+  <channel site="vivoplay.com.br" site_id="lch98" lang="pt" xmltv_id="RedeTV.br@SD">RedeTV São Paulo</channel>
+  <channel site="clarotvmais.com.br" site_id="185" lang="pt" xmltv_id="RedeTV.br@SD">RedeTV São Paulo</channel>
+  <channel site="vivoplay.com.br" site_id="lch3191" lang="pt" xmltv_id="RedeTVES.br@SD">RedeTV Espírito Santo</channel>
+  <channel site="vivoplay.com.br" site_id="lch3169" lang="pt" xmltv_id="TVPampa.br@SD">TV Pampa Porto Alegre (RedeTV RS)</channel>
+  <channel site="vivoplay.com.br" site_id="lch930" lang="pt" xmltv_id="TVCultura.br@SD">TV Cultura</channel>
+  <channel site="clarotvmais.com.br" site_id="175" lang="pt" xmltv_id="TVCultura.br@SD">TV Cultura</channel>
+  <channel site="vivoplay.com.br" site_id="lch3649" lang="pt" xmltv_id="TVBrasil.br@SD">TV Brasil</channel>
+  <channel site="clarotvmais.com.br" site_id="61" lang="pt" xmltv_id="TVBrasil.br@SD">TV Brasil</channel>
+  <channel site="vivoplay.com.br" site_id="lch28" lang="pt" xmltv_id="Rede21.br@SD">Rede 21</channel>
+  <channel site="claro.com.br" site_id="1_593" lang="pt" xmltv_id="Rede21.br@SD">Rede 21</channel>
+  <channel site="vivoplay.com.br" site_id="lch4050" lang="pt" xmltv_id="RedeBrasil.br@SD">Rede Brasil</channel>
+  <channel site="vivoplay.com.br" site_id="lch196" lang="pt" xmltv_id="CNT.br@SD">CNT</channel>
+  <channel site="vivoplay.com.br" site_id="lch7154" lang="pt" xmltv_id="PlayTV.br@SD">PlayTV</channel>
+  <channel site="clarotvmais.com.br" site_id="56" lang="pt" xmltv_id="PlayTV.br@SD">PlayTV</channel>
+  <channel site="vivoplay.com.br" site_id="lch891" lang="pt" xmltv_id="TVGazeta.br@SD">TV Gazeta São Paulo</channel>
+  <channel site="clarotvmais.com.br" site_id="53" lang="pt" xmltv_id="TVGazeta.br@SD">TV Gazeta São Paulo</channel>
+  <channel site="vivoplay.com.br" site_id="lch3101" lang="pt" xmltv_id="RedeFamilia.br@SD">Rede Família</channel>
+  <channel site="vivoplay.com.br" site_id="lch3401" lang="pt" xmltv_id="RedeSeculo21.br@SD">Rede Século 21</channel>
+  <channel site="vivoplay.com.br" site_id="lch1237" lang="pt" xmltv_id="TVT.br@SD">TVT</channel>
+  <channel site="vivoplay.com.br" site_id="lch3100" lang="pt" xmltv_id="NGT.br@SD">NGT</channel>
+  <channel site="vivoplay.com.br" site_id="lch29" lang="pt" xmltv_id="TVCamara.br@SD">TV Câmara</channel>
+  <channel site="meuguia.tv" site_id="CAM" lang="pt" xmltv_id="TVCamara.br@SD">TV Câmara</channel>
+  <channel site="vivoplay.com.br" site_id="lch102" lang="pt" xmltv_id="TVSenado.br@SD">TV Senado</channel>
+  <channel site="meuguia.tv" site_id="SEN" lang="pt" xmltv_id="TVSenado.br@SD">TV Senado</channel>
+  <channel site="vivoplay.com.br" site_id="lch70" lang="pt" xmltv_id="TVJustica.br@SD">TV Justiça</channel>
+  <channel site="meuguia.tv" site_id="JUS" lang="pt" xmltv_id="TVJustica.br@SD">TV Justiça</channel>
+  <channel site="vivoplay.com.br" site_id="lch86" lang="pt" xmltv_id="CanalGov.br@SD">Canal Gov</channel>
+  <channel site="vivoplay.com.br" site_id="lch48" lang="pt" xmltv_id="CanalEducacao.br@SD">Canal Educação</channel>
+  <channel site="meuguia.tv" site_id="ESC" lang="pt" xmltv_id="TVEscola.br@SD">TV Escola</channel>
+  <channel site="claro.com.br" site_id="1_1754" lang="pt" xmltv_id="TVEscola.br@SD">TV Escola</channel>
+  <channel site="vivoplay.com.br" site_id="lch2889" lang="pt" xmltv_id="CanalFutura.br@SD">Futura</channel>
+  <channel site="clarotvmais.com.br" site_id="95" lang="pt" xmltv_id="CanalFutura.br@SD">Futura</channel>
+  <channel site="vivoplay.com.br" site_id="lch3546" lang="pt" xmltv_id="RedeVida.br@SD">Rede Vida</channel>
+  <channel site="clarotvmais.com.br" site_id="60" lang="pt" xmltv_id="RedeVida.br@SD">Rede Vida</channel>
+  <channel site="vivoplay.com.br" site_id="lch3648" lang="pt" xmltv_id="TVAparecida.br@SD">TV Aparecida</channel>
+  <channel site="clarotvmais.com.br" site_id="320" lang="pt" xmltv_id="TVAparecida.br@SD">TV Aparecida</channel>
+  <channel site="vivoplay.com.br" site_id="lch3652" lang="pt" xmltv_id="TVCancaoNova.br@SD">Canção Nova</channel>
+  <channel site="clarotvmais.com.br" site_id="300" lang="pt" xmltv_id="TVCancaoNova.br@SD">Canção Nova</channel>
+  <channel site="vivoplay.com.br" site_id="lch5554" lang="pt" xmltv_id="TVNovoTempo.br@SD">TV Novo Tempo</channel>
+  <channel site="clarotvmais.com.br" site_id="59" lang="pt" xmltv_id="RedeGospel.br@SD">Rede Gospel</channel>
+  <channel site="claro.com.br" site_id="1_2113" lang="pt" xmltv_id="RedeGospel.br@SD">Rede Gospel</channel>
+  <channel site="vivoplay.com.br" site_id="lch204" lang="pt" xmltv_id="RIT.br@SD">RIT</channel>
+  <channel site="claro.com.br" site_id="1_896" lang="pt" xmltv_id="RIT.br@SD">RIT</channel>
+  <channel site="meuguia.tv" site_id="LBV" lang="pt" xmltv_id="BoaVontadeTV.br@SD">Boa Vontade TV</channel>
+  <channel site="claro.com.br" site_id="1_1231" lang="pt" xmltv_id="BoaVontadeTV.br@SD">Boa Vontade TV</channel>
+  <channel site="vivoplay.com.br" site_id="lch7185" lang="pt" xmltv_id="TVEvangelizar.br@SD">TV Evangelizar</channel>
+  <channel site="clarotvmais.com.br" site_id="373" lang="pt" xmltv_id="TVPaiEterno.br@SD">TV Pai Eterno</channel>
+  <channel site="claro.com.br" site_id="1_2301" lang="pt" xmltv_id="TVPaiEterno.br@SD">TV Pai Eterno</channel>
+  <channel site="vivoplay.com.br" site_id="lch213" lang="pt" xmltv_id="GloboNews.br@SD">GloboNews</channel>
+  <channel site="clarotvmais.com.br" site_id="78" lang="pt" xmltv_id="GloboNews.br@SD">GloboNews</channel>
+  <channel site="vivoplay.com.br" site_id="lch4068" lang="pt" xmltv_id="CNNBrasil.br@SD">CNN Brasil</channel>
+  <channel site="clarotvmais.com.br" site_id="77" lang="pt" xmltv_id="CNNBrasil.br@SD">CNN Brasil</channel>
+  <channel site="vivoplay.com.br" site_id="lch7064" lang="pt" xmltv_id="CNNBrasilMoney.br@SD">CNN Brasil Money</channel>
+  <channel site="clarotvmais.com.br" site_id="349" lang="pt" xmltv_id="CNNBrasilMoney.br@SD">CNN Brasil Money</channel>
+  <channel site="vivoplay.com.br" site_id="lch5573" lang="pt" xmltv_id="JovemPanNews.br@SD">Jovem Pan News</channel>
+  <channel site="clarotvmais.com.br" site_id="187" lang="pt" xmltv_id="JovemPanNews.br@SD">Jovem Pan News</channel>
+  <channel site="vivoplay.com.br" site_id="lch2091" lang="pt" xmltv_id="RecordNews.br@SD">Record News</channel>
+  <channel site="clarotvmais.com.br" site_id="182" lang="pt" xmltv_id="RecordNews.br@SD">Record News</channel>
+  <channel site="vivoplay.com.br" site_id="lch2795" lang="pt" xmltv_id="BandNews.br@SD">BandNews</channel>
+  <channel site="clarotvmais.com.br" site_id="6" lang="pt" xmltv_id="BandNews.br@SD">BandNews</channel>
+  <channel site="vivoplay.com.br" site_id="lch7196" lang="pt" xmltv_id="SBTNews.br@SD">SBT News</channel>
+  <channel site="meuguia.tv" site_id="CLI" lang="pt" xmltv_id="Climatempo.br@SD">Climatempo</channel>
+  <channel site="claro.com.br" site_id="1_1535" lang="pt" xmltv_id="Climatempo.br@SD">Climatempo</channel>
+  <channel site="vivoplay.com.br" site_id="lch6485" lang="pt" xmltv_id="BMCNews.br@SD">BM&amp;C News</channel>
+  <channel site="clarotvmais.com.br" site_id="321" lang="pt" xmltv_id="BMCNews.br@SD">BM&amp;C News</channel>
+  <channel site="vivoplay.com.br" site_id="lch7065" lang="pt" xmltv_id="TimesCNBC.br@SD">Times CNBC</channel>
+  <channel site="clarotvmais.com.br" site_id="339" lang="pt" xmltv_id="TimesCNBC.br@SD">Times CNBC</channel>
+  <channel site="vivoplay.com.br" site_id="lch215" lang="pt" xmltv_id="Multishow.br@SD">Multishow</channel>
+  <channel site="clarotvmais.com.br" site_id="98" lang="pt" xmltv_id="Multishow.br@SD">Multishow</channel>
+  <channel site="vivoplay.com.br" site_id="lch214" lang="pt" xmltv_id="GNT.br@SD">GNT</channel>
+  <channel site="clarotvmais.com.br" site_id="97" lang="pt" xmltv_id="GNT.br@SD">GNT</channel>
+  <channel site="meuguia.tv" site_id="VIV" lang="pt" xmltv_id="CanalViva.br@SD">Viva</channel>
+  <channel site="claro.com.br" site_id="1_1111" lang="pt" xmltv_id="CanalViva.br@SD">Viva</channel>
+  <channel site="vivoplay.com.br" site_id="lch81" lang="pt" xmltv_id="Bis.br@SD">BIS</channel>
+  <channel site="clarotvmais.com.br" site_id="101" lang="pt" xmltv_id="Bis.br@SD">BIS</channel>
+  <channel site="vivoplay.com.br" site_id="lch151" lang="pt" xmltv_id="CanalOff.br@SD">OFF</channel>
+  <channel site="clarotvmais.com.br" site_id="96" lang="pt" xmltv_id="CanalOff.br@SD">OFF</channel>
+  <channel site="vivoplay.com.br" site_id="lch56" lang="pt" xmltv_id="ModoViagem.br@SD">Modo Viagem</channel>
+  <channel site="clarotvmais.com.br" site_id="100" lang="pt" xmltv_id="ModoViagem.br@SD">Modo Viagem</channel>
+  <channel site="vivoplay.com.br" site_id="lch677" lang="pt" xmltv_id="GloboplayNovelas.br@SD">Globoplay Novelas</channel>
+  <channel site="clarotvmais.com.br" site_id="99" lang="pt" xmltv_id="GloboplayNovelas.br@SD">Globoplay Novelas</channel>
+  <channel site="vivoplay.com.br" site_id="lch929" lang="pt" xmltv_id="CanalBrasil.br@SD">Canal Brasil</channel>
+  <channel site="clarotvmais.com.br" site_id="104" lang="pt" xmltv_id="CanalBrasil.br@SD">Canal Brasil</channel>
+  <channel site="vivoplay.com.br" site_id="lch147" lang="pt" xmltv_id="Gloob.br@SD">Gloob</channel>
+  <channel site="clarotvmais.com.br" site_id="93" lang="pt" xmltv_id="Gloob.br@SD">Gloob</channel>
+  <channel site="vivoplay.com.br" site_id="lch3872" lang="pt" xmltv_id="Gloobinho.br@SD">Gloobinho</channel>
+  <channel site="clarotvmais.com.br" site_id="94" lang="pt" xmltv_id="Gloobinho.br@SD">Gloobinho</channel>
+  <channel site="vivoplay.com.br" site_id="lch119" lang="pt" xmltv_id="TelecinePremium.br@SD">Telecine Premium</channel>
+  <channel site="clarotvmais.com.br" site_id="68" lang="pt" xmltv_id="TelecinePremium.br@SD">Telecine Premium</channel>
+  <channel site="vivoplay.com.br" site_id="lch111" lang="pt" xmltv_id="TelecineAction.br@SD">Telecine Action</channel>
+  <channel site="clarotvmais.com.br" site_id="69" lang="pt" xmltv_id="TelecineAction.br@SD">Telecine Action</channel>
+  <channel site="vivoplay.com.br" site_id="lch154" lang="pt" xmltv_id="TelecineTouch.br@SD">Telecine Touch</channel>
+  <channel site="clarotvmais.com.br" site_id="70" lang="pt" xmltv_id="TelecineTouch.br@SD">Telecine Touch</channel>
+  <channel site="vivoplay.com.br" site_id="lch155" lang="pt" xmltv_id="TelecineFun.br@SD">Telecine Fun</channel>
+  <channel site="clarotvmais.com.br" site_id="71" lang="pt" xmltv_id="TelecineFun.br@SD">Telecine Fun</channel>
+  <channel site="vivoplay.com.br" site_id="lch112" lang="pt" xmltv_id="TelecinePipoca.br@SD">Telecine Pipoca</channel>
+  <channel site="clarotvmais.com.br" site_id="72" lang="pt" xmltv_id="TelecinePipoca.br@SD">Telecine Pipoca</channel>
+  <channel site="vivoplay.com.br" site_id="lch218" lang="pt" xmltv_id="TelecineCult.br@SD">Telecine Cult</channel>
+  <channel site="clarotvmais.com.br" site_id="73" lang="pt" xmltv_id="TelecineCult.br@SD">Telecine Cult</channel>
+  <channel site="vivoplay.com.br" site_id="lch123" lang="pt" xmltv_id="Premiere.br@SD">Premiere 1</channel>
+  <channel site="vivoplay.com.br" site_id="lch142" lang="pt" xmltv_id="Premiere2.br@SD">Premiere 2</channel>
+  <channel site="clarotvmais.com.br" site_id="108" lang="pt" xmltv_id="Premiere2.br@SD">Premiere 2</channel>
+  <channel site="vivoplay.com.br" site_id="lch937" lang="pt" xmltv_id="Premiere3.br@SD">Premiere 3</channel>
+  <channel site="clarotvmais.com.br" site_id="109" lang="pt" xmltv_id="Premiere3.br@SD">Premiere 3</channel>
+  <channel site="vivoplay.com.br" site_id="lch1995" lang="pt" xmltv_id="Premiere4.br@SD">Premiere 4</channel>
+  <channel site="clarotvmais.com.br" site_id="110" lang="pt" xmltv_id="Premiere4.br@SD">Premiere 4</channel>
+  <channel site="vivoplay.com.br" site_id="lch1996" lang="pt" xmltv_id="Premiere5.br@SD">Premiere 5</channel>
+  <channel site="clarotvmais.com.br" site_id="111" lang="pt" xmltv_id="Premiere5.br@SD">Premiere 5</channel>
+  <channel site="vivoplay.com.br" site_id="lch2440" lang="pt" xmltv_id="Premiere6.br@SD">Premiere 6</channel>
+  <channel site="clarotvmais.com.br" site_id="112" lang="pt" xmltv_id="Premiere6.br@SD">Premiere 6</channel>
+  <channel site="vivoplay.com.br" site_id="lch2441" lang="pt" xmltv_id="Premiere7.br@SD">Premiere 7</channel>
+  <channel site="clarotvmais.com.br" site_id="113" lang="pt" xmltv_id="Premiere7.br@SD">Premiere 7</channel>
+  <channel site="vivoplay.com.br" site_id="lch2439" lang="pt" xmltv_id="Premiere8.br@SD">Premiere 8</channel>
+  <channel site="clarotvmais.com.br" site_id="351" lang="pt" xmltv_id="Premiere8.br@SD">Premiere 8</channel>
+  <channel site="vivoplay.com.br" site_id="lch5670" lang="pt" xmltv_id="Premiere9.br@SD">Premiere 9</channel>
+  <channel site="clarotvmais.com.br" site_id="107" lang="pt" xmltv_id="PremiereClubes.br@SD">Premiere Clubes</channel>
+  <channel site="meuguia.tv" site_id="121" lang="pt" xmltv_id="PremiereClubes.br@SD">Premiere Clubes</channel>
+  <channel site="vivoplay.com.br" site_id="lch216" lang="pt" xmltv_id="SporTV.br@SD">SporTV 1</channel>
+  <channel site="clarotvmais.com.br" site_id="30" lang="pt" xmltv_id="SporTV.br@SD">SporTV 1</channel>
+  <channel site="vivoplay.com.br" site_id="lch217" lang="pt" xmltv_id="SporTV2.br@SD">SporTV 2</channel>
+  <channel site="clarotvmais.com.br" site_id="31" lang="pt" xmltv_id="SporTV2.br@SD">SporTV 2</channel>
+  <channel site="vivoplay.com.br" site_id="lch1210" lang="pt" xmltv_id="SporTV3.br@SD">SporTV 3</channel>
+  <channel site="clarotvmais.com.br" site_id="32" lang="pt" xmltv_id="SporTV3.br@SD">SporTV 3</channel>
+  <channel site="vivoplay.com.br" site_id="lch6242" lang="pt" xmltv_id="SporTV4.br@SD">SporTV 4</channel>
+  <channel site="vivoplay.com.br" site_id="lch1211" lang="pt" xmltv_id="Combate.br@SD">Combate</channel>
+  <channel site="clarotvmais.com.br" site_id="114" lang="pt" xmltv_id="Combate.br@SD">Combate</channel>
+  <channel site="vivoplay.com.br" site_id="lch7180" lang="pt" xmltv_id="BandSports.br@SD">BandSports</channel>
+  <channel site="clarotvmais.com.br" site_id="5" lang="pt" xmltv_id="BandSports.br@SD">BandSports</channel>
+  <channel site="vivoplay.com.br" site_id="lch6995" lang="pt" xmltv_id="NSports.br@SD">NSports</channel>
+  <channel site="clarotvmais.com.br" site_id="329" lang="pt" xmltv_id="NSports.br@SD">NSports</channel>
+  <channel site="vivoplay.com.br" site_id="lch7179" lang="pt" xmltv_id="Xsports.br@SD">Xsports</channel>
+  <channel site="clarotvmais.com.br" site_id="439" lang="pt" xmltv_id="Xsports.br@SD">Xsports</channel>
+  <channel site="vivoplay.com.br" site_id="lch7120" lang="pt" xmltv_id="SportyNet.br@SD">SportyNet</channel>
+  <channel site="clarotvmais.com.br" site_id="315" lang="pt" xmltv_id="SportyNet.br@SD">SportyNet</channel>
+  <channel site="clarotvmais.com.br" site_id="296" lang="pt" xmltv_id="SportyNetPlus1.br@SD">SportyNet+ 1</channel>
+  <channel site="clarotvmais.com.br" site_id="297" lang="pt" xmltv_id="SportyNetPlus2.br@SD">SportyNet+ 2</channel>
+  <channel site="clarotvmais.com.br" site_id="298" lang="pt" xmltv_id="SportyNetPlus3.br@SD">SportyNet+ 3</channel>
+  <channel site="vivoplay.com.br" site_id="lch7182" lang="pt" xmltv_id="GETV.br@SD">GE TV</channel>
+  <channel site="clarotvmais.com.br" site_id="466" lang="pt" xmltv_id="GETV.br@SD">GE TV</channel>
+  <channel site="vivoplay.com.br" site_id="lch2106" lang="pt" xmltv_id="WooHoo.br@SD">Woohoo</channel>
+  <channel site="clarotvmais.com.br" site_id="48" lang="pt" xmltv_id="WooHoo.br@SD">Woohoo</channel>
+  <channel site="vivoplay.com.br" site_id="lch7195" lang="pt" xmltv_id="WoohooSurf.br@SD">Woohoo Surf</channel>
+  <channel site="vivoplay.com.br" site_id="lch211" lang="pt" xmltv_id="ESPN.br@SD">ESPN 1</channel>
+  <channel site="clarotvmais.com.br" site_id="29" lang="pt" xmltv_id="ESPN.br@SD">ESPN 1</channel>
+  <channel site="vivoplay.com.br" site_id="lch464" lang="pt" xmltv_id="ESPN2.br@SD">ESPN 2</channel>
+  <channel site="clarotvmais.com.br" site_id="28" lang="pt" xmltv_id="ESPN2.br@SD">ESPN 2</channel>
+  <channel site="vivoplay.com.br" site_id="lch49" lang="pt" xmltv_id="ESPN3.br@SD">ESPN 3</channel>
+  <channel site="clarotvmais.com.br" site_id="39" lang="pt" xmltv_id="ESPN3.br@SD">ESPN 3</channel>
+  <channel site="vivoplay.com.br" site_id="lch144" lang="pt" xmltv_id="ESPN4.br@SD">ESPN 4</channel>
+  <channel site="clarotvmais.com.br" site_id="26" lang="pt" xmltv_id="ESPN4.br@SD">ESPN 4</channel>
+  <channel site="vivoplay.com.br" site_id="lch855" lang="pt" xmltv_id="ESPN5.br@SD">ESPN 5</channel>
+  <channel site="clarotvmais.com.br" site_id="27" lang="pt" xmltv_id="ESPN5.br@SD">ESPN 5</channel>
+  <channel site="vivoplay.com.br" site_id="lch3545" lang="pt" xmltv_id="ESPN6.br@SD">ESPN 6</channel>
+  <channel site="clarotvmais.com.br" site_id="50" lang="pt" xmltv_id="ESPN6.br@SD">ESPN 6</channel>
+  <channel site="vivoplay.com.br" site_id="lch182" lang="pt" xmltv_id="HBO.br@SD">HBO</channel>
+  <channel site="clarotvmais.com.br" site_id="260" lang="pt" xmltv_id="HBO.br@SD">HBO</channel>
+  <channel site="vivoplay.com.br" site_id="lch459" lang="pt" xmltv_id="HBO2.br@SD">HBO 2</channel>
+  <channel site="clarotvmais.com.br" site_id="261" lang="pt" xmltv_id="HBO2.br@SD">HBO 2</channel>
+  <channel site="vivoplay.com.br" site_id="lch460" lang="pt" xmltv_id="HBOFamily.br@SD">HBO Family</channel>
+  <channel site="clarotvmais.com.br" site_id="263" lang="pt" xmltv_id="HBOFamily.br@SD">HBO Family</channel>
+  <channel site="vivoplay.com.br" site_id="lch76" lang="pt" xmltv_id="HBOPop.br@SD">HBO Pop</channel>
+  <channel site="clarotvmais.com.br" site_id="265" lang="pt" xmltv_id="HBOPop.br@SD">HBO Pop</channel>
+  <channel site="vivoplay.com.br" site_id="lch7141" lang="pt" xmltv_id="HBOXtreme.br@SD">HBO Xtreme</channel>
+  <channel site="clarotvmais.com.br" site_id="267" lang="pt" xmltv_id="HBOXtreme.br@SD">HBO Xtreme</channel>
+  <channel site="vivoplay.com.br" site_id="lch933" lang="pt" xmltv_id="HBOMundi.br@SD">HBO Mundi</channel>
+  <channel site="clarotvmais.com.br" site_id="266" lang="pt" xmltv_id="HBOMundi.br@SD">HBO Mundi</channel>
+  <channel site="vivoplay.com.br" site_id="lch461" lang="pt" xmltv_id="HBOSignature.br@SD">HBO Signature</channel>
+  <channel site="clarotvmais.com.br" site_id="264" lang="pt" xmltv_id="HBOSignature.br@SD">HBO Signature</channel>
+  <channel site="vivoplay.com.br" site_id="lch462" lang="pt" xmltv_id="HBOPlus.br@SD">HBO+</channel>
+  <channel site="clarotvmais.com.br" site_id="262" lang="pt" xmltv_id="HBOPlus.br@SD">HBO+</channel>
+  <channel site="meuguia.tv" site_id="DNY" lang="pt" xmltv_id="DisneyChannel.br@SD">Disney Channel</channel>
+  <channel site="claro.com.br" site_id="1_1036" lang="pt" xmltv_id="DisneyChannel.br@SD">Disney Channel</channel>
+  <channel site="vivoplay.com.br" site_id="lch934" lang="pt" xmltv_id="Nickelodeon.br@SD">Nickelodeon</channel>
+  <channel site="clarotvmais.com.br" site_id="3" lang="pt" xmltv_id="Nickelodeon.br@SD">Nickelodeon</channel>
+  <channel site="vivoplay.com.br" site_id="lch2791" lang="pt" xmltv_id="NickJr.br@SD">Nick Jr</channel>
+  <channel site="clarotvmais.com.br" site_id="17" lang="pt" xmltv_id="NickJr.br@SD">Nick Jr</channel>
+  <channel site="vivoplay.com.br" site_id="lch773" lang="pt" xmltv_id="CartoonNetworkLatinAmerica.us@Brazil">Cartoon Network</channel>
+  <channel site="clarotvmais.com.br" site_id="2" lang="pt" xmltv_id="CartoonNetworkLatinAmerica.us@Brazil">Cartoon Network</channel>
+  <channel site="vivoplay.com.br" site_id="lch770" lang="pt" xmltv_id="DiscoveryKids.br@SD">Discovery Kids</channel>
+  <channel site="clarotvmais.com.br" site_id="1" lang="pt" xmltv_id="DiscoveryKids.br@SD">Discovery Kids</channel>
+  <channel site="vivoplay.com.br" site_id="lch2794" lang="pt" xmltv_id="Cartoonito.br@SD">Cartoonito</channel>
+  <channel site="clarotvmais.com.br" site_id="11" lang="pt" xmltv_id="Cartoonito.br@SD">Cartoonito</channel>
+  <channel site="vivoplay.com.br" site_id="lch128" lang="pt" xmltv_id="AdultSwim.br@SD">Adult Swim</channel>
+  <channel site="clarotvmais.com.br" site_id="322" lang="pt" xmltv_id="AdultSwim.br@SD">Adult Swim</channel>
+  <channel site="vivoplay.com.br" site_id="lch2102" lang="pt" xmltv_id="Tooncast.us@SD">Tooncast</channel>
+  <channel site="meuguia.tv" site_id="TOC" lang="pt" xmltv_id="Tooncast.us@SD">Tooncast</channel>
+  <channel site="vivoplay.com.br" site_id="lch2443" lang="pt" xmltv_id="TVRaTimBum.br@SD">TV Rá Tim Bum</channel>
+  <channel site="clarotvmais.com.br" site_id="62" lang="pt" xmltv_id="TVRaTimBum.br@SD">TV Rá Tim Bum</channel>
+  <channel site="claro.com.br" site_id="1_2166" lang="pt" xmltv_id="ZooMoo.br@SD">ZooMoo</channel>
+  <channel site="meuguia.tv" site_id="BAB" lang="pt" xmltv_id="BabyTV.br@SD">BabyTV</channel>
+  <channel site="claro.com.br" site_id="1_932" lang="pt" xmltv_id="BabyTV.br@SD">BabyTV</channel>
+  <channel site="vivoplay.com.br" site_id="lch5631" lang="pt" xmltv_id="BoxKids.br@SD">Box Kids</channel>
+  <channel site="vivoplay.com.br" site_id="lch5629" lang="pt" xmltv_id="DreamWorks.br@SD">DreamWorks</channel>
+  <channel site="vivoplay.com.br" site_id="lch5630" lang="pt" xmltv_id="DumDum.br@SD">DumDum</channel>
+  <channel site="clarotvmais.com.br" site_id="49" lang="pt" xmltv_id="DumDum.br@SD">DumDum</channel>
+  <channel site="vivoplay.com.br" site_id="lch183" lang="pt" xmltv_id="Curta.br@SD">Curta!</channel>
+  <channel site="clarotvmais.com.br" site_id="19" lang="pt" xmltv_id="Curta.br@SD">Curta!</channel>
+  <channel site="vivoplay.com.br" site_id="lch2792" lang="pt" xmltv_id="Arte1.br@SD">Arte 1</channel>
+  <channel site="clarotvmais.com.br" site_id="34" lang="pt" xmltv_id="Arte1.br@SD">Arte 1</channel>
+  <channel site="vivoplay.com.br" site_id="lch3874" lang="pt" xmltv_id="FoodNetwork.br@SD">Food Network</channel>
+  <channel site="clarotvmais.com.br" site_id="52" lang="pt" xmltv_id="FoodNetwork.br@SD">Food Network</channel>
+  <channel site="vivoplay.com.br" site_id="lch3960" lang="pt" xmltv_id="HGTV.br@SD">HGTV</channel>
+  <channel site="clarotvmais.com.br" site_id="115" lang="pt" xmltv_id="HGTV.br@SD">HGTV</channel>
+  <channel site="vivoplay.com.br" site_id="lch1252" lang="pt" xmltv_id="TLCLatinAmerica.us@Brazil">TLC</channel>
+  <channel site="clarotvmais.com.br" site_id="12" lang="pt" xmltv_id="TLCLatinAmerica.us@Brazil">TLC</channel>
+  <channel site="vivoplay.com.br" site_id="lch150" lang="pt" xmltv_id="AELatinAmerica.us@Brazil">A&amp;E</channel>
+  <channel site="clarotvmais.com.br" site_id="86" lang="pt" xmltv_id="AELatinAmerica.us@Brazil">A&amp;E</channel>
+  <channel site="vivoplay.com.br" site_id="lch149" lang="pt" xmltv_id="History.br@SD">History</channel>
+  <channel site="clarotvmais.com.br" site_id="84" lang="pt" xmltv_id="History.br@SD">History</channel>
+  <channel site="vivoplay.com.br" site_id="lch2449" lang="pt" xmltv_id="History2.br@SD">History 2</channel>
+  <channel site="clarotvmais.com.br" site_id="85" lang="pt" xmltv_id="History2.br@SD">History 2</channel>
+  <channel site="meuguia.tv" site_id="SUP" lang="pt" xmltv_id="NationalGeographic.br@SD">National Geographic</channel>
+  <channel site="claro.com.br" site_id="1_1353" lang="pt" xmltv_id="NationalGeographic.br@SD">National Geographic</channel>
+  <channel site="vivoplay.com.br" site_id="lch2199" lang="pt" xmltv_id="AnimalPlanet.br@SD">Animal Planet</channel>
+  <channel site="clarotvmais.com.br" site_id="15" lang="pt" xmltv_id="AnimalPlanet.br@SD">Animal Planet</channel>
+  <channel site="vivoplay.com.br" site_id="lch769" lang="pt" xmltv_id="DiscoveryChannelLatinAmerica.us@Brazil">Discovery Channel</channel>
+  <channel site="clarotvmais.com.br" site_id="7" lang="pt" xmltv_id="DiscoveryChannelLatinAmerica.us@Brazil">Discovery Channel</channel>
+  <channel site="vivoplay.com.br" site_id="lch3286" lang="pt" xmltv_id="DiscoveryScienceLatinAmerica.us@Brazil">Discovery Science</channel>
+  <channel site="clarotvmais.com.br" site_id="116" lang="pt" xmltv_id="DiscoveryScienceLatinAmerica.us@Brazil">Discovery Science</channel>
+  <channel site="vivoplay.com.br" site_id="lch39" lang="pt" xmltv_id="DiscoveryTheater.br@SD">Discovery Theater</channel>
+  <channel site="clarotvmais.com.br" site_id="117" lang="pt" xmltv_id="DiscoveryTheater.br@SD">Discovery Theater</channel>
+  <channel site="vivoplay.com.br" site_id="lch1253" lang="pt" xmltv_id="DiscoveryTurboLatinAmerica.us@Brazil">Discovery Turbo</channel>
+  <channel site="clarotvmais.com.br" site_id="18" lang="pt" xmltv_id="DiscoveryTurboLatinAmerica.us@Brazil">Discovery Turbo</channel>
+  <channel site="vivoplay.com.br" site_id="lch1242" lang="pt" xmltv_id="DiscoveryWorld.us@Brazil">Discovery World</channel>
+  <channel site="clarotvmais.com.br" site_id="118" lang="pt" xmltv_id="DiscoveryWorld.us@Brazil">Discovery World</channel>
+  <channel site="vivoplay.com.br" site_id="lch771" lang="pt" xmltv_id="DiscoveryHomeAndHealth.br@SD">Discovery Home and Health</channel>
+  <channel site="clarotvmais.com.br" site_id="8" lang="pt" xmltv_id="DiscoveryHomeAndHealth.br@SD">Discovery Home and Health</channel>
+  <channel site="vivoplay.com.br" site_id="lch772" lang="pt" xmltv_id="DiscoveryID.br@SD">ID</channel>
+  <channel site="clarotvmais.com.br" site_id="13" lang="pt" xmltv_id="DiscoveryID.br@SD">ID</channel>
+  <channel site="vivoplay.com.br" site_id="lch5552" lang="pt" xmltv_id="SaborEArte.br@SD">Sabor e Arte</channel>
+  <channel site="clarotvmais.com.br" site_id="288" lang="pt" xmltv_id="SaborEArte.br@SD">Sabor e Arte</channel>
+  <channel site="vivoplay.com.br" site_id="lch2064" lang="pt" xmltv_id="ChefTV.br@SD">Chef TV</channel>
+  <channel site="vivoplay.com.br" site_id="lch7194" lang="pt" xmltv_id="TravelAndFood.br@SD">Travel and Food</channel>
+  <channel site="clarotvmais.com.br" site_id="353" lang="pt" xmltv_id="TravelAndFood.br@SD">Travel and Food</channel>
+  <channel site="vivoplay.com.br" site_id="lch157" lang="pt" xmltv_id="WarnerChannel.us@Brazil">Warner Channel</channel>
+  <channel site="clarotvmais.com.br" site_id="83" lang="pt" xmltv_id="WarnerChannel.us@Brazil">Warner Channel</channel>
+  <channel site="vivoplay.com.br" site_id="lch152" lang="pt" xmltv_id="SonyChannel.br@SD">Sony Channel</channel>
+  <channel site="clarotvmais.com.br" site_id="82" lang="pt" xmltv_id="SonyChannel.br@SD">Sony Channel</channel>
+  <channel site="vivoplay.com.br" site_id="lch6356" lang="pt" xmltv_id="SonyMovies.br@SD">Sony Movies</channel>
+  <channel site="vivoplay.com.br" site_id="lch158" lang="pt" xmltv_id="AXN.br@SD">AXN</channel>
+  <channel site="clarotvmais.com.br" site_id="79" lang="pt" xmltv_id="AXN.br@SD">AXN</channel>
+  <channel site="vivoplay.com.br" site_id="lch936" lang="pt" xmltv_id="UniversalTVLatinAmerica.us@Brazil">Universal TV</channel>
+  <channel site="clarotvmais.com.br" site_id="102" lang="pt" xmltv_id="UniversalTVLatinAmerica.us@Brazil">Universal TV</channel>
+  <channel site="vivoplay.com.br" site_id="lch2080" lang="pt" xmltv_id="StudioUniversalLatinAmerica.us@Brazil">Studio Universal</channel>
+  <channel site="clarotvmais.com.br" site_id="106" lang="pt" xmltv_id="StudioUniversalLatinAmerica.us@Brazil">Studio Universal</channel>
+  <channel site="vivoplay.com.br" site_id="lch7062" lang="pt" xmltv_id="UniversalPremiere.br@SD">Universal Premiere</channel>
+  <channel site="clarotvmais.com.br" site_id="323" lang="pt" xmltv_id="UniversalPremiere.br@SD">Universal Premiere</channel>
+  <channel site="vivoplay.com.br" site_id="lch7063" lang="pt" xmltv_id="UniversalReality.br@SD">Universal Reality</channel>
+  <channel site="clarotvmais.com.br" site_id="324" lang="pt" xmltv_id="UniversalReality.br@SD">Universal Reality</channel>
+  <channel site="vivoplay.com.br" site_id="lch79" lang="pt" xmltv_id="Megapix.br@SD">Megapix</channel>
+  <channel site="clarotvmais.com.br" site_id="105" lang="pt" xmltv_id="Megapix.br@SD">Megapix</channel>
+  <channel site="vivoplay.com.br" site_id="lch108" lang="pt" xmltv_id="Space.ar@Brazil">Space</channel>
+  <channel site="clarotvmais.com.br" site_id="10" lang="pt" xmltv_id="Space.ar@Brazil">Space</channel>
+  <channel site="vivoplay.com.br" site_id="lch932" lang="pt" xmltv_id="Cinemax.br@SD">Cinemax</channel>
+  <channel site="clarotvmais.com.br" site_id="178" lang="pt" xmltv_id="Cinemax.br@SD">Cinemax</channel>
+  <channel site="vivoplay.com.br" site_id="lch949" lang="pt" xmltv_id="ParamountNetworkLatinAmerica.us@Brazil">Paramount Network</channel>
+  <channel site="clarotvmais.com.br" site_id="16" lang="pt" xmltv_id="ParamountNetworkLatinAmerica.us@Brazil">Paramount Network</channel>
+  <channel site="clarotvmais.com.br" site_id="89" lang="pt" xmltv_id="ParamountPlus1.br@SD">Paramount+ 1</channel>
+  <channel site="clarotvmais.com.br" site_id="90" lang="pt" xmltv_id="ParamountPlus2.br@SD">Paramount+ 2</channel>
+  <channel site="clarotvmais.com.br" site_id="91" lang="pt" xmltv_id="ParamountPlus3.br@SD">Paramount+ 3</channel>
+  <channel site="clarotvmais.com.br" site_id="92" lang="pt" xmltv_id="ParamountPlus4.br@SD">Paramount+ 4</channel>
+  <channel site="vivoplay.com.br" site_id="lch469" lang="pt" xmltv_id="MTV.br@SD">MTV</channel>
+  <channel site="clarotvmais.com.br" site_id="22" lang="pt" xmltv_id="MTV.br@SD">MTV</channel>
+  <channel site="vivoplay.com.br" site_id="lch4112" lang="pt" xmltv_id="MTVLive.br@SD">MTV Live</channel>
+  <channel site="clarotvmais.com.br" site_id="179" lang="pt" xmltv_id="MTVLive.br@SD">MTV Live</channel>
+  <channel site="clarotvmais.com.br" site_id="64" lang="pt" xmltv_id="MTV00s.br@SD">MTV 00's</channel>
+  <channel site="vivoplay.com.br" site_id="lch649" lang="pt" xmltv_id="ComedyCentralLatinAmerica.us@Brazil">Comedy Central</channel>
+  <channel site="clarotvmais.com.br" site_id="21" lang="pt" xmltv_id="ComedyCentralLatinAmerica.us@Brazil">Comedy Central</channel>
+  <channel site="claro.com.br" site_id="1_2429" lang="pt" xmltv_id="StarChannel.br@SD">Star Channel</channel>
+  <channel site="meuguia.tv" site_id="SCI" lang="pt" xmltv_id="SyfyLatinAmerica.us@Brazil">Syfy</channel>
+  <channel site="claro.com.br" site_id="1_2061" lang="pt" xmltv_id="SyfyLatinAmerica.us@Brazil">Syfy</channel>
+  <channel site="vivoplay.com.br" site_id="lch5580" lang="pt" xmltv_id="AMCLatinAmerica.us@Brazil">AMC</channel>
+  <channel site="clarotvmais.com.br" site_id="33" lang="pt" xmltv_id="AMCLatinAmerica.us@Brazil">AMC</channel>
+  <channel site="vivoplay.com.br" site_id="lch5581" lang="pt" xmltv_id="FilmAndArts.br@SD">Film&amp;Arts</channel>
+  <channel site="clarotvmais.com.br" site_id="51" lang="pt" xmltv_id="FilmAndArts.br@SD">Film&amp;Arts</channel>
+  <channel site="claro.com.br" site_id="1_950" lang="pt" xmltv_id="Cinecanal.br@SD">Cinecanal</channel>
+  <channel site="vivoplay.com.br" site_id="lch5578" lang="pt" xmltv_id="Eurochannel.br@SD">Eurochannel</channel>
+  <channel site="clarotvmais.com.br" site_id="119" lang="pt" xmltv_id="Eurochannel.br@SD">Eurochannel</channel>
+  <channel site="vivoplay.com.br" site_id="lch126" lang="pt" xmltv_id="TNTLatinAmerica.us@Brazil">TNT</channel>
+  <channel site="clarotvmais.com.br" site_id="9" lang="pt" xmltv_id="TNTLatinAmerica.us@Brazil">TNT</channel>
+  <channel site="vivoplay.com.br" site_id="lch2793" lang="pt" xmltv_id="TNTSeriesLatinAmerica.us@Brazil">TNT Séries</channel>
+  <channel site="clarotvmais.com.br" site_id="20" lang="pt" xmltv_id="TNTSeriesLatinAmerica.us@Brazil">TNT Séries</channel>
+  <channel site="vivoplay.com.br" site_id="lch653" lang="pt" xmltv_id="TNTNovelas.br@SD">TNT Novelas</channel>
+  <channel site="clarotvmais.com.br" site_id="299" lang="pt" xmltv_id="TNTNovelas.br@SD">TNT Novelas</channel>
+  <channel site="meuguia.tv" site_id="CFX" lang="pt" xmltv_id="FXLatinAmerica.us@Brazil">FX</channel>
+  <channel site="claro.com.br" site_id="1_1104" lang="pt" xmltv_id="FXLatinAmerica.us@Brazil">FX</channel>
+  <channel site="vivoplay.com.br" site_id="lch7142" lang="pt" xmltv_id="TCMLatinAmerica.us@Brazil">TCM</channel>
+  <channel site="clarotvmais.com.br" site_id="47" lang="pt" xmltv_id="TCMLatinAmerica.us@Brazil">TCM</channel>
+  <channel site="vivoplay.com.br" site_id="lch2073" lang="pt" xmltv_id="ELatinAmerica.us@Brazil">E!</channel>
+  <channel site="clarotvmais.com.br" site_id="87" lang="pt" xmltv_id="ELatinAmerica.us@Brazil">E!</channel>
+  <channel site="vivoplay.com.br" site_id="lch2055" lang="pt" xmltv_id="LifetimeLatinAmerica.us@Brazil">Lifetime</channel>
+  <channel site="clarotvmais.com.br" site_id="88" lang="pt" xmltv_id="LifetimeLatinAmerica.us@Brazil">Lifetime</channel>
+  <channel site="vivoplay.com.br" site_id="lch2093" lang="pt" xmltv_id="USANetworkLatinAmerica.us@Brazil">USA</channel>
+  <channel site="clarotvmais.com.br" site_id="103" lang="pt" xmltv_id="USANetworkLatinAmerica.us@Brazil">USA</channel>
+  <channel site="vivoplay.com.br" site_id="lch2444" lang="pt" xmltv_id="PrimeBoxBrazil.br@SD">Prime Box Brazil</channel>
+  <channel site="clarotvmais.com.br" site_id="57" lang="pt" xmltv_id="PrimeBoxBrazil.br@SD">Prime Box Brazil</channel>
+  <channel site="vivoplay.com.br" site_id="lch5480" lang="pt" xmltv_id="MusicBoxBrazil.br@SD">Music Box Brazil</channel>
+  <channel site="clarotvmais.com.br" site_id="55" lang="pt" xmltv_id="MusicBoxBrazil.br@SD">Music Box Brazil</channel>
+  <channel site="vivoplay.com.br" site_id="lch3651" lang="pt" xmltv_id="TravelBoxBrazil.br@SD">Travel Box Brazil</channel>
+  <channel site="clarotvmais.com.br" site_id="75" lang="pt" xmltv_id="TravelBoxBrazil.br@SD">Travel Box Brazil</channel>
+  <channel site="vivoplay.com.br" site_id="lch3379" lang="pt" xmltv_id="FishTV.br@SD">Fish TV</channel>
+  <channel site="clarotvmais.com.br" site_id="40" lang="pt" xmltv_id="FishTV.br@SD">Fish TV</channel>
+  <channel site="vivoplay.com.br" site_id="lch4103" lang="pt" xmltv_id="TraceBrasil.br@SD">Trace Brasil</channel>
+  <channel site="clarotvmais.com.br" site_id="81" lang="pt" xmltv_id="TraceBrasil.br@SD">Trace Brasil</channel>
+  <channel site="vivoplay.com.br" site_id="lch3544" lang="pt" xmltv_id="FashionTV.br@SD">Fashion TV Brasil</channel>
+  <channel site="clarotvmais.com.br" site_id="76" lang="pt" xmltv_id="FashionTV.br@SD">Fashion TV Brasil</channel>
+  <channel site="vivoplay.com.br" site_id="lch75" lang="pt" xmltv_id="CBI.br@SD">CBI</channel>
+  <channel site="clarotvmais.com.br" site_id="54" lang="pt" xmltv_id="CBI.br@SD">CBI</channel>
+  <channel site="vivoplay.com.br" site_id="lch2066" lang="pt" xmltv_id="C3TV.br@SD">C3 TV</channel>
+  <channel site="clarotvmais.com.br" site_id="314" lang="pt" xmltv_id="C3TV.br@SD">C3 TV</channel>
+  <channel site="vivoplay.com.br" site_id="lch5576" lang="pt" xmltv_id="COMBrasil.br@SD">COM Brasil</channel>
+  <channel site="vivoplay.com.br" site_id="lch7066" lang="pt" xmltv_id="CanalUOL.br@SD">Canal UOL</channel>
+  <channel site="clarotvmais.com.br" site_id="352" lang="pt" xmltv_id="CanalUOL.br@SD">Canal UOL</channel>
+  <channel site="vivoplay.com.br" site_id="lch6535" lang="pt" xmltv_id="Yupi.br@SD">Yupi</channel>
+  <channel site="vivoplay.com.br" site_id="lch6232" lang="pt" xmltv_id="Markket.br@SD">Markket</channel>
+  <channel site="clarotvmais.com.br" site_id="467" lang="pt" xmltv_id="Markket.br@SD">Markket</channel>
+  <channel site="vivoplay.com.br" site_id="lch6540" lang="pt" xmltv_id="LMCPlus.br@SD">LMC+</channel>
+  <channel site="clarotvmais.com.br" site_id="319" lang="pt" xmltv_id="LMCPlus.br@SD">LMC+</channel>
+  <channel site="clarotvmais.com.br" site_id="183" lang="pt" xmltv_id="Like.br@SD">Like</channel>
+  <channel site="claro.com.br" site_id="1_2213" lang="pt" xmltv_id="Like.br@SD">Like</channel>
+  <channel site="clarotvmais.com.br" site_id="335" lang="pt" xmltv_id="TripBrasil.br@SD">Trip Brasil Channel</channel>
+  <channel site="meuguia.tv" site_id="SHO" lang="pt" xmltv_id="Shoptime.br@SD">Shoptime</channel>
+  <channel site="claro.com.br" site_id="1_459" lang="pt" xmltv_id="Shoptime.br@SD">Shoptime</channel>
+  <channel site="vivoplay.com.br" site_id="lch6284" lang="pt" xmltv_id="CanalRural.br@SD">Canal Rural</channel>
+  <channel site="clarotvmais.com.br" site_id="338" lang="pt" xmltv_id="CanalRural.br@SD">Canal Rural</channel>
+  <channel site="vivoplay.com.br" site_id="lch4104" lang="pt" xmltv_id="AgroMais.br@SD">AgroMais (Agro+)</channel>
+  <channel site="clarotvmais.com.br" site_id="80" lang="pt" xmltv_id="AgroMais.br@SD">AgroMais (Agro+)</channel>
+  <channel site="vivoplay.com.br" site_id="lch5553" lang="pt" xmltv_id="TerraViva.br@SD">Terraviva</channel>
+  <channel site="meuguia.tv" site_id="TVV" lang="pt" xmltv_id="TerraViva.br@SD">Terraviva</channel>
+  <channel site="clarotvmais.com.br" site_id="328" lang="pt" xmltv_id="CanaldoBoi.br@SD">Canal do Boi</channel>
+  <channel site="meuguia.tv" site_id="BOI" lang="pt" xmltv_id="CanaldoBoi.br@SD">Canal do Boi</channel>
+  <channel site="vivoplay.com.br" site_id="lch6285" lang="pt" xmltv_id="CanalDoCriador.br@SD">Canal do Criador</channel>
+  <channel site="claro.com.br" site_id="1_2288" lang="pt" xmltv_id="PlayboyTV.br@SD">Playboy TV</channel>
+  <channel site="claro.com.br" site_id="1_442" lang="pt" xmltv_id="SexyHot.br@SD">Sexy Hot</channel>
+  <channel site="claro.com.br" site_id="1_528" lang="pt" xmltv_id="Venus.br@SD">Venus</channel>
+  <channel site="claro.com.br" site_id="1_798" lang="pt" xmltv_id="Sextreme.br@SD">Sextreme</channel>
+</channels>

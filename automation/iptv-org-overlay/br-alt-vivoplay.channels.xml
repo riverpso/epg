@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="vivoplay.com.br" site_id="lch36" lang="pt" xmltv_id="Canal.Universitario.br">Canal Universitário</channel>
+  <channel site="vivoplay.com.br" site_id="lch48" lang="pt" xmltv_id="Canal.Educacao.br">Canal Educação</channel>
+  <channel site="vivoplay.com.br" site_id="lch86" lang="pt" xmltv_id="Canal.Gov.br">Canal Gov</channel>
+  <channel site="vivoplay.com.br" site_id="lch912" lang="pt" xmltv_id="TV.Camara.Ribeirao.br">TV Câmara de Ribeirão</channel>
+  <channel site="vivoplay.com.br" site_id="lch920" lang="pt" xmltv_id="Rede.Seculo.22.br">Rede Século 22</channel>
+  <channel site="vivoplay.com.br" site_id="lch1237" lang="pt" xmltv_id="TVT.br">TVT</channel>
+  <channel site="vivoplay.com.br" site_id="lch1358" lang="pt" xmltv_id="Santa.Cecilia.TV.br">Santa Cecília TV</channel>
+  <channel site="vivoplay.com.br" site_id="lch2045" lang="pt" xmltv_id="Fox.News.br">Fox News</channel>
+  <channel site="vivoplay.com.br" site_id="lch2090" lang="pt" xmltv_id="RAI.Italia.br">RAI</channel>
+  <channel site="vivoplay.com.br" site_id="lch2105" lang="pt" xmltv_id="TVE.Internacional.br">TVE</channel>
+  <channel site="vivoplay.com.br" site_id="lch2426" lang="pt" xmltv_id="TV.Camara.Sorocaba.br">TV Câmara Sorocaba</channel>
+  <channel site="vivoplay.com.br" site_id="lch2427" lang="pt" xmltv_id="Canal.Comunitario.Santos.br">Canal Comunitário de Santos</channel>
+  <channel site="vivoplay.com.br" site_id="lch2428" lang="pt" xmltv_id="TV.Camara.Campinas.br">TV Câmara Campinas</channel>
+  <channel site="vivoplay.com.br" site_id="lch2429" lang="pt" xmltv_id="TV.Camara.Sao.Jose.dos.Campos.br">TV Camara de SJC</channel>
+  <channel site="vivoplay.com.br" site_id="lch2432" lang="pt" xmltv_id="TV.Camara.Piracicaba.br">TV Câmara Piracicaba</channel>
+  <channel site="vivoplay.com.br" site_id="lch2435" lang="pt" xmltv_id="TV.Camara.Valinhos.br">TV Câmara de Valinhos</channel>
+  <channel site="vivoplay.com.br" site_id="lch2437" lang="pt" xmltv_id="TV.Camara.Americana.br">TV Câmara de Americana</channel>
+  <channel site="vivoplay.com.br" site_id="lch2444" lang="pt" xmltv_id="Prime.Box.Brasil.br">Prime Box Brazil HD</channel>
+  <channel site="vivoplay.com.br" site_id="lch2716" lang="pt" xmltv_id="Polishop.br">Polishop</channel>
+  <channel site="vivoplay.com.br" site_id="lch2818" lang="pt" xmltv_id="TV.Univap.br">TV Univap SJC</channel>
+  <channel site="vivoplay.com.br" site_id="lch3163" lang="pt" xmltv_id="Ulbra.TV.br">Ulbra TV HD</channel>
+  <channel site="vivoplay.com.br" site_id="lch3650" lang="pt" xmltv_id="NHK.World.Premium.br">NHK HD</channel>
+  <channel site="vivoplay.com.br" site_id="lch5554" lang="pt" xmltv_id="Novo.Tempo.br">TV Novo Tempo</channel>
+  <channel site="vivoplay.com.br" site_id="lch5574" lang="pt" xmltv_id="Golf.Channel.br">Golf Channel</channel>
+  <channel site="vivoplay.com.br" site_id="lch5576" lang="pt" xmltv_id="COM.Brasil.br">COM Brasil</channel>
+  <channel site="vivoplay.com.br" site_id="lch6242" lang="pt" xmltv_id="SporTV.4K.br">Sportv 4K</channel>
+  <channel site="vivoplay.com.br" site_id="lch7065" lang="pt" xmltv_id="Times.Brasil.br">TIMES EXCLUSIVO CNBC</channel>
+  <channel site="vivoplay.com.br" site_id="lch7183" lang="pt" xmltv_id="RB.News.br">RB News</channel>
+</channels>

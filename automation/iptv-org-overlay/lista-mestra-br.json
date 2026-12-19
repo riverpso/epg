@@ -1,0 +1,4170 @@
+{
+  "gerado_em": "2026-12-17T01:39:42Z",
+  "canais": [
+    {
+      "final_id": "A.and.E.br",
+      "display_name": "A&E",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Adult.Swim.br",
+      "display_name": "Adult Swim",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "Agro.Canal.br",
+      "display_name": "Agro Canal",
+      "categoria": "Agro",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "AgroMais.br",
+      "display_name": "AgroMais",
+      "categoria": "Agro",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "AMC.br",
+      "display_name": "AMC",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "AMC.Series.br",
+      "display_name": "AMC Séries",
+      "categoria": "Séries",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Animal.Planet.br",
+      "display_name": "Animal Planet",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Arte.1.br",
+      "display_name": "Arte 1",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "AXN.br",
+      "display_name": "AXN",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Baby.TV.br",
+      "display_name": "Baby TV",
+      "categoria": "Infantil",
+      "fontes": [
+        "claro",
+        "meuguia",
+        "BR1",
+        "BR2"
+      ]
+    },
+    {
+      "final_id": "Band.br",
+      "display_name": "Band",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Band.Bahia.br",
+      "display_name": "Band Bahia",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Brasilia.br",
+      "display_name": "Band Brasília",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Campinas.br",
+      "display_name": "Band Campinas",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Ceara.br",
+      "display_name": "Band Ceará",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Cuiaba.br",
+      "display_name": "Band Cuiabá",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Curitiba.br",
+      "display_name": "Band Curitiba",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Maceio.br",
+      "display_name": "Band Maceió",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Manaus.br",
+      "display_name": "Band Manaus",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Minas.br",
+      "display_name": "Band Minas",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Natal.br",
+      "display_name": "Band Natal",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Paulista.br",
+      "display_name": "Band Paulista",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Rio.br",
+      "display_name": "Band Rio",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Rio.Interior.br",
+      "display_name": "Band Rio Interior",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.RS.br",
+      "display_name": "Band RS",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Teresina.br",
+      "display_name": "Band Teresina",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Triangulo.br",
+      "display_name": "Band Triângulo",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Band.Vale.br",
+      "display_name": "Band Vale",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "BandNews.br",
+      "display_name": "BandNews",
+      "categoria": "Notícias",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "BandSports.br",
+      "display_name": "BandSports",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "BBC.World.News.br",
+      "display_name": "BBC World News",
+      "categoria": "Internacional",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "BIS.br",
+      "display_name": "BIS",
+      "categoria": "Música",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Bloomberg.br",
+      "display_name": "Bloomberg",
+      "categoria": "Notícias",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "BMC.br",
+      "display_name": "BM&C",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Boa.Vontade.TV.br",
+      "display_name": "Boa Vontade TV",
+      "categoria": "Religioso",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2"
+      ]
+    },
+    {
+      "final_id": "Boas.Novas.br",
+      "display_name": "Boas Novas",
+      "categoria": "Religioso",
+      "fontes": []
+    },
+    {
+      "final_id": "Box.Kids.br",
+      "display_name": "Box Kids",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "C3.TV.br",
+      "display_name": "C3 TV",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Canal.26.br",
+      "display_name": "Canal 26",
+      "categoria": "Internacional",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Canal.Brasil.br",
+      "display_name": "Canal Brasil",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Canal.Comunitario.br",
+      "display_name": "Canal Comunitário",
+      "categoria": "Aberta",
+      "fontes": [
+        "claro",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Canal.Comunitario.Santos.br",
+      "display_name": "Canal Comunitário de Santos",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Canal.do.Boi.br",
+      "display_name": "Canal do Boi",
+      "categoria": "Agro",
+      "fontes": [
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Canal.do.Criador.br",
+      "display_name": "Canal do Criador",
+      "categoria": "Agro",
+      "fontes": [
+        "vivoplay",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Canal.Educacao.br",
+      "display_name": "Canal Educação",
+      "categoria": "Educação",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Canal.Gov.br",
+      "display_name": "Canal Gov",
+      "categoria": "Legislativo",
+      "fontes": [
+        "vivoplay",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Canal.Legislativo.br",
+      "display_name": "Canal Legislativo",
+      "categoria": "Legislativo",
+      "fontes": [
+        "claro",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "Canal.Rural.br",
+      "display_name": "Canal Rural",
+      "categoria": "Agro",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Canal.Universitario.br",
+      "display_name": "Canal Universitário",
+      "categoria": "Educação",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "Canal.UOL.br",
+      "display_name": "Canal UOL",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Cancao.Nova.br",
+      "display_name": "Canção Nova",
+      "categoria": "Religioso",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "meuguia",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Cartoon.Network.br",
+      "display_name": "Cartoon Network",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Cartoonito.br",
+      "display_name": "Cartoonito",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "CBI.br",
+      "display_name": "CBI",
+      "categoria": "Notícias",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "CGTN.br",
+      "display_name": "CGTN",
+      "categoria": "Internacional",
+      "fontes": [
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Chef.TV.br",
+      "display_name": "Chef TV",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Cinecanal.br",
+      "display_name": "Cinecanal",
+      "categoria": "Filmes",
+      "fontes": [
+        "claro",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Cinemax.br",
+      "display_name": "Cinemax",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Climatempo.br",
+      "display_name": "Climatempo",
+      "categoria": "Notícias",
+      "fontes": [
+        "claro",
+        "meuguia",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "CNN.Brasil.br",
+      "display_name": "CNN Brasil",
+      "categoria": "Notícias",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "CNN.Brasil.Money.br",
+      "display_name": "CNN Brasil Money",
+      "categoria": "Notícias",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "CNN.International.br",
+      "display_name": "CNN International",
+      "categoria": "Internacional",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "CNT.br",
+      "display_name": "CNT",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "CNT.Americana.br",
+      "display_name": "CNT Americana",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "COM.Brasil.br",
+      "display_name": "COM Brasil",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Combate.br",
+      "display_name": "Combate",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Comedy.Central.br",
+      "display_name": "Comedy Central",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Conmebol.TV.1.br",
+      "display_name": "Conmebol TV 1",
+      "categoria": "Desporto",
+      "fontes": [
+        "claro"
+      ]
+    },
+    {
+      "final_id": "Conmebol.TV.2.br",
+      "display_name": "Conmebol TV 2",
+      "categoria": "Desporto",
+      "fontes": [
+        "claro"
+      ]
+    },
+    {
+      "final_id": "Conmebol.TV.3.br",
+      "display_name": "Conmebol TV 3",
+      "categoria": "Desporto",
+      "fontes": [
+        "claro"
+      ]
+    },
+    {
+      "final_id": "Conmebol.TV.4.br",
+      "display_name": "Conmebol TV 4",
+      "categoria": "Desporto",
+      "fontes": [
+        "claro",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "Curta.br",
+      "display_name": "Curta!",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "De.Pelicula.br",
+      "display_name": "De Película",
+      "categoria": "Filmes",
+      "fontes": []
+    },
+    {
+      "final_id": "DHE.br",
+      "display_name": "DHE",
+      "categoria": "Filmes",
+      "fontes": []
+    },
+    {
+      "final_id": "Discovery.br",
+      "display_name": "Discovery",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Discovery.Home.and.Health.br",
+      "display_name": "Discovery Home & Health",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Discovery.Kids.br",
+      "display_name": "Discovery Kids",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Discovery.Science.br",
+      "display_name": "Discovery Science",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Discovery.Theater.br",
+      "display_name": "Discovery Theater",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Discovery.Turbo.br",
+      "display_name": "Discovery Turbo",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Discovery.World.br",
+      "display_name": "Discovery World",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Disney.Channel.br",
+      "display_name": "Disney Channel",
+      "categoria": "Infantil",
+      "fontes": [
+        "claro",
+        "meuguia",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "DogTV.br",
+      "display_name": "DogTV",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "DreamWorks.br",
+      "display_name": "DreamWorks",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "DSports.br",
+      "display_name": "DSports",
+      "categoria": "Desporto",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "DumDum.br",
+      "display_name": "DumDum",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "DW.br",
+      "display_name": "DW",
+      "categoria": "Internacional",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "E.br",
+      "display_name": "E!",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "El.Trece.br",
+      "display_name": "El Trece",
+      "categoria": "Internacional",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "EPTV.Campinas.br",
+      "display_name": "EPTV Campinas",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "EPTV.Central.br",
+      "display_name": "EPTV Central",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "EPTV.Ribeirao.br",
+      "display_name": "EPTV Ribeirão",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "EPTV.Sul.de.Minas.br",
+      "display_name": "EPTV Sul de Minas",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "ESPN.br",
+      "display_name": "ESPN",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "ESPN.2.br",
+      "display_name": "ESPN 2",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "ESPN.3.br",
+      "display_name": "ESPN 3",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "ESPN.4.br",
+      "display_name": "ESPN 4",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "ESPN.5.br",
+      "display_name": "ESPN 5",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "ESPN.6.br",
+      "display_name": "ESPN 6",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "ESPN.Extra.br",
+      "display_name": "ESPN Extra",
+      "categoria": "Desporto",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "ESR.br",
+      "display_name": "ESR",
+      "categoria": "Desporto",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Eurochannel.br",
+      "display_name": "Eurochannel",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2"
+      ]
+    },
+    {
+      "final_id": "Fashion.TV.Brasil.br",
+      "display_name": "Fashion TV Brasil",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Film.and.Arts.br",
+      "display_name": "Film & Arts",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Fish.TV.br",
+      "display_name": "Fish TV",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Food.Network.br",
+      "display_name": "Food Network",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Fox.News.br",
+      "display_name": "Fox News",
+      "categoria": "Internacional",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Fox.Sports.br",
+      "display_name": "Fox Sports",
+      "categoria": "Desporto",
+      "fontes": [
+        "meuguia",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Fox.Sports.2.br",
+      "display_name": "Fox Sports 2",
+      "categoria": "Desporto",
+      "fontes": [
+        "meuguia",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "France.24.br",
+      "display_name": "France 24",
+      "categoria": "Internacional",
+      "fontes": [
+        "claro",
+        "clarotvmais",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "Futura.br",
+      "display_name": "Futura",
+      "categoria": "Educação",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "FX.br",
+      "display_name": "FX",
+      "categoria": "Séries",
+      "fontes": [
+        "claro",
+        "meuguia",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Ge.TV.br",
+      "display_name": "Ge TV",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Globo.br",
+      "display_name": "Globo",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Globo.Belo.Horizonte.br",
+      "display_name": "Globo Belo Horizonte",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Globo.Brasilia.br",
+      "display_name": "Globo Brasília",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Globo.Recife.br",
+      "display_name": "Globo Recife",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Globo.Rio.br",
+      "display_name": "Globo Rio",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "GloboNews.br",
+      "display_name": "GloboNews",
+      "categoria": "Notícias",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Globoplay.Novelas.br",
+      "display_name": "Globoplay Novelas",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "GloboSat.br",
+      "display_name": "GloboSat",
+      "categoria": "Variedades",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Gloob.br",
+      "display_name": "Gloob",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Gloobinho.br",
+      "display_name": "Gloobinho",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "GNT.br",
+      "display_name": "GNT",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Golf.Channel.br",
+      "display_name": "Golf Channel",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "HBO.br",
+      "display_name": "HBO",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "HBO.2.br",
+      "display_name": "HBO 2",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "HBO.Family.br",
+      "display_name": "HBO Family",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "HBO.Mundi.br",
+      "display_name": "HBO Mundi",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "HBO.Plus.br",
+      "display_name": "HBO Plus (HBO+)",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "meuguia",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "HBO.Pop.br",
+      "display_name": "HBO Pop",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "HBO.Signature.br",
+      "display_name": "HBO Signature",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "HBO.Xtreme.br",
+      "display_name": "HBO Xtreme",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "HGTV.br",
+      "display_name": "HGTV",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "History.br",
+      "display_name": "History",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "History.2.br",
+      "display_name": "History 2",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "ID.br",
+      "display_name": "ID (Investigação Discovery)",
+      "categoria": "Documentários",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Ideal.TV.br",
+      "display_name": "Ideal TV",
+      "categoria": "Aberta",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Inter.TV.Alto.Litoral.br",
+      "display_name": "Inter TV Alto Litoral",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Inter.TV.dos.Vales.br",
+      "display_name": "Inter TV dos Vales",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Inter.TV.Grande.Minas.br",
+      "display_name": "Inter TV Grande Minas",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Inter.TV.Planicie.br",
+      "display_name": "Inter TV Planície",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Jovem.Pan.News.br",
+      "display_name": "Jovem Pan News",
+      "categoria": "Notícias",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Lifetime.br",
+      "display_name": "Lifetime",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Like.br",
+      "display_name": "Like",
+      "categoria": "Variedades",
+      "fontes": [
+        "claro",
+        "clarotvmais",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "LMC.br",
+      "display_name": "LMC+",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Markket.br",
+      "display_name": "Markket",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Max.br",
+      "display_name": "Max",
+      "categoria": "Filmes",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Max.Prime.br",
+      "display_name": "Max Prime",
+      "categoria": "Filmes",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Max.Prime.2.br",
+      "display_name": "Max Prime 2",
+      "categoria": "Filmes",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Max.Up.br",
+      "display_name": "Max Up",
+      "categoria": "Filmes",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Mega.TV.br",
+      "display_name": "Mega TV",
+      "categoria": "Aberta",
+      "fontes": [
+        "claro",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "Megapix.br",
+      "display_name": "Megapix",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Mezzo.br",
+      "display_name": "Mezzo",
+      "categoria": "Música",
+      "fontes": [
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Mix.TV.br",
+      "display_name": "Mix TV",
+      "categoria": "Música",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Modo.Viagem.br",
+      "display_name": "Modo Viagem",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "MTV.br",
+      "display_name": "MTV",
+      "categoria": "Música",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "MTV.00s.br",
+      "display_name": "MTV 00s",
+      "categoria": "Música",
+      "fontes": [
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "MTV.Live.br",
+      "display_name": "MTV Live",
+      "categoria": "Música",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "Multishow.br",
+      "display_name": "Multishow",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Music.Box.Brasil.br",
+      "display_name": "Music Box Brasil",
+      "categoria": "Música",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "Nat.Geo.Wild.br",
+      "display_name": "Nat Geo Wild",
+      "categoria": "Documentários",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "National.Geographic.br",
+      "display_name": "National Geographic",
+      "categoria": "Documentários",
+      "fontes": [
+        "claro",
+        "meuguia",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "NDTV.br",
+      "display_name": "NDTV",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "NGT.br",
+      "display_name": "NGT",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "NHK.World.Premium.br",
+      "display_name": "NHK World Premium",
+      "categoria": "Internacional",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "meuguia",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Nick.Jr.br",
+      "display_name": "Nick Jr",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Nickelodeon.br",
+      "display_name": "Nickelodeon",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Novo.Tempo.br",
+      "display_name": "Novo Tempo",
+      "categoria": "Religioso",
+      "fontes": [
+        "vivoplay",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "NSC.TV.Blumenau.br",
+      "display_name": "NSC TV Blumenau",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "NSC.TV.Centro.Oeste.br",
+      "display_name": "NSC TV Centro Oeste",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "NSC.TV.Chapeco.br",
+      "display_name": "NSC TV Chapecó",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "NSC.TV.Criciuma.br",
+      "display_name": "NSC TV Criciúma",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "NSC.TV.Florianopolis.br",
+      "display_name": "NSC TV Florianópolis",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "NSC.TV.Joinville.br",
+      "display_name": "NSC TV Joinville",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "NSports.br",
+      "display_name": "NSports",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "OFF.br",
+      "display_name": "OFF",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Paramount.br",
+      "display_name": "Paramount",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Paramount.Plus.1.br",
+      "display_name": "Paramount+ 1",
+      "categoria": "FAST",
+      "fontes": [
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Paramount.Plus.2.br",
+      "display_name": "Paramount+ 2",
+      "categoria": "FAST",
+      "fontes": [
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Paramount.Plus.3.br",
+      "display_name": "Paramount+ 3",
+      "categoria": "FAST",
+      "fontes": [
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Paramount.Plus.4.br",
+      "display_name": "Paramount+ 4",
+      "categoria": "FAST",
+      "fontes": [
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Playboy.br",
+      "display_name": "Playboy",
+      "categoria": "Adulto",
+      "fontes": [
+        "claro",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "PlayTV.br",
+      "display_name": "PlayTV",
+      "categoria": "Música",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Polishop.br",
+      "display_name": "Polishop",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Premiere.br",
+      "display_name": "Premiere",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Premiere.2.br",
+      "display_name": "Premiere 2",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Premiere.3.br",
+      "display_name": "Premiere 3",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Premiere.4.br",
+      "display_name": "Premiere 4",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Premiere.5.br",
+      "display_name": "Premiere 5",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Premiere.6.br",
+      "display_name": "Premiere 6",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Premiere.7.br",
+      "display_name": "Premiere 7",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Premiere.8.br",
+      "display_name": "Premiere 8",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Premiere.9.br",
+      "display_name": "Premiere 9",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Premiere.Clubes.br",
+      "display_name": "Premiere Clubes",
+      "categoria": "Desporto",
+      "fontes": [
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Prime.Box.Brasil.br",
+      "display_name": "Prime Box Brasil",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "RAI.Italia.br",
+      "display_name": "RAI Italia",
+      "categoria": "Internacional",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "RB.News.br",
+      "display_name": "RB News",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RBI.TV.br",
+      "display_name": "RBI TV",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "RBS.TV.br",
+      "display_name": "RBS TV",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RBS.TV.Bage.br",
+      "display_name": "RBS TV Bagé",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RBS.TV.Erechim.br",
+      "display_name": "RBS TV Erechim",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RBS.TV.Pelotas.br",
+      "display_name": "RBS TV Pelotas",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RBS.TV.Santa.Rosa.br",
+      "display_name": "RBS TV Santa Rosa",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.br",
+      "display_name": "Record",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Record.Belem.br",
+      "display_name": "Record Belém",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.Brasilia.br",
+      "display_name": "Record Brasília",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.Cabralia.br",
+      "display_name": "Record Cabrália",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.Interior.br",
+      "display_name": "Record Interior",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.Litoral.br",
+      "display_name": "Record Litoral",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.Manaus.br",
+      "display_name": "Record Manaus",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.Minas.br",
+      "display_name": "Record Minas",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.News.br",
+      "display_name": "Record News",
+      "categoria": "Notícias",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Record.Paulista.br",
+      "display_name": "Record Paulista",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.RIC.Oeste.br",
+      "display_name": "Record RIC Oeste",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.Rio.br",
+      "display_name": "Record Rio",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.Rio.Preto.br",
+      "display_name": "Record Rio Preto",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.RS.br",
+      "display_name": "Record RS",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Record.Tocantins.br",
+      "display_name": "Record Tocantins",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Rede.21.br",
+      "display_name": "Rede 21",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Rede.Amazonica.br",
+      "display_name": "Rede Amazônica",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Rede.Brasil.br",
+      "display_name": "Rede Brasil",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Rede.Familia.br",
+      "display_name": "Rede Família",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Rede.Gospel.br",
+      "display_name": "Rede Gospel",
+      "categoria": "Religioso",
+      "fontes": [
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Rede.Massa.br",
+      "display_name": "Rede Massa",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Rede.Massa.Naipi.br",
+      "display_name": "Rede Massa Naipi",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Rede.MS.br",
+      "display_name": "Rede MS",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Rede.Mundial.br",
+      "display_name": "Rede Mundial",
+      "categoria": "Religioso",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Rede.Seculo.21.br",
+      "display_name": "Rede Século 21",
+      "categoria": "Religioso",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Rede.Seculo.22.br",
+      "display_name": "Rede Século 22",
+      "categoria": "Religioso",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Rede.Sim.br",
+      "display_name": "Rede Sim",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Rede.Vida.br",
+      "display_name": "Rede Vida",
+      "categoria": "Religioso",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "RedeTV.br",
+      "display_name": "RedeTV!",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "RedeTV.ES.br",
+      "display_name": "RedeTV! ES",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RIC.TV.br",
+      "display_name": "RIC TV",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RIC.TV.Maringa.br",
+      "display_name": "RIC TV Maringá",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RIT.br",
+      "display_name": "RIT",
+      "categoria": "Religioso",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "RPC.br",
+      "display_name": "RPC",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RPC.Cascavel.br",
+      "display_name": "RPC Cascavel",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RPC.Foz.do.Iguacu.br",
+      "display_name": "RPC Foz do Iguaçu",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RPC.Guarapuava.br",
+      "display_name": "RPC Guarapuava",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RPC.Maringa.br",
+      "display_name": "RPC Maringá",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "RPC.Paranavai.br",
+      "display_name": "RPC Paranavaí",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Sabor.e.Arte.br",
+      "display_name": "Sabor & Arte",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Santa.Cecilia.TV.br",
+      "display_name": "Santa Cecília TV",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.br",
+      "display_name": "SBT",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "SBT.Belem.br",
+      "display_name": "SBT Belém",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.Brasilia.br",
+      "display_name": "SBT Brasília",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.Central.br",
+      "display_name": "SBT Central",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.Cuiaba.br",
+      "display_name": "SBT Cuiabá",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.Interior.br",
+      "display_name": "SBT Interior",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.News.br",
+      "display_name": "SBT News",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "SBT.Nova.Friburgo.br",
+      "display_name": "SBT Nova Friburgo",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.Ribeirao.br",
+      "display_name": "SBT Ribeirão",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.Rio.br",
+      "display_name": "SBT Rio",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.Rondonopolis.br",
+      "display_name": "SBT Rondonópolis",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.RS.br",
+      "display_name": "SBT RS",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.Tocantins.br",
+      "display_name": "SBT Tocantins",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SBT.Vale.br",
+      "display_name": "SBT Vale",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SCC.SBT.br",
+      "display_name": "SCC SBT",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Sesc.TV.br",
+      "display_name": "Sesc TV",
+      "categoria": "Variedades",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Sex.Prive.br",
+      "display_name": "Sex Privé",
+      "categoria": "Adulto",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Sextreme.br",
+      "display_name": "Sextreme",
+      "categoria": "Adulto",
+      "fontes": [
+        "claro",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "Sexy.Hot.br",
+      "display_name": "Sexy Hot",
+      "categoria": "Adulto",
+      "fontes": [
+        "claro",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Shoptime.br",
+      "display_name": "Shoptime",
+      "categoria": "Variedades",
+      "fontes": [
+        "claro",
+        "meuguia",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "SIC.Internacional.br",
+      "display_name": "SIC Internacional",
+      "categoria": "Internacional",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Sky.News.br",
+      "display_name": "Sky News",
+      "categoria": "Internacional",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Sony.br",
+      "display_name": "Sony",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Sony.Movies.br",
+      "display_name": "Sony Movies",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Space.br",
+      "display_name": "Space",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "SporTV.br",
+      "display_name": "SporTV",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "SporTV.2.br",
+      "display_name": "SporTV 2",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "SporTV.3.br",
+      "display_name": "SporTV 3",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "SporTV.4.br",
+      "display_name": "SporTV 4",
+      "categoria": "Desporto",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "SporTV.4K.br",
+      "display_name": "SporTV 4K",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "SporTV.5.br",
+      "display_name": "SporTV 5",
+      "categoria": "Desporto",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "SporTV.6.br",
+      "display_name": "SporTV 6",
+      "categoria": "Desporto",
+      "fontes": [
+        "claro"
+      ]
+    },
+    {
+      "final_id": "SportyNet.br",
+      "display_name": "SportyNet",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "SportyNet.1.br",
+      "display_name": "SportyNet+ 1",
+      "categoria": "FAST",
+      "fontes": [
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "SportyNet.2.br",
+      "display_name": "SportyNet+ 2",
+      "categoria": "FAST",
+      "fontes": [
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "SportyNet.3.br",
+      "display_name": "SportyNet+ 3",
+      "categoria": "FAST",
+      "fontes": [
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Star.Channel.br",
+      "display_name": "Star Channel",
+      "categoria": "Séries",
+      "fontes": [
+        "claro",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Star.Life.br",
+      "display_name": "Star Life",
+      "categoria": "Séries",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Studio.Universal.br",
+      "display_name": "Studio Universal",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Sundance.TV.br",
+      "display_name": "Sundance TV",
+      "categoria": "Filmes",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Syfy.br",
+      "display_name": "Syfy",
+      "categoria": "Séries",
+      "fontes": [
+        "claro",
+        "meuguia",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TBS.br",
+      "display_name": "TBS",
+      "categoria": "Séries",
+      "fontes": [
+        "meuguia",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TCM.br",
+      "display_name": "TCM",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Telecine.Action.br",
+      "display_name": "Telecine Action",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Telecine.Cult.br",
+      "display_name": "Telecine Cult",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Telecine.Fun.br",
+      "display_name": "Telecine Fun",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Telecine.Pipoca.br",
+      "display_name": "Telecine Pipoca",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Telecine.Premium.br",
+      "display_name": "Telecine Premium",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Telecine.Touch.br",
+      "display_name": "Telecine Touch",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Terraviva.br",
+      "display_name": "Terraviva",
+      "categoria": "Agro",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "meuguia",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Times.Brasil.br",
+      "display_name": "Times Brasil",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TLC.br",
+      "display_name": "TLC",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TNT.br",
+      "display_name": "TNT",
+      "categoria": "Filmes",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TNT.Novelas.br",
+      "display_name": "TNT Novelas",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TNT.Series.br",
+      "display_name": "TNT Séries",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Tooncast.br",
+      "display_name": "Tooncast",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay",
+        "meuguia",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Trace.Brasil.br",
+      "display_name": "Trace Brasil",
+      "categoria": "Música",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Travel.and.Food.br",
+      "display_name": "Travel & Food",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Travel.Box.Brasil.br",
+      "display_name": "Travel Box Brasil",
+      "categoria": "Variedades",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2"
+      ]
+    },
+    {
+      "final_id": "Trip.Brasil.Channel.br",
+      "display_name": "Trip Brasil Channel",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "TruTV.br",
+      "display_name": "TruTV",
+      "categoria": "Variedades",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Acre.br",
+      "display_name": "TV Acre",
+      "categoria": "Aberta",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Alterosa.br",
+      "display_name": "TV Alterosa",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Alterosa.Leste.br",
+      "display_name": "TV Alterosa Leste",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Anhanguera.br",
+      "display_name": "TV Anhanguera",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Antena.10.br",
+      "display_name": "TV Antena 10",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Aparecida.br",
+      "display_name": "TV Aparecida",
+      "categoria": "Religioso",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Aratu.br",
+      "display_name": "TV Aratu",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Atalaia.br",
+      "display_name": "TV Atalaia",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Ativa.br",
+      "display_name": "TV Ativa",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Bahia.br",
+      "display_name": "TV Bahia",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Borborema.br",
+      "display_name": "TV Borborema",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Brasil.br",
+      "display_name": "TV Brasil",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Brasil.2.br",
+      "display_name": "TV Brasil 2",
+      "categoria": "Aberta",
+      "fontes": [
+        "claro",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "TV.Cabo.Branco.br",
+      "display_name": "TV Cabo Branco",
+      "categoria": "Aberta",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Camara.br",
+      "display_name": "TV Câmara",
+      "categoria": "Legislativo",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "meuguia",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Camara.Americana.br",
+      "display_name": "TV Câmara de Americana",
+      "categoria": "Legislativo",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Camara.Campinas.br",
+      "display_name": "TV Câmara de Campinas",
+      "categoria": "Legislativo",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Camara.Piracicaba.br",
+      "display_name": "TV Câmara de Piracicaba",
+      "categoria": "Legislativo",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Camara.Ribeirao.br",
+      "display_name": "TV Câmara de Ribeirão",
+      "categoria": "Legislativo",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Camara.Sao.Jose.dos.Campos.br",
+      "display_name": "TV Câmara de São José dos Campos",
+      "categoria": "Legislativo",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Camara.Sorocaba.br",
+      "display_name": "TV Câmara de Sorocaba",
+      "categoria": "Legislativo",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Camara.Valinhos.br",
+      "display_name": "TV Câmara de Valinhos",
+      "categoria": "Legislativo",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Camara.Distrital.br",
+      "display_name": "TV Câmara Distrital",
+      "categoria": "Legislativo",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Campo.Grande.br",
+      "display_name": "TV Campo Grande",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Capital.br",
+      "display_name": "TV Capital",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Catarina.br",
+      "display_name": "TV Catarina",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Centro.America.br",
+      "display_name": "TV Centro América",
+      "categoria": "Aberta",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Cidade.br",
+      "display_name": "TV Cidade",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Cidade.Rondonopolis.br",
+      "display_name": "TV Cidade Rondonópolis",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Cidade.Sinop.br",
+      "display_name": "TV Cidade Sinop",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Cidade.Verde.br",
+      "display_name": "TV Cidade Verde",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Clube.br",
+      "display_name": "TV Clube",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Correio.br",
+      "display_name": "TV Correio",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Cultura.br",
+      "display_name": "TV Cultura",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Cultura.Paulista.br",
+      "display_name": "TV Cultura Paulista",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Diario.br",
+      "display_name": "TV Diário",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Difusora.br",
+      "display_name": "TV Difusora",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Em.Tempo.br",
+      "display_name": "TV Em Tempo",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Escola.br",
+      "display_name": "TV Escola",
+      "categoria": "Educação",
+      "fontes": [
+        "claro",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Evangelizar.br",
+      "display_name": "TV Evangelizar",
+      "categoria": "Religioso",
+      "fontes": [
+        "vivoplay",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Gazeta.br",
+      "display_name": "TV Gazeta",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Gazeta.Noroeste.br",
+      "display_name": "TV Gazeta Noroeste",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Gazeta.Norte.br",
+      "display_name": "TV Gazeta Norte",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Gazeta.Sul.br",
+      "display_name": "TV Gazeta Sul",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Goiania.br",
+      "display_name": "TV Goiânia",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Goias.br",
+      "display_name": "TV Goiás",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Integracao.br",
+      "display_name": "TV Integração",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Interativa.br",
+      "display_name": "TV Interativa",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Itapoan.br",
+      "display_name": "TV Itapoan",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Jangadeiro.br",
+      "display_name": "TV Jangadeiro",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Jornal.br",
+      "display_name": "TV Jornal",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Justica.br",
+      "display_name": "TV Justiça",
+      "categoria": "Legislativo",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Korea.br",
+      "display_name": "TV Korea",
+      "categoria": "Internacional",
+      "fontes": [
+        "claro",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "TV.Leste.br",
+      "display_name": "TV Leste",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Liberal.br",
+      "display_name": "TV Liberal",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Manaira.br",
+      "display_name": "TV Manaíra",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Maranata.br",
+      "display_name": "TV Maranata",
+      "categoria": "Religioso",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Maringa.br",
+      "display_name": "TV Maringá",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Metropolitana.br",
+      "display_name": "TV Metropolitana",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Mirante.br",
+      "display_name": "TV Mirante",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Morena.br",
+      "display_name": "TV Morena",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Osasco.br",
+      "display_name": "TV Osasco",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Pai.Eterno.br",
+      "display_name": "TV Pai Eterno",
+      "categoria": "Religioso",
+      "fontes": [
+        "claro",
+        "clarotvmais",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Pajucara.br",
+      "display_name": "TV Pajuçara",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Pampa.br",
+      "display_name": "TV Pampa",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Pampa.Sul.br",
+      "display_name": "TV Pampa Sul",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Paranaiba.br",
+      "display_name": "TV Paranaíba",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Ponta.Negra.br",
+      "display_name": "TV Ponta Negra",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Ponta.Verde.br",
+      "display_name": "TV Ponta Verde",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Ra.Tim.Bum.br",
+      "display_name": "TV Rá Tim Bum",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Rede.Mais.Varginha.br",
+      "display_name": "TV Rede Mais Varginha",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Rio.Sul.br",
+      "display_name": "TV Rio Sul",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Roraima.br",
+      "display_name": "TV Roraima",
+      "categoria": "Aberta",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Senado.br",
+      "display_name": "TV Senado",
+      "categoria": "Legislativo",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV.Sergipe.br",
+      "display_name": "TV Sergipe",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Serra.Dourada.br",
+      "display_name": "TV Serra Dourada",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Sorocaba.br",
+      "display_name": "TV Sorocaba",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Sucesso.br",
+      "display_name": "TV Sucesso",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Tambau.br",
+      "display_name": "TV Tambaú",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Taroba.br",
+      "display_name": "TV Tarobá",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Taroba.Cascavel.br",
+      "display_name": "TV Tarobá Cascavel",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.TEM.Bauru.br",
+      "display_name": "TV TEM Bauru",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.TEM.Itapetininga.br",
+      "display_name": "TV TEM Itapetininga",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.TEM.Sao.Jose.do.Rio.Preto.br",
+      "display_name": "TV TEM São José do Rio Preto",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.TEM.Sorocaba.br",
+      "display_name": "TV TEM Sorocaba",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Thathi.br",
+      "display_name": "TV Thathi",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Tibagi.br",
+      "display_name": "TV Tibagi",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Tribuna.br",
+      "display_name": "TV Tribuna",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Tribuna.Santos.br",
+      "display_name": "TV Tribuna Santos",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Tropical.br",
+      "display_name": "TV Tropical",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Univap.br",
+      "display_name": "TV Univap",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Vanguarda.br",
+      "display_name": "TV Vanguarda",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Verdes.Mares.br",
+      "display_name": "TV Verdes Mares",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Vila.Real.br",
+      "display_name": "TV Vila Real",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Vitoria.br",
+      "display_name": "TV Vitória",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.Vitoriosa.br",
+      "display_name": "TV Vitoriosa",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TV.WA.br",
+      "display_name": "TV WA",
+      "categoria": "Aberta",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TV5Monde.br",
+      "display_name": "TV5Monde",
+      "categoria": "Internacional",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TVB.Band.br",
+      "display_name": "TVB Band",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TVB.Campinas.br",
+      "display_name": "TVB Campinas",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TVE.Internacional.br",
+      "display_name": "TVE Internacional",
+      "categoria": "Internacional",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "TVR.Regional.br",
+      "display_name": "TVR Regional",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "TVT.br",
+      "display_name": "TVT",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Ulbra.TV.br",
+      "display_name": "Ulbra TV",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Universal.br",
+      "display_name": "Universal",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Universal.Premiere.br",
+      "display_name": "Universal Premiere",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Universal.Reality.br",
+      "display_name": "Universal Reality",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais"
+      ]
+    },
+    {
+      "final_id": "Univesp.TV.br",
+      "display_name": "Univesp TV",
+      "categoria": "Educação",
+      "fontes": [
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "USA.br",
+      "display_name": "USA",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Venus.br",
+      "display_name": "Venus",
+      "categoria": "Adulto",
+      "fontes": [
+        "claro",
+        "BR1"
+      ]
+    },
+    {
+      "final_id": "VTV.SBT.br",
+      "display_name": "VTV SBT",
+      "categoria": "Aberta",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "Warner.br",
+      "display_name": "Warner",
+      "categoria": "Séries",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Woohoo.br",
+      "display_name": "Woohoo",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay",
+        "claro",
+        "clarotvmais",
+        "meuguia",
+        "BR1",
+        "BR2",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Woohoo.Surf.br",
+      "display_name": "Woohoo Surf",
+      "categoria": "Desporto",
+      "fontes": [
+        "vivoplay"
+      ]
+    },
+    {
+      "final_id": "XSports.br",
+      "display_name": "XSports",
+      "categoria": "FAST",
+      "fontes": [
+        "vivoplay",
+        "clarotvmais",
+        "Sky"
+      ]
+    },
+    {
+      "final_id": "Yupi.br",
+      "display_name": "Yupi",
+      "categoria": "Infantil",
+      "fontes": [
+        "vivoplay"
+      ]
+    }
+  ]
+}

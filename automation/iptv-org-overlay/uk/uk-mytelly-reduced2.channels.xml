@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="mytelly.co.uk" site_id="987/sky-witness-1" lang="en" xmltv_id="SkyWitness.uk@Plus1">Sky Witness +1</channel>
+  <channel site="mytelly.co.uk" site_id="2377/talk" lang="en" xmltv_id="TalkTV.uk@HD">Talk</channel>
+  <channel site="mytelly.co.uk" site_id="2466/thats-dance-freeview" lang="en" xmltv_id="ThatSDanceFreeview.uk@SD">That's Dance (Freeview)</channel>
+  <channel site="mytelly.co.uk" site_id="2467/thats-dance-mcr-and-sky" lang="en" xmltv_id="ThatSDanceMCRAndSky.uk@SD">That's Dance (MCR and Sky)</channel>
+  <channel site="mytelly.co.uk" site_id="2436/thats-fabulous-mcr" lang="en" xmltv_id="ThatSFabulousMCR.uk@SD">That's Fabulous MCR</channel>
+  <channel site="mytelly.co.uk" site_id="2434/thats-tv-mcr" lang="en" xmltv_id="ThatSTVMCR.uk@SD">That's TV MCR</channel>
+  <channel site="mytelly.co.uk" site_id="1545/tiny-pop-1" lang="en" xmltv_id="TinyPop.uk@Plus1">Tiny Pop +1</channel>
+  <channel site="mytelly.co.uk" site_id="2396/wildearth" lang="en" xmltv_id="WildEarth.uk@SD">WildEarth</channel>
+  </channels>

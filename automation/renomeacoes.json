@@ -1,0 +1,32 @@
+{
+ "RTP.Internacional.pt": {
+  "nome_exibicao": "RTP Mundo",
+  "nome_alternativo": "RTP Internacional",
+  "motivo": "RTP Internacional renomeado para RTP Mundo a 30 de Marco de 2026 com a nova identidade visual da RTP",
+  "logotipo_nos": "logos/nos/RTPMundo.pt.png colorido oficial 2026",
+  "logotipo_vodafone": "logos/vodafone/RTPMundo.pt.png preto e branco por conversao da tecnica corrigida a partir do oficial colorido"
+ },
+ "_regra_nos_sem_hd": {
+  "regra": "Nomes de exibicao NOS sem HD final e logotipos NOS sem HD desenhado, por regra",
+  "nomes": "sem_hd() em operadoras/build_operadoras.py, aplicada em recolhe_nos; identificadores mantidos",
+  "logotipos_sem_hd": [
+   "24Kitchen.pt.png",
+   "AMCEurope.pt.png",
+   "CanalHollywood.pt.png"
+  ],
+  "logotipos_metodo": "corte da etiqueta HD separavel e reenquadramento em caixa 488, ficheiros fixos em operadoras/logos-nos-corrigidos com prioridade em pacotes_logos.py",
+  "excepcao": "resolvida: CanalMacau.pt.png sem 高清 por regra"
+ },
+ "CanalMacau.pt": {
+  "nome_exibicao": "Canal Macau",
+  "identificador_mantido": "CanalMacau.pt",
+  "motivo": "Retirar também o significado HD (高清) do Canal Macau",
+  "logotipo_nos": "logos/nos/CanalMacau.pt.png sem 高清, cores oficiais, ficheiro fixo em operadoras/logos-nos-corrigidos"
+ },
+ "TDM.pt": {
+  "nome_exibicao": "Canal Macau",
+  "identificador_mantido": "TDM.pt",
+  "motivo": "mesmo canal TDM Macau no EPG principal; nome sem referencia a alta definicao",
+  "logotipo_vodafone": "logos/vodafone/TDM.pt.png ja sem 高清 (澳門 Macau), verificado sem alteracao"
+ }
+}

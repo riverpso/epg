@@ -1,0 +1,3563 @@
+{
+ "bell": {
+  "grelha": [
+   "Accessible Media Inc TV",
+   "AMI-télé",
+   "ICI Radio-Canada Télé",
+   "V",
+   "TVA",
+   "RDI - Réseau d'information",
+   "Télémag Québec",
+   "TV-5",
+   "UNIS TV",
+   "L'Assemblée nationale du Québec",
+   "La chaîne politique Canada",
+   "TFO",
+   "TVA - Ouest",
+   "ICI Radio-Canada Télé - Quebec",
+   "ICI Radio-Canada Télé Moncton",
+   "ICI Radio-Canada Télé Ottawa",
+   "ICI Radio-Canada Télé Vancouver",
+   "Stingray Hits!",
+   "SPalmarèsADISQ par Stingray",
+   "CTV - Montreal",
+   "CTV2 Ottawa",
+   "Global",
+   "Citytv Toronto",
+   "CBC - Montreal",
+   "OMNI 1",
+   "OMNI 2",
+   "TVO",
+   "CH Victoria Island",
+   "CHCH TV",
+   "CTV - St. John's",
+   "Vision TV",
+   "APTN - Winnipeg",
+   "NBC East",
+   "ABC East",
+   "CBS East",
+   "Fox East",
+   "PBS East",
+   "CTV North Bay",
+   "CTV Sault Ste. Marie",
+   "Global Montreal",
+   "Global Durham",
+   "Global Peterborough",
+   "Global Kingston",
+   "CTV - Vancouver",
+   "CTV2 Atlantic",
+   "CTV2 Vancouver Island",
+   "CBC - Halifax",
+   "CBC - Ottawa",
+   "CBC Winnipeg",
+   "CBC - Calgary",
+   "CBC - Vancouver",
+   "CBC Edmonton",
+   "Global - Halifax",
+   "Global - Vancouver",
+   "Citytv Vancouver",
+   "NBC Seattle",
+   "ABC Seattle",
+   "CBS Seattle",
+   "Fox Seattle",
+   "PBS Seattle",
+   "Peachtree TV",
+   "WGN - Chicago",
+   "WSBK",
+   "WPIX - New York",
+   "KTLA - Los Angeles",
+   "FX",
+   "FXX",
+   "Adult Swim",
+   "Lifetime",
+   "Documentary Channel",
+   "Silver Screen Classics",
+   "Turner Classic Movies",
+   "AMC",
+   "MovieTime",
+   "TSN/TSN EXTRA",
+   "TSN2",
+   "Rogers Sportsnet - Ontario",
+   "Rogers Sportsnet East",
+   "Rogers Sportsnet - Pacific",
+   "Rogers Sportsnet - West",
+   "Rogers Sportsnet One",
+   "Sportsnet 360",
+   "Outdoor Lifestyle Network",
+   "ESPN Classic Canada",
+   "MAVTV Canada",
+   "NBA TV Canada",
+   "The Golf Channel",
+   "Sportsman Canada",
+   "The Fight Network",
+   "Wild Pursuit Network",
+   "NFL Network",
+   "CNN",
+   "CTV News Channel",
+   "CBC News Network",
+   "CP24",
+   "BNN Bloomberg",
+   "The Weather Network",
+   "Fox News",
+   "Headline News",
+   "CNBC",
+   "BBC World News",
+   "CNN International",
+   "CPAC - Cable Public Affairs Channel",
+   "Ontario Legislative Assembly",
+   "Discovery Channel",
+   "TLC - The Learning Channel",
+   "History Television",
+   "Discovery Science",
+   "National Geographic",
+   "Animal Planet",
+   "OWN Canada",
+   "T + E",
+   "Investigation Discovery",
+   "BookTelevision",
+   "Family Jr.",
+   "YTV - East",
+   "YTV - West",
+   "Teletoon - East",
+   "Teletoon - West",
+   "Family Channel - East",
+   "Family - West",
+   "Nickelodeon",
+   "Treehouse",
+   "CHRGD",
+   "ABC Spark",
+   "Toon-A-Vision",
+   "Cartoon Network",
+   "MuchMusic",
+   "A.Side TV",
+   "MTV",
+   "Razer",
+   "CMT - Country Music Television",
+   "BET",
+   "Stingray Retro",
+   "Stingray Vibe",
+   "Stingray Loud",
+   "Stingray Country",
+   "HGTV Canada",
+   "Slice",
+   "W Network",
+   "Food Network Canada",
+   "Fashion Television Channel",
+   "ONE: Get Fit",
+   "Magnolia Network Canada",
+   "OUTtv",
+   "Cooking Channel Canada",
+   "TSC",
+   "A & E",
+   "Showcase - East",
+   "DTOUR",
+   "CTV Life Channel",
+   "CTV Drama Channel",
+   "E! Entertainment Television",
+   "CTV Comedy Channel - East",
+   "CTV Comedy Channel - West",
+   "CTV Sci-Fi Channel",
+   "The Paramount Network",
+   "History 2",
+   "American Heroes Channel",
+   "Daystar Canada",
+   "EWTN (Eternal Word Television Network)",
+   "BBC Canada",
+   "Dejaview",
+   "Crime + Investigation",
+   "Game Show Network",
+   "Makeful",
+   "Cottage Life",
+   "YES Burlington (CITS-TV)",
+   "Salt & Light",
+   "CCTV-9 Documentary",
+   "CCTV-News (English)",
+   "Mediaset Italia",
+   "TLN+",
+   "Telelatino",
+   "Jewish Life TV",
+   "Météo Média",
+   "Meteo Media",
+   "CTV Halifax",
+   "CTV2 East",
+   "Discovery Velocity",
+   "MSNBC",
+   "Disney Junior English",
+   "Disney XD",
+   "Disney Channel",
+   "The Smithsonian Channel",
+   "HIFI",
+   "Love Nature",
+   "BBC Earth",
+   "HD Aquarium Channel",
+   "Sportsnet 4K",
+   "Sportsnet ONE 4K",
+   "TSN2 4K",
+   "TSN 4K",
+   "TSN1",
+   "Canal M, Ia radio de Vues & Voix",
+   "Météo Média-Quebec City",
+   "RDS - Réseau des sports",
+   "RDS2",
+   "TVA Sports",
+   "TVA Sports 2",
+   "France 24",
+   "Le Canal Nouvelles",
+   "EuroNews en francais",
+   "Addik TV",
+   "Ztélé",
+   "Series Plus",
+   "Évasion",
+   "RDS INFO",
+   "Historia",
+   "Canal D",
+   "Explora",
+   "Investigation (French)",
+   "Elle Fictions",
+   "MAX",
+   "ARTV",
+   "Casa",
+   "Zeste",
+   "Canal Vie",
+   "Moi&Cie",
+   "Prise 2",
+   "Télé-Québec",
+   "Savoir média (CFTU-TV)",
+   "Vrak.tv",
+   "Télémagino",
+   "Yoopa",
+   "Télétoon (French)",
+   "La chaine Disney",
+   "MGG TV",
+   "STUDIOCANAL",
+   "cinépop",
+   "Natyf TV",
+   "Stingray Classica",
+   "MyTV Buffalo (WNYO-TV)",
+   "CBS Sports Network",
+   "Fox Sports Racing",
+   "Leafs TV",
+   "GAME+",
+   "Al Jazeera English",
+   "Nat Geo Wild",
+   "Ride TV",
+   "CCTV-Français",
+   "LCN",
+   "Planete+",
+   "Mezzo Live",
+   "Saisons",
+   "Stingray Naturescape",
+   "REV TV Canada",
+   "Wild TV",
+   "G4 Tech TV",
+   "IFC",
+   "Sundance",
+   "AUX TV",
+   "FYI",
+   "Gusto",
+   "Comedy Gold",
+   "Musique Plus",
+   "Win Caribbean Radio",
+   "Hello FM",
+   "Vanakkam FM",
+   "Prime Asia Classic Radio",
+   "Prime Asia Hindi Radio",
+   "Prime Asia Punjabi Radio",
+   "Prime Asian Sports Radio",
+   "Polskie Radio 1",
+   "Polskie Radio 3",
+   "Radio Herz",
+   "CIRV (Portuguese Audio)",
+   "RDPi Radio Portugal International",
+   "CPWA FM Portuguese Radio Toronto",
+   "CHTO AM 1690 Greek Radio",
+   "Aboriginal Voices Radio",
+   "Université de Montréal Campus Radio",
+   "McGill Universtiy Campus Radio",
+   "Concordia University Campus Radio",
+   "CHYZ 94.3 Université Laval (CHYZ-FM)",
+   "CBC Radio One English",
+   "CBC Music",
+   "CBLA Radio",
+   "TSN Radio",
+   "Radio VM",
+   "Radio-Montréal",
+   "Radio Centre-Ville",
+   "Community Radio Service (FM 101.9 Châteauguay)",
+   "Community Radio Service (FM 103.3 Longueuil)",
+   "Kahnawake Native Programming",
+   "CHOQ Radio",
+   "KUOW Public Radio Seattle",
+   "CIUT Radio",
+   "RFI",
+   "VIBE 105.5FM (CHRY-FM)",
+   "TSN Radio 1290 Winnipeg (CFRW-AM)",
+   "TSN Radio 990 Montreal (CKGM-AM)"
+  ],
+  "mapa": {
+   "Accessible Media Inc TV": "Accessible.Media.Inc..ca2",
+   "AMI-télé": "AMI-télé.ca2",
+   "ICI Radio-Canada Télé": "ICI.Tele.ca2",
+   "V": "Noovo.ca2",
+   "TVA": "CFTM.Montréal.ca2",
+   "RDI - Réseau d'information": "ICI.RDI.HD.ca2",
+   "TV-5": "TV.5.Québec.Canada.HD.ca2",
+   "UNIS TV": "Unis.TV.ca2",
+   "L'Assemblée nationale du Québec": "ASSEMBLÉE.NATIONALE.(CF.Cable.TV).ca2",
+   "La chaîne politique Canada": "Cable.Public.Affairs.Channel.HD.ca2",
+   "TFO": "TFO.ca2",
+   "TVA - Ouest": "TVA.(Pacific).ca2",
+   "ICI Radio-Canada Télé - Quebec": "CBVT.ca2",
+   "ICI Radio-Canada Télé Moncton": "CBAFT.ca2",
+   "ICI Radio-Canada Télé Ottawa": "CBOFT-DT.ca2",
+   "ICI Radio-Canada Télé Vancouver": "CBUFT.ca2",
+   "Stingray Hits!": "Stingray.Hits!.ca2",
+   "SPalmarèsADISQ par Stingray": "PalmarèsADISQ.par.Stingray.ca2",
+   "CTV - Montreal": "CFCF.ca2",
+   "CTV2 Ottawa": "CTV.Two.-.Ottawa.ca2",
+   "Global": "Global.Toronto.ca2",
+   "Citytv Toronto": "Citytv.Toronto.HD.ca2",
+   "CBC - Montreal": "CBMT.-.CBC.Montreal.ca2",
+   "OMNI 1": "OMNI1.ca2",
+   "OMNI 2": "OMNI2.ca2",
+   "TVO": "TVO.ca2",
+   "CH Victoria Island": "CH.Vancouver.Island.ca2",
+   "CHCH TV": "CHCH-DT.ca2",
+   "CTV - St. John's": "NTV.ca2",
+   "Vision TV": "Vision.TV.ca2",
+   "APTN - Winnipeg": "Aboriginal.Peoples.Television.Network.HD.ca2",
+   "NBC East": "NBC.us",
+   "ABC East": "ABC.us",
+   "CBS East": "CBS.us",
+   "Fox East": "WNYW51.us",
+   "PBS East": "PBS.us",
+   "CTV North Bay": "MCTV/CTV.North.Bay.ca2",
+   "CTV Sault Ste. Marie": "MCTV/CTV.Sault.Ste..Marie.ca2",
+   "Global Montreal": "Global.Montreal.ca2",
+   "Global Durham": "Global.Durham.ca2",
+   "Global Peterborough": "CHEX.ca2",
+   "Global Kingston": "CKWS.ca2",
+   "CTV - Vancouver": "CTV.Vancouver.HD.ca2",
+   "CTV2 Atlantic": "CTV.Two.-.Atlantic.ca2",
+   "CTV2 Vancouver Island": "CTV.Two.-.Vancouver/Victoria.ca2",
+   "CBC - Halifax": "CBC.Halifax.ca2",
+   "CBC - Ottawa": "CBC.Ottawa.ca2",
+   "CBC Winnipeg": "CBC.Winnipeg.ca2",
+   "CBC - Calgary": "CBC.Calgary.ca2",
+   "CBC - Vancouver": "CBC.Vancouver.ca2",
+   "CBC Edmonton": "CBC.Edmonton.HD.ca2",
+   "Global - Halifax": "Global.Maritimes.ca2",
+   "Global - Vancouver": "Global.BC.ca2",
+   "Citytv Vancouver": "Citytv.Vancouver.ca2",
+   "NBC Seattle": "KING.us",
+   "ABC Seattle": "KOMO.us",
+   "CBS Seattle": "KIRO.us",
+   "Fox Seattle": "KCPQ131.us",
+   "PBS Seattle": "KCTSTV91.us",
+   "Peachtree TV": "WPCH.Cable.HD.ca2",
+   "WGN - Chicago": "WGN.(Chicago).ca2",
+   "WSBK": "WSBK-DT.ca2",
+   "WPIX - New York": "WPIX.ca2",
+   "KTLA - Los Angeles": "KTLA.ca2",
+   "FX": "FX.HD.ca2",
+   "FXX": "FXX.Canada.ca2",
+   "Adult Swim": "Adult.Swim.ca2",
+   "Lifetime": "Lifetime.(Canada).ca2",
+   "Documentary Channel": "documentary.HD.ca2",
+   "Silver Screen Classics": "Silver.Screen.Classics.ca2",
+   "Turner Classic Movies": "Turner.Classic.Movies.Canada.HD.ca2",
+   "AMC": "AMC.Canada.HD.ca2",
+   "MovieTime": "MovieTime.ca2",
+   "TSN/TSN EXTRA": "TSN.1.ca2",
+   "TSN2": "TSN.2.ca2",
+   "Rogers Sportsnet - Ontario": "Sportsnet.Ontario.HD.ca2",
+   "Rogers Sportsnet East": "Sportsnet.East.ca2",
+   "Rogers Sportsnet - Pacific": "Sportsnet.(Pacific).ca2",
+   "Rogers Sportsnet - West": "Sportsnet.West.HD.ca2",
+   "Rogers Sportsnet One": "Sportsnet.One.ca2",
+   "Sportsnet 360": "Sportsnet.360.HD.ca2",
+   "Outdoor Lifestyle Network": "WILD.TV.ca2",
+   "NBA TV Canada": "NBA.TV.Canada.HD.ca2",
+   "The Golf Channel": "Golf.Channel.ca2",
+   "Sportsman Canada": "Sportsman.Channel.ca2",
+   "The Fight Network": "The.Fight.Network.ca2",
+   "Wild Pursuit Network": "WILD.TV.ca2",
+   "NFL Network": "NFL.Network.ALT.-.Canadian.Feed.ca2",
+   "CNN": "Cable.News.Network.ca2",
+   "CTV News Channel": "CTV.News.Channel.ca2",
+   "CBC News Network": "CBC.News.Network.ca2",
+   "CP24": "Cable.Pulse.24.(CP24).HD.ca2",
+   "BNN Bloomberg": "BNN.Bloomberg.ca2",
+   "The Weather Network": "The.Weather.Network.Canada.HD.ca2",
+   "Fox News": "Fox.News.Channel.ca2",
+   "Headline News": "HLN.ca2",
+   "CNBC": "CNBC.Canadian.Feed.ca2",
+   "BBC World News": "BBC.News.(North.America).ca2",
+   "CNN International": "CNN.International.ca2",
+   "CPAC - Cable Public Affairs Channel": "Cable.Public.Affairs.Channel.HD.ca2",
+   "Ontario Legislative Assembly": "Ontario.Legislature.HD.ca2",
+   "Discovery Channel": "Discovery.Channel.ca2",
+   "TLC - The Learning Channel": "The.Learning.Channel.Canada.ca2",
+   "History Television": "History.ca2",
+   "Discovery Science": "Discovery.Science.uk",
+   "National Geographic": "National.Geographic.(Canada).ca2",
+   "Animal Planet": "Animal.Planet.us",
+   "OWN Canada": "OWN.us",
+   "T + E": "T+E.ca2",
+   "Investigation Discovery": "Investigation.Discovery.ca2",
+   "YTV - East": "YTV.ca2",
+   "YTV - West": "YTVP.ca2",
+   "Teletoon - East": "Cartoon.Network.Canada.ca2",
+   "Teletoon - West": "Cartoon.Network.Canada.(Pacific).ca2",
+   "Nickelodeon": "Nickelodeon.us",
+   "Treehouse": "Treehouse.ca2",
+   "Toon-A-Vision": "Toon-A-Vision.ca2",
+   "Cartoon Network": "Cartoon.Network.Canada.ca2",
+   "MuchMusic": "Much.Music.HD.ca2",
+   "MTV": "MTV.us",
+   "CMT - Country Music Television": "Country.Music.Television.(CMT).ca2",
+   "BET": "BET.us",
+   "Stingray Retro": "Stingray.RETRO.ca2",
+   "Stingray Vibe": "Stingray.VIBE.ca2",
+   "Stingray Loud": "Stingray.LOUD.ca2",
+   "Stingray Country": "Stingray.Country.ca2",
+   "HGTV Canada": "Home.and.Garden.Television.ca2",
+   "Slice": "SLICE.ca2",
+   "W Network": "W.Network.ca2",
+   "Food Network Canada": "Food.Network.ca2",
+   "Fashion Television Channel": "Fashion.TV.fr",
+   "ONE: Get Fit": "ONETV.ca2",
+   "Magnolia Network Canada": "Magnolia.Network.ca2",
+   "OUTtv": "OUTtv.ca2",
+   "Cooking Channel Canada": "Cooking.Channel.us",
+   "TSC": "TSC.ca2",
+   "A & E": "A.and.E.Canada.HD.ca2",
+   "Showcase - East": "Showcase.Canada.HD.ca2",
+   "DTOUR": "DTOUR.ca2",
+   "CTV Life Channel": "CTV.LIFE.CHANNEL.ca2",
+   "CTV Drama Channel": "CTV.DRAMA.CHANNEL.ca2",
+   "E! Entertainment Television": "E!.Entertainment.Television.Canada.ca2",
+   "CTV Comedy Channel - East": "CTV.COMEDY.CHANNEL.ca2",
+   "CTV Comedy Channel - West": "CTV.COMEDY.CHANNEL.WEST.ca2",
+   "CTV Sci-Fi Channel": "CTV.SCI-FI.CHANNEL.HD.ca2",
+   "The Paramount Network": "Paramount.Network.us",
+   "History 2": "HISTORY.2.ca2",
+   "American Heroes Channel": "American.Heroes.Channel.-.Canada.ca2",
+   "Daystar Canada": "Daystar.Canada.ca2",
+   "EWTN (Eternal Word Television Network)": "EWTNC.(EWTN.-.Canadian.Feed).ca2",
+   "Dejaview": "Deja.View.ca2",
+   "Crime + Investigation": "Crime.Plus.Investigation.SD.ca2",
+   "Game Show Network": "Game.Show.Network.ca2",
+   "Makeful": "Makeful.TV.SD.ca2",
+   "Cottage Life": "Cottage.Life.ca2",
+   "YES Burlington (CITS-TV)": "YesTV.ca2",
+   "CCTV-9 Documentary": "CGTN.pt",
+   "CCTV-News (English)": "CGTN.pt",
+   "Mediaset Italia": "Mediaset.Italia.Canada.ca2",
+   "Telelatino": "Telelatino.Network.ca2",
+   "Jewish Life TV": "Jewish.Life.TV.us",
+   "Météo Média": "MétéoMédia.(MM).HD.ca2",
+   "Meteo Media": "MétéoMédia.(MM).HD.ca2",
+   "CTV Halifax": "CTV.Halifax.ca2",
+   "CTV2 East": "CTV.Two.-.Toronto.ca2",
+   "Discovery Velocity": "MotorTrend.us",
+   "MSNBC": "MSNBC.Canada,.Caribbean.and.International.HD.ca2",
+   "Disney Junior English": "Disney.Junior.us",
+   "Disney XD": "Disney.XD.us",
+   "Disney Channel": "Disney.Channel.us",
+   "The Smithsonian Channel": "Smithsonian.Channel.ca2",
+   "Love Nature": "Love.Nature.ca2",
+   "BBC Earth": "BBC.Earth.ca2",
+   "Sportsnet 4K": "Sportsnet.Ontario.HD.ca2",
+   "Sportsnet ONE 4K": "Sportsnet.One.ca2",
+   "TSN2 4K": "TSN.2.ca2",
+   "TSN 4K": "TSN.1.ca2",
+   "TSN1": "TSN.1.ca2",
+   "Météo Média-Quebec City": "MétéoMédia.(MM).HD.ca2",
+   "RDS - Réseau des sports": "Réseau.des.Sports.(RDS).ca2",
+   "RDS2": "RDS2.ca2",
+   "TVA Sports": "TVA.Sports.HD.ca2",
+   "TVA Sports 2": "TVA.Sports.2.HD.ca2",
+   "France 24": "France.24.us",
+   "Le Canal Nouvelles": "Le.Canal.Nouvelles.TVA.ca2",
+   "EuroNews en francais": "Euronews.fr",
+   "Addik TV": "ADDIK.ca2",
+   "Ztélé": "Z.ca2",
+   "Series Plus": "Canal.Séries.Plus.HD.ca2",
+   "Évasion": "Évasion.HD.ca2",
+   "RDS INFO": "Réseau.des.Sports.Info.ca2",
+   "Historia": "Historia.HD.ca2",
+   "Canal D": "Canal.D.ca2",
+   "Explora": "ICI.Explora.HD.ca2",
+   "Investigation (French)": "Investigation.HD.ca2",
+   "Elle Fictions": "ELLE.FICTIONS.HD.ca2",
+   "MAX": "Max.ca2",
+   "ARTV": "ICI.ARTV.Canada.ca2",
+   "Casa": "CASA.HD.ca2",
+   "Zeste": "Zeste.ca2",
+   "Canal Vie": "Le.Canal.Vie.ca2",
+   "Prise 2": "Prise.2.ca2",
+   "Télé-Québec": "CIVM.ca2",
+   "Savoir média (CFTU-TV)": "Savoir.média.ca2",
+   "Télétoon (French)": "Cartoon.Network.Canada.ca2",
+   "La chaine Disney": "Disney.Channel.Canada.ca2",
+   "MGG TV": "MGG.TV.fr",
+   "cinépop": "CinéPop.ca2",
+   "Natyf TV": "Natyf.TV.ca2",
+   "MyTV Buffalo (WNYO-TV)": "WNYO.us",
+   "CBS Sports Network": "CBS.Sports.Network.us",
+   "Fox Sports Racing": "Fox.Sports.Racing.ca2",
+   "GAME+": "GameTV.Canada.ca2",
+   "Al Jazeera English": "Al.Jazeera.English.ca2",
+   "Nat Geo Wild": "National.Geographic.Wild.Canada.HD.ca2",
+   "CCTV-Français": "CGTN-Français.fr",
+   "LCN": "Le.Canal.Nouvelles.TVA.ca2",
+   "Mezzo Live": "Mezzo.Live.HD.fr",
+   "REV TV Canada": "REV.TV.Canada.ca2",
+   "Wild TV": "WILD.TV.ca2",
+   "IFC": "IFC.us",
+   "Sundance": "Sundance.TV.us",
+   "FYI": "FYI.us"
+  },
+  "em_falta": [
+   {
+    "nome": "Télémag Québec",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ESPN Classic Canada",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "MAVTV Canada",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "BookTelevision",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Family Jr.",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Family Channel - East",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Family - West",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "CHRGD",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ABC Spark",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "A.Side TV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Razer",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "BBC Canada",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Salt & Light",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "TLN+",
+    "razao": "sem grelha datada própria no ficheiro reconstruído (só o TLN principal tem programas)"
+   },
+   {
+    "nome": "HIFI",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "HD Aquarium Channel",
+    "razao": "canal estático/de serviço sem grelha editorial datada"
+   },
+   {
+    "nome": "Canal M, Ia radio de Vues & Voix",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Moi&Cie",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Vrak.tv",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Télémagino",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Yoopa",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "STUDIOCANAL",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Stingray Classica",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Leafs TV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Ride TV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Planete+",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Saisons",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Stingray Naturescape",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "G4 Tech TV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "AUX TV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Gusto",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Comedy Gold",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Musique Plus",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Win Caribbean Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Hello FM",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Vanakkam FM",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Prime Asia Classic Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Prime Asia Hindi Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Prime Asia Punjabi Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Prime Asian Sports Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Polskie Radio 1",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Polskie Radio 3",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Radio Herz",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "CIRV (Portuguese Audio)",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "RDPi Radio Portugal International",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "CPWA FM Portuguese Radio Toronto",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "CHTO AM 1690 Greek Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Aboriginal Voices Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Université de Montréal Campus Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "McGill Universtiy Campus Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Concordia University Campus Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "CHYZ 94.3 Université Laval (CHYZ-FM)",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "CBC Radio One English",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "CBC Music",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "CBLA Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "TSN Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Radio VM",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Radio-Montréal",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Radio Centre-Ville",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Community Radio Service (FM 101.9 Châteauguay)",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Community Radio Service (FM 103.3 Longueuil)",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "Kahnawake Native Programming",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "CHOQ Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "KUOW Public Radio Seattle",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "CIUT Radio",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "RFI",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "VIBE 105.5FM (CHRY-FM)",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "TSN Radio 1290 Winnipeg (CFRW-AM)",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "TSN Radio 990 Montreal (CKGM-AM)",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   }
+  ]
+ },
+ "rogers": {
+  "grelha": [
+   "A&E",
+   "AAJ TAK",
+   "Aapka Colors",
+   "ABC Seattle (KOMO)",
+   "ABP News",
+   "ABP Sanjha",
+   "Abu Dhabi TV",
+   "ACC Digital Network",
+   "ACL Cornhole TV",
+   "ADDIK",
+   "Adult Swim",
+   "AFROGLOBAL Television",
+   "Al Arabi 1",
+   "Al Arabi 2",
+   "Al Arabiya",
+   "Al Hadath News",
+   "Al Hayah Drama",
+   "Al Hayah Series",
+   "Al Jadeed",
+   "Al Jazeera English",
+   "All TV",
+   "All TV K (Korean)",
+   "Al Mashhad",
+   "Alpha Sat",
+   "AMC",
+   "America's Test Kitchen",
+   "American Heroes Channel",
+   "American Pickers",
+   "AMI-audio (East)",
+   "AMI-Tele",
+   "AMI-tv (East)",
+   "ANC (Filipino)",
+   "Antiques Road Trip",
+   "APTN",
+   "APTN Languages",
+   "Aquarium Channel",
+   "ART Aflam 1",
+   "ART Aflam 2",
+   "ART Cable (Arabic)",
+   "ART Hekayat 1",
+   "ART Hekayat 2",
+   "ARY Digital USA",
+   "ARY Musik",
+   "ARY News",
+   "ARY QTV",
+   "Ary ZAUQ Canada",
+   "Asharq News",
+   "ATN &TV",
+   "ATN Aastha TV",
+   "ATN Alpha Punjabi",
+   "ATN B4U Music",
+   "ATN B4U Plus",
+   "ATN Bangla",
+   "ATN Bangla Canada",
+   "ATN Colors Bangla",
+   "ATN Colors Marathi",
+   "ATN Colors Rishtey",
+   "ATN DD Bharati",
+   "ATN DD India",
+   "ATN DD News",
+   "ATN Food Food",
+   "ATN Gujarati",
+   "ATN Jaya TV",
+   "ATN Life",
+   "ATN Max2",
+   "ATN Movies",
+   "ATN Music Channel",
+   "ATN News",
+   "ATN News 18",
+   "ATN PM One",
+   "ATN Punjabi",
+   "ATN Punjabi 5",
+   "ATN Punjabi News",
+   "ATN Punjabi Plus",
+   "ATN Punjabi TV",
+   "ATN Sony Aath",
+   "ATN Sony Pal",
+   "ATN Sony YAY!",
+   "ATN Sports",
+   "ATN Star Plus",
+   "ATN SVBC",
+   "ATN Tamil Plus",
+   "ATN Times Now",
+   "ATN Urdu",
+   "ATN Vijay Super",
+   "ATN Zee Punjabi",
+   "ATN Zoom",
+   "AXS TV Canada",
+   "Azteca Internacional",
+   "B4U Movies",
+   "B4U Music USA",
+   "Banijay channel (Deal or No Deal)",
+   "Bark TV",
+   "BBC Arabic",
+   "BBC Earth",
+   "BBC First",
+   "BBC News",
+   "Beijing TV",
+   "beIN Sports",
+   "beIN Sports En Español",
+   "Bein Sports Extra",
+   "Bell 4K Live Sports",
+   "Benfica TV",
+   "Big 12 Studios",
+   "Big Ten Network (BTN)",
+   "Billiard TV",
+   "Bizaar",
+   "BNN Bloomberg",
+   "Boomerang Network",
+   "Bravo",
+   "Cable Pulse 24 (CP24)",
+   "Canal D",
+   "Canal de las Estrellas",
+   "Canal Vie",
+   "CARACOL INTERNATIONAL",
+   "Caracol TV Internacional",
+   "Cartoon Network HD - (EAST)",
+   "Cartoon Network HD - (WEST)",
+   "CASA",
+   "CBC Calgary (CBRT)",
+   "CBC Halifax (CBHT)",
+   "CBC News Network",
+   "CBC St. John's",
+   "CBC Toronto (CBLT)",
+   "CBC Vancouver (CBUT)",
+   "CBC Winnipeg (CBWT)",
+   "CBS Seattle (KIRO)",
+   "CCTV",
+   "CCTV-4",
+   "CCTV Entertainment",
+   "CFJP-DT",
+   "CFTM-DT",
+   "CGTN-News",
+   "Channel 299",
+   "Channel I",
+   "Channel I Bangla",
+   "Channel Punjabi",
+   "Channel Y",
+   "CHCH Hamilton",
+   "CHNB-DT",
+   "Cima",
+   "Cinelatino Rogers",
+   "Cinema One",
+   "Circle Country",
+   "CityNews 24/7 East",
+   "Citytv Calgary (CKAL)",
+   "Citytv Montreal (CJNT)",
+   "Citytv Toronto (CITY)",
+   "Citytv Vancouver (CKVU)",
+   "Citytv Winnipeg (CHMI)",
+   "CIVM-DT",
+   "CKCO-DT",
+   "CMC TV",
+   "CMT",
+   "CNBC",
+   "CNN Canada",
+   "CNN International",
+   "CNTV",
+   "Commercial Sports 1",
+   "Commercial Sports 2",
+   "Commonwealth Broadcasting Network (CBN)",
+   "Cook's Country Channel",
+   "Cottage Life",
+   "Cowboy Channel",
+   "CPAC",
+   "CPAC (French)",
+   "Crave 1E",
+   "Crave 2E",
+   "Crave 3E",
+   "Crave 4E",
+   "Cricket Plus",
+   "Crime + Investigation",
+   "CTV2 Atlantic (ASN)",
+   "CTV2 Vancouver Island (CIVI)",
+   "CTV BC",
+   "CTV Calgary (CFCN)",
+   "CTV Comedy Channel (East)",
+   "CTV Comedy Channel (West)",
+   "CTV Drama Channel",
+   "CTV Halifax (CJCH)",
+   "CTV Life Channel",
+   "CTV Nature",
+   "CTV News Channel",
+   "CTV Sci-Fi Channel",
+   "CTV Speed",
+   "CTV Toronto (CFTO)",
+   "CTV Two - Toronto",
+   "CTV Wild",
+   "CTV Winnipeg (CKY)",
+   "Current Time (Russian)",
+   "Daystar",
+   "Death Valley Days",
+   "DejaView",
+   "Desi Channel",
+   "Discovery",
+   "Discovery Turbo",
+   "Disney Channel (East)",
+   "DMC",
+   "DMC Drama",
+   "Dog Whisperer",
+   "Dragon TV",
+   "DTOUR",
+   "Duplicate Rogers Super Sports Pack HD 20",
+   "DW",
+   "E!",
+   "Earth Day 365",
+   "Elle Fictions",
+   "ERT World",
+   "ET Now",
+   "euronews",
+   "Evasion",
+   "EWTN",
+   "Fail Army",
+   "Fairchild (West)",
+   "Fairchild East",
+   "Fairchild TV 2",
+   "Faith TV",
+   "Fight Network",
+   "Filipino TV",
+   "FilmRise Classic TV Canada",
+   "Fireplace Channel",
+   "First National",
+   "Flavour Network",
+   "Food Network",
+   "Forensic Files",
+   "Fox Business Network",
+   "FOX News",
+   "Fox Sports Racing",
+   "FPTV-SICi",
+   "France 24",
+   "France 24 - FR",
+   "Frissons TV",
+   "Fujian Straits TV",
+   "Future Television - Skyvista",
+   "FX",
+   "FXX",
+   "Game+",
+   "Game Show Network (GSN)",
+   "Game TV",
+   "GEO TV",
+   "German Kino Plus",
+   "Global Calgary (CICT)",
+   "GLOBAL DURHAM",
+   "Global Toronto (CIII)",
+   "Global Vancouver (CHAN)",
+   "Globo TV Internacional",
+   "GMA Life TV",
+   "GMA News TV",
+   "GMA Pinoy TV",
+   "GOAL",
+   "Golf Channel",
+   "Greek Cinema",
+   "Greek Music Channel",
+   "GRT GBA Satellite TV",
+   "Gurkibani",
+   "Gusto TV",
+   "HBO 1 (East)",
+   "HBO 2 (West)",
+   "HGTV",
+   "Historia",
+   "History (East)",
+   "History 2",
+   "HLN",
+   "Holiday HQ",
+   "Hollywood Suite 70s+",
+   "Hollywood Suite 80s & 90s",
+   "Hollywood Suite 2000s",
+   "Hollywood Suite 2010s+",
+   "Home Network",
+   "House Design TV",
+   "HPItv",
+   "HPItv Canada",
+   "HPItv International",
+   "HPItv West",
+   "HRT International",
+   "Hum News",
+   "Hum TV",
+   "Hunan TV",
+   "i24 News",
+   "i24 News English",
+   "ici ARTV",
+   "ICI Explora",
+   "ICI RDI",
+   "ICI Tele Ontario (CBLFT)",
+   "ID",
+   "India Today",
+   "Israel+",
+   "Jiangsu International TV Channel",
+   "Joytv",
+   "Kapatid TV5",
+   "KCPQ-DT",
+   "Kiss Marry Kill",
+   "KTLA 5 CW Los Angeles",
+   "LBC",
+   "LBC International",
+   "Le Canal Nouvelles (LCN)",
+   "Lifetime",
+   "Love Nature",
+   "LS Times TV",
+   "M6 International",
+   "Magnolia Network",
+   "Makeful",
+   "Max",
+   "MBC 1",
+   "MBC Drama",
+   "MBC Iraq",
+   "MBC Kids",
+   "MBC MASR",
+   "Mediaset Italia",
+   "Mega Cosmos (US)",
+   "Melody Aflam",
+   "Melody Drama",
+   "Melody Hits",
+   "Merit TV Canada",
+   "MeteoMedia",
+   "Mexicanal",
+   "Mezzo Live",
+   "Miracle Channel",
+   "MLB Network",
+   "MOMO KIDS",
+   "MovieTime",
+   "MS NOW Canada, Caribbean and International",
+   "MTV India",
+   "MTV Lebanon",
+   "Much",
+   "Museum TV",
+   "Museum TV FR",
+   "myTV38 (WSBK Boston)",
+   "MyZen",
+   "MyZen TV",
+   "Nat Geo WILD",
+   "National Geographic",
+   "NatureScape by Stringray",
+   "NBA TV Canada",
+   "NBC Seattle (KING)",
+   "NDTV 24X7 Canada",
+   "NDTV Good Times",
+   "New Greek Television",
+   "News Only",
+   "New Tang Dynasty Canada",
+   "New Tang Dynasty Television (NTD)",
+   "NFL Network",
+   "NFL Sunday Ticket 11",
+   "NFL Sunday Ticket 12",
+   "NFL Sunday Ticket 13",
+   "NHK World TV",
+   "Nippon TV",
+   "Odyssey",
+   "OMNI.1 Toronto",
+   "OMNI2",
+   "OMNI BC",
+   "OMNI East",
+   "One",
+   "Only Music",
+   "Ontario Legislative Assembly",
+   "ON TV",
+   "OTV",
+   "Out TV",
+   "Oxygen True Crime",
+   "Paranormal",
+   "PBS Antique Roadshow",
+   "PBS Buffalo",
+   "PBS Detroit (WTVS)",
+   "PBS Seattle",
+   "PeopleTV",
+   "Pet Collective",
+   "Phoenix Television",
+   "Pitaara TV",
+   "Pix 11 (WPIX New York)",
+   "Planete",
+   "Power Nation",
+   "Prime Asia TV",
+   "Prise 2",
+   "Property Brothers",
+   "PTC Punjabi",
+   "PTC Punjabi TV",
+   "Punjjabi TV",
+   "Qello Concerts by Stingray",
+   "Rai Italia",
+   "RAI News 24",
+   "Rai Premium",
+   "RDS Blackout",
+   "Real Madrid TV",
+   "Record TV",
+   "REV TV Canada",
+   "Rewind",
+   "RFD",
+   "Rogers NFL Sunday Ticket 1",
+   "Rogers NFL Sunday Ticket 2",
+   "Rogers NFL Sunday Ticket 3",
+   "Rogers NFL Sunday Ticket 4",
+   "Rogers NFL Sunday Ticket 5",
+   "Rogers NFL Sunday Ticket 6",
+   "Rogers NFL Sunday Ticket 7",
+   "Rogers NFL Sunday Ticket 8",
+   "Rogers NFL Sunday Ticket 9",
+   "Rogers NFL Sunday Ticket 10",
+   "Rogers Super Sports Pack 19",
+   "Rogers Super Sports Pack 33",
+   "Rogers Super Sports Pack HD 11",
+   "Rogers Super Sports Pack HD 12",
+   "Rogers Super Sports Pack HD 13",
+   "Rogers Super Sports Pack HD 14",
+   "Rogers Super Sports Pack HD 15",
+   "Rogers Super Sports Pack HD 16",
+   "Rogers Super Sports Pack HD 17",
+   "Rogers Super Sports Pack HD 18",
+   "Rogers Super Sports Pack HD 21",
+   "Rogers Super Sports Pack HD 22",
+   "Rotana Cinema",
+   "Rotana Cinema+ US",
+   "Rotana Classic",
+   "Rotana Clip",
+   "Rotana Comedy",
+   "Rotana Drama",
+   "Rotana Khalijiah",
+   "Rotana Kids",
+   "Rotana Mousica",
+   "RTP MUNDO",
+   "RTVi",
+   "Réseau des Sports Info",
+   "SABTV",
+   "Saisons",
+   "Salt + Light",
+   "Sanjha TV",
+   "Savoir Media",
+   "Schlager TV",
+   "Series+",
+   "SET Asia",
+   "SET MAX",
+   "Showcase",
+   "SIC Noticias",
+   "Silver Screen Classics",
+   "Sky News Arabia",
+   "Slice",
+   "Smithsonian Channel",
+   "SNP1",
+   "SNP2",
+   "Sporting TV",
+   "Sportsman",
+   "Sportsnet",
+   "Sportsnet 360",
+   "Sportsnet East (Blackout)",
+   "Sportsnet One",
+   "Sportsnet Ontario",
+   "Sportsnet Pacific",
+   "Sportsnet Pay Per View 2",
+   "Sportsnet Plus",
+   "Sportsnet Plus 1",
+   "Sportsnet Plus 1 HDR",
+   "Sportsnet Plus 2",
+   "Sportsnet Plus 3",
+   "Sportsnet PPV",
+   "Sportsnet West",
+   "Sportsnet World",
+   "Sportsnet World Plus HD 1",
+   "Sportsnet World Plus HD 2",
+   "Sportsnet World Plus HD 3",
+   "Sportsnet World Plus HD 4",
+   "Sportsnews HDTV",
+   "SSTV",
+   "STARZ 1 (East)",
+   "STARZ 2 (East)",
+   "Stingray - Adult Alternative",
+   "Stingray - All Day Party",
+   "Stingray - Alternative",
+   "Stingray - Big Band",
+   "Stingray - Classic Masters",
+   "Stingray - Classic Rock",
+   "Stingray - Country Classics",
+   "Stingray - Dance Clubbin`",
+   "Stingray - Easy Listening",
+   "Stingray - Exitos del Momento",
+   "Stingray - Flashback the 70`s",
+   "Stingray - Franco Country",
+   "Stingray - Franco Retro",
+   "Stingray - Greatest Hits",
+   "Stingray - Hindi Gold",
+   "Stingray - Hip-Hop/R&B",
+   "Stingray - Hip Hop",
+   "Stingray - Hit List",
+   "Stingray - Hot Country",
+   "Stingray - Jukebox Oldies",
+   "Stingray - Le Palmares",
+   "Stingray - Nature",
+   "Stingray - Nostalgie",
+   "Stingray - Pop Adult",
+   "Stingray - Popular Classical",
+   "Stingray - Programmation Speciale",
+   "Stingray - Remember the 80`s",
+   "Stingray - Rock",
+   "Stingray - Special Programming",
+   "Stingray - The Blues",
+   "Stingray - The Chill Lounge",
+   "Stingray - The Spa",
+   "Stingray Classica",
+   "Stingray Classic R'n'B & Soul",
+   "Stingray Country",
+   "Stingray Festival",
+   "Stingray Hits",
+   "Stingray Holidayscapes",
+   "Stingray Jazz Classics",
+   "Stingray K-Pop",
+   "Stingray Kids' Stuff",
+   "Stingray Loud",
+   "Stingray No Fences",
+   "Stingray Now",
+   "Stingray Palmares ADISQ",
+   "Stingray Reggaeton",
+   "Stingray Retro",
+   "Stingray Silk (Love Songs)",
+   "Stingray Smooth Jazz",
+   "Stingray Vibe",
+   "Strange But True",
+   "StudioCanal TV",
+   "Super Channel Fuse",
+   "Super Channel Heart & Home",
+   "Super Channel Hearties",
+   "Super Channel Quest",
+   "Super Channel Uncovered",
+   "Super Channel Vault",
+   "Super Ecran 1",
+   "Super Ecran 2",
+   "Super Ecran 3",
+   "Super Ecran 4",
+   "Super Sports Pak 1",
+   "Super Sports Pak 2",
+   "Super Sports Pak 3",
+   "Super Sports Pak 4",
+   "Super Sports Pak 5",
+   "Super Sports Pak 6",
+   "Super Sports Pak 7",
+   "Super Sports Pak 8",
+   "Super Sports Pak 9",
+   "Super Sports Pak 10",
+   "Super Sports Pak 11",
+   "Super Sports Pak 12",
+   "Super Sports Pak 13",
+   "Super Sports Pak 14",
+   "Super Sports Pak 15",
+   "Super Sports Pak 16",
+   "Super Sports Pak 17",
+   "Super Sports Pak 18",
+   "Super Sports Pak 31",
+   "Super Sports Pak 32",
+   "Super Sports Pak 33",
+   "Super Sports Pak 34",
+   "Super Sports Pak 35",
+   "Super Sports Pak 36",
+   "Super Sports Pak 40",
+   "Super Sports Pak 41",
+   "Super Sports Pak Free Preview",
+   "T+E",
+   "Talentvision",
+   "Tamil Entertainment Television (TET)",
+   "Tamil Vision",
+   "Tastemade",
+   "Tastemade en Espanol",
+   "Telebimbi",
+   "Telecentro",
+   "Telehit Musica",
+   "Telelatino",
+   "Teleninos",
+   "Teleritmo",
+   "Teletoon French",
+   "Temoin",
+   "TFO",
+   "TGCOM 24",
+   "The Africa Channel",
+   "The Bob Ross Channel",
+   "The Filipino Channel",
+   "The News Forum",
+   "The Rural Channel",
+   "The Weather Network Oakville",
+   "Times Navbharat",
+   "TLC",
+   "TLN",
+   "TLNovelas",
+   "TL Novelas America",
+   "Travel XP",
+   "Treehouse",
+   "True Crime",
+   "TSC",
+   "TSN 1",
+   "TSN 2 (Montreal Blackout)",
+   "TSN 3 (Prairies Blackout)",
+   "TSN 4",
+   "TSN 5 (Ottawa Blackout)",
+   "Turner Classic Movies (TCM)",
+   "TV5",
+   "TV Asia",
+   "TVA Sports",
+   "TVA Sports 2",
+   "TVB Viet Nam",
+   "TV Chile",
+   "TVE Internacional",
+   "TVI Portugal",
+   "TVN International",
+   "TVO",
+   "UNIS (East)",
+   "Univision Canada",
+   "Unsolved Mysteries",
+   "Unspeakable",
+   "Untold Stories of the ER",
+   "USA Network",
+   "UVAGUT TV",
+   "VGN TV",
+   "Vijay TV",
+   "Vision TV",
+   "Water",
+   "Weather Network (National)",
+   "WGN",
+   "WGRZ-DT",
+   "Wild TV",
+   "Willow Sports",
+   "Willow TV Canada",
+   "WIN TV Caribbean",
+   "WIVB-DT",
+   "WKBW-DT",
+   "WMNB",
+   "W Network (East)",
+   "W Network (West)",
+   "WNLO-DT",
+   "WNYO-DT",
+   "World Poker tour",
+   "WOWtv",
+   "WUTV-DT",
+   "Xumo Free Action Movies",
+   "XUMO Free Horror & Thriller Movies",
+   "Xumo Free Movies",
+   "Xumo Free Nature & Wildlife TV",
+   "Xumo Free Westerns",
+   "yes TV",
+   "YTV (East)",
+   "YTV (West)",
+   "Z",
+   "Zee Bangla",
+   "Zee Bollywood",
+   "Zee Cinema Canada",
+   "Zee Marathi",
+   "Zee Punjab Haryana Himachal",
+   "Zee Tamil",
+   "ZEE TV Canada",
+   "ZenLIFE by Stingray",
+   "Zeste",
+   "Zing",
+   "2M",
+   "98.1 CHFI Christmas Music & Fireplace",
+   "Discovery Channel",
+   "History",
+   "National Geographic Channel",
+   "TV Ontario",
+   "Action",
+   "BBC Canada",
+   "bravo",
+   "Crime + Investigation",
+   "E!",
+   "GameTV",
+   "ABC Spark",
+   "Disney Channel",
+   "Family Channel (East)",
+   "Family Channel (West)",
+   "Family Jr.",
+   "Nickelodeon",
+   "YTV (East)",
+   "ICI Radio-Canada Télé (TOR)",
+   "ICI RDI",
+   "TVA Montreal",
+   "Unis TV",
+   "Daystar Television Network Canada",
+   "DIY Network",
+   "Food Network",
+   "HGTV Canada",
+   "OLN",
+   "OWN",
+   "VisionTV",
+   "YES TV",
+   "W Network",
+   "Free Preview Channel",
+   "OMNI East",
+   "Lifetime",
+   "CMT Canada",
+   "ABC Buffalo (WKBW)",
+   "CBC Toronto",
+   "CBS Buffalo (WIVB)",
+   "CHCH",
+   "Citytv Toronto",
+   "CTV Toronto",
+   "CTV Two Toronto",
+   "FOX Buffalo (WUTV)",
+   "Global Toronto",
+   "NBC Buffalo (WGRZ)",
+   "OMNI.1",
+   "OMNI.2",
+   "PBS Buffalo (WNED)",
+   "CBC News Network",
+   "CNN",
+   "CP24",
+   "CPAC English",
+   "CPAC French",
+   "CTV News Channel",
+   "Ontario Legislature",
+   "The Weather Network",
+   "Aquarium Channel",
+   "Fireplace Channel",
+   "Multicultural Free Preview",
+   "Pay Per View 1",
+   "Real Estate Channel",
+   "Today's Shopping Choice",
+   "Sportsnet East",
+   "Sportsnet ONE",
+   "Sportsnet Ontario",
+   "Sportsnet Pacific",
+   "Sportsnet West",
+   "Sportsnews",
+   "TSN 2",
+   "TSN 3",
+   "TSN 5"
+  ],
+  "mapa": {
+   "A&E": "A.and.E.Canada.HD.ca2",
+   "AAJ TAK": "AAJ.TAK.uk",
+   "Aapka Colors": "Aapka.Colors.us",
+   "ABC Seattle (KOMO)": "KOMO.us",
+   "ACC Digital Network": "ACC.Digital.Network.us",
+   "ADDIK": "ADDIK.ca2",
+   "Adult Swim": "Adult.Swim.ca2",
+   "Al Arabiya": "AL.ARABIYA.fr",
+   "Al Jazeera English": "Al.Jazeera.English.ca2",
+   "AMC": "AMC.Canada.HD.ca2",
+   "America's Test Kitchen": "Americas.Test.Kitchen.us",
+   "American Heroes Channel": "American.Heroes.Channel.-.Canada.ca2",
+   "American Pickers": "6408ae8f9b39550008caf94f.ca",
+   "AMI-Tele": "AMI-télé.ca2",
+   "AMI-tv (East)": "Accessible.Media.Inc..ca2",
+   "Antiques Road Trip": "Antiques.Road.Trip.us",
+   "APTN": "Aboriginal.Peoples.Television.Network.HD.ca2",
+   "APTN Languages": "APTN.Languages.ca2",
+   "ART Aflam 1": "ART.AFLAM.1.fr",
+   "ART Aflam 2": "ART.AFLAM.2.fr",
+   "ARY Digital USA": "ARY.Digital.uk",
+   "Asharq News": "Asharq.News.fr",
+   "ATN &TV": "and.TV.us",
+   "ATN Aastha TV": "Aastha.uk",
+   "ATN B4U Music": "B4U.Music.uk",
+   "ATN Jaya TV": "ATN.Jaya.TV.ca2",
+   "ATN Movies": "ATN.Movies.us",
+   "ATN Punjabi": "ATN.Punjabi.ca2",
+   "ATN Punjabi TV": "ATN.Punjabi.ca2",
+   "ATN Star Plus": "ATN.Star.Plus.ca2",
+   "AXS TV Canada": "AXS.TV.us",
+   "Azteca Internacional": "Azteca.Internacional.us",
+   "B4U Movies": "B4U.Canada.ca2",
+   "B4U Music USA": "B4U.Music.uk",
+   "BBC Earth": "BBC.Earth.ca2",
+   "BBC First": "BBC.First.ca2",
+   "BBC News": "BBC.News.(North.America).ca2",
+   "Beijing TV": "Beijing.TV.fr",
+   "beIN Sports": "beIN.Sports.HD.(Canada).ca2",
+   "beIN Sports En Español": "beIN.Sports.en.Espanol.us",
+   "Benfica TV": "Benfica.TV.fr",
+   "Big 12 Studios": "Big.12.Studios.us",
+   "Big Ten Network (BTN)": "Big.Ten.Network.us",
+   "Billiard TV": "Billiard.TV.us",
+   "Bizaar": "Bizaar.us",
+   "BNN Bloomberg": "BNN.Bloomberg.ca2",
+   "Boomerang Network": "Boomerang.Network.Canada.ca2",
+   "Bravo": "Bravo.Canada.ca2",
+   "Cable Pulse 24 (CP24)": "Cable.Pulse.24.(CP24).HD.ca2",
+   "Canal D": "Canal.D.ca2",
+   "Canal Vie": "Le.Canal.Vie.ca2",
+   "CARACOL INTERNATIONAL": "CARACOL.INTERNATIONAL.us",
+   "Caracol TV Internacional": "CARACOL.INTERNATIONAL.us",
+   "Cartoon Network HD - (EAST)": "Cartoon.Network.Canada.ca2",
+   "Cartoon Network HD - (WEST)": "Cartoon.Network.Canada.ca2",
+   "CASA": "CASA.HD.ca2",
+   "CBC Calgary (CBRT)": "CBC.Calgary.ca2",
+   "CBC Halifax (CBHT)": "CBC.Halifax.ca2",
+   "CBC News Network": "CBC.News.Network.ca2",
+   "CBC St. John's": "CBC.St..John’s.ca2",
+   "CBC Toronto (CBLT)": "CBC.Toronto.HD.ca2",
+   "CBC Vancouver (CBUT)": "CBC.Vancouver.ca2",
+   "CBC Winnipeg (CBWT)": "CBC.Winnipeg.ca2",
+   "CBS Seattle (KIRO)": "KIRO.us",
+   "CCTV": "CCTV4-China.Central.TV.us",
+   "CCTV-4": "CCTV4-China.Central.TV.us",
+   "CCTV Entertainment": "CCTV.YuLe.fr",
+   "CFJP-DT": "CFJP.ca",
+   "CFTM-DT": "CFTM-DT.ca2",
+   "CGTN-News": "CGTN.pt",
+   "CHCH Hamilton": "CHCH-DT.ca2",
+   "CHNB-DT": "CHNB.ca",
+   "Cinelatino Rogers": "Cine.Latino.us",
+   "Cinema One": "Cinema.One.us",
+   "Circle Country": "Circle.Country.us",
+   "Citytv Calgary (CKAL)": "Citytv.Calgary.ca2",
+   "Citytv Montreal (CJNT)": "Citytv.Montreal.ca2",
+   "Citytv Toronto (CITY)": "Citytv.Toronto.HD.ca2",
+   "Citytv Vancouver (CKVU)": "Citytv.Vancouver.ca2",
+   "Citytv Winnipeg (CHMI)": "Citytv.Winnipeg.ca2",
+   "CIVM-DT": "CIVM.ca2",
+   "CKCO-DT": "CKCO.ca",
+   "CMC TV": "CMC.fr",
+   "CMT": "Country.Music.Television.(CMT).ca2",
+   "CNBC": "CNBC.Canadian.Feed.ca2",
+   "CNN Canada": "Cable.News.Network.ca2",
+   "CNN International": "CNN.International.ca2",
+   "Commonwealth Broadcasting Network (CBN)": "CBN.Commonwealth.Broadcasting.Network.ca2",
+   "Cottage Life": "Cottage.Life.ca2",
+   "Cowboy Channel": "Cowboy.Channel.us",
+   "CPAC": "Cable.Public.Affairs.Channel.HD.ca2",
+   "CPAC (French)": "Cable.Public.Affairs.Channel.HD.ca2",
+   "Crave 1E": "Crave1.ca2",
+   "Crave 2E": "Crave2.ca2",
+   "Crave 3E": "Crave3.ca2",
+   "Crave 4E": "Crave4.ca2",
+   "Cricket Plus": "ATN.Cricket.Plus.us",
+   "Crime + Investigation": "Crime.Plus.Investigation.SD.ca2",
+   "CTV2 Atlantic (ASN)": "CTV.Two.-.Atlantic.ca2",
+   "CTV2 Vancouver Island (CIVI)": "CTV.Two.-.Vancouver/Victoria.ca2",
+   "CTV BC": "CTV.Vancouver.HD.ca2",
+   "CTV Calgary (CFCN)": "CTV.Calgary.ca2",
+   "CTV Comedy Channel (East)": "CTV.COMEDY.CHANNEL.ca2",
+   "CTV Comedy Channel (West)": "CTV.COMEDY.CHANNEL.ca2",
+   "CTV Drama Channel": "CTV.DRAMA.CHANNEL.ca2",
+   "CTV Halifax (CJCH)": "CTV.Halifax.ca2",
+   "CTV Life Channel": "CTV.LIFE.CHANNEL.ca2",
+   "CTV Nature": "CTV.Nature.ca2",
+   "CTV News Channel": "CTV.News.Channel.ca2",
+   "CTV Sci-Fi Channel": "CTV.SCI-FI.CHANNEL.HD.ca2",
+   "CTV Speed": "CTV.Speed.HD.ca2",
+   "CTV Toronto (CFTO)": "CTV.Toronto.HD.ca2",
+   "CTV Two - Toronto": "CTV.Two.-.Toronto.ca2",
+   "CTV Wild": "CTV.Wild.ca2",
+   "CTV Winnipeg (CKY)": "CTV.Winnipeg.ca2",
+   "Daystar": "Daystar.Canada.ca2",
+   "DejaView": "Deja.View.ca2",
+   "Discovery": "Discovery.Channel.ca2",
+   "Discovery Turbo": "Discovery.Turbo.uk",
+   "Disney Channel (East)": "Disney.Channel.us",
+   "DMC": "DMC.fr",
+   "DMC Drama": "DMC.Drama.fr",
+   "Dog Whisperer": "66289716039f940008cf20a2.ca",
+   "Dragon TV": "Dragon.TV.fr",
+   "DTOUR": "DTOUR.ca2",
+   "DW": "DW.HD.ca2",
+   "E!": "E!.Entertainment.Television.Canada.ca2",
+   "Elle Fictions": "ELLE.FICTIONS.HD.ca2",
+   "ERT World": "ERT.World.ca2",
+   "euronews": "Euronews.uk",
+   "Evasion": "Évasion.HD.ca2",
+   "EWTN": "EWTNC.(EWTN.-.Canadian.Feed).ca2",
+   "Fail Army": "FailArmy.us",
+   "Fairchild (West)": "Fairchild.(Toronto).ca2",
+   "Fairchild East": "Fairchild.(Toronto).ca2",
+   "Fairchild TV 2": "Fairchild.2.SD.ca2",
+   "Faith TV": "CIIT.ca2",
+   "Fight Network": "The.Fight.Network.ca2",
+   "Filipino TV": "Filipino.TV.ca2",
+   "FilmRise Classic TV Canada": "FilmRise.us",
+   "Flavour Network": "Flavour.Network.HD.ca2",
+   "Food Network": "Food.Network.ca2",
+   "Forensic Files": "62e92392a3e6270007f562e8.ca",
+   "Fox Business Network": "Fox.Business.us",
+   "FOX News": "Fox.News.Channel.ca2",
+   "Fox Sports Racing": "Fox.Sports.Racing.ca2",
+   "FPTV-SICi": "SIC.Internacional.pt",
+   "France 24": "France.24.us",
+   "France 24 - FR": "France.24.(F).pt",
+   "Frissons TV": "Frissons.TV.ca2",
+   "FX": "FX.HD.ca2",
+   "FXX": "FXX.Canada.ca2",
+   "Game+": "GameTV.Canada.ca2",
+   "Game Show Network (GSN)": "Game.Show.Network.ca2",
+   "Game TV": "GameTV.Canada.ca2",
+   "GEO TV": "GEO.TV.uk",
+   "Global Calgary (CICT)": "Global.Calgary.ca2",
+   "GLOBAL DURHAM": "Global.Durham.ca2",
+   "Global Toronto (CIII)": "Global.Toronto.ca2",
+   "Global Vancouver (CHAN)": "Global.BC.ca2",
+   "Globo TV Internacional": "Rede.Globo.TV.Internacional.us",
+   "GMA Life TV": "GMA.Life.TV.us",
+   "GMA Pinoy TV": "GMA.Pinoy.TV.ca2",
+   "Golf Channel": "Golf.Channel.ca2",
+   "HBO 1 (East)": "HBO.Canada.1.HD.ca2",
+   "HBO 2 (West)": "HBO.2.br",
+   "HGTV": "Home.and.Garden.Television.ca2",
+   "Historia": "Historia.HD.ca2",
+   "History (East)": "History.ca2",
+   "History 2": "HISTORY.2.ca2",
+   "HLN": "HLN.ca2",
+   "Hollywood Suite 70s+": "Hollywood.Suite.70s+.ca2",
+   "Hollywood Suite 80s & 90s": "Hollywood.Suite.80s.and.90s.ca2",
+   "Hollywood Suite 2000s": "Hollywood.Suite.2000s.ca2",
+   "Hollywood Suite 2010s+": "Hollywood.Suite.2010s+.ca2",
+   "Home Network": "Home.Network.HD.ca2",
+   "HPItv": "HPItv.Canada.ca2",
+   "HPItv Canada": "HPItv.Canada.ca2",
+   "HPItv International": "HPItv.International.ca2",
+   "HPItv West": "HPItv.West.ca2",
+   "Hum TV": "HUM.EUROPE.uk",
+   "Hunan TV": "Hunan.TV.fr",
+   "i24 News": "i24.news.fr",
+   "i24 News English": "i24NEWS.us",
+   "ici ARTV": "ICI.ARTV.Canada.ca2",
+   "ICI Explora": "ICI.Explora.HD.ca2",
+   "ICI RDI": "ICI.RDI.HD.ca2",
+   "ICI Tele Ontario (CBLFT)": "CBLFT.ca2",
+   "ID": "Investigation.Discovery.ca2",
+   "Joytv": "CHNU.ca2",
+   "Kapatid TV5": "Kapatid.us",
+   "KCPQ-DT": "KCPQ131.us",
+   "KTLA 5 CW Los Angeles": "KTLA.ca2",
+   "LBC": "LBC.uk",
+   "LBC International": "LBC.Sat.fr",
+   "Le Canal Nouvelles (LCN)": "Le.Canal.Nouvelles.TVA.ca2",
+   "Lifetime": "Lifetime.(Canada).ca2",
+   "Love Nature": "Love.Nature.ca2",
+   "LS Times TV": "LS.Times.TV.ca2",
+   "M6 International": "M6.fr",
+   "Magnolia Network": "Magnolia.Network.ca2",
+   "Makeful": "Makeful.TV.SD.ca2",
+   "Max": "Max.ca2",
+   "Mediaset Italia": "Mediaset.Italia.Canada.ca2",
+   "Merit TV Canada": "Merit.TV.Canada.ca2",
+   "MeteoMedia": "MétéoMédia.(MM).HD.ca2",
+   "Mexicanal": "Mexicanal.us",
+   "Mezzo Live": "Mezzo.Live.HD.fr",
+   "Miracle Channel": "The.Miracle.Channel.-.CJIL.ca2",
+   "MLB Network": "MLB.Network.Canada.ca2",
+   "MovieTime": "MovieTime.ca2",
+   "MS NOW Canada, Caribbean and International": "MSNBC.Canada,.Caribbean.and.International.HD.ca2",
+   "Much": "Much.Music.HD.ca2",
+   "Museum TV": "MUSEUM.TV.fr",
+   "Museum TV FR": "MUSEUM.TV.fr",
+   "myTV38 (WSBK Boston)": "WSBK-DT.ca2",
+   "MyZen": "My.Zen.TV.fr",
+   "MyZen TV": "My.Zen.TV.fr",
+   "Nat Geo WILD": "National.Geographic.Wild.Canada.HD.ca2",
+   "National Geographic": "National.Geographic.(Canada).ca2",
+   "NatureScape by Stringray": "Naturescape.us",
+   "NBA TV Canada": "NBA.TV.Canada.HD.ca2",
+   "NBC Seattle (KING)": "KING.us",
+   "NDTV 24X7 Canada": "NDTV.24X7.Canada.ca2",
+   "New Tang Dynasty Canada": "NTD.fr",
+   "New Tang Dynasty Television (NTD)": "NTD.fr",
+   "NFL Network": "NFL.Network.ALT.-.Canadian.Feed.ca2",
+   "NHK World TV": "NHK.World.TV.us",
+   "Nippon TV": "Nippon.TV.Channel.us",
+   "Odyssey": "Odyssey.Greek.TV.ca2",
+   "OMNI.1 Toronto": "OMNI1.ca2",
+   "OMNI2": "OMNI2.ca2",
+   "OMNI BC": "OMNI.Pacific.ca2",
+   "OMNI East": "OMNI.East.HD.ca2",
+   "One": "ONETV.ca2",
+   "Ontario Legislative Assembly": "Ontario.Legislature.HD.ca2",
+   "ON TV": "ON.TV.fr",
+   "OTV": "OTV.pt",
+   "Out TV": "OUTtv.ca2",
+   "Oxygen True Crime": "Oxygen.True.Crime.HD.ca2",
+   "Paranormal": "PlutoTVParanormal.ca",
+   "PBS Antique Roadshow": "PBS.Antiques.Roadshow.us",
+   "PBS Buffalo": "WNED.us",
+   "PBS Detroit (WTVS)": "WTVS.us",
+   "PBS Seattle": "KCTSTV91.us",
+   "Pet Collective": "62e92b5fca869f00078f0162.ca",
+   "Phoenix Television": "Phoenix.Satellite.TV.ca2",
+   "Pitaara TV": "Pitaara..uk",
+   "Pix 11 (WPIX New York)": "WPIX.ca2",
+   "Power Nation": "PowerNation.us",
+   "Prime Asia TV": "Prime.Asia.TV.SD.ca2",
+   "Prise 2": "Prise.2.ca2",
+   "Property Brothers": "Property.Brothers.us",
+   "PTC Punjabi": "PTC.Punjabi.TV.ca2",
+   "PTC Punjabi TV": "PTC.Punjabi.TV.ca2",
+   "Qello Concerts by Stingray": "64240d3d466225000827412b.ca",
+   "Rai Italia": "Rai.Italia.ca2",
+   "RAI News 24": "Rai.News.24.us",
+   "Rai Premium": "Rai.Premium.us",
+   "Real Madrid TV": "Real.Madrid.us",
+   "Record TV": "Record.TV.br",
+   "REV TV Canada": "REV.TV.Canada.ca2",
+   "Rewind": "Rewind.HD.ca2",
+   "RFD": "RFD.TV.us",
+   "Rotana Cinema": "Rotana.Cinema.fr",
+   "Rotana Classic": "Rotana.Classic.fr",
+   "Rotana Comedy": "Rotana.Comedy.fr",
+   "Rotana Kids": "Rotana.Kids.fr",
+   "RTP MUNDO": "RTP.Internacional.pt",
+   "RTVi": "RTV.International.ca2",
+   "Réseau des Sports Info": "Réseau.des.Sports.Info.ca2",
+   "Savoir Media": "Savoir.média.ca2",
+   "Series+": "Canal.Séries.Plus.HD.ca2",
+   "SET Asia": "SET.-.Asia.International.Canada.ca2",
+   "Showcase": "Showcase.Canada.HD.ca2",
+   "SIC Noticias": "SIC.Notícias.HD.pt",
+   "Silver Screen Classics": "Silver.Screen.Classics.ca2",
+   "Sky News Arabia": "Sky.News.Arabia.uk",
+   "Slice": "SLICE.ca2",
+   "Smithsonian Channel": "Smithsonian.Channel.ca2",
+   "Sporting TV": "Sporting.TV.HD.pt",
+   "Sportsman": "Sportsman.Channel.ca2",
+   "Sportsnet": "Sportsnet.Ontario.HD.ca2",
+   "Sportsnet 360": "Sportsnet.360.HD.ca2",
+   "Sportsnet East (Blackout)": "Sportsnet.East.ca2",
+   "Sportsnet One": "Sportsnet.One.ca2",
+   "Sportsnet Ontario": "Sportsnet.Ontario.HD.ca2",
+   "Sportsnet Pacific": "Sportsnet.(Pacific).ca2",
+   "Sportsnet West": "Sportsnet.West.HD.ca2",
+   "Sportsnet World": "Sportsnet.World.ca2",
+   "STARZ 1 (East)": "STARZ.1.HD.ca2",
+   "STARZ 2 (East)": "STARZ.2.ca2",
+   "Stingray Country": "Stingray.Country.ca2",
+   "Stingray Hits": "Stingray.Hits!.ca2",
+   "Stingray Loud": "Stingray.LOUD.ca2",
+   "Stingray Palmares ADISQ": "PalmarèsADISQ.par.Stingray.ca2",
+   "Stingray Retro": "Stingray.RETRO.ca2",
+   "Stingray Vibe": "Stingray.VIBE.ca2",
+   "Super Channel Fuse": "Super.Channel.Fuse.ca2",
+   "Super Channel Heart & Home": "Super.Channel.Heart.and.Home.HD.ca2",
+   "Super Channel Hearties": "6729d651c7626f0008b5dacf.ca",
+   "Super Channel Quest": "Super.Channel.Quest.HD.ca2",
+   "Super Channel Vault": "Super.Channel.Vault.ca2",
+   "Super Ecran 1": "Super.Écran.ca2",
+   "Super Ecran 2": "Super.Écran.2.ca2",
+   "Super Ecran 3": "Super.Écran.3.ca2",
+   "Super Ecran 4": "Super.Écran.4.ca2",
+   "T+E": "T+E.ca2",
+   "Talentvision": "Talentvision.-.Vancouver.ca2",
+   "Tamil Vision": "Tamil.Vision.(Canada).ca2",
+   "Tastemade": "Tastemade.us",
+   "Telecentro": "Telecentro.TV.us",
+   "Telelatino": "Telelatino.Network.ca2",
+   "Teletoon French": "Télétoon.Français.ca2",
+   "Temoin": "TÉMOIN.ca2",
+   "TFO": "TFO.ca2",
+   "TGCOM 24": "TGCOM24.fr",
+   "The Africa Channel": "The.Africa.Channel.us",
+   "The Bob Ross Channel": "The.Bob.Ross.Channel.us",
+   "The Filipino Channel": "[TFC].Filipino.Channel.Canada.East.HD.ca2",
+   "The News Forum": "The.News.Forum.ca2",
+   "The Weather Network Oakville": "The.Weather.Network.Canada.HD.ca2",
+   "TLC": "The.Learning.Channel.Canada.ca2",
+   "TLN": "Telelatino.Network.ca2",
+   "TLNovelas": "tlnovelas.us",
+   "TL Novelas America": "tlnovelas.us",
+   "Travel XP": "Travelxp.uk",
+   "Treehouse": "Treehouse.ca2",
+   "True Crime": "True.Crime.uk",
+   "TSC": "TSC.ca2",
+   "TSN 1": "TSN.1.ca2",
+   "TSN 2 (Montreal Blackout)": "TSN.2.ca2",
+   "TSN 3 (Prairies Blackout)": "TSN.3.ca2",
+   "TSN 4": "TSN.4.ca2",
+   "TSN 5 (Ottawa Blackout)": "TSN.5.ca2",
+   "Turner Classic Movies (TCM)": "Turner.Classic.Movies.Canada.HD.ca2",
+   "TV5": "TV.5.Québec.Canada.HD.ca2",
+   "TVA Sports": "TVA.Sports.HD.ca2",
+   "TVA Sports 2": "TVA.Sports.2.HD.ca2",
+   "TV Chile": "TV.Chile.us",
+   "TVE Internacional": "TVE.Internacional.br",
+   "TVI Portugal": "TVI.Internacional.pt",
+   "TVO": "TVO.ca2",
+   "UNIS (East)": "Unis.TV.ca2",
+   "Univision Canada": "Univision.Canada.ca2",
+   "Unsolved Mysteries": "62e924f2be69bc0007b7d53d.ca",
+   "Untold Stories of the ER": "678533155e0e6a000828cd48.mx",
+   "USA Network": "USA.Network.ca2",
+   "UVAGUT TV": "Uvagut.TV.ca2",
+   "VGN TV": "VGN.TV.us",
+   "Vision TV": "Vision.TV.ca2",
+   "Weather Network (National)": "Weather.Network.(CWEA).ca2",
+   "WGN": "WGN.(Chicago).ca2",
+   "WGRZ-DT": "WGRZ.us",
+   "Wild TV": "WILD.TV.ca2",
+   "Willow Sports": "ATN.Cricket.Plus.us",
+   "Willow TV Canada": "ATN.Cricket.Plus.us",
+   "WIVB-DT": "WIVB.us",
+   "WKBW-DT": "WKBW.us",
+   "W Network (East)": "W.Network.ca2",
+   "W Network (West)": "W.Network.ca2",
+   "WNLO-DT": "WNLO.DT.us",
+   "WNYO-DT": "WNYO.us",
+   "World Poker tour": "62ea4b755e8e770007387b79.ca",
+   "WUTV-DT": "WUTV.us",
+   "XUMO Free Horror & Thriller Movies": "Xumo.Free.Horror.and.Thriller.Movies.us",
+   "Xumo Free Movies": "Xumo.Free.Movies.us",
+   "Xumo Free Westerns": "Xumo.Free.Westerns.us",
+   "yes TV": "YesTV.ca2",
+   "YTV (East)": "YTV.ca2",
+   "YTV (West)": "YTV.ca2",
+   "Z": "Z.HD.ca2",
+   "Zee Cinema Canada": "Zee.Cinema.uk",
+   "ZEE TV Canada": "Zee.TV.Canada.ca2",
+   "ZenLIFE by Stingray": "ZenLIFE.by.Stingray.us",
+   "Zeste": "Zeste.ca2",
+   "Discovery Channel": "Discovery.Channel.ca2",
+   "History": "History.ca2",
+   "National Geographic Channel": "National.Geographic.(Canada).ca2",
+   "TV Ontario": "TVO.ca2",
+   "Action": "Action.fr",
+   "bravo": "Bravo.Canada.ca2",
+   "GameTV": "GameTV.Canada.ca2",
+   "Disney Channel": "Disney.Channel.us",
+   "Nickelodeon": "Nickelodeon.us",
+   "ICI Radio-Canada Télé (TOR)": "ICI.Tele.ca2",
+   "TVA Montreal": "CFTM.Montréal.ca2",
+   "Unis TV": "Unis.TV.ca2",
+   "Daystar Television Network Canada": "Daystar.Canada.ca2",
+   "DIY Network": "Magnolia.Network.ca2",
+   "HGTV Canada": "Home.and.Garden.Television.ca2",
+   "OLN": "WILD.TV.ca2",
+   "OWN": "OWN.us",
+   "VisionTV": "Vision.TV.ca2",
+   "YES TV": "YesTV.ca2",
+   "W Network": "W.Network.ca2",
+   "CMT Canada": "Country.Music.Television.(CMT).ca2",
+   "ABC Buffalo (WKBW)": "WKBW.us",
+   "CBC Toronto": "CBC.Toronto.HD.ca2",
+   "CBS Buffalo (WIVB)": "WIVB.us",
+   "CHCH": "CHCH-DT.ca2",
+   "Citytv Toronto": "Citytv.Toronto.HD.ca2",
+   "CTV Toronto": "CTV.Toronto.HD.ca2",
+   "CTV Two Toronto": "CTV.Two.-.Toronto.ca2",
+   "FOX Buffalo (WUTV)": "WUTV.us",
+   "Global Toronto": "Global.Toronto.ca2",
+   "NBC Buffalo (WGRZ)": "WGRZ.us",
+   "OMNI.1": "OMNI1.ca2",
+   "OMNI.2": "OMNI2.ca2",
+   "PBS Buffalo (WNED)": "WNED.us",
+   "CNN": "Cable.News.Network.ca2",
+   "CP24": "Cable.Pulse.24.(CP24).HD.ca2",
+   "CPAC English": "Cable.Public.Affairs.Channel.HD.ca2",
+   "CPAC French": "Cable.Public.Affairs.Channel.(French).ca2",
+   "Ontario Legislature": "Ontario.Legislature.HD.ca2",
+   "The Weather Network": "The.Weather.Network.Canada.HD.ca2",
+   "Today's Shopping Choice": "TSC.ca2",
+   "Sportsnet East": "Sportsnet.East.ca2",
+   "Sportsnet ONE": "Sportsnet.One.ca2",
+   "TSN 2": "TSN.2.ca2",
+   "TSN 3": "TSN.3.ca2",
+   "TSN 5": "TSN.5.ca2"
+  },
+  "em_falta": [
+   {
+    "nome": "ABP News",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ABP Sanjha",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Abu Dhabi TV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ACL Cornhole TV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "AFROGLOBAL Television",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Al Arabi 1",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Al Arabi 2",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Al Hadath News",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Al Hayah Drama",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Al Hayah Series",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Al Jadeed",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "All TV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "All TV K (Korean)",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Al Mashhad",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Alpha Sat",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "AMI-audio (East)",
+    "razao": "estação de rádio/áudio sem grelha televisiva datada"
+   },
+   {
+    "nome": "ANC (Filipino)",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Aquarium Channel",
+    "razao": "canal estático/de serviço sem grelha editorial datada"
+   },
+   {
+    "nome": "ART Cable (Arabic)",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ART Hekayat 1",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ART Hekayat 2",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ARY Musik",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ARY News",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ARY QTV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Ary ZAUQ Canada",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Alpha Punjabi",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN B4U Plus",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Bangla",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Bangla Canada",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Colors Bangla",
+    "razao": "sem programas datados no ficheiro reconstruído (o ATN Colors principal é outro canal)"
+   },
+   {
+    "nome": "ATN Colors Marathi",
+    "razao": "sem programas datados no ficheiro reconstruído (o ATN Colors principal é outro canal)"
+   },
+   {
+    "nome": "ATN Colors Rishtey",
+    "razao": "sem programas datados no ficheiro reconstruído (o ATN Colors principal é outro canal)"
+   },
+   {
+    "nome": "ATN DD Bharati",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN DD India",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN DD News",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Food Food",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Gujarati",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Life",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Max2",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Music Channel",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN News",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN News 18",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN PM One",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Punjabi 5",
+    "razao": "sem programas datados no ficheiro reconstruído (o ATN Punjabi principal é outro canal)"
+   },
+   {
+    "nome": "ATN Punjabi News",
+    "razao": "sem programas datados no ficheiro reconstruído (o ATN Punjabi principal é outro canal)"
+   },
+   {
+    "nome": "ATN Punjabi Plus",
+    "razao": "sem programas datados no ficheiro reconstruído (o ATN Punjabi principal é outro canal)"
+   },
+   {
+    "nome": "ATN Sony Aath",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Sony Pal",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Sony YAY!",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Sports",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN SVBC",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Tamil Plus",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Times Now",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Urdu",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Vijay Super",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Zee Punjabi",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ATN Zoom",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Banijay channel (Deal or No Deal)",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Bark TV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "BBC Arabic",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Bein Sports Extra",
+    "razao": "sem programas datados no ficheiro reconstruído (o beIN Sports principal é outro canal)"
+   },
+   {
+    "nome": "Bell 4K Live Sports",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Canal de las Estrellas",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Channel 299",
+    "razao": "canal estático/de serviço sem grelha editorial datada"
+   },
+   {
+    "nome": "Channel I",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Channel I Bangla",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Channel Punjabi",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Channel Y",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Cima",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "CityNews 24/7 East",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "CNTV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Commercial Sports 1",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Commercial Sports 2",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Cook's Country Channel",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Current Time (Russian)",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Death Valley Days",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Desi Channel",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Duplicate Rogers Super Sports Pack HD 20",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Earth Day 365",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ET Now",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Fireplace Channel",
+    "razao": "canal estático/de serviço sem grelha editorial datada"
+   },
+   {
+    "nome": "First National",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Fujian Straits TV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Future Television - Skyvista",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "German Kino Plus",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "GMA News TV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "GOAL",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Greek Cinema",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Greek Music Channel",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "GRT GBA Satellite TV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Gurkibani",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Gusto TV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Holiday HQ",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "House Design TV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "HRT International",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Hum News",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "India Today",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Israel+",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Jiangsu International TV Channel",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Kiss Marry Kill",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "MBC 1",
+    "razao": "sem programas datados no ficheiro reconstruído (o MBC America é outro canal)"
+   },
+   {
+    "nome": "MBC Drama",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "MBC Iraq",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "MBC Kids",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "MBC MASR",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Mega Cosmos (US)",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Melody Aflam",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Melody Drama",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Melody Hits",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "MOMO KIDS",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "MTV India",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "MTV Lebanon",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "NDTV Good Times",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "New Greek Television",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "News Only",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "NFL Sunday Ticket 11",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "NFL Sunday Ticket 12",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "NFL Sunday Ticket 13",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Only Music",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "PeopleTV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Planete",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Punjjabi TV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "RDS Blackout",
+    "razao": "canal de eventos/blackout sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers NFL Sunday Ticket 1",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers NFL Sunday Ticket 2",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers NFL Sunday Ticket 3",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers NFL Sunday Ticket 4",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers NFL Sunday Ticket 5",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers NFL Sunday Ticket 6",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers NFL Sunday Ticket 7",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers NFL Sunday Ticket 8",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers NFL Sunday Ticket 9",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers NFL Sunday Ticket 10",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack 19",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack 33",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack HD 11",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack HD 12",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack HD 13",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack HD 14",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack HD 15",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack HD 16",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack HD 17",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack HD 18",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack HD 21",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rogers Super Sports Pack HD 22",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Rotana Cinema+ US",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Rotana Clip",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Rotana Drama",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Rotana Khalijiah",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Rotana Mousica",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "SABTV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Saisons",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Salt + Light",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Sanjha TV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Schlager TV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "SET MAX",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "SNP1",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "SNP2",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Sportsnet Pay Per View 2",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Sportsnet Plus",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Sportsnet Plus 1",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Sportsnet Plus 1 HDR",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Sportsnet Plus 2",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Sportsnet Plus 3",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Sportsnet PPV",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Sportsnet World Plus HD 1",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Sportsnet World Plus HD 2",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Sportsnet World Plus HD 3",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Sportsnet World Plus HD 4",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Sportsnews HDTV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "SSTV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Stingray - Adult Alternative",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - All Day Party",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Alternative",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Big Band",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Classic Masters",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Classic Rock",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Country Classics",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Dance Clubbin`",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Easy Listening",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Exitos del Momento",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Flashback the 70`s",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Franco Country",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Franco Retro",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Greatest Hits",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Hindi Gold",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Hip-Hop/R&B",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Hip Hop",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Hit List",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Hot Country",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Jukebox Oldies",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Le Palmares",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Nature",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Nostalgie",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Pop Adult",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Popular Classical",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Programmation Speciale",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Remember the 80`s",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Rock",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - Special Programming",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - The Blues",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - The Chill Lounge",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray - The Spa",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray Classica",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray Classic R'n'B & Soul",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray Festival",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray Holidayscapes",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray Jazz Classics",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray K-Pop",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray Kids' Stuff",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray No Fences",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray Now",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray Reggaeton",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray Silk (Love Songs)",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Stingray Smooth Jazz",
+    "razao": "canal de áudio Stingray sem grelha televisiva datada"
+   },
+   {
+    "nome": "Strange But True",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "StudioCanal TV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Super Channel Uncovered",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Super Sports Pak 1",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 2",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 3",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 4",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 5",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 6",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 7",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 8",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 9",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 10",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 11",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 12",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 13",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 14",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 15",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 16",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 17",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 18",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 31",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 32",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 33",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 34",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 35",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 36",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 40",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak 41",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Super Sports Pak Free Preview",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Tamil Entertainment Television (TET)",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Tastemade en Espanol",
+    "razao": "sem programas datados no ficheiro reconstruído (o Tastemade em inglês é outro canal)"
+   },
+   {
+    "nome": "Telebimbi",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Telehit Musica",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Teleninos",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Teleritmo",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "The Rural Channel",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Times Navbharat",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "TV Asia",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "TVB Viet Nam",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "TVN International",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Unspeakable",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Vijay TV",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Water",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "WIN TV Caribbean",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "WMNB",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "WOWtv",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Xumo Free Action Movies",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Xumo Free Nature & Wildlife TV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Zee Bangla",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Zee Bollywood",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Zee Marathi",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Zee Punjab Haryana Himachal",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Zee Tamil",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Zing",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "2M",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "98.1 CHFI Christmas Music & Fireplace",
+    "razao": "sem canal correspondente com programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "BBC Canada",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ABC Spark",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Family Channel (East)",
+    "razao": "sem programas datados no ficheiro reconstruído (o The Family Channel dos EUA é outro canal)"
+   },
+   {
+    "nome": "Family Channel (West)",
+    "razao": "sem programas datados no ficheiro reconstruído (o The Family Channel dos EUA é outro canal)"
+   },
+   {
+    "nome": "Family Jr.",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Free Preview Channel",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Aquarium Channel",
+    "razao": "canal estático/de serviço sem grelha editorial datada"
+   },
+   {
+    "nome": "Fireplace Channel",
+    "razao": "canal estático/de serviço sem grelha editorial datada"
+   },
+   {
+    "nome": "Multicultural Free Preview",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Pay Per View 1",
+    "razao": "canal de eventos/pacote desportivo sem grelha editorial datada própria"
+   },
+   {
+    "nome": "Real Estate Channel",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Sportsnews",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   }
+  ]
+ },
+ "xfinity": {
+  "grelha": [
+   "A&E",
+   "ABC",
+   "ACCN",
+   "afro",
+   "AMC",
+   "American Heroes Channel (AHC)",
+   "Animal Planet",
+   "ASPiRE",
+   "BabyFirst TV",
+   "BBC America",
+   "BBC News",
+   "BET",
+   "BET Her",
+   "Bloomberg",
+   "Bounce",
+   "Bravo",
+   "BUZZR",
+   "Cartoon Network",
+   "Catchy",
+   "CBS",
+   "CBS Sports Network",
+   "Cleo TV",
+   "CMT Music",
+   "CNBC",
+   "CNN",
+   "Comedy Central",
+   "Comedy.TV",
+   "Cooking Channel",
+   "C-SPAN",
+   "C-SPAN2",
+   "C-SPAN3",
+   "Daystar",
+   "Destination America",
+   "Discovery Channel",
+   "Discovery Family Channel",
+   "Discovery Life Channel",
+   "Disney Channel",
+   "Disney Junior",
+   "Disney XD",
+   "E!",
+   "ESPN",
+   "ESPN2",
+   "ESPNews",
+   "ESPNU",
+   "ESPN Deportes",
+   "Estrella TV",
+   "Eternal Word Television Network (EWTN)",
+   "Flix",
+   "Food Network",
+   "FOX",
+   "Fox Business",
+   "Fox Deportes",
+   "Fox News Channel",
+   "Fox Sports 1",
+   "Fox Sports 2",
+   "Freeform",
+   "Fuse",
+   "FX",
+   "FX Movie Channel",
+   "FXX",
+   "FYI Channel",
+   "Galavisión",
+   "Game Show Network (GSN)",
+   "Gem Shopping Network",
+   "Golf Channel",
+   "Great American Family",
+   "The Grio",
+   "Hallmark Channel",
+   "Hallmark Family",
+   "Hallmark Mystery",
+   "History",
+   "HLN",
+   "Home & Garden Television (HGTV)",
+   "HSN",
+   "HSN 2",
+   "i24 News English",
+   "IFC",
+   "Impact Network",
+   "INSP",
+   "ION",
+   "Investigation Discovery",
+   "JBS",
+   "Jewelry Television",
+   "Jewish Life (JLTV)",
+   "Justice Central",
+   "Kids Street",
+   "Lifetime",
+   "Lifetime Movies",
+   "Logo",
+   "Magnolia Network",
+   "Marquee Sports Network",
+   "MeTV",
+   "MLB Network",
+   "MotorTrend",
+   "MSNBC",
+   "MTV",
+   "MTV Classic",
+   "MTV Live",
+   "MTV2",
+   "MYX",
+   "Nat Geo Wild",
+   "National Geographic",
+   "NBA TV",
+   "NBC",
+   "Newsmax TV",
+   "NewsNation",
+   "NFL Network",
+   "NHL Network",
+   "Nick Jr.",
+   "Nick Too",
+   "Nickelodeon",
+   "Nicktoons",
+   "Oprah Winfrey Network (OWN)",
+   "Outdoor Channel",
+   "Ovation",
+   "Oxygen True Crime",
+   "Paramount Network",
+   "PBS",
+   "Pop",
+   "Primo TV",
+   "QVC",
+   "QVC2",
+   "QVC3",
+   "Recipe TV",
+   "ReelzChannel",
+   "Revolt",
+   "Science Channel",
+   "ScreenPix",
+   "ScreenPix Action",
+   "ScreenPix Voices",
+   "ScreenPix Westerns",
+   "SEC Network",
+   "ShopHQ",
+   "Smithsonian",
+   "Sportsman Channel",
+   "start TV",
+   "Sundance TV",
+   "SYFY",
+   "TBS",
+   "Teen Nick",
+   "Telemundo",
+   "TeleXitos",
+   "Tennis Channel",
+   "The Africa Channel",
+   "The CW",
+   "TLC",
+   "TNT",
+   "Travel Channel",
+   "tr3s",
+   "Trinity Broadcasting Network (TBN)",
+   "truTV",
+   "TUDN",
+   "TV Land",
+   "TV One",
+   "The U",
+   "UniMás",
+   "Universal Kids",
+   "Universo",
+   "Univision",
+   "UPtv",
+   "USA Network",
+   "VH1",
+   "Vice",
+   "WE tv",
+   "Weather Channel",
+   "The Word",
+   "Z Living",
+   "Zona Fútbol",
+   "BabyFirstTV en Español",
+   "Canal Once",
+   "Canal SUR",
+   "Caracol TV",
+   "Centroamérica TV",
+   "Cine Mexicano",
+   "Cinelatino",
+   "Cinema Dinamita",
+   "CNN en Español",
+   "Discovery en Español",
+   "Discovery Familia",
+   "Ecuavisa",
+   "Enlace",
+   "Fox Life",
+   "History en Español",
+   "HITN",
+   "Latin American Sports",
+   "Mexicanal",
+   "Multimedios",
+   "Nuestra Tele",
+   "Pasiones",
+   "RCN Novelas",
+   "Sony Cine",
+   "SUR Perú",
+   "Telefe",
+   "TeleFórmula",
+   "Tr3s: MTV",
+   "Música y Más",
+   "TV Chile",
+   "TV Dominicana",
+   "TVV",
+   "TVE",
+   "Video Rola",
+   "ViendoMovies",
+   "Vme Kids",
+   "WAPA América",
+   "CINEMAX",
+   "MGM+",
+   "HBO Max",
+   "THE MOVIE CHANNEL",
+   "Paramount+ Premium",
+   "Playboy TV",
+   "STARZ"
+  ],
+  "mapa": {
+   "A&E": "A.and.E.us",
+   "ABC": "ABC.us",
+   "ACCN": "ACC.Network.us",
+   "AMC": "AMC.us",
+   "American Heroes Channel (AHC)": "American.Heroes.Channel.us",
+   "Animal Planet": "Animal.Planet.us",
+   "ASPiRE": "Aspire.us",
+   "BabyFirst TV": "BabyFirst.us",
+   "BBC America": "BBC.America.us",
+   "BBC News": "BBC.News.us",
+   "BET": "BET.us",
+   "BET Her": "BET.Her.us",
+   "Bloomberg": "Bloomberg.HD.us2",
+   "Bounce": "Bounce.TV.us",
+   "Bravo": "Bravo.us",
+   "BUZZR": "Buzzr.us",
+   "Cartoon Network": "Cartoon.Network.us",
+   "Catchy": "Catchy.Comedy.us",
+   "CBS": "CBS.us",
+   "CBS Sports Network": "CBS.Sports.Network.us",
+   "Cleo TV": "Cleo.TV.us",
+   "CMT Music": "CMT.us",
+   "CNBC": "CNBC.us",
+   "CNN": "CNN.us",
+   "Comedy Central": "Comedy.Central.us",
+   "Comedy.TV": "Comedy.TV.us",
+   "Cooking Channel": "Cooking.Channel.us",
+   "C-SPAN": "C.SPAN.us",
+   "C-SPAN2": "C.SPAN2.us",
+   "C-SPAN3": "C.SPAN3.us",
+   "Daystar": "Daystar.us",
+   "Destination America": "Destination.America.us",
+   "Discovery Channel": "Discovery.Channel.us",
+   "Discovery Family Channel": "Discovery.Family.Channel.HD.us2",
+   "Discovery Life Channel": "Discovery.Life.us",
+   "Disney Channel": "Disney.Channel.us",
+   "Disney Junior": "Disney.Junior.us",
+   "Disney XD": "Disney.XD.us",
+   "E!": "E!.Entertainment.Television.HD.us2",
+   "ESPN": "ESPN.us",
+   "ESPN2": "ESPN2.us",
+   "ESPNews": "ESPNews.us",
+   "ESPNU": "ESPNU.us",
+   "ESPN Deportes": "ESPN.Deportes.us",
+   "Estrella TV": "EstrellaTV.us",
+   "Eternal Word Television Network (EWTN)": "Eternal.Word.Television.Network.us2",
+   "Flix": "Flix.us",
+   "Food Network": "Food.Network.us",
+   "FOX": "WNYW51.us",
+   "Fox Business": "Fox.Business.us",
+   "Fox Deportes": "Fox.Deportes.us",
+   "Fox News Channel": "Fox.News.us",
+   "Fox Sports 1": "Fox.Sports.1.us",
+   "Fox Sports 2": "Fox.Sports.2.us",
+   "Freeform": "Freeform.us",
+   "Fuse": "Fuse.us",
+   "FX": "FX.us",
+   "FX Movie Channel": "FX.Movie.Channel.us",
+   "FXX": "FXX.us",
+   "FYI Channel": "FYI.Channel.HD.us2",
+   "Galavisión": "Galavision.us",
+   "Game Show Network (GSN)": "Game.Show.Network.us",
+   "Golf Channel": "Golf.Channel.us",
+   "Great American Family": "Great.American.Family.us",
+   "The Grio": "The.Grio.us",
+   "Hallmark Channel": "Hallmark.Channel.us",
+   "Hallmark Family": "Hallmark.Family.us",
+   "Hallmark Mystery": "Hallmark.Mystery.us",
+   "History": "History.us",
+   "HLN": "HLN.us",
+   "Home & Garden Television (HGTV)": "Home.and.Garden.Television.HD.us2",
+   "HSN": "HSN.us",
+   "HSN 2": "HSN2.us",
+   "i24 News English": "i24NEWS.us",
+   "IFC": "IFC.us",
+   "Impact Network": "Impact.Network.us",
+   "INSP": "Insp.us",
+   "ION": "ION.us",
+   "Investigation Discovery": "Investigation.Discovery.us",
+   "JBS": "JBS.us",
+   "Jewelry Television": "Jewelry.Television.us",
+   "Jewish Life (JLTV)": "Jewish.Life.TV.us",
+   "Justice Central": "Justice.Central.us",
+   "Lifetime": "Lifetime.us",
+   "Lifetime Movies": "Lifetime.Movies.us",
+   "Logo": "Logo.us",
+   "Magnolia Network": "Magnolia.Network.us",
+   "Marquee Sports Network": "Marquee.Sports.Network.us",
+   "MeTV": "MeTV.us",
+   "MLB Network": "MLB.Network.us",
+   "MotorTrend": "MotorTrend.us",
+   "MSNBC": "MSNBC.HD.us2",
+   "MTV": "MTV.us",
+   "MTV Classic": "MTV.Classic.us",
+   "MTV Live": "MTV.Live.us",
+   "MTV2": "MTV2.us",
+   "MYX": "MYX.Channel.us",
+   "Nat Geo Wild": "National.Geographic.Wild.HD.us2",
+   "National Geographic": "National.Geographic.us",
+   "NBA TV": "NBA.TV.us",
+   "NBC": "NBC.us",
+   "Newsmax TV": "Newsmax.TV.us",
+   "NewsNation": "NewsNation.us",
+   "NFL Network": "NFL.Network.us",
+   "NHL Network": "NHL.Network.us",
+   "Nick Jr.": "Nick.Jr.us",
+   "Nick Too": "Nicktoons.us",
+   "Nickelodeon": "Nickelodeon.us",
+   "Nicktoons": "Nicktoons.us",
+   "Oprah Winfrey Network (OWN)": "Oprah.Winfrey.Network.A.us",
+   "Outdoor Channel": "Outdoor.Channel.us",
+   "Ovation": "Ovation.us",
+   "Oxygen True Crime": "Oxygen.us",
+   "Paramount Network": "Paramount.Network.us",
+   "PBS": "PBS.us",
+   "Pop": "Pop.us",
+   "Primo TV": "Primo.TV.us",
+   "QVC": "QVC.us",
+   "QVC2": "QVC2.us",
+   "QVC3": "QVC3.us",
+   "Recipe TV": "Recipe.TV.us",
+   "ReelzChannel": "ReelzChannel.us",
+   "Revolt": "Revolt.us",
+   "Science Channel": "SCIENCE.us",
+   "ScreenPix": "ScreenPix.us",
+   "ScreenPix Action": "ScreenPix.Action.us",
+   "ScreenPix Voices": "ScreenPix.Voices.us",
+   "ScreenPix Westerns": "ScreenPix.Westerns.us",
+   "SEC Network": "SEC.Network.us",
+   "Smithsonian": "Smithsonian.Channel.us",
+   "Sportsman Channel": "Sportsman.Channel.us",
+   "start TV": "Start.TV.us",
+   "Sundance TV": "Sundance.TV.us",
+   "SYFY": "Syfy.us",
+   "TBS": "TBS.us",
+   "Teen Nick": "TeenNick.us",
+   "Telemundo": "Telemundo.us",
+   "Tennis Channel": "Tennis.Channel.us",
+   "The Africa Channel": "The.Africa.Channel.us",
+   "The CW": "The.CW.us",
+   "TLC": "TLC.us",
+   "TNT": "TNT.us",
+   "Travel Channel": "Travel.Channel.us",
+   "tr3s": "Tr3s.us",
+   "Trinity Broadcasting Network (TBN)": "Trinity.Broadcasting.Network.HD.us2",
+   "truTV": "truTV.us",
+   "TUDN": "TUDN.us",
+   "TV Land": "TV.Land.us",
+   "TV One": "TV.One.us",
+   "The U": "WCIU.us",
+   "UniMás": "UniMas.us",
+   "Universo": "Universo.us",
+   "Univision": "Univision.us",
+   "UPtv": "UPtv.us",
+   "USA Network": "USA.Network.us",
+   "VH1": "VH1.us",
+   "Vice": "VICE.us",
+   "WE tv": "WE.tv.us",
+   "Weather Channel": "Weather.Channel.us",
+   "The Word": "The.Word.Network.us",
+   "Zona Fútbol": "Zona.Futbol.us",
+   "Caracol TV": "CARACOL.INTERNATIONAL.us",
+   "Centroamérica TV": "Centroamerica.TV.us",
+   "Cine Mexicano": "Cine.Mexicano.us",
+   "Cinelatino": "Cine.Latino.us",
+   "Cinema Dinamita": "Cinema.Dinamita.us",
+   "CNN en Español": "CNN.en.Espanol.us",
+   "Discovery en Español": "Discovery.en.Espanol.us",
+   "Discovery Familia": "Discovery.Familia.us",
+   "Ecuavisa": "Ecuavisa.International.us",
+   "Enlace": "Enlace.us",
+   "History en Español": "History.en.Espanol.us",
+   "HITN": "HITN.us",
+   "Mexicanal": "Mexicanal.us",
+   "Multimedios": "Multimedios.USA.us",
+   "Nuestra Tele": "Nuestra.Tele.us",
+   "Pasiones": "Pasiones.us",
+   "Sony Cine": "Sony.Cine.us",
+   "SUR Perú": "Sur.Peru.us",
+   "Telefe": "Telefe.international.us",
+   "TeleFórmula": "63d2c140c111bc0008cb890b.mx",
+   "Tr3s: MTV": "Tr3s.us",
+   "Música y Más": "Tr3s.us",
+   "TV Chile": "TV.Chile.us",
+   "TVE": "TVE.us",
+   "Video Rola": "Video.Rola.us",
+   "Vme Kids": "Vme.us",
+   "WAPA América": "WAPA.America.us",
+   "CINEMAX": "Cinemax.us",
+   "MGM+": "MGM.Plus.us",
+   "HBO Max": "HBO.us",
+   "THE MOVIE CHANNEL": "The.Movie.Channel.us",
+   "Paramount+ Premium": "Paramount.Plus.with.Showtime.us",
+   "Playboy TV": "Playboy.HD.us2",
+   "STARZ": "Starz.us"
+  },
+  "em_falta": [
+   {
+    "nome": "afro",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Gem Shopping Network",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Kids Street",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ShopHQ",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "TeleXitos",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Universal Kids",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Z Living",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "BabyFirstTV en Español",
+    "razao": "sem programas datados no ficheiro reconstruído (o BabyFirst em inglês é outro canal)"
+   },
+   {
+    "nome": "Canal Once",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Fox Life",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Latin American Sports",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "RCN Novelas",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "TV Dominicana",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "TVV",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "ViendoMovies",
+    "razao": "sem programas datados no ficheiro reconstruído"
+   },
+   {
+    "nome": "Canal SUR",
+    "razao": "sem programas datados do feed internacional no ficheiro reconstruído (o Canal Sur da Andaluzia é outro feed)"
+   }
+  ]
+ }
+}

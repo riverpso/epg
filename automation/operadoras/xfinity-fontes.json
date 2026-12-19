@@ -1,0 +1,1068 @@
+{
+ "operadora": "xfinity",
+ "janela": {
+  "inicio": "2026-12-18",
+  "dias": 8
+ },
+ "canais_grelha": 208,
+ "canais_com_programas": 0,
+ "programas": 0,
+ "com_resumo": 0,
+ "com_categoria": 0,
+ "com_creditos": 0,
+ "guias_frescas_usadas": [],
+ "fonte_por_canal": {},
+ "fontes_contadas": {},
+ "canais_fora": [
+  {
+   "canal": "A&E",
+   "id": "A.and.E.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ABC",
+   "id": "ABC.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ACCN",
+   "id": "ACC.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "afro",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "AMC",
+   "id": "AMC.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "American Heroes Channel (AHC)",
+   "id": "American.Heroes.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Animal Planet",
+   "id": "Animal.Planet.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ASPiRE",
+   "id": "Aspire.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "BabyFirst TV",
+   "id": "BabyFirst.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "BBC America",
+   "id": "BBC.America.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "BBC News",
+   "id": "BBC.News.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "BET",
+   "id": "BET.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "BET Her",
+   "id": "BET.Her.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Bloomberg",
+   "id": "Bloomberg.HD.us2",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Bounce",
+   "id": "Bounce.TV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Bravo",
+   "id": "Bravo.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "BUZZR",
+   "id": "Buzzr.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Cartoon Network",
+   "id": "Cartoon.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Catchy",
+   "id": "Catchy.Comedy.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "CBS",
+   "id": "CBS.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "CBS Sports Network",
+   "id": "CBS.Sports.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Cleo TV",
+   "id": "Cleo.TV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "CMT Music",
+   "id": "CMT.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "CNBC",
+   "id": "CNBC.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "CNN",
+   "id": "CNN.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Comedy Central",
+   "id": "Comedy.Central.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Comedy.TV",
+   "id": "Comedy.TV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Cooking Channel",
+   "id": "Cooking.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "C-SPAN",
+   "id": "C.SPAN.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "C-SPAN2",
+   "id": "C.SPAN2.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "C-SPAN3",
+   "id": "C.SPAN3.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Daystar",
+   "id": "Daystar.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Destination America",
+   "id": "Destination.America.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Discovery Channel",
+   "id": "Discovery.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Discovery Family Channel",
+   "id": "Discovery.Family.Channel.HD.us2",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Discovery Life Channel",
+   "id": "Discovery.Life.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Disney Channel",
+   "id": "Disney.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Disney Junior",
+   "id": "Disney.Junior.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Disney XD",
+   "id": "Disney.XD.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "E!",
+   "id": "E!.Entertainment.Television.HD.us2",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ESPN",
+   "id": "ESPN.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ESPN2",
+   "id": "ESPN2.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ESPNews",
+   "id": "ESPNews.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ESPNU",
+   "id": "ESPNU.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ESPN Deportes",
+   "id": "ESPN.Deportes.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Estrella TV",
+   "id": "EstrellaTV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Eternal Word Television Network (EWTN)",
+   "id": "Eternal.Word.Television.Network.us2",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Flix",
+   "id": "Flix.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Food Network",
+   "id": "Food.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "FOX",
+   "id": "WNYW51.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Fox Business",
+   "id": "Fox.Business.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Fox Deportes",
+   "id": "Fox.Deportes.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Fox News Channel",
+   "id": "Fox.News.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Fox Sports 1",
+   "id": "Fox.Sports.1.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Fox Sports 2",
+   "id": "Fox.Sports.2.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Freeform",
+   "id": "Freeform.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Fuse",
+   "id": "Fuse.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "FX",
+   "id": "FX.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "FX Movie Channel",
+   "id": "FX.Movie.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "FXX",
+   "id": "FXX.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "FYI Channel",
+   "id": "FYI.Channel.HD.us2",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Galavisión",
+   "id": "Galavision.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Game Show Network (GSN)",
+   "id": "Game.Show.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Gem Shopping Network",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Golf Channel",
+   "id": "Golf.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Great American Family",
+   "id": "Great.American.Family.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "The Grio",
+   "id": "The.Grio.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Hallmark Channel",
+   "id": "Hallmark.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Hallmark Family",
+   "id": "Hallmark.Family.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Hallmark Mystery",
+   "id": "Hallmark.Mystery.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "History",
+   "id": "History.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "HLN",
+   "id": "HLN.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Home & Garden Television (HGTV)",
+   "id": "Home.and.Garden.Television.HD.us2",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "HSN",
+   "id": "HSN.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "HSN 2",
+   "id": "HSN2.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "i24 News English",
+   "id": "i24NEWS.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "IFC",
+   "id": "IFC.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Impact Network",
+   "id": "Impact.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "INSP",
+   "id": "Insp.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ION",
+   "id": "ION.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Investigation Discovery",
+   "id": "Investigation.Discovery.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "JBS",
+   "id": "JBS.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Jewelry Television",
+   "id": "Jewelry.Television.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Jewish Life (JLTV)",
+   "id": "Jewish.Life.TV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Justice Central",
+   "id": "Justice.Central.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Kids Street",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Lifetime",
+   "id": "Lifetime.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Lifetime Movies",
+   "id": "Lifetime.Movies.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Logo",
+   "id": "Logo.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Magnolia Network",
+   "id": "Magnolia.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Marquee Sports Network",
+   "id": "Marquee.Sports.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MeTV",
+   "id": "MeTV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MLB Network",
+   "id": "MLB.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MotorTrend",
+   "id": "MotorTrend.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MSNBC",
+   "id": "MSNBC.HD.us2",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MTV",
+   "id": "MTV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MTV Classic",
+   "id": "MTV.Classic.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MTV Live",
+   "id": "MTV.Live.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MTV2",
+   "id": "MTV2.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MYX",
+   "id": "MYX.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Nat Geo Wild",
+   "id": "National.Geographic.Wild.HD.us2",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "National Geographic",
+   "id": "National.Geographic.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "NBA TV",
+   "id": "NBA.TV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "NBC",
+   "id": "NBC.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Newsmax TV",
+   "id": "Newsmax.TV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "NewsNation",
+   "id": "NewsNation.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "NFL Network",
+   "id": "NFL.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "NHL Network",
+   "id": "NHL.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Nick Jr.",
+   "id": "Nick.Jr.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Nick Too",
+   "id": "Nicktoons.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Nickelodeon",
+   "id": "Nickelodeon.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Oprah Winfrey Network (OWN)",
+   "id": "Oprah.Winfrey.Network.A.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Outdoor Channel",
+   "id": "Outdoor.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Ovation",
+   "id": "Ovation.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Oxygen True Crime",
+   "id": "Oxygen.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Paramount Network",
+   "id": "Paramount.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "PBS",
+   "id": "PBS.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Pop",
+   "id": "Pop.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Primo TV",
+   "id": "Primo.TV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "QVC",
+   "id": "QVC.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "QVC2",
+   "id": "QVC2.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "QVC3",
+   "id": "QVC3.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Recipe TV",
+   "id": "Recipe.TV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ReelzChannel",
+   "id": "ReelzChannel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Revolt",
+   "id": "Revolt.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Science Channel",
+   "id": "SCIENCE.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ScreenPix",
+   "id": "ScreenPix.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ScreenPix Action",
+   "id": "ScreenPix.Action.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ScreenPix Voices",
+   "id": "ScreenPix.Voices.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ScreenPix Westerns",
+   "id": "ScreenPix.Westerns.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "SEC Network",
+   "id": "SEC.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ShopHQ",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Smithsonian",
+   "id": "Smithsonian.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sportsman Channel",
+   "id": "Sportsman.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "start TV",
+   "id": "Start.TV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sundance TV",
+   "id": "Sundance.TV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "SYFY",
+   "id": "Syfy.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TBS",
+   "id": "TBS.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Teen Nick",
+   "id": "TeenNick.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Telemundo",
+   "id": "Telemundo.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TeleXitos",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Tennis Channel",
+   "id": "Tennis.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "The Africa Channel",
+   "id": "The.Africa.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "The CW",
+   "id": "The.CW.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TLC",
+   "id": "TLC.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TNT",
+   "id": "TNT.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Travel Channel",
+   "id": "Travel.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "tr3s",
+   "id": "Tr3s.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Trinity Broadcasting Network (TBN)",
+   "id": "Trinity.Broadcasting.Network.HD.us2",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "truTV",
+   "id": "truTV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TUDN",
+   "id": "TUDN.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TV Land",
+   "id": "TV.Land.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TV One",
+   "id": "TV.One.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "The U",
+   "id": "WCIU.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "UniMás",
+   "id": "UniMas.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Universal Kids",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Universo",
+   "id": "Universo.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Univision",
+   "id": "Univision.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "UPtv",
+   "id": "UPtv.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "USA Network",
+   "id": "USA.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "VH1",
+   "id": "VH1.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Vice",
+   "id": "VICE.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "WE tv",
+   "id": "WE.tv.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Weather Channel",
+   "id": "Weather.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "The Word",
+   "id": "The.Word.Network.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Z Living",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Zona Fútbol",
+   "id": "Zona.Futbol.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "BabyFirstTV en Español",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Canal Once",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Canal SUR",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Caracol TV",
+   "id": "CARACOL.INTERNATIONAL.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Centroamérica TV",
+   "id": "Centroamerica.TV.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Cine Mexicano",
+   "id": "Cine.Mexicano.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Cinelatino",
+   "id": "Cine.Latino.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Cinema Dinamita",
+   "id": "Cinema.Dinamita.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "CNN en Español",
+   "id": "CNN.en.Espanol.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Discovery en Español",
+   "id": "Discovery.en.Espanol.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Discovery Familia",
+   "id": "Discovery.Familia.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Ecuavisa",
+   "id": "Ecuavisa.International.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Enlace",
+   "id": "Enlace.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Fox Life",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "History en Español",
+   "id": "History.en.Espanol.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "HITN",
+   "id": "HITN.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Latin American Sports",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Mexicanal",
+   "id": "Mexicanal.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Multimedios",
+   "id": "Multimedios.USA.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Nuestra Tele",
+   "id": "Nuestra.Tele.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Pasiones",
+   "id": "Pasiones.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "RCN Novelas",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Sony Cine",
+   "id": "Sony.Cine.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "SUR Perú",
+   "id": "Sur.Peru.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Telefe",
+   "id": "Telefe.international.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TeleFórmula",
+   "id": "63d2c140c111bc0008cb890b.mx",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TV Chile",
+   "id": "TV.Chile.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TV Dominicana",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "TVV",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "TVE",
+   "id": "TVE.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Video Rola",
+   "id": "Video.Rola.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ViendoMovies",
+   "id": "",
+   "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Vme Kids",
+   "id": "Vme.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "WAPA América",
+   "id": "WAPA.America.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "CINEMAX",
+   "id": "Cinemax.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MGM+",
+   "id": "MGM.Plus.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "HBO Max",
+   "id": "HBO.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "THE MOVIE CHANNEL",
+   "id": "The.Movie.Channel.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Paramount+ Premium",
+   "id": "Paramount.Plus.with.Showtime.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Playboy TV",
+   "id": "Playboy.HD.us2",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "STARZ",
+   "id": "Starz.us",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  }
+ ],
+ "limpeza": {
+  "reparacoes_stop": 0,
+  "removidos_sobreposicao": 0,
+  "removidos_duplicados": 0,
+  "removidos_invalidos": 37184,
+  "cortados_48h": 0
+ },
+ "nomes_duplicados_resolvidos": [],
+ "recusa_registada": "",
+ "recusas_da_execucao": []
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="claro.com.br" site_id="1_932" lang="pt" xmltv_id="Baby.TV.br">Baby Tv</channel>
+  <channel site="claro.com.br" site_id="1_1833" lang="pt" xmltv_id="Canal.Comunitario.br">Canal Comunitário</channel>
+  <channel site="claro.com.br" site_id="1_1693" lang="pt" xmltv_id="Canal.Legislativo.br">Canal Legislativo</channel>
+  <channel site="claro.com.br" site_id="1_1680" lang="pt" xmltv_id="Canal.Universitario.br">Canal Universitário</channel>
+  <channel site="claro.com.br" site_id="1_1535" lang="pt" xmltv_id="Climatempo.br">Climatempo</channel>
+  <channel site="claro.com.br" site_id="1_461" lang="pt" xmltv_id="NHK.World.Premium.br">NHK World Premium</channel>
+  <channel site="claro.com.br" site_id="1_1093" lang="pt" xmltv_id="Polishop.br">Polishop</channel>
+  <channel site="claro.com.br" site_id="1_459" lang="pt" xmltv_id="Shoptime.br">Shoptime</channel>
+  <channel site="claro.com.br" site_id="1_2302" lang="pt" xmltv_id="TV.Brasil.2.br">TV Brasil 2</channel>
+  <channel site="claro.com.br" site_id="1_609" lang="pt" xmltv_id="TV.Korea.br">TV Korea</channel>
+  <channel site="claro.com.br" site_id="1_1059" lang="pt" xmltv_id="ID.br">ID HD</channel>
+  <channel site="claro.com.br" site_id="1_1071" lang="pt" xmltv_id="Prime.Box.Brasil.br">Prime Box Brazil</channel>
+  <channel site="claro.com.br" site_id="1_1372" lang="pt" xmltv_id="RAI.Italia.br">RAI International</channel>
+  <channel site="claro.com.br" site_id="1_1584" lang="pt" xmltv_id="TVE.Internacional.br">TVE International</channel>
+  <channel site="claro.com.br" site_id="1_2382" lang="pt" xmltv_id="Conmebol.TV.4.br">CONMEBOL TV 4 HD</channel>
+  <channel site="claro.com.br" site_id="1_490" lang="pt" xmltv_id="FX.br">FX</channel>
+</channels>

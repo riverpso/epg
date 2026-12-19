@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/16585" lang="es" xmltv_id="HBOFamily.us@East">HBO Family</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/16300" lang="es" xmltv_id="MSNBC.us@SD">MSNBC</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10244" lang="es" xmltv_id="HBO.us@West">HBO West</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/12508" lang="es" xmltv_id="Cinemax.us@West">Cinemax West</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10121" lang="es" xmltv_id="MoreMax.us@East">MoreMax</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/11117" lang="es" xmltv_id="Showtime.us@West">Paramount+ with Showtime West</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/12741" lang="es" xmltv_id="Starz.us@West">STARZ West</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/12509" lang="es" xmltv_id="TheMovieChannel.us@West">The Movie Channel West</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/12510" lang="es" xmltv_id="DisneyChannel.us@West">Disney Channel West</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/11007" lang="es" xmltv_id="Nickelodeon.us@West">Nickelodeon West</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/15377" lang="es" xmltv_id="FoxDeportes.us@SD">FOX Deportes</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10188" lang="es" xmltv_id="CowboyChannel.us@SD">Cowboy Channel</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/30017" lang="es" xmltv_id="YESNetwork.us@SD">YES Network</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/49603" lang="es" xmltv_id="SNY.us@SD">SportsNet New York (SNY)</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10979" lang="es" xmltv_id="MSG.us@SD">MSG Network</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/11105" lang="es" xmltv_id="MSGSportsnet.us@SD">MSG Sportsnet</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10996" lang="es" xmltv_id="NESN.us@SD">NESN</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/63198" lang="es" xmltv_id="NESNPlus.us@SD">NESN+</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/11104" lang="es" xmltv_id="NBCSportsBoston.us@SD">NBC Sports Boston</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/11109" lang="es" xmltv_id="NBCSportsBayArea.us@SD">NBC Sports Bay Area</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/46817" lang="es" xmltv_id="MASN.us@SD">MASN</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/55433" lang="es" xmltv_id="MASN2.us@SD">MASN2</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/11095" lang="es" xmltv_id="FanDuelSportsNetworkFlorida.us@SD">FanDuel Sports Network Florida</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10977" lang="es" xmltv_id="FanDuelSportsNetworkNorth.us@SD">FanDuel Sports Network North</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/12410" lang="es" xmltv_id="FanDuelSportsNetworkSoCal.us@SD">FanDuel Sports Network SoCal</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10262" lang="es" xmltv_id="FanDuelSportsNetworkSouthwest.us@SD">FanDuel Sports Network Southwest</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/11054" lang="es" xmltv_id="FanDuelSportsNetworkWest.us@SD">FanDuel Sports Network West</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/16348" lang="es" xmltv_id="FanDuelSportsNetworkWisconsin.us@SD">FanDuel Sports Network Wisconsin</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10146" lang="es" xmltv_id="CNNInternational.us@NorthAmerica">CNN International</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/114934" lang="es" xmltv_id="TheFirst.us@SD">The First</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/28506" lang="es" xmltv_id="AXSTV.us@SD">AXS TV</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/11066" lang="es" xmltv_id="INSP.us@SD">INSP</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/78851" lang="es" xmltv_id="CoziTV.us@SD">Cozi TV</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/89922" lang="es" xmltv_id="Grit.us@SD">Grit</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/73413" lang="es" xmltv_id="FETV.us@SD">FETV</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/49141" lang="es" xmltv_id="MTVLive.us@SD">MTV Live</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/114759" lang="es" xmltv_id="AMCPlus.us@SD">AMC+</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/126128" lang="es" xmltv_id="EarthX.us@SD">EarthX</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/14762" lang="es" xmltv_id="Univision.us@West">Univision West</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/31541" lang="es" xmltv_id="UniMas.us@West">UniMás West</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10222" lang="es" xmltv_id="Galavision.us@East">Galavisión East</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/14791" lang="es" xmltv_id="NBCUniverso.us@East">Universo East</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/17142" lang="es" xmltv_id="HITN.us@SD">HITN</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/55250" lang="es" xmltv_id="Vme.us@SD">Vme</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/18715" lang="es" xmltv_id="Tr3s.us@SD">Tr3s</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10162" lang="es" xmltv_id="CSPAN2.us@SD">C-SPAN 2</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10183" lang="es" xmltv_id="EWTN.us@SD">EWTN</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/21855" lang="es" xmltv_id="BYUtv.us@SD">BYUtv</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/30324" lang="es" xmltv_id="SonLife.us@SD">SonLife</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/52697" lang="es" xmltv_id="GodTV.us@SD">God TV</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/16220" lang="es" xmltv_id="FreeSpeechTV.us@SD">Free Speech TV</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/11069" lang="es" xmltv_id="QVC.us@SD">QVC</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/82682" lang="es" xmltv_id="QVC2.us@SD">QVC2</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/101260" lang="es" xmltv_id="QVC3.us@SD">QVC3</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10269" lang="es" xmltv_id="HSN.us@SD">HSN</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/10270" lang="es" xmltv_id="HSN2.us@SD">HSN2</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/56032" lang="es" xmltv_id="ShopLC.us@SD">Shop LC</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/16604" lang="es" xmltv_id="JewelryTelevision.us@SD">Jewelry Television</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/14948" lang="es" xmltv_id="ShopHQ.us@SD">ShopHQ</channel>
+  </channels>

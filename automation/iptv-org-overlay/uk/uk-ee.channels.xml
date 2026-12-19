@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="player.ee.co.uk" site_id="dvb://233a..5780" lang="en" xmltv_id="ADULTSmiletv3.uk@SD">ADULT smileTV3</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..6d00" lang="en" xmltv_id="Babestation.uk@SD">ADULT Babestn</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..3834" lang="en" xmltv_id="Blaze.uk@Plus1">Blaze+1</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_769621_5609_HD" lang="en" xmltv_id="Boomerang.uk@HD">Boomerang HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_760136_5601_HD" lang="en" xmltv_id="CartoonNetwork.uk@HD">Cartoon Network HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_755542_1371_SD" lang="en" xmltv_id="Cartoonito.uk@HD">Cartoonito</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_759077_2510_HD" lang="en" xmltv_id="ComedyCentral.uk@HD">Comedy Central HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_756787" lang="en" xmltv_id="DiscoveryChannel.uk@HD">Discovery HD</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..6ee0" lang="en" xmltv_id="GREATRomanceMix.uk@SD">GREAT! Romance mix</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..8580" lang="en" xmltv_id="HighStreetTV.uk@SD">High Street TV</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_762673_2501_HD" lang="en" xmltv_id="MTV.uk@HD">MTV HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_770161_1857_HD" lang="en" xmltv_id="NickJr.uk@HD">Nick Junior HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_759443_1846_HD" lang="en" xmltv_id="Nickelodeon.uk@HD">Nickelodeon HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_751764_1849_SD" lang="en" xmltv_id="Nicktoons.uk@SD">Nicktoons</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..3f90" lang="en" xmltv_id="Pop.uk@SD">POP</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..6b20" lang="en" xmltv_id="PopUp.uk@SD">POP UP</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..3850" lang="en" xmltv_id="QVC2.uk@SD">QVC2</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..3878" lang="en" xmltv_id="RealityXtra.uk@SD">True Crime Xtra</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..400a" lang="en" xmltv_id="ShopOnTV.uk@SD">Shop On TV</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_759410_1412_HD" lang="en" xmltv_id="SkyAtlantic.uk@HD">Sky Atlantic HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758727_1811_HD" lang="en" xmltv_id="SkyCinema5StarMovies.uk@HD">Sky Cinema 5 Star Movies HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758027_1001_HD" lang="en" xmltv_id="SkyCinemaAction.uk@HD">Sky Cinema Action HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_772175_1198_HD" lang="en" xmltv_id="SkyCinemaAnimation.uk@HD">Sky Cinema Animation HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758026_1002_HD" lang="en" xmltv_id="SkyCinemaComedy.uk@HD">Sky Cinema Comedy HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758029_1816_HD" lang="en" xmltv_id="SkyCinemaDrama.uk@HD">Sky Cinema Drama HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758028_1808_HD" lang="en" xmltv_id="SkyCinemaFamily.uk@HD">Sky Cinema Family HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758031_1815_HD" lang="en" xmltv_id="SkyCinemaGreats.uk@HD">Sky Cinema Greats HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_727788_1814_HD" lang="en" xmltv_id="SkyCinemaHits.uk@HD">Sky Cinema Hits HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_757355_1409_HD" lang="en" xmltv_id="SkyCinemaPremiere.uk@HD">Sky Cinema Premiere HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758030_1807_HD" lang="en" xmltv_id="SkyCinemaSciFiHorror.uk@HD">Sky Cinema Sci-Fi Horror HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_755087_1818_HD" lang="en" xmltv_id="SkyCinemaThriller.uk@HD">Sky Cinema Thriller HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_772066_1177_HD" lang="en" xmltv_id="SkyComedy.uk@HD">Sky Comedy HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_772065_1212_HD" lang="en" xmltv_id="SkyCrime.uk@HD">Sky Crime HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_772172_1127_HD" lang="en" xmltv_id="SkyDocumentaries.uk@HD">Sky Documentaries HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_772173_1875_HD" lang="en" xmltv_id="SkyHistory.uk@HD">Sky History HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_RBM61991_1147_HD" lang="en" xmltv_id="SkyKids.uk@HD">Sky Kids HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_755657_1402_HD" lang="en" xmltv_id="SkyMax.uk@HD">Sky One HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_772171_1194_HD" lang="en" xmltv_id="SkyNature.uk@HD">Sky Nature HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758174_2505_HD" lang="en" xmltv_id="SkySciFi.uk@HD">Sky Sci-Fi HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_756533_1302_HD" lang="en" xmltv_id="SkySportsCricket.uk@HD">Sky Sports Cricket HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_760134_1306_HD" lang="en" xmltv_id="SkySportsF1.uk@HD">Sky Sports F1 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_771076_3838_HD" lang="en" xmltv_id="SkySportsFootball.uk@HD">Sky Sports Football HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_759234_1322_HD" lang="en" xmltv_id="SkySportsGolf.uk@HD">Sky Sports Golf HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_756532_1301_HD" lang="en" xmltv_id="SkySportsMainEvent.uk@HD">Sky Sports Main Event HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_771438_4091_HD" lang="en" xmltv_id="SkySportsMix.uk@HD">Sky Sports Mix HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_757365_1333_HD" lang="en" xmltv_id="SkySportsNFL.uk@HD">Sky Sports NFL HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_759235_1314_HD" lang="en" xmltv_id="SkySportsNews.uk@HD">Sky Sports News HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_771075_3839_HD" lang="en" xmltv_id="SkySportsPlus.uk@HD">Sky Sports + HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_768067_1303_HD" lang="en" xmltv_id="SkySportsPremierLeague.uk@HD">Sky Sports Premier League HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_771750_1354_HD" lang="en" xmltv_id="SkySportsRacing.uk@HD">Sky Sports Racing HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_RBM63529_1284_HD" lang="en" xmltv_id="SkySportsTennis.uk@HD">Sky Sports Tennis HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758547_2201_HD" lang="en" xmltv_id="SkyWitness.uk@HD">Sky Witness HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_772313" lang="en" xmltv_id="SonyMax.uk@HD">Sony Max HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_763999" lang="en" xmltv_id="TNTSports1.uk@HD">TNT Sports 1 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_767461" lang="en" xmltv_id="TNTSports10.uk@HD">TNT Sports 10 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_764003" lang="en" xmltv_id="TNTSports2.uk@HD">TNT Sports 2 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_768613" lang="en" xmltv_id="TNTSports3.uk@HD">TNT Sports 3 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758466" lang="en" xmltv_id="TNTSports4.uk@HD">TNT Sports 4 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_767454" lang="en" xmltv_id="TNTSports5.uk@HD">TNT Sports 5 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_767456" lang="en" xmltv_id="TNTSports6.uk@HD">TNT Sports 6 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_767457" lang="en" xmltv_id="TNTSports7.uk@HD">TNT Sports 7 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_767459" lang="en" xmltv_id="TNTSports8.uk@HD">TNT Sports 8 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_767460" lang="en" xmltv_id="TNTSports9.uk@HD">TNT Sports 9 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_769095" lang="en" xmltv_id="TNTSportsBoxOffice.uk@HD">Sky Sports Box Office HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_772073" lang="en" xmltv_id="TNTSportsBoxOffice2.uk@HD">TNT Sports Box Office 2 HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_768397" lang="en" xmltv_id="TNTSportsUltimate.uk@SD">TNT Sports Ultimate</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..21fc" lang="en" xmltv_id="ThatSTV3.uk@SD">That's TV 3</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..6d80" lang="en" xmltv_id="Thats60s.uk@SD">That's 60s</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..5a70" lang="en" xmltv_id="Thats70s.uk@SD">That's TV 2</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..5d60" lang="en" xmltv_id="Thats90s.uk@SD">That's 70s</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..3f98" lang="en" xmltv_id="TinyPop.uk@SD">Tiny Pop</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_760040_3825_HD" lang="en" xmltv_id="UAlibi.uk@HD">U&amp;alibi HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_771058_2304_HD" lang="en" xmltv_id="UGold.uk@HD">U&amp;GOLD HD</channel>
+  <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_760356" lang="en" xmltv_id="UtsavPlus.uk@HD">Utsav Plus HD</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..86c0" lang="en" xmltv_id="WedotvMoviesUK.uk@SD">wedotv Movies UK</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..3880" lang="en" xmltv_id="WildEarth.uk@SD">WildEarth</channel>
+  <channel site="player.ee.co.uk" site_id="dvb://233a..6c00" lang="en" xmltv_id="XpandedTV.uk@SD">ADULT Xpanded TV</channel>
+  </channels>

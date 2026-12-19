@@ -1,0 +1,279 @@
+name: Actualização diária do EPG
+
+# Actualização diária às 05h50 de Lisboa.
+# O GitHub agenda em UTC: 05:50 UTC no Inverno (WET, UTC+0) e 04:50 UTC
+# no Verão (WEST, UTC+1) correspondem ambos às 05:50 em Lisboa. Os dois
+# agendamentos disparam todos os dias e o passo de verificação da hora
+# deixa passar apenas o que cai nas 05h de Lisboa, por isso a hora de
+# Lisboa fica certa no Inverno e no Verão sem edição manual.
+on:
+  schedule:
+    - cron: "50 5 * * *"
+    - cron: "50 4 * * *"
+  workflow_dispatch:
+    inputs:
+      janela:
+        description: "Primeiro dia da janela (AAAA-MM-DD); vazio = hoje em Lisboa"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg-diario
+  cancel-in-progress: false
+
+env:
+  IPTV_ORG_COMMIT: "803342c069ba7ee30bb3f434469e31af1e698ed1"
+  EPG_WORK: /tmp/epg-work
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Verificar a hora de Lisboa
+        id: hora
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            MIN=$(TZ=Europe/Lisbon date +%H%M)
+            echo "hora de Lisboa: $(TZ=Europe/Lisbon date '+%F %T %Z')"
+            # janela larga das 05h30 às 07h30: um atraso do agendador
+            # do GitHub não perde o dia; a duplicação é evitada pelo
+            # passo seguinte com o registo da última execução
+            if [ "$MIN" -lt 0530 ] || [ "$MIN" -gt 0730 ]; then
+              echo "fora da janela das 05h50 de Lisboa: nada a fazer"
+              echo "proceed=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo "proceed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Obter o repositório
+        if: steps.hora.outputs.proceed == 'true'
+        uses: actions/checkout@v4
+        with:
+          # histórico completo: a publicação faz rebase sobre o main
+          # actual e um clone raso falha esse rebase
+          fetch-depth: 0
+
+      - name: Evitar duplicação no mesmo dia
+        id: dup
+        if: steps.hora.outputs.proceed == 'true'
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          proceed = "true"
+          if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+              hoje = datetime.now(ZoneInfo("Europe/Lisbon")).date().isoformat()
+              try:
+                  d = json.load(open("automation/last-run.json", encoding="utf-8"))
+                  if d.get("janela", {}).get("inicio") == hoje and d.get("resultado") == "ok":
+                      proceed = "false"
+                      print("actualização de hoje já publicada; nada a fazer")
+              except Exception as e:
+                  print("sem registo legível da última execução:", e)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"proceed={proceed}\n")
+          PY
+
+      - name: Python e Node
+        if: steps.hora.outputs.proceed == 'true' && steps.dup.outputs.proceed == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Node
+        if: steps.hora.outputs.proceed == 'true' && steps.dup.outputs.proceed == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Dependências Python
+        if: steps.hora.outputs.proceed == 'true' && steps.dup.outputs.proceed == 'true'
+        run: |
+          pip install -r automation/requirements.txt
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core
+
+      - name: Clonar o iptv-org/epg na revisão fixada
+        if: steps.hora.outputs.proceed == 'true' && steps.dup.outputs.proceed == 'true'
+        run: |
+          mkdir -p "$EPG_WORK"
+          git clone --filter=blob:none https://github.com/iptv-org/epg.git "$EPG_WORK/iptv-org-epg"
+          cd "$EPG_WORK/iptv-org-epg"
+          git checkout "$IPTV_ORG_COMMIT"
+          cp "$GITHUB_WORKSPACE"/automation/iptv-org-overlay/*.channels.xml .
+          mkdir -p guides
+          npm ci --no-audit --no-fund
+
+      - name: Cache de guias e fontes de logótipos
+        if: steps.hora.outputs.proceed == 'true' && steps.dup.outputs.proceed == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            /tmp/epg-work/reconstrucao/guias-anteriores
+            /tmp/epg-work/fontes-cache
+            /tmp/epg-work/logos-cache
+          key: epg-cache-${{ github.run_id }}
+          restore-keys: |
+            epg-cache-
+
+      - name: Construir, verificar e preparar a publicação
+        if: steps.hora.outputs.proceed == 'true' && steps.dup.outputs.proceed == 'true'
+        env:
+          EPG_REPO_DIR: ${{ github.workspace }}
+          EPG_WINDOW_START: ${{ inputs.janela }}
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: python3 automation/run_daily.py
+
+      - name: Resumo da execução
+        if: steps.hora.outputs.proceed == 'true' && steps.dup.outputs.proceed == 'true'
+        run: |
+          python3 - <<'PY'
+          import json, os
+          d = json.load(open("automation/last-run.json", encoding="utf-8"))
+          linhas = ["## Actualização diária do EPG", "",
+                    f"Janela: {d['janela']['inicio']} (8 dias)", ""]
+          for nome, v in d["ficheiros"].items():
+              linhas.append(
+                  f"- `{nome}`: {v['estado']}, "
+                  f"{v.get('canais_publicados', '?')} canais, "
+                  f"{v.get('programas_publicados', '?')} programas")
+          if d["falhas_etapas"]:
+              linhas += ["", "Falhas registadas:"]
+              for f in d["falhas_etapas"]:
+                  linhas.append(f"- {f['etapa']}: {f['mensagem'][:200]}")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a",
+                    encoding="utf-8") as fh:
+              fh.write("\n".join(linhas) + "\n")
+          print("\n".join(linhas))
+          PY
+
+      - name: Publicar os ficheiros aprovados
+        if: steps.hora.outputs.proceed == 'true' && steps.dup.outputs.proceed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 22 ficheiros: EPG único, 19 de operadora (7 PT/BR e 12 a cores
+          # dos outros países), Pluto TV separado e Pluto TV a cores
+          git add -A epg.xml.gz epg-vodafone.xml.gz epg-nos.xml.gz epg-digi.xml.gz epg-vivo.xml.gz epg-claro.xml.gz epg-oi.xml.gz epg-sky.xml.gz epg-sky-uk.xml.gz epg-virgin-media.xml.gz epg-movistar.xml.gz epg-orange-es.xml.gz epg-canal-plus.xml.gz epg-orange-fr.xml.gz epg-sky-it.xml.gz epg-timvision.xml.gz epg-bell.xml.gz epg-rogers.xml.gz epg-directv.xml.gz epg-xfinity.xml.gz epg-pluto.xml.gz epg-plutotv-cores.xml.gz logos automation
+          if git diff --cached --quiet; then
+            echo "sem alterações para publicar"
+            exit 0
+          fi
+          DATA=$(TZ=Europe/Lisbon date +%F)
+          git commit -m "Actualização diária do EPG $DATA"
+          # O main pode ter avançado durante a construção (publicações
+          # manuais de logótipos). Rebase sobre o main actual com
+          # preferência pelos ficheiros construídos nos conflitos e
+          # novas tentativas se outra publicação entrar entretanto.
+          for tentativa in 1 2 3 4 5; do
+            git fetch origin main
+            if git rebase -X theirs origin/main; then
+              if git push origin HEAD:main; then
+                echo "publicado na tentativa $tentativa"
+                exit 0
+              fi
+              echo "push recusado na tentativa $tentativa; nova tentativa"
+            else
+              git rebase --abort || true
+              echo "rebase falhou na tentativa $tentativa; nova tentativa"
+            fi
+            sleep 20
+          done
+          echo "publicação falhou depois de 5 tentativas"
+          exit 1
+
+      - name: Verificar blobs publicados e endereços de logótipos
+        if: steps.hora.outputs.proceed == 'true' && steps.dup.outputs.proceed == 'true'
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, urllib.request
+          d = json.load(open("automation/last-run.json", encoding="utf-8"))
+          erros = []
+          for nome in d["publicados"]:
+              esperado = d["ficheiros"][nome]["git_blob_sha"]
+              obtido = subprocess.run(
+                  ["git", "rev-parse", f"HEAD:{nome}"],
+                  capture_output=True, text=True).stdout.strip()
+              print(nome, "blob", obtido, "esperado", esperado)
+              if obtido != esperado:
+                  erros.append(f"{nome}: blob publicado difere do construído")
+          # amostra de endereços de logótipos
+          import gzip, re
+          urls = []
+          with gzip.open("epg.xml.gz", "rt", encoding="utf-8",
+                         errors="ignore") as f:
+              for linha in f:
+                  m = re.search(r'<icon src="(https://raw\.githubusercontent\.com/[^"]+)"', linha)
+                  if m:
+                      urls.append(m.group(1))
+                  if len(urls) >= 4000:
+                      break
+          amostra = urls[::max(1, len(urls) // 5)][:5] if urls else []
+          # um logótipo de cada ficheiro de operadora (19 slugs)
+          # e um do Pluto TV separado
+          for op in ("vodafone", "nos", "digi", "vivo", "claro", "oi", "sky", "sky-uk", "virgin-media", "movistar", "orange-es", "canal-plus", "orange-fr", "sky-it", "timvision", "bell", "rogers", "directv", "xfinity"):
+              try:
+                  with gzip.open(f"epg-{op}.xml.gz", "rt", encoding="utf-8", errors="ignore") as f:
+                      for linha in f:
+                          m = re.search(r'<icon src="(https://raw\.githubusercontent\.com/[^"]+)"', linha)
+                          if m:
+                              amostra.append(m.group(1)); break
+              except Exception as e:
+                  erros.append(f"epg-{op}: {e}")
+          try:
+              with gzip.open("epg-pluto.xml.gz", "rt", encoding="utf-8", errors="ignore") as f:
+                  for linha in f:
+                      m = re.search(r'<icon src="(https://raw\.githubusercontent\.com/[^"]+)"', linha)
+                      if m:
+                          amostra.append(m.group(1)); break
+          except Exception as e:
+              erros.append(f"epg-pluto: {e}")
+          import time
+          for u in amostra:
+              ok = False
+              for tentativa in range(5):
+                  req = urllib.request.Request(u, method="HEAD",
+                                               headers={"User-Agent": "Mozilla/5.0"})
+                  try:
+                      with urllib.request.urlopen(req, timeout=20) as r:
+                          print("logótipo", r.status, u)
+                          ok = r.status == 200
+                          break
+                  except Exception as e:
+                      ultimo = e
+                      time.sleep(10)
+              if not ok:
+                  erros.append(f"logótipo {u}: {ultimo}")
+          if erros:
+              raise SystemExit("FALHAS: " + "; ".join(erros))
+          print("blobs e logótipos verificados")
+          PY
+
+      - name: Assinalar EPG único mantido
+        if: steps.hora.outputs.proceed == 'true' && steps.dup.outputs.proceed == 'true'
+        run: |
+          python3 - <<'PY'
+          import json
+          d = json.load(open("automation/last-run.json", encoding="utf-8"))
+          if d.get("resultado") == "parcial":
+              print("::warning::Publicação parcial: EPG único anterior mantido e válido, com ficheiros publicados nesta execução; ver automation/last-run.json")
+          elif d.get("resultado") != "ok":
+              print("::error::EPG único mantido sem publicar nesta execução; ver automation/last-run.json")
+              raise SystemExit(1)
+          print("EPG único publicado:", d["ficheiros"]["epg.xml.gz"].get("canais_publicados"), "canais")
+          PY
+
+      - name: Guardar registos da execução
+        if: always() && steps.hora.outputs.proceed == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: epg-registos-${{ github.run_id }}
+          path: |
+            automation/last-run.json
+            /tmp/epg-work/logs
+          retention-days: 14

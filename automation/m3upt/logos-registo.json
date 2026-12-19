@@ -1,0 +1,409 @@
+{
+ "AfricanewsEnglish.fr": {
+  "metodo": "caixa-vazada-manual",
+  "fonte": "AfricanewsEnglish.fr.png",
+  "nota": "caixa branca com letras pretas; conversão automática deixava barras da caixa dourada",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 25,
+  "sha256": "44e4e64146827203f440ed3fb4ed77f20d8dd6410dc4aa33097d80195bf9571d"
+ },
+ "AragonTVInternacional.es": {
+  "metodo": "caixa-vazada",
+  "diag": {
+   "componentes": 2,
+   "cobertura": 0.438,
+   "preenchimento_resultado": 0.345
+  },
+  "fonte": "AragonTVInternacional.es.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 33,
+  "desvio_proporcao": 0.0217,
+  "sha256": "978dbf7c65e90e4de0fc9fe1c74dbe535ed77c2d1419d43cd787c31b31af5ee1"
+ },
+ "AztecaInternacional.mx": {
+  "metodo": "caixa-vazada",
+  "diag": {
+   "componentes": 24,
+   "cobertura": 0.102,
+   "preenchimento_resultado": 0.346
+  },
+  "fonte": "AztecaInternacional.mx.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 27,
+  "desvio_proporcao": 0.1454,
+  "sha256": "c6b58569f9fdb7d7212039d8f3db0838f5d7f881a1022721293ea40aabb15891"
+ },
+ "ClubbingTV.us": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 1,
+   "cobertura": 0.585,
+   "preenchimento_resultado": 0.434
+  },
+  "fonte": "ClubbingTV.us.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 26,
+  "desvio_proporcao": 0.0404,
+  "sha256": "d00831318c47f1470e06e2c0e523d89499363eef9fdc093b8efb5ec4ce802a2d"
+ },
+ "CNAInternational.sg": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 4,
+   "cobertura": 0.371,
+   "preenchimento_resultado": 0.47
+  },
+  "fonte": "CNAInternational.sg.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 25,
+  "desvio_proporcao": 0.0045,
+  "sha256": "c904f568eae527bc65eceaa410e4fc4a64048aa95d5c8045037af64aae763014"
+ },
+ "CNNBrasil.br": {
+  "metodo": "caixa-vazada",
+  "diag": {
+   "componentes": 7,
+   "cobertura": 0.237,
+   "preenchimento_resultado": 0.486
+  },
+  "fonte": "CNNBrasil.br.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 27,
+  "desvio_proporcao": 0.0269,
+  "sha256": "0f2d4a5cf28a2746b806ff4f4b2c6d41b13b91003b7604c442a8ef03f4a860dd"
+ },
+ "ConecTVAlgarve.pt": {
+  "metodo": "caixa-vazada-manual",
+  "fonte": "ConecTVAlgarve.pt.png",
+  "nota": "caixa branca com disco e texto a preto e C branco no disco; conversão automática deixava caixa preta sólida",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 25,
+  "sha256": "1b57621755776320c5634cf1cfdd11d18f50cb93b65d67d16d2f3a1d720cbc9f"
+ },
+ "DasErste.de": {
+  "metodo": "caixa-vazada",
+  "diag": {
+   "componentes": 3,
+   "cobertura": 0.226,
+   "preenchimento_resultado": 0.483
+  },
+  "fonte": "DasErste.de.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 27,
+  "desvio_proporcao": 0.0625,
+  "sha256": "873f8cb1095e351d59ae66812c11c7470571375fde60ac69658025099a8f434f"
+ },
+ "EuronewsGerman.fr": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 9,
+   "cobertura": 0.096,
+   "preenchimento_resultado": 0.292
+  },
+  "fonte": "EuronewsGerman.fr.png",
+  "nota": "original Vodafone EuronewsPT recusado por trazer a palavra português; conversão da fonte genérica sem palavra de língua",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 28,
+  "sha256": "461c0887f3c00e51215815af5f011d7885b76b47c3e504bfb4752f29f9fb3376"
+ },
+ "EuronewsItalian.fr": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 9,
+   "cobertura": 0.096,
+   "preenchimento_resultado": 0.292
+  },
+  "fonte": "EuronewsItalian.fr.png",
+  "nota": "original Vodafone EuronewsPT recusado por trazer a palavra português; conversão da fonte genérica sem palavra de língua",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 28,
+  "sha256": "461c0887f3c00e51215815af5f011d7885b76b47c3e504bfb4752f29f9fb3376"
+ },
+ "FIFAPlus.uk": {
+  "metodo": "caixa-vazada",
+  "diag": {
+   "componentes": 1,
+   "cobertura": 0.308,
+   "preenchimento_resultado": 0.637
+  },
+  "fonte": "FIFAPlus.uk.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 27,
+  "desvio_proporcao": 0.1185,
+  "sha256": "901c5f94de95eba6d2d26aa9d6086f897512ed8b9db222342e5dea18a996d883"
+ },
+ "HispanTV.ir": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 9,
+   "cobertura": 0.069,
+   "preenchimento_resultado": 0.38
+  },
+  "fonte": "HispanTV.ir.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 28,
+  "desvio_proporcao": 0.144,
+  "sha256": "7eac5520c3ea5f880b9ea9f71b3691820d63221b83ac8bda3b4f7686a20e34f6"
+ },
+ "ICITele.ca": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 11,
+   "cobertura": 0.505,
+   "preenchimento_resultado": 0.574
+  },
+  "fonte": "ICITele.ca.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 27,
+  "desvio_proporcao": 0.002,
+  "sha256": "9e4fe313b7927a36fa6627bc56c827199dd9cdc203c94320d4c3c88d06a09414"
+ },
+ "ItalianFishingTV.it": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 1,
+   "cobertura": 1.0,
+   "preenchimento_resultado": 0.421
+  },
+  "fonte": "ItalianFishingTV.it.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 25,
+  "desvio_proporcao": 0.0,
+  "sha256": "7e8ccbeccebd826184ebda381fc47b8e67a3b8543a0f48031e0fa53befbcaef1"
+ },
+ "LiveNOWfromFOX.us": {
+  "metodo": "caixa-vazada",
+  "diag": {
+   "componentes": 9,
+   "cobertura": 0.486,
+   "preenchimento_resultado": 0.729
+  },
+  "fonte": "LiveNOWfromFOX.us.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 27,
+  "desvio_proporcao": 0.0382,
+  "sha256": "568f5cf23d65e0378784e1d7081611ff2ee91bf4ecb4ca5439f92df6ea8e2f1c"
+ },
+ "MovieSphere.us": {
+  "metodo": "caixa-vazada",
+  "diag": {
+   "componentes": 1,
+   "cobertura": 1.0,
+   "preenchimento_resultado": 0.415
+  },
+  "fonte": "MovieSphere.us.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 29,
+  "desvio_proporcao": 0.8692,
+  "sha256": "3e8b8145016c95e95e88ac8de582645a888864d72f273b40ce701f125afc0e18"
+ },
+ "MyTimeMovieNetwork.br": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 21,
+   "cobertura": 0.138,
+   "preenchimento_resultado": 0.201
+  },
+  "fonte": "MyTimeMovieNetwork.br.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 28,
+  "desvio_proporcao": 0.0214,
+  "sha256": "0cb4438d1535e7564b279dfd8bae7b697929e9e4734b05ac336320122e68b01d"
+ },
+ "NBCNewsNOW.us": {
+  "metodo": "convertido-versao-final",
+  "fonte": "NBC.News.NOW.us.png do pacote da versão final",
+  "nota": "conversão da fonte M3UPT fundia o pavão; logótipo da versão final com pavão e letras íntegros",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 27,
+  "sha256": "fc402beafcfa59a081a1ba08144787fd2b099b5ebb9c16d4ac138a09bd4504cc"
+ },
+ "RT.ru": {
+  "metodo": "caixa-vazada",
+  "diag": {
+   "componentes": 1,
+   "cobertura": 1.0,
+   "preenchimento_resultado": 0.663
+  },
+  "fonte": "RT.ru.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 27,
+  "desvio_proporcao": 1.578,
+  "sha256": "92f6fe231309c48232067581f5b542b1f1cc9e041c77b477ccf3bb647ab51780"
+ },
+ "ShemarooBollywood.us": {
+  "metodo": "caixa-vazada",
+  "diag": {
+   "componentes": 17,
+   "cobertura": 0.157,
+   "preenchimento_resultado": 0.24
+  },
+  "fonte": "ShemarooBollywood.us.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 28,
+  "desvio_proporcao": 0.0614,
+  "sha256": "4f96c14f42893454691ab17b09d4cf8c9b73fd190be7a9627b2a054afe5a13a4"
+ },
+ "TheJamieOliverChannel.us": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 21,
+   "cobertura": 0.086,
+   "preenchimento_resultado": 0.271
+  },
+  "fonte": "TheJamieOliverChannel.us.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 28,
+  "desvio_proporcao": 0.0991,
+  "sha256": "f2f8f454c18f8892e2fc12033ae3e297b756448c593ec5c7c882e874551b1672"
+ },
+ "TVBrasil.br": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 9,
+   "cobertura": 0.333,
+   "preenchimento_resultado": 0.333
+  },
+  "fonte": "TVBrasil.br.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 27,
+  "desvio_proporcao": 0.1502,
+  "sha256": "6b073933ad87c70bbc5a9e8020a011c034a61f1cdf52d5cd8c9ca840de7127ff"
+ },
+ "TVCultura.br": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 10,
+   "cobertura": 0.278,
+   "preenchimento_resultado": 0.323
+  },
+  "fonte": "TVCultura.br.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 28,
+  "desvio_proporcao": 0.0175,
+  "sha256": "55702f59c2beb64cfe22cfcc18775e124da15d56d10930d5734e3e3cb701f36d"
+ },
+ "TVCamara.br": {
+  "metodo": "caixa-vazada",
+  "diag": {
+   "componentes": 1,
+   "cobertura": 1.0,
+   "preenchimento_resultado": 0.595
+  },
+  "fonte": "TVCamara.br.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 26,
+  "desvio_proporcao": 0.1438,
+  "sha256": "bd1cf732d04a6c854c567d1cd94a613eb8e9266c63dc9d9c05ece83e69cd7bb1"
+ },
+ "TVMInternacional.mz": {
+  "metodo": "caixa-vazada",
+  "diag": {
+   "componentes": 1,
+   "cobertura": 0.348,
+   "preenchimento_resultado": 0.732
+  },
+  "fonte": "TVMInternacional.mz.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 27,
+  "desvio_proporcao": 0.114,
+  "sha256": "9e7dc3c96d770fe98c76fc9a64d941c1c621e8351131efd2b1a4459f6c1ee0df"
+ },
+ "XITE.nl": {
+  "metodo": "silhueta",
+  "diag": {
+   "componentes": 4,
+   "cobertura": 0.378,
+   "preenchimento_resultado": 0.672
+  },
+  "fonte": "XITE.nl.png",
+  "tamanho": [
+   512,
+   512
+  ],
+  "margem_minima": 27,
+  "desvio_proporcao": 0.0518,
+  "sha256": "8f4842dcb5b7350daa0338e171e94b92433f1aaff7ac6e60d71ca1fbf465367b"
+ },
+ "_duplicados": {
+  "461c0887f3c00e51215815af5f011d7885b76b47c3e504bfb4752f29f9fb3376": [
+   "EuronewsGerman.fr",
+   "EuronewsItalian.fr"
+  ]
+ }
+}

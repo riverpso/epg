@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="virgintvgo.virginmedia.com" site_id="1595" lang="en" xmltv_id="SkySportsDarts.uk@HD">Sky Sports Darts</channel>
+  <channel site="virgintvgo.virginmedia.com" site_id="2259" lang="en" xmltv_id="SkySportsDarts.uk@UltraHDR">Sky Sports Darts UHD</channel>
+  <channel site="virgintvgo.virginmedia.com" site_id="2258" lang="en" xmltv_id="SkySportsUltraHD1.uk@UltraHDR">Sky Sports Ultra HD 1</channel>
+  <channel site="virgintvgo.virginmedia.com" site_id="2265" lang="en" xmltv_id="SkySportsUltraHD2.uk@UltraHDR">Sky Sports Ultra HD 2</channel>
+</channels>

@@ -1,0 +1,458 @@
+{
+ "operadora": "virgin-media",
+ "janela": {
+  "inicio": "2026-12-18",
+  "dias": 8
+ },
+ "canais_grelha": 236,
+ "canais_com_programas": 194,
+ "programas": 44909,
+ "com_resumo": 44809,
+ "com_categoria": 44909,
+ "com_creditos": 29122,
+ "guias_frescas_usadas": [
+  "guide-op-virgin-media.xml"
+ ],
+ "fonte_por_canal": {
+  "138": "recolha-fresca",
+  "168": "recolha-fresca",
+  "169": "recolha-fresca",
+  "171": "recolha-fresca",
+  "ComedyCentralExtra.uk@SD": "recolha-fresca",
+  "E4.uk@Plus1": "recolha-fresca",
+  "195": "recolha-fresca",
+  "5STAR.uk@SD": "recolha-fresca",
+  "Challenge.uk@SD": "recolha-fresca",
+  "HorrorXtra.uk@SD": "recolha-fresca",
+  "222": "recolha-fresca",
+  "228": "recolha-fresca",
+  "DiscoveryHistory.uk@SD": "recolha-fresca",
+  "DiscoveryScienceEurope.uk@UKHD": "recolha-fresca",
+  "DiscoveryTurbo.uk@SD": "recolha-fresca",
+  "TogetherTV.uk@SD": "recolha-fresca",
+  "Really.uk@SD": "recolha-fresca",
+  "GODTV.uk@SD": "recolha-fresca",
+  "E4Extra.uk@SD": "recolha-fresca",
+  "276": "recolha-fresca",
+  "Film4.uk@Plus1": "recolha-fresca",
+  "MUTV.uk@SD": "recolha-fresca",
+  "329": "recolha-fresca",
+  "RacingTV.uk@SD": "recolha-fresca",
+  "BloombergTV.us@EuropeHD": "recolha-fresca",
+  "CNBCEurope.uk@HD": "recolha-fresca",
+  "EuronewsEnglish.fr@SD": "recolha-fresca",
+  "BabyTV.uk@UK": "recolha-fresca",
+  "Nickelodeon.uk@Plus1": "recolha-fresca",
+  "NickJr.uk@SD": "recolha-fresca",
+  "Boomerang.uk@SD": "recolha-fresca",
+  "Boomerang.uk@Plus1": "recolha-fresca",
+  "CartoonNetwork.uk@Plus1": "recolha-fresca",
+  "QVC.uk@SD": "recolha-fresca",
+  "414": "recolha-fresca",
+  "GemsTV.uk@SD": "recolha-fresca",
+  "SonyMax.uk@HD": "recolha-fresca",
+  "UtsavPlus.uk@HD": "recolha-fresca",
+  "SonyEntertainmentTelevisionAsia.in@HD": "recolha-fresca",
+  "426": "recolha-fresca",
+  "427": "recolha-fresca",
+  "B4UMovies.in@UK": "recolha-fresca",
+  "B4UMusic.in@UK": "recolha-fresca",
+  "Movies24.uk@SD": "recolha-fresca",
+  "CrimePlusInvestigation.uk@HD": "recolha-fresca",
+  "1322": "recolha-fresca",
+  "1324": "recolha-fresca",
+  "ComedyCentral.uk@Plus1": "recolha-fresca",
+  "Movies24Plus.uk@SD": "recolha-fresca",
+  "GREATromance.uk@UK": "recolha-fresca",
+  "1343": "recolha-fresca",
+  "DMAX.uk@UK": "recolha-fresca",
+  "1363": "recolha-fresca",
+  "SkyMix.uk@HD": "recolha-fresca",
+  "Nicktoons.uk@SD": "recolha-fresca",
+  "NationalGeographic.uk@HD": "recolha-fresca",
+  "TNTSports4.uk@HD": "recolha-fresca",
+  "SkyWitness.uk@HD": "recolha-fresca",
+  "1452": "recolha-fresca",
+  "1453": "recolha-fresca",
+  "ITV2.uk@Plus1": "recolha-fresca",
+  "ITV3.uk@Plus1": "recolha-fresca",
+  "ITV4.uk@Plus1": "recolha-fresca",
+  "E4.uk@HD": "recolha-fresca",
+  "SkySciFi.uk@HD": "recolha-fresca",
+  "1466": "recolha-fresca",
+  "Cartoonito.uk@SD": "recolha-fresca",
+  "Film4.uk@HD": "recolha-fresca",
+  "5SELECT.uk@SD": "recolha-fresca",
+  "Channel5.uk@HD": "recolha-fresca",
+  "ComedyCentral.uk@HD": "recolha-fresca",
+  "SkyCinemaPremiere.uk@HD": "recolha-fresca",
+  "SkyCinemaHits.uk@SD": "recolha-fresca",
+  "SkyCinemaComedy.uk@HD": "recolha-fresca",
+  "SkyCinemaAction.uk@HD": "recolha-fresca",
+  "SkyCinemaFamily.uk@HD": "recolha-fresca",
+  "SkyCinemaThriller.uk@HD": "recolha-fresca",
+  "SkyCinemaDrama.uk@HD": "recolha-fresca",
+  "SkyCinemaSciFiHorror.uk@HD": "recolha-fresca",
+  "SkyCinemaGreats.uk@SD": "recolha-fresca",
+  "SkyCinemaSelect.uk@HD": "recolha-fresca",
+  "SkySportsMainEvent.uk@HD": "recolha-fresca",
+  "SkySportsCricket.uk@HD": "recolha-fresca",
+  "1553": "recolha-fresca",
+  "GREATtv.uk@SD": "recolha-fresca",
+  "1562": "recolha-fresca",
+  "SkyArts.uk@HD": "recolha-fresca",
+  "1570": "recolha-fresca",
+  "1571": "recolha-fresca",
+  "1573": "recolha-fresca",
+  "PBSAmerica.uk@SD": "recolha-fresca",
+  "Legend.uk@SD": "recolha-fresca",
+  "NDTV24x7.in@SD": "recolha-fresca",
+  "ITV2.uk@HD": "recolha-fresca",
+  "ITV3.uk@HD": "recolha-fresca",
+  "ITV4.uk@HD": "recolha-fresca",
+  "1600": "recolha-fresca",
+  "More4.uk@Plus1": "recolha-fresca",
+  "Channel5.uk@Plus1": "recolha-fresca",
+  "AlJazeera.qa@English": "recolha-fresca",
+  "AlJazeera.qa@Arabic": "recolha-fresca",
+  "ColorsRishteyEurope.in@SD": "recolha-fresca",
+  "UtsavBharat.uk@SD": "recolha-fresca",
+  "RealityXtra.uk@SD": "recolha-fresca",
+  "UtsavGold.in@HD": "recolha-fresca",
+  "CartoonNetwork.uk@HD": "recolha-fresca",
+  "InvestigationDiscovery.uk@SD": "recolha-fresca",
+  "1699": "recolha-fresca",
+  "1700": "recolha-fresca",
+  "DiscoveryHistory.uk@Plus1": "recolha-fresca",
+  "1703": "recolha-fresca",
+  "AnimalPlanet.uk@Plus1": "recolha-fresca",
+  "SonySABAsia.in@SD": "recolha-fresca",
+  "AnimalPlanet.uk@HD": "recolha-fresca",
+  "France24.fr@EnglishHD": "recolha-fresca",
+  "FoodNetwork.uk@SD": "recolha-fresca",
+  "MTV.uk@HD": "recolha-fresca",
+  "Nickelodeon.uk@HD": "recolha-fresca",
+  "TJC.uk@HD": "recolha-fresca",
+  "TNTSports1.uk@HD": "recolha-fresca",
+  "TNTSports2.uk@HD": "recolha-fresca",
+  "1750": "recolha-fresca",
+  "More4.uk@HD": "recolha-fresca",
+  "1756": "recolha-fresca",
+  "CBBC.uk@HD": "recolha-fresca",
+  "CBeebies.uk@HD": "recolha-fresca",
+  "PremierSports1.ie": "recolha-fresca",
+  "SkySportsNFL.uk@HD": "recolha-fresca",
+  "SkySportsGolf.uk@HD": "recolha-fresca",
+  "SkySportsF1.uk@HD": "recolha-fresca",
+  "SkySportsPremierLeague.uk@HD": "recolha-fresca",
+  "ITVBe.uk@HD": "recolha-fresca",
+  "SkyNews.uk@HD": "recolha-fresca",
+  "SkySportsNews.uk@HD": "recolha-fresca",
+  "LFCTV.uk@SD": "recolha-fresca",
+  "TNTSports3.uk@HD": "recolha-fresca",
+  "SkyHistory2.uk@HD": "recolha-fresca",
+  "ClublandTV.uk@SD": "recolha-fresca",
+  "QVCStyle.uk@SD": "recolha-fresca",
+  "QVCBeauty.uk@SD": "recolha-fresca",
+  "SkySportsMix.uk@HD": "recolha-fresca",
+  "5STAR.uk@Plus1": "recolha-fresca",
+  "GREATaction.uk@SD": "recolha-fresca",
+  "GREATmovies.uk@UK": "recolha-fresca",
+  "4seven.uk@HD": "recolha-fresca",
+  "TalkingPicturesTV.uk@SD": "recolha-fresca",
+  "Blaze.uk@SD": "recolha-fresca",
+  "IslamChannel.uk@SD": "recolha-fresca",
+  "SkySportsArena.uk@HD": "recolha-fresca",
+  "SkySportsFootball.uk@HD": "recolha-fresca",
+  "ColorsCineplex.in@SD": "recolha-fresca",
+  "TNTSportsUltimate.uk@SD": "recolha-fresca",
+  "Now80s.uk@SD": "recolha-fresca",
+  "5Action.uk@HD": "recolha-fresca",
+  "PremierSports2.ie": "recolha-fresca",
+  "CrimePlusInvestigation.uk@Plus1": "recolha-fresca",
+  "SkyHistory.uk@HD": "recolha-fresca",
+  "BBCTwo.uk@HD": "recolha-fresca",
+  "S4C.uk@HD": "recolha-fresca",
+  "BBCScotland.uk@HD": "recolha-fresca",
+  "2021": "recolha-fresca",
+  "NOWRock.uk@SD": "recolha-fresca",
+  "Now70s.uk@SD": "recolha-fresca",
+  "SonyMax2.in@SD": "recolha-fresca",
+  "2061": "recolha-fresca",
+  "SkyCrime.uk@HD": "recolha-fresca",
+  "NationalGeographicWild.uk@HD": "recolha-fresca",
+  "SkyComedy.uk@HD": "recolha-fresca",
+  "2122": "recolha-fresca",
+  "SkyNature.uk@HD": "recolha-fresca",
+  "SkyDocumentaries.uk@HD": "recolha-fresca",
+  "2150": "recolha-fresca",
+  "GBNews.uk@SD": "recolha-fresca",
+  "ColorsGujarati.in@SD": "recolha-fresca",
+  "QVCExtra.uk@SD": "recolha-fresca",
+  "SkyMax.uk@HD": "recolha-fresca",
+  "BBCOne.uk@LondonHD": "recolha-fresca",
+  "BBCParliament.uk@HD": "recolha-fresca",
+  "BBCThree.uk@HD": "recolha-fresca",
+  "2244": "recolha-fresca",
+  "BBCOne.uk@ScotlandHD": "recolha-fresca",
+  "BBCOne.uk@NorthernIrelandHD": "recolha-fresca",
+  "BBCOne.uk@WalesHD": "recolha-fresca",
+  "2257": "recolha-fresca",
+  "2258": "recolha-fresca",
+  "2259": "recolha-fresca",
+  "SkyKids.uk@HD": "recolha-fresca",
+  "2265": "recolha-fresca",
+  "5USA.uk@SD": "recolha-fresca",
+  "2327": "recolha-fresca",
+  "2330": "recolha-fresca",
+  "2348": "recolha-fresca",
+  "2350": "recolha-fresca",
+  "2352": "recolha-fresca"
+ },
+ "fontes_contadas": {
+  "recolha-fresca": 194
+ },
+ "canais_fora": [
+  {
+   "canal": "SkyWitness +1",
+   "id": "SkyWitness.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "National Geographic+1",
+   "id": "NationalGeographic.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "HGTV",
+   "id": "HGTV.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "HGTV +1",
+   "id": "HGTV.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MTV XMAS",
+   "id": "MTVBase.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MTV HITS",
+   "id": "MTVHits.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Sports Main Event",
+   "id": "319",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Sports Cricket",
+   "id": "320",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Sports NFL",
+   "id": "321",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Sports Golf",
+   "id": "322",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TLC+1",
+   "id": "TLC.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Replay",
+   "id": "SkyReplay.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Crime +1",
+   "id": "SkyCrime.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MTV Live HD",
+   "id": "1404",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "5 USA +1",
+   "id": "5USA.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Showcase HD",
+   "id": "SkyShowcase.uk@HD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Sports Darts",
+   "id": "1595",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Quest +1",
+   "id": "Quest.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TLC HD",
+   "id": "TLC.uk@HD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky HISTORY +1",
+   "id": "SkyHistory.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "NHK World-Japan",
+   "id": "NHKWorldJapan.jp@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MTV MUSIC",
+   "id": "MTVMusic.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TRUE CRIME +1",
+   "id": "CBSReality.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "LEGEND XTRA +1",
+   "id": "1752",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "London Live",
+   "id": "LondonLive.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Sports PL",
+   "id": "1786",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "POP",
+   "id": "Pop.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Quest Red",
+   "id": "QuestRed.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Islam Channel Urdu",
+   "id": "IslamChannelUrdu.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Sports +",
+   "id": "1921",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Sports Football",
+   "id": "1923",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Quest HD",
+   "id": "Quest.uk@HD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Channel Update",
+   "id": "2020",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Eurosport 1HD",
+   "id": "Eurosport1.fr@UK",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Eurosport 2HD",
+   "id": "Eurosport2.fr@UK",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "MTV 80s",
+   "id": "MTVClassic.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Animation HD",
+   "id": "SkyCinemaAnimation.uk@HD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ITVBe +1",
+   "id": "ITVBe.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "That's Christmas",
+   "id": "Thats60s.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "That's TV",
+   "id": "ThatsTV.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Sports Tennis",
+   "id": "2326",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "That's TV2",
+   "id": "2355",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  }
+ ],
+ "limpeza": {
+  "reparacoes_stop": 0,
+  "removidos_sobreposicao": 9,
+  "removidos_duplicados": 2854,
+  "removidos_invalidos": 0,
+  "cortados_48h": 0
+ },
+ "nomes_duplicados_resolvidos": [
+  {
+   "id": "SkyCinemaComedy.uk@HD",
+   "de": "Sky Comedy",
+   "para": "Sky Comedy SkyCinemaComedy uk HD"
+  },
+  {
+   "id": "SkyComedy.uk@HD",
+   "de": "Sky Comedy",
+   "para": "Sky Comedy SkyComedy uk HD"
+  },
+  {
+   "id": "SkySportsF1.uk@HD",
+   "de": "Sky Sports Darts",
+   "para": "Sky Sports Darts SkySportsF1 uk HD"
+  },
+  {
+   "id": "2259",
+   "de": "Sky Sports Darts",
+   "para": "Sky Sports Darts 2259"
+  }
+ ],
+ "recusa_registada": "",
+ "recusas_da_execucao": []
+}

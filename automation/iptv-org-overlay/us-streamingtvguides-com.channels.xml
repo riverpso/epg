@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="streamingtvguides.com" site_id="HBOFP" lang="en" xmltv_id="HBOFamily.us@West">HBO Family West</channel>
+  <channel site="streamingtvguides.com" site_id="MOMAXP" lang="en" xmltv_id="MoreMax.us@West">MoreMax West</channel>
+  <channel site="streamingtvguides.com" site_id="DTV:CILA:423" lang="en" xmltv_id="CineLatino.us@SD">Cine Latino</channel>
+  <channel site="streamingtvguides.com" site_id="3ANGELS" lang="en" xmltv_id="3ABN.us@SD">3ABN</channel>
+  <channel site="streamingtvguides.com" site_id="DTV:NRB:378" lang="en" xmltv_id="NRB.us@SD">NRB</channel>
+  <channel site="streamingtvguides.com" site_id="DSTRESP" lang="en" xmltv_id="DaystarEspanol.us@SD">Daystar Español</channel>
+  </channels>

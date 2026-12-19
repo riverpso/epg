@@ -1,0 +1,241 @@
+#!/usr/bin/env python3
+"""Verificação de um ficheiro EPG XMLTV comprimido.
+
+Contagens por leitura em fluxo: canais, programas, resumos, canais sem
+programas, sobreposições por canal, intervalo de datas, ícones em falta
+face a uma pasta de logótipos, SHA256 e blob Git do ficheiro.
+
+Uso:
+  verify_epg.py <epg.xml.gz> [--prev <anterior.xml.gz>]
+                [--max-drop 0.20] [--logos-dir <pasta>]
+                [--raw-prefix <prefixo-url>] [--out <json>]
+
+Sai com código 1 quando uma regra de segurança falha: ficheiro vazio,
+canais sem programas, sobreposições, queda de canais acima do limite
+ou ícones sem ficheiro correspondente.
+"""
+import argparse
+import gzip
+import hashlib
+import json
+import os
+import sys
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+
+
+def parse_dt(s):
+    s = (s or "").strip()
+    try:
+        return datetime.strptime(s, "%Y%m%d%H%M%S %z").astimezone(
+            timezone.utc)
+    except Exception:
+        pass
+    try:
+        return datetime.strptime(s[:14], "%Y%m%d%H%M%S").replace(
+            tzinfo=timezone.utc)
+    except Exception:
+        return None
+
+
+def git_blob_sha(path):
+    h = hashlib.sha1()
+    size = os.path.getsize(path)
+    h.update(f"blob {size}\0".encode())
+    with open(path, "rb") as f:
+        for bloco in iter(lambda: f.read(1 << 20), b""):
+            h.update(bloco)
+    return h.hexdigest()
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for bloco in iter(lambda: f.read(1 << 20), b""):
+            h.update(bloco)
+    return h.hexdigest()
+
+
+def analisar(path):
+    canais = {}
+    ids_repetidos = 0
+    programas = 0
+    orfaos = 0
+    stop_invalido = 0
+    resumos = 0
+    categorias = 0
+    por_canal = {}
+    minimo = None
+    maximo = None
+    with gzip.open(path, "rb") as f:
+        for _ev, el in ET.iterparse(f, events=("end",)):
+            if el.tag == "channel":
+                ic = el.find("icon")
+                if not el.get("id"):
+                    ids_repetidos += 0  # canal sem id: registado abaixo
+                    canais.setdefault("", {"nome": "", "icone": None})
+                    el.clear()
+                    continue
+                if el.get("id") in canais:
+                    ids_repetidos += 1
+                canais[el.get("id")] = {
+                    "nome": el.findtext("display-name") or el.get("id"),
+                    "icone": ic.get("src") if ic is not None else None,
+                }
+                el.clear()
+            elif el.tag == "programme":
+                programas += 1
+                cid = el.get("channel")
+                st = parse_dt(el.get("start"))
+                sp = parse_dt(el.get("stop"))
+                if cid not in canais:
+                    orfaos += 1
+                if st is not None:
+                    if sp is None or sp <= st:
+                        stop_invalido += 1
+                        sp = st + timedelta(minutes=30)
+                    por_canal.setdefault(cid, []).append((st, sp))
+                    minimo = st if minimo is None or st < minimo else minimo
+                    maximo = st if maximo is None or st > maximo else maximo
+                if (el.findtext("desc") or "").strip():
+                    resumos += 1
+                if el.find("category") is not None:
+                    categorias += 1
+                el.clear()
+    sobreposicoes = 0
+    for cid, ivs in por_canal.items():
+        ivs.sort()
+        fim = None
+        for st, sp in ivs:
+            if fim is not None and st < fim:
+                sobreposicoes += 1
+            fim = sp if fim is None or sp > fim else fim
+    sem_programas = sorted(c for c in canais if c not in por_canal)
+    por_sufixo = {}
+    for cid in canais:
+        sfx = "." + cid.rsplit(".", 1)[-1] if "." in cid else ""
+        por_sufixo[sfx] = por_sufixo.get(sfx, 0) + 1
+    return {
+        "canais": len(canais),
+        "programas": programas,
+        "resumos": resumos,
+        "categorias": categorias,
+        "canais_sem_programas": len(sem_programas),
+        "exemplos_sem_programas": sem_programas[:10],
+        "sobreposicoes": sobreposicoes,
+        "primeiro_programa": minimo.isoformat() if minimo else None,
+        "ultimo_programa": maximo.isoformat() if maximo else None,
+        "canais_por_sufixo": dict(sorted(por_sufixo.items())),
+        "programas_orfaos": orfaos,
+        "ids_canal_repetidos": ids_repetidos,
+        "programas_stop_invalido": stop_invalido,
+        "_canais": canais,
+    }
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("ficheiro")
+    ap.add_argument("--prev", default=None)
+    ap.add_argument("--prev-canais", type=int, default=None)
+    ap.add_argument("--janela-inicio", default=None)
+    ap.add_argument("--prev-programas", type=int, default=None)
+    ap.add_argument("--max-drop", type=float, default=0.20)
+    ap.add_argument("--logos-dir", default=None)
+    ap.add_argument("--raw-prefix", default=None)
+    ap.add_argument("--out", default=None)
+    args = ap.parse_args()
+
+    try:
+        res = analisar(args.ficheiro)
+    except Exception as exc:
+        saida = {"ficheiro": os.path.basename(args.ficheiro),
+                 "ok": False,
+                 "falhas": [f"erro de leitura do ficheiro: "
+                            f"{type(exc).__name__}: {exc}"]}
+        print(json.dumps(saida, ensure_ascii=False, indent=1))
+        sys.exit(1)
+    canais = res.pop("_canais")
+    res["ficheiro"] = os.path.basename(args.ficheiro)
+    res["bytes"] = os.path.getsize(args.ficheiro)
+    res["sha256"] = sha256(args.ficheiro)
+    res["git_blob_sha"] = git_blob_sha(args.ficheiro)
+    falhas = []
+    if res["canais"] == 0:
+        falhas.append("zero canais")
+    if res["programas"] == 0:
+        falhas.append("zero programas")
+    if res["canais_sem_programas"] > 0:
+        falhas.append(
+            f"{res['canais_sem_programas']} canais sem programas")
+    if res["sobreposicoes"] > 0:
+        falhas.append(f"{res['sobreposicoes']} sobreposições")
+    if res["programas_orfaos"] > 0:
+        falhas.append(f"{res['programas_orfaos']} programas de canais "
+                      f"não declarados")
+    if res["ids_canal_repetidos"] > 0:
+        falhas.append(f"{res['ids_canal_repetidos']} ids de canal "
+                      f"repetidos")
+    if res["programas_stop_invalido"] > 0:
+        falhas.append(f"{res['programas_stop_invalido']} programas com "
+                      f"stop inválido")
+    ant_canais = args.prev_canais
+    ant_programas = args.prev_programas
+    if ant_canais is None and args.prev and os.path.exists(args.prev):
+        try:
+            ant = analisar(args.prev)
+        except Exception as exc:
+            falhas.append(f"ficheiro anterior ilegível: "
+                          f"{type(exc).__name__}: {exc}")
+            ant = {"canais": 0, "programas": 0}
+        ant_canais = ant["canais"]
+        ant_programas = ant["programas"]
+    if ant_canais:
+        res["anterior"] = {"canais": ant_canais,
+                           "programas": ant_programas}
+        if ant_canais > 0:
+            queda = (ant_canais - res["canais"]) / ant_canais
+            res["queda_canais_pct"] = round(queda * 100, 2)
+            if queda > args.max_drop:
+                falhas.append(
+                    f"queda de canais de {queda * 100:.1f}% acima do "
+                    f"limite de {args.max_drop * 100:.0f}%")
+    if args.logos_dir and args.raw_prefix:
+        em_falta = []
+        for cid, v in canais.items():
+            ic = v["icone"]
+            if not ic or not ic.startswith(args.raw_prefix):
+                em_falta.append({"canal": cid, "icone": ic,
+                                 "razao": "ícone fora do pacote"})
+                continue
+            rel = ic[len(args.raw_prefix):].lstrip("/")
+            # Regra White Logos: no repositório os
+            # brancos não portugueses vivem em white-logos, mas no
+            # pacote de trabalho continuam na pasta vodafone.
+            existe = os.path.exists(os.path.join(args.logos_dir, rel))
+            if not existe and rel.startswith("white-logos/"):
+                existe = os.path.exists(os.path.join(
+                    args.logos_dir, "vodafone",
+                    rel[len("white-logos/"):]))
+            if not existe:
+                em_falta.append({"canal": cid, "icone": ic,
+                                 "razao": "ficheiro em falta"})
+        res["icones_em_falta"] = len(em_falta)
+        res["exemplos_icones_em_falta"] = em_falta[:10]
+        if em_falta:
+            falhas.append(f"{len(em_falta)} ícones sem ficheiro")
+    if args.janela_inicio and ant_programas:
+        res["queda_programas_pct"] = round(
+            (ant_programas - res["programas"]) / ant_programas * 100, 2)
+    res["falhas"] = falhas
+    res["ok"] = not falhas
+    texto = json.dumps(res, ensure_ascii=False, indent=1)
+    if args.out:
+        with open(args.out, "w", encoding="utf-8") as f:
+            f.write(texto)
+    print(texto)
+    sys.exit(0 if res["ok"] else 1)
+
+
+if __name__ == "__main__":
+    main()

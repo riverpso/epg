@@ -1,0 +1,1536 @@
+{
+ "operadora": "sky-uk",
+ "janela": {
+  "inicio": "2026-12-18",
+  "dias": 8
+ },
+ "canais_grelha": 507,
+ "canais_com_programas": 466,
+ "programas": 105484,
+ "com_resumo": 104861,
+ "com_categoria": 0,
+ "com_creditos": 0,
+ "guias_frescas_usadas": [
+  "guide-op-sky-uk.xml",
+  "guide-uk-sky.xml"
+ ],
+ "fonte_por_canal": {
+  "GB#1005": "recolha-fresca",
+  "GB#1015": "recolha-fresca",
+  "GB#1027": "recolha-fresca",
+  "GB#1083": "recolha-fresca",
+  "GB#1148": "recolha-fresca",
+  "GB#1190": "recolha-fresca",
+  "GB#1205": "recolha-fresca",
+  "GB#1254": "recolha-fresca",
+  "GB#1261": "recolha-fresca",
+  "GB#1262": "recolha-fresca",
+  "GB#1263": "recolha-fresca",
+  "GB#1264": "recolha-fresca",
+  "GB#2021": "recolha-fresca",
+  "GB#2026": "recolha-fresca",
+  "GB#2034": "recolha-fresca",
+  "GB#2111": "recolha-fresca",
+  "GB#2112": "recolha-fresca",
+  "GB#2113": "recolha-fresca",
+  "GB#2114": "recolha-fresca",
+  "GB#2117": "recolha-fresca",
+  "GB#2118": "recolha-fresca",
+  "GB#2119": "recolha-fresca",
+  "GB#2120": "recolha-fresca",
+  "GB#2122": "recolha-fresca",
+  "GB#2123": "recolha-fresca",
+  "GB#2124": "recolha-fresca",
+  "GB#2126": "recolha-fresca",
+  "GB#2127": "recolha-fresca",
+  "GB#2128": "recolha-fresca",
+  "GB#2129": "recolha-fresca",
+  "GB#2130": "recolha-fresca",
+  "GB#2903": "recolha-fresca",
+  "GB#2904": "recolha-fresca",
+  "GB#2908": "recolha-fresca",
+  "GB#2909": "recolha-fresca",
+  "GB#2917": "recolha-fresca",
+  "GB#2920": "recolha-fresca",
+  "GB#2926": "recolha-fresca",
+  "GB#2928": "recolha-fresca",
+  "GB#2971": "recolha-fresca",
+  "GB#3363": "recolha-fresca",
+  "GB#3371": "recolha-fresca",
+  "GB#3392": "recolha-fresca",
+  "GB#3470": "recolha-fresca",
+  "GB#4158": "recolha-fresca",
+  "GB#7202": "recolha-fresca",
+  "GB#7212": "recolha-fresca",
+  "GB#7221": "recolha-fresca",
+  "GB#7222": "recolha-fresca",
+  "GB#7223": "recolha-fresca",
+  "GB#7233": "recolha-fresca",
+  "GB#9002": "recolha-fresca",
+  "GB#9008": "recolha-fresca",
+  "GB#9012": "recolha-fresca",
+  "4seven.uk@SD": "recolha-fresca",
+  "5Action.uk@SD": "recolha-fresca",
+  "5SELECT.uk@SD": "recolha-fresca",
+  "5STAR.uk@Plus1": "recolha-fresca",
+  "5STAR.uk@SD": "recolha-fresca",
+  "5USA.uk@Plus1": "recolha-fresca",
+  "5USA.uk@SD": "recolha-fresca",
+  "AajTak.in@SD": "recolha-fresca",
+  "Aastha.in@SD": "recolha-fresca",
+  "AhlebaitTV.uk@SD": "recolha-fresca",
+  "AkaalChannel.uk@SD": "recolha-fresca",
+  "alibi.ie@HD": "recolha-fresca",
+  "alibi.ie@SD": "recolha-fresca",
+  "AlJazeera.qa@English": "recolha-fresca",
+  "AnimalPlanet.uk@Plus1": "recolha-fresca",
+  "AnimalPlanet.uk@SD": "recolha-fresca",
+  "ArirangWorld.kr@SD": "recolha-fresca",
+  "AriseNews.uk@SD": "recolha-fresca",
+  "ARYDigital.pk@UK": "recolha-fresca",
+  "ARYQtv.pk@SD": "recolha-fresca",
+  "ATNBanglaUK.uk@SD": "recolha-fresca",
+  "B4UMovies.in@UK": "recolha-fresca",
+  "B4UMusic.in@UK": "recolha-fresca",
+  "BabyTV.uk@UK": "recolha-fresca",
+  "BBCAlba.uk@HD": "recolha-fresca",
+  "BBCFour.uk@IrelandHD": "recolha-fresca",
+  "BBCFour.uk@UKHD": "recolha-fresca",
+  "BBCNews.uk@UKHD": "recolha-fresca",
+  "BBCOne.uk@ChannelIslandsHD": "recolha-fresca",
+  "BBCOne.uk@EastHD": "recolha-fresca",
+  "BBCOne.uk@EastMidlandsHD": "recolha-fresca",
+  "BBCOne.uk@LondonHD": "recolha-fresca",
+  "BBCOne.uk@NorthEastCumbriaHD": "recolha-fresca",
+  "BBCOne.uk@NorthernIrelandHD": "recolha-fresca",
+  "BBCOne.uk@NorthWestHD": "recolha-fresca",
+  "BBCOne.uk@ScotlandHD": "recolha-fresca",
+  "BBCOne.uk@SouthEastHD": "recolha-fresca",
+  "BBCOne.uk@SouthHD": "recolha-fresca",
+  "BBCOne.uk@SouthWestHD": "recolha-fresca",
+  "BBCOne.uk@WalesHD": "recolha-fresca",
+  "BBCOne.uk@WestHD": "recolha-fresca",
+  "BBCOne.uk@WestMidlandsHD": "recolha-fresca",
+  "BBCOne.uk@YorkshireHD": "recolha-fresca",
+  "BBCOne.uk@YorkshireLincolnshireHD": "recolha-fresca",
+  "BBCParliament.uk@HD": "recolha-fresca",
+  "BBCRedButton1.uk@HD": "recolha-fresca",
+  "BBCScotland.uk@HD": "recolha-fresca",
+  "BBCThree.uk@HD": "recolha-fresca",
+  "BBCTwo.uk@HD": "recolha-fresca",
+  "BBCTwo.uk@NorthernIrelandHD": "recolha-fresca",
+  "BBCTwo.uk@WalesHD": "recolha-fresca",
+  "BestDirect.uk@SD": "recolha-fresca",
+  "Blaze.uk@SD": "recolha-fresca",
+  "BloombergTV.us@Europe": "recolha-fresca",
+  "Boomerang.uk@Plus1": "recolha-fresca",
+  "Boomerang.uk@SD": "recolha-fresca",
+  "Cartoonito.uk@SD": "recolha-fresca",
+  "CartoonNetwork.uk@HD": "recolha-fresca",
+  "CartoonNetwork.uk@Plus1": "recolha-fresca",
+  "CartoonNetwork.uk@SD": "recolha-fresca",
+  "CBBC.ie@HD": "recolha-fresca",
+  "CBBC.uk@HD": "recolha-fresca",
+  "CBeebies.ie@HD": "recolha-fresca",
+  "CBeebies.uk@HD": "recolha-fresca",
+  "Challenge.ie@SD": "recolha-fresca",
+  "Challenge.uk@SD": "recolha-fresca",
+  "Channel4.uk@IrelandHD": "recolha-fresca",
+  "Channel4.uk@IrelandPlus1": "recolha-fresca",
+  "Channel4.uk@UKHD": "recolha-fresca",
+  "Channel4.uk@UKPlus1": "recolha-fresca",
+  "Channel5.uk@HD": "recolha-fresca",
+  "Channel5.uk@Plus1": "recolha-fresca",
+  "Channels24.ng@SD": "recolha-fresca",
+  "ChannelS.uk@SD": "recolha-fresca",
+  "ChlLineup.uk@SD": "recolha-fresca",
+  "ClublandTV.uk@SD": "recolha-fresca",
+  "CNBCEurope.uk@SD": "recolha-fresca",
+  "CNNInternational.us@MENA": "recolha-fresca",
+  "Colors.in@SD": "recolha-fresca",
+  "ColorsCineplex.in@SD": "recolha-fresca",
+  "ColorsGujarati.in@SD": "recolha-fresca",
+  "ColorsMENA.in@HD": "recolha-fresca",
+  "ColorsRishteyEurope.in@SD": "recolha-fresca",
+  "ComedyCentral.ie@SD": "recolha-fresca",
+  "ComedyCentral.uk@HD": "recolha-fresca",
+  "ComedyCentral.uk@Plus1": "recolha-fresca",
+  "ComedyCentral.uk@SD": "recolha-fresca",
+  "ComedyCentralExtra.ie@SD": "recolha-fresca",
+  "ComedyCentralExtra.uk@SD": "recolha-fresca",
+  "CrimePlusInvestigation.uk@HD": "recolha-fresca",
+  "CrimePlusInvestigation.uk@Plus1": "recolha-fresca",
+  "CrimePlusInvestigation.uk@SD": "recolha-fresca",
+  "Cruise1stTV.uk@SD": "recolha-fresca",
+  "Cula4.ie@HD": "recolha-fresca",
+  "Dave.ie@HD": "recolha-fresca",
+  "Dave.ie@SD": "recolha-fresca",
+  "DaystarTV.us@SD": "recolha-fresca",
+  "DeenTV.uk@SD": "recolha-fresca",
+  "DiscoveryChannel.uk@Ireland": "recolha-fresca",
+  "DiscoveryChannel.uk@UK": "recolha-fresca",
+  "DiscoveryChannel.uk@UKHD": "recolha-fresca",
+  "DiscoveryChannel.uk@UKPlus1": "recolha-fresca",
+  "DiscoveryHistory.uk@Plus1": "recolha-fresca",
+  "DiscoveryHistory.uk@SD": "recolha-fresca",
+  "DiscoveryScienceEurope.uk@UKHD": "recolha-fresca",
+  "DiscoveryScienceEurope.uk@UKPlus1": "recolha-fresca",
+  "DiscoveryTurbo.uk@Plus1": "recolha-fresca",
+  "DiscoveryTurbo.uk@SD": "recolha-fresca",
+  "DisneyJr.uk@HD": "recolha-fresca",
+  "DMAX.uk@Ireland": "recolha-fresca",
+  "DMAX.uk@UK": "recolha-fresca",
+  "DMAX.uk@UKPlus1": "recolha-fresca",
+  "DMNews.uk@SD": "recolha-fresca",
+  "Drama.ie@SD": "recolha-fresca",
+  "E4.ie@SD": "recolha-fresca",
+  "E4.uk@HD": "recolha-fresca",
+  "E4.uk@Plus1": "recolha-fresca",
+  "E4.uk@SD": "recolha-fresca",
+  "E4Extra.uk@SD": "recolha-fresca",
+  "EmanChannel.uk@SD": "recolha-fresca",
+  "EuronewsEnglish.fr@SD": "recolha-fresca",
+  "EWTN.us@English": "recolha-fresca",
+  "EWTN.us@Europe": "recolha-fresca",
+  "FaithWorldTV.uk@SD": "recolha-fresca",
+  "Film4.ie@SD": "recolha-fresca",
+  "Film4.uk@HD": "recolha-fresca",
+  "Film4.uk@Plus1": "recolha-fresca",
+  "Film4.uk@SD": "recolha-fresca",
+  "FoodNetwork.ie@SD": "recolha-fresca",
+  "FoodNetwork.uk@Plus1": "recolha-fresca",
+  "FoodNetwork.uk@SD": "recolha-fresca",
+  "France24.fr@English": "recolha-fresca",
+  "GBNews.uk@SD": "recolha-fresca",
+  "Gemporia.uk@SD": "recolha-fresca",
+  "GeoNewsInternational.pk@SD": "recolha-fresca",
+  "GeoUK.pk@SD": "recolha-fresca",
+  "GODTV.uk@SD": "recolha-fresca",
+  "GREATaction.uk@Plus1": "recolha-fresca",
+  "GREATaction.uk@SD": "recolha-fresca",
+  "GREATmovies.uk@Ireland": "recolha-fresca",
+  "GREATmovies.uk@UK": "recolha-fresca",
+  "GREATmovies.uk@UKPlus1": "recolha-fresca",
+  "GREATromance.uk@Ireland": "recolha-fresca",
+  "GREATromance.uk@UK": "recolha-fresca",
+  "GREATromance.uk@UKPlus1": "recolha-fresca",
+  "GREATtv.ie@SD": "recolha-fresca",
+  "GREATtv.uk@Plus1": "recolha-fresca",
+  "GREATtv.uk@SD": "recolha-fresca",
+  "HighStreetTV1.uk@SD": "recolha-fresca",
+  "HighStreetTV2.uk@SD": "recolha-fresca",
+  "HighStreetTV3.uk@SD": "recolha-fresca",
+  "HobbyMaker.uk@HD": "recolha-fresca",
+  "HorrorXtra.uk@Plus1": "recolha-fresca",
+  "HorrorXtra.uk@SD": "recolha-fresca",
+  "HumEurope.pk@SD": "recolha-fresca",
+  "IdealWorldTV.uk@HD": "recolha-fresca",
+  "InvestigationDiscovery.uk@Plus1": "recolha-fresca",
+  "InvestigationDiscovery.uk@SD": "recolha-fresca",
+  "IonTV.uk@SD": "recolha-fresca",
+  "IqraBangla.uk@SD": "recolha-fresca",
+  "IqraTV.uk@SD": "recolha-fresca",
+  "IslamChannel.uk@SD": "recolha-fresca",
+  "IslamChannelUrdu.uk@SD": "recolha-fresca",
+  "IslamTV.uk@SD": "recolha-fresca",
+  "ITV1.uk@AngliaHD": "recolha-fresca",
+  "ITV1.uk@BorderScotlandHD": "recolha-fresca",
+  "ITV1.uk@GranadaHD": "recolha-fresca",
+  "ITV1.uk@LondonHD": "recolha-fresca",
+  "ITV1.uk@LondonPlus1": "recolha-fresca",
+  "ITV1.uk@MeridianHD": "recolha-fresca",
+  "ITV1.uk@WalesHD": "recolha-fresca",
+  "ITV2.uk@HD": "recolha-fresca",
+  "ITV2.uk@Plus1": "recolha-fresca",
+  "ITV3.uk@HD": "recolha-fresca",
+  "ITV3.uk@Plus1": "recolha-fresca",
+  "ITV4.uk@HD": "recolha-fresca",
+  "ITV4.uk@Plus1": "recolha-fresca",
+  "ITVQuiz.uk@SD": "recolha-fresca",
+  "JewelleryMaker.uk@SD": "recolha-fresca",
+  "KanshiTV.uk@SD": "recolha-fresca",
+  "Legend.uk@SD": "recolha-fresca",
+  "LFCTV.uk@SD": "recolha-fresca",
+  "LoveWorldUK.ng@SD": "recolha-fresca",
+  "MadaniChannelEnglish.pk@SD": "recolha-fresca",
+  "MasalaTV.pk@SD": "recolha-fresca",
+  "MATVChannel.uk@SD": "recolha-fresca",
+  "More4.ie@SD": "recolha-fresca",
+  "More4.uk@HD": "recolha-fresca",
+  "More4.uk@Plus1": "recolha-fresca",
+  "More4.uk@SD": "recolha-fresca",
+  "Movies24.uk@SD": "recolha-fresca",
+  "Movies24Plus.uk@SD": "recolha-fresca",
+  "MTA1World.uk@HD": "recolha-fresca",
+  "MTV.ie@SD": "recolha-fresca",
+  "MTV.uk@HD": "recolha-fresca",
+  "MTV.uk@SD": "recolha-fresca",
+  "MustHaveIdeas.uk@HD": "recolha-fresca",
+  "MUTV.uk@SD": "recolha-fresca",
+  "NationalGeographic.uk@HD": "recolha-fresca",
+  "NationalGeographic.uk@SD": "recolha-fresca",
+  "NationalGeographicWild.uk@HD": "recolha-fresca",
+  "NationalGeographicWild.uk@SD": "recolha-fresca",
+  "NDTV24x7.in@SD": "recolha-fresca",
+  "NewVision.uk@SD": "recolha-fresca",
+  "NHKWorldJapan.jp@SD": "recolha-fresca",
+  "Nickelodeon.ie@SD": "recolha-fresca",
+  "Nickelodeon.uk@HD": "recolha-fresca",
+  "Nickelodeon.uk@Plus1": "recolha-fresca",
+  "Nickelodeon.uk@SD": "recolha-fresca",
+  "NickJr.ie@SD": "recolha-fresca",
+  "NickJr.uk@HD": "recolha-fresca",
+  "NickJr.uk@Plus1": "recolha-fresca",
+  "NickJr.uk@SD": "recolha-fresca",
+  "NickJrToo.ie@SD": "recolha-fresca",
+  "NickJrToo.uk@SD": "recolha-fresca",
+  "Nicktoons.ie@SD": "recolha-fresca",
+  "Nicktoons.uk@SD": "recolha-fresca",
+  "NoorTV.uk@SD": "recolha-fresca",
+  "Now70s.uk@SD": "recolha-fresca",
+  "Now80s.uk@SD": "recolha-fresca",
+  "Now90s00s.uk@Poland": "recolha-fresca",
+  "NOWRock.uk@SD": "recolha-fresca",
+  "NTVEurope.bd@SD": "recolha-fresca",
+  "OireachtasTV.ie@SD": "recolha-fresca",
+  "PanjabTV.uk@SD": "recolha-fresca",
+  "PBC.uk@SD": "recolha-fresca",
+  "PBSAmerica.uk@SD": "recolha-fresca",
+  "PhoenixCNEChannel.hk@HD": "recolha-fresca",
+  "Pitaara.in@SD": "recolha-fresca",
+  "PoliticsPunjab.uk@SD": "recolha-fresca",
+  "PremierSports1.ie@HD": "recolha-fresca",
+  "PremierSports2.ie@HD": "recolha-fresca",
+  "PTCPunjabi.in@SD": "recolha-fresca",
+  "Quest.uk@HD": "recolha-fresca",
+  "Quest.uk@Plus1": "recolha-fresca",
+  "QuestRed.ie@SD": "recolha-fresca",
+  "QuestRed.uk@Plus1": "recolha-fresca",
+  "QuestRed.uk@SD": "recolha-fresca",
+  "QVC.uk@HD": "recolha-fresca",
+  "QVCBeauty.uk@SD": "recolha-fresca",
+  "QVCExtra.uk@SD": "recolha-fresca",
+  "QVCStyle.uk@HD": "recolha-fresca",
+  "RacingTV.uk@HD": "recolha-fresca",
+  "Really.ie@SD": "recolha-fresca",
+  "Really.uk@SD": "recolha-fresca",
+  "RevelationTV.uk@SD": "recolha-fresca",
+  "RewindTV.uk@SD": "recolha-fresca",
+  "RTE2.ie@HD": "recolha-fresca",
+  "RTE2.ie@Plus1": "recolha-fresca",
+  "RTEjr.ie@SD": "recolha-fresca",
+  "RTENews.ie@SD": "recolha-fresca",
+  "RTEOne.ie@HD": "recolha-fresca",
+  "RTEOne.ie@Plus1": "recolha-fresca",
+  "S4C.uk@HD": "recolha-fresca",
+  "SangatTV.uk@SD": "recolha-fresca",
+  "SanskarTV.in@SD": "recolha-fresca",
+  "SikhChannel.uk@SD": "recolha-fresca",
+  "SkyArts.uk@HD": "recolha-fresca",
+  "SkyArts.uk@SD": "recolha-fresca",
+  "SkyAtlantic.ie@SD": "recolha-fresca",
+  "SkyAtlantic.uk@HD": "recolha-fresca",
+  "SkyAtlantic.uk@SD": "recolha-fresca",
+  "SkyCinemaAction.uk@HD": "recolha-fresca",
+  "SkyCinemaComedy.uk@HD": "recolha-fresca",
+  "SkyCinemaDrama.uk@HD": "recolha-fresca",
+  "SkyCinemaFamily.uk@HD": "recolha-fresca",
+  "SkyCinemaGreats.uk@SD": "recolha-fresca",
+  "SkyCinemaHits.uk@SD": "recolha-fresca",
+  "SkyCinemaPremiere.uk@HD": "recolha-fresca",
+  "SkyCinemaSciFiHorror.uk@HD": "recolha-fresca",
+  "SkyCinemaSelect.uk@SD": "recolha-fresca",
+  "SkyCinemaThriller.uk@HD": "recolha-fresca",
+  "SkyComedy.ie@SD": "recolha-fresca",
+  "SkyComedy.uk@HD": "recolha-fresca",
+  "SkyComedy.uk@SD": "recolha-fresca",
+  "SkyCrime.ie@HD": "recolha-fresca",
+  "SkyCrime.ie@SD": "recolha-fresca",
+  "SkyCrime.uk@HD": "recolha-fresca",
+  "SkyCrime.uk@SD": "recolha-fresca",
+  "SkyDocumentaries.ie@SD": "recolha-fresca",
+  "SkyDocumentaries.uk@HD": "recolha-fresca",
+  "SkyDocumentaries.uk@SD": "recolha-fresca",
+  "SkyHistory2.uk@SD": "recolha-fresca",
+  "SkyHistory.uk@HD": "recolha-fresca",
+  "SkyHistory.uk@SD": "recolha-fresca",
+  "SkyKids.uk@HD": "recolha-fresca",
+  "SkyMix.ie@HD": "recolha-fresca",
+  "SkyMix.uk@HD": "recolha-fresca",
+  "SkyNature.uk@HD": "recolha-fresca",
+  "SkyNature.uk@SD": "recolha-fresca",
+  "SkyNews.ie@HD": "recolha-fresca",
+  "SkyNews.ie@SD": "recolha-fresca",
+  "SkyNews.uk@HD": "recolha-fresca",
+  "SkyNews.uk@SD": "recolha-fresca",
+  "SkyNewsArabia.ae@SD": "recolha-fresca",
+  "SkyOne.uk@SD": "recolha-fresca",
+  "SkySciFi.uk@HD": "recolha-fresca",
+  "SkySciFi.uk@SD": "recolha-fresca",
+  "SkySportsBoxOffice.uk@HD": "recolha-fresca",
+  "SkySportsCricket.ie@SD": "recolha-fresca",
+  "SkySportsCricket.uk@HD": "recolha-fresca",
+  "SkySportsCricket.uk@SD": "recolha-fresca",
+  "SkySportsF1.ie@SD": "recolha-fresca",
+  "SkySportsF1.uk@HD": "recolha-fresca",
+  "SkySportsF1.uk@SD": "recolha-fresca",
+  "SkySportsFootball.ie@SD": "recolha-fresca",
+  "SkySportsFootball.uk@HD": "recolha-fresca",
+  "SkySportsFootball.uk@SD": "recolha-fresca",
+  "SkySportsGolf.ie@HD": "recolha-fresca",
+  "SkySportsGolf.ie@SD": "recolha-fresca",
+  "SkySportsGolf.uk@HD": "recolha-fresca",
+  "SkySportsGolf.uk@SD": "recolha-fresca",
+  "SkySportsMainEvent.ie@HD": "recolha-fresca",
+  "SkySportsMainEvent.ie@SD": "recolha-fresca",
+  "SkySportsMainEvent.uk@HD": "recolha-fresca",
+  "SkySportsMainEvent.uk@SD": "recolha-fresca",
+  "SkySportsMainEvent.uk@UltraHDR": "recolha-fresca",
+  "SkySportsMix.uk@HD": "recolha-fresca",
+  "SkySportsMix.uk@SD": "recolha-fresca",
+  "SkySportsNews.ie@HD": "recolha-fresca",
+  "SkySportsNews.ie@SD": "recolha-fresca",
+  "SkySportsNews.uk@HD": "recolha-fresca",
+  "SkySportsNews.uk@SD": "recolha-fresca",
+  "SkySportsNFL.ie@SD": "recolha-fresca",
+  "SkySportsNFL.uk@HD": "recolha-fresca",
+  "SkySportsNFL.uk@SD": "recolha-fresca",
+  "SkySportsPlus.uk@HD": "recolha-fresca",
+  "SkySportsPremierLeague.ie@HD": "recolha-fresca",
+  "SkySportsPremierLeague.ie@SD": "recolha-fresca",
+  "SkySportsPremierLeague.uk@HD": "recolha-fresca",
+  "SkySportsPremierLeague.uk@SD": "recolha-fresca",
+  "SkySportsRacing.uk@IrelandHD": "recolha-fresca",
+  "SkySportsRacing.uk@UKHD": "recolha-fresca",
+  "SkySportsTennis.ie@SD": "recolha-fresca",
+  "SkySportsTennis.uk@SD": "recolha-fresca",
+  "SkyWitness.ie@HD": "recolha-fresca",
+  "SkyWitness.ie@SD": "recolha-fresca",
+  "SkyWitness.uk@HD": "recolha-fresca",
+  "SkyWitness.uk@SD": "recolha-fresca",
+  "SonyEntertainmentTelevisionAsia.in@HD": "recolha-fresca",
+  "SonyEntertainmentTelevisionAsia.in@SD": "recolha-fresca",
+  "SonyMax2.in@SD": "recolha-fresca",
+  "SonyMax.uk@HD": "recolha-fresca",
+  "SonyMax.uk@SD": "recolha-fresca",
+  "SonySABAsia.in@SD": "recolha-fresca",
+  "STV.uk@HD": "recolha-fresca",
+  "STV.uk@SD": "recolha-fresca",
+  "TakbeerTV.uk@SD": "recolha-fresca",
+  "TalkingPicturesTV.uk@SD": "recolha-fresca",
+  "talkSPORT.uk@SD": "recolha-fresca",
+  "TBNUK.uk@SD": "recolha-fresca",
+  "TG4.ie@HD": "recolha-fresca",
+  "TJC.uk@HD": "recolha-fresca",
+  "TLC.uk@HD": "recolha-fresca",
+  "TLC.uk@Plus1": "recolha-fresca",
+  "TLC.uk@SD": "recolha-fresca",
+  "TNTSports1.uk@HD": "recolha-fresca",
+  "TNTSports2.uk@HD": "recolha-fresca",
+  "TNTSports3.uk@HD": "recolha-fresca",
+  "TNTSports4.uk@HD": "recolha-fresca",
+  "TNTSports5.uk@HD": "recolha-fresca",
+  "TNTSports6.uk@SD": "recolha-fresca",
+  "TNTSports7.uk@SD": "recolha-fresca",
+  "TNTSports8.uk@SD": "recolha-fresca",
+  "TNTSports9.uk@SD": "recolha-fresca",
+  "TNTSports10.uk@SD": "recolha-fresca",
+  "TNTSportsBoxOffice2.uk@HD": "recolha-fresca",
+  "TNTSportsBoxOffice.uk@HD": "recolha-fresca",
+  "TNTSportsUltimate.uk@SD": "recolha-fresca",
+  "TogetherTV.uk@SD": "recolha-fresca",
+  "Travelxp.in@SD": "recolha-fresca",
+  "TRTWorld.tr@HD": "recolha-fresca",
+  "TRTWorld.tr@SD": "recolha-fresca",
+  "TrueCrime.uk@Plus1": "recolha-fresca",
+  "TrueCrime.uk@SD": "recolha-fresca",
+  "TrueCrimeXtra.uk@SD": "recolha-fresca",
+  "TVCNews.ng@SD": "recolha-fresca",
+  "TVOne.uk@SD": "recolha-fresca",
+  "TVWarehouse.uk@SD": "recolha-fresca",
+  "UAlibi.uk@HD": "recolha-fresca",
+  "UAlibi.uk@Plus1": "recolha-fresca",
+  "UAlibi.uk@SD": "recolha-fresca",
+  "UDave.uk@HD": "recolha-fresca",
+  "UDave.uk@SD": "recolha-fresca",
+  "UDaveJaVu.uk@SD": "recolha-fresca",
+  "UDrama.uk@Plus1": "recolha-fresca",
+  "UDrama.uk@SD": "recolha-fresca",
+  "UEden.uk@Plus1": "recolha-fresca",
+  "UEden.uk@SD": "recolha-fresca",
+  "UGold.uk@HD": "recolha-fresca",
+  "UGold.uk@Plus1": "recolha-fresca",
+  "UGold.uk@SD": "recolha-fresca",
+  "UtsavBharat.uk@SD": "recolha-fresca",
+  "UtsavGold.in@HD": "recolha-fresca",
+  "UtsavGold.in@SD": "recolha-fresca",
+  "UtsavPlus.uk@HD": "recolha-fresca",
+  "UtsavPlus.uk@SD": "recolha-fresca",
+  "UTV.uk@HD": "recolha-fresca",
+  "UW.uk@Plus1": "recolha-fresca",
+  "UW.uk@SD": "recolha-fresca",
+  "UYesterday.uk@Plus1": "recolha-fresca",
+  "UYesterday.uk@SD": "recolha-fresca",
+  "VirginMediaFour.ie@HD": "recolha-fresca",
+  "VirginMediaOne.ie@HD": "recolha-fresca",
+  "VirginMediaOne.ie@Plus1": "recolha-fresca",
+  "VirginMediaThree.ie@SD": "recolha-fresca",
+  "VirginMediaTwo.ie@HD": "recolha-fresca",
+  "W.ie@SD": "recolha-fresca",
+  "ZeeCinema.in@SD": "recolha-fresca",
+  "ZeePunjabi.in@SD": "recolha-fresca",
+  "ZeeTVUK.uk@HD": "recolha-fresca",
+  "ZeeTVUK.uk@SD": "recolha-fresca"
+ },
+ "fontes_contadas": {
+  "recolha-fresca": 466
+ },
+ "canais_fora": [
+  {
+   "canal": "HDTest2",
+   "id": "GB#1048",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "53158",
+   "id": "GB#1049",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "SNR/IRN DVB-S2",
+   "id": "GB#1071",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "3100",
+   "id": "GB#1107",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "5",
+   "id": "GB#1800",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ETV4",
+   "id": "GB#2079",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ETV5",
+   "id": "GB#2121",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "50682",
+   "id": "GB#3622",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "50683",
+   "id": "GB#3623",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "50662",
+   "id": "GB#5662",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "50663",
+   "id": "GB#5663",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "My Sky",
+   "id": "GB#8040",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "My Account",
+   "id": "GB#8266",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Program Your Remote",
+   "id": "GB#8301",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Help and Support",
+   "id": "GB#8331",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Reset your PIN",
+   "id": "GB#8346",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Get Sky Products",
+   "id": "GB#8459",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "___4109",
+   "id": "GB#9700",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "(sub b +1000)",
+   "id": "GB#9900",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TVX 40+",
+   "id": "40Plus.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Adult Channel",
+   "id": "AdultChannel.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Babenation",
+   "id": "Babenation.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "babes&brazzers",
+   "id": "BabesandBrazzers.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "BT Sport Mosaic 2",
+   "id": "BTSportMosaic2.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "BT Sport Mosaic",
+   "id": "BTSportMosaic.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Dunamis TV",
+   "id": "DunamisTV.ng@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "NTD",
+   "id": "KWSMLD323.us@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "S4C",
+   "id": "S4C.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Atlantic+1",
+   "id": "SkyAtlantic.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Crime+1",
+   "id": "SkyCrime.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Sky Witness+1",
+   "id": "SkyWitness.uk@Plus1",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Television X",
+   "id": "TelevisionX.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "That's TV",
+   "id": "ThatsTV.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TLC",
+   "id": "TLC.ie@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TNTSports6 HD",
+   "id": "TNTSports6.uk@HD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TNTSports7 HD",
+   "id": "TNTSports7.uk@HD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TNTSports8 HD",
+   "id": "TNTSports8.uk@HD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TNTSports9 HD",
+   "id": "TNTSports9.uk@HD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TNTSports10 HD",
+   "id": "TNTSports10.uk@HD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "Xpanded TV",
+   "id": "XpandedTV.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "XXX Girl Girl",
+   "id": "XXXGirlGirl.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  }
+ ],
+ "limpeza": {
+  "reparacoes_stop": 0,
+  "removidos_sobreposicao": 253,
+  "removidos_duplicados": 69222,
+  "removidos_invalidos": 0,
+  "cortados_48h": 0
+ },
+ "nomes_duplicados_resolvidos": [
+  {
+   "id": "GB#7202",
+   "de": "SkySpF1",
+   "para": "SkySpF1 7202"
+  },
+  {
+   "id": "GB#7212",
+   "de": "SkySpF1",
+   "para": "SkySpF1 7212"
+  },
+  {
+   "id": "GB#7221",
+   "de": "Ultra",
+   "para": "Ultra 7221"
+  },
+  {
+   "id": "GB#7222",
+   "de": "Ultra",
+   "para": "Ultra 7222"
+  },
+  {
+   "id": "GB#7223",
+   "de": "Ultra",
+   "para": "Ultra 7223"
+  },
+  {
+   "id": "GB#7233",
+   "de": "Ultra",
+   "para": "Ultra 7233"
+  },
+  {
+   "id": "GB#9002",
+   "de": "Ultra",
+   "para": "Ultra 9002"
+  },
+  {
+   "id": "GB#9012",
+   "de": "Ultra",
+   "para": "Ultra 9012"
+  },
+  {
+   "id": "alibi.ie@HD",
+   "de": "U&Alibi",
+   "para": "U&Alibi alibi ie HD"
+  },
+  {
+   "id": "alibi.ie@SD",
+   "de": "U&Alibi",
+   "para": "U&Alibi alibi ie SD"
+  },
+  {
+   "id": "UAlibi.uk@HD",
+   "de": "U&Alibi",
+   "para": "U&Alibi UAlibi uk HD"
+  },
+  {
+   "id": "UAlibi.uk@SD",
+   "de": "U&Alibi",
+   "para": "U&Alibi UAlibi uk SD"
+  },
+  {
+   "id": "BBCFour.uk@IrelandHD",
+   "de": "BBC Four",
+   "para": "BBC Four BBCFour uk IrelandHD"
+  },
+  {
+   "id": "BBCFour.uk@UKHD",
+   "de": "BBC Four",
+   "para": "BBC Four BBCFour uk UKHD"
+  },
+  {
+   "id": "CBBC.ie@HD",
+   "de": "CBBC",
+   "para": "CBBC CBBC ie HD"
+  },
+  {
+   "id": "CBBC.uk@HD",
+   "de": "CBBC",
+   "para": "CBBC CBBC uk HD"
+  },
+  {
+   "id": "CBeebies.ie@HD",
+   "de": "CBeebies",
+   "para": "CBeebies CBeebies ie HD"
+  },
+  {
+   "id": "CBeebies.uk@HD",
+   "de": "CBeebies",
+   "para": "CBeebies CBeebies uk HD"
+  },
+  {
+   "id": "Challenge.ie@SD",
+   "de": "Challenge",
+   "para": "Challenge Challenge ie SD"
+  },
+  {
+   "id": "Challenge.uk@SD",
+   "de": "Challenge",
+   "para": "Challenge Challenge uk SD"
+  },
+  {
+   "id": "Channel4.uk@IrelandHD",
+   "de": "Channel 4",
+   "para": "Channel 4 Channel4 uk IrelandHD"
+  },
+  {
+   "id": "Channel4.uk@UKHD",
+   "de": "Channel 4",
+   "para": "Channel 4 Channel4 uk UKHD"
+  },
+  {
+   "id": "Channel4.uk@IrelandPlus1",
+   "de": "Channel 4+1",
+   "para": "Channel 4+1 Channel4 uk IrelandPlus1"
+  },
+  {
+   "id": "Channel4.uk@UKPlus1",
+   "de": "Channel 4+1",
+   "para": "Channel 4+1 Channel4 uk UKPlus1"
+  },
+  {
+   "id": "Colors.in@SD",
+   "de": "COLORS",
+   "para": "COLORS Colors in SD"
+  },
+  {
+   "id": "ColorsMENA.in@HD",
+   "de": "COLORS",
+   "para": "COLORS ColorsMENA in HD"
+  },
+  {
+   "id": "ComedyCentral.ie@SD",
+   "de": "ComedyCentral",
+   "para": "ComedyCentral ComedyCentral ie SD"
+  },
+  {
+   "id": "ComedyCentral.uk@SD",
+   "de": "ComedyCentral",
+   "para": "ComedyCentral ComedyCentral uk SD"
+  },
+  {
+   "id": "ComedyCentralExtra.ie@SD",
+   "de": "ComedyXtra",
+   "para": "ComedyXtra ComedyCentralExtra ie SD"
+  },
+  {
+   "id": "ComedyCentralExtra.uk@SD",
+   "de": "ComedyXtra",
+   "para": "ComedyXtra ComedyCentralExtra uk SD"
+  },
+  {
+   "id": "CrimePlusInvestigation.uk@HD",
+   "de": "Crime+Inv",
+   "para": "Crime+Inv CrimePlusInvestigation uk HD"
+  },
+  {
+   "id": "CrimePlusInvestigation.uk@SD",
+   "de": "Crime+Inv",
+   "para": "Crime+Inv CrimePlusInvestigation uk SD"
+  },
+  {
+   "id": "Dave.ie@HD",
+   "de": "U&Dave",
+   "para": "U&Dave Dave ie HD"
+  },
+  {
+   "id": "Dave.ie@SD",
+   "de": "U&Dave",
+   "para": "U&Dave Dave ie SD"
+  },
+  {
+   "id": "UDave.uk@HD",
+   "de": "U&Dave",
+   "para": "U&Dave UDave uk HD"
+  },
+  {
+   "id": "UDave.uk@SD",
+   "de": "U&Dave",
+   "para": "U&Dave UDave uk SD"
+  },
+  {
+   "id": "DiscoveryChannel.uk@Ireland",
+   "de": "Discovery",
+   "para": "Discovery DiscoveryChannel uk Ireland"
+  },
+  {
+   "id": "DiscoveryChannel.uk@UK",
+   "de": "Discovery",
+   "para": "Discovery DiscoveryChannel uk UK"
+  },
+  {
+   "id": "DiscoveryChannel.uk@UKHD",
+   "de": "Discovery",
+   "para": "Discovery DiscoveryChannel uk UKHD"
+  },
+  {
+   "id": "DMAX.uk@Ireland",
+   "de": "DMAX",
+   "para": "DMAX DMAX uk Ireland"
+  },
+  {
+   "id": "DMAX.uk@UK",
+   "de": "DMAX",
+   "para": "DMAX DMAX uk UK"
+  },
+  {
+   "id": "Drama.ie@SD",
+   "de": "U&Drama",
+   "para": "U&Drama Drama ie SD"
+  },
+  {
+   "id": "UDrama.uk@SD",
+   "de": "U&Drama",
+   "para": "U&Drama UDrama uk SD"
+  },
+  {
+   "id": "E4.ie@SD",
+   "de": "E4",
+   "para": "E4 E4 ie SD"
+  },
+  {
+   "id": "E4.uk@HD",
+   "de": "E4",
+   "para": "E4 E4 uk HD"
+  },
+  {
+   "id": "E4.uk@SD",
+   "de": "E4",
+   "para": "E4 E4 uk SD"
+  },
+  {
+   "id": "EWTN.us@English",
+   "de": "EWTN Catholic",
+   "para": "EWTN Catholic EWTN us English"
+  },
+  {
+   "id": "EWTN.us@Europe",
+   "de": "EWTN Catholic",
+   "para": "EWTN Catholic EWTN us Europe"
+  },
+  {
+   "id": "Film4.ie@SD",
+   "de": "Film4",
+   "para": "Film4 Film4 ie SD"
+  },
+  {
+   "id": "Film4.uk@HD",
+   "de": "Film4",
+   "para": "Film4 Film4 uk HD"
+  },
+  {
+   "id": "Film4.uk@SD",
+   "de": "Film4",
+   "para": "Film4 Film4 uk SD"
+  },
+  {
+   "id": "FoodNetwork.ie@SD",
+   "de": "Food Network",
+   "para": "Food Network FoodNetwork ie SD"
+  },
+  {
+   "id": "FoodNetwork.uk@SD",
+   "de": "Food Network",
+   "para": "Food Network FoodNetwork uk SD"
+  },
+  {
+   "id": "GREATaction.uk@SD",
+   "de": "Great! Action",
+   "para": "Great! Action GREATaction uk SD"
+  },
+  {
+   "id": "GREATromance.uk@Ireland",
+   "de": "Great! Action",
+   "para": "Great! Action GREATromance uk Ireland"
+  },
+  {
+   "id": "GREATmovies.uk@Ireland",
+   "de": "Great! Mystery",
+   "para": "Great! Mystery GREATmovies uk Ireland"
+  },
+  {
+   "id": "GREATmovies.uk@UK",
+   "de": "Great! Mystery",
+   "para": "Great! Mystery GREATmovies uk UK"
+  },
+  {
+   "id": "GREATtv.ie@SD",
+   "de": "Great! TV",
+   "para": "Great! TV GREATtv ie SD"
+  },
+  {
+   "id": "GREATtv.uk@SD",
+   "de": "Great! TV",
+   "para": "Great! TV GREATtv uk SD"
+  },
+  {
+   "id": "ITV1.uk@AngliaHD",
+   "de": "ITV1",
+   "para": "ITV1 ITV1 uk AngliaHD"
+  },
+  {
+   "id": "ITV1.uk@BorderScotlandHD",
+   "de": "ITV1",
+   "para": "ITV1 ITV1 uk BorderScotlandHD"
+  },
+  {
+   "id": "ITV1.uk@GranadaHD",
+   "de": "ITV1",
+   "para": "ITV1 ITV1 uk GranadaHD"
+  },
+  {
+   "id": "ITV1.uk@LondonHD",
+   "de": "ITV1",
+   "para": "ITV1 ITV1 uk LondonHD"
+  },
+  {
+   "id": "ITV1.uk@MeridianHD",
+   "de": "ITV1",
+   "para": "ITV1 ITV1 uk MeridianHD"
+  },
+  {
+   "id": "More4.ie@SD",
+   "de": "More4",
+   "para": "More4 More4 ie SD"
+  },
+  {
+   "id": "More4.uk@HD",
+   "de": "More4",
+   "para": "More4 More4 uk HD"
+  },
+  {
+   "id": "More4.uk@SD",
+   "de": "More4",
+   "para": "More4 More4 uk SD"
+  },
+  {
+   "id": "MTV.ie@SD",
+   "de": "MTV",
+   "para": "MTV MTV ie SD"
+  },
+  {
+   "id": "MTV.uk@HD",
+   "de": "MTV",
+   "para": "MTV MTV uk HD"
+  },
+  {
+   "id": "MTV.uk@SD",
+   "de": "MTV",
+   "para": "MTV MTV uk SD"
+  },
+  {
+   "id": "NationalGeographic.uk@HD",
+   "de": "Nat Geo",
+   "para": "Nat Geo NationalGeographic uk HD"
+  },
+  {
+   "id": "NationalGeographic.uk@SD",
+   "de": "Nat Geo",
+   "para": "Nat Geo NationalGeographic uk SD"
+  },
+  {
+   "id": "Nickelodeon.ie@SD",
+   "de": "Nickelodeon",
+   "para": "Nickelodeon Nickelodeon ie SD"
+  },
+  {
+   "id": "Nickelodeon.uk@SD",
+   "de": "Nickelodeon",
+   "para": "Nickelodeon Nickelodeon uk SD"
+  },
+  {
+   "id": "NickJr.ie@SD",
+   "de": "Nick Jr.",
+   "para": "Nick Jr. NickJr ie SD"
+  },
+  {
+   "id": "NickJr.uk@HD",
+   "de": "Nick Jr.",
+   "para": "Nick Jr. NickJr uk HD"
+  },
+  {
+   "id": "NickJr.uk@SD",
+   "de": "Nick Jr.",
+   "para": "Nick Jr. NickJr uk SD"
+  },
+  {
+   "id": "NickJrToo.ie@SD",
+   "de": "NickJrPeppa",
+   "para": "NickJrPeppa NickJrToo ie SD"
+  },
+  {
+   "id": "NickJrToo.uk@SD",
+   "de": "NickJrPeppa",
+   "para": "NickJrPeppa NickJrToo uk SD"
+  },
+  {
+   "id": "Nicktoons.ie@SD",
+   "de": "Nick Alvinnn!!!",
+   "para": "Nick Alvinnn!!! Nicktoons ie SD"
+  },
+  {
+   "id": "Nicktoons.uk@SD",
+   "de": "Nick Alvinnn!!!",
+   "para": "Nick Alvinnn!!! Nicktoons uk SD"
+  },
+  {
+   "id": "QuestRed.ie@SD",
+   "de": "Quest Red",
+   "para": "Quest Red QuestRed ie SD"
+  },
+  {
+   "id": "QuestRed.uk@SD",
+   "de": "Quest Red",
+   "para": "Quest Red QuestRed uk SD"
+  },
+  {
+   "id": "Really.ie@SD",
+   "de": "Really",
+   "para": "Really Really ie SD"
+  },
+  {
+   "id": "Really.uk@SD",
+   "de": "Really",
+   "para": "Really Really uk SD"
+  },
+  {
+   "id": "SkyArts.uk@HD",
+   "de": "Sky Arts",
+   "para": "Sky Arts SkyArts uk HD"
+  },
+  {
+   "id": "SkyArts.uk@SD",
+   "de": "Sky Arts",
+   "para": "Sky Arts SkyArts uk SD"
+  },
+  {
+   "id": "SkyAtlantic.ie@SD",
+   "de": "Sky Atlantic",
+   "para": "Sky Atlantic SkyAtlantic ie SD"
+  },
+  {
+   "id": "SkyAtlantic.uk@HD",
+   "de": "Sky Atlantic",
+   "para": "Sky Atlantic SkyAtlantic uk HD"
+  },
+  {
+   "id": "SkyAtlantic.uk@SD",
+   "de": "Sky Atlantic",
+   "para": "Sky Atlantic SkyAtlantic uk SD"
+  },
+  {
+   "id": "SkyCinemaComedy.uk@HD",
+   "de": "Sky Comedy",
+   "para": "Sky Comedy SkyCinemaComedy uk HD"
+  },
+  {
+   "id": "SkyComedy.ie@SD",
+   "de": "Sky Comedy",
+   "para": "Sky Comedy SkyComedy ie SD"
+  },
+  {
+   "id": "SkyComedy.uk@HD",
+   "de": "Sky Comedy",
+   "para": "Sky Comedy SkyComedy uk HD"
+  },
+  {
+   "id": "SkyComedy.uk@SD",
+   "de": "Sky Comedy",
+   "para": "Sky Comedy SkyComedy uk SD"
+  },
+  {
+   "id": "SkyCrime.ie@HD",
+   "de": "Sky Crime",
+   "para": "Sky Crime SkyCrime ie HD"
+  },
+  {
+   "id": "SkyCrime.ie@SD",
+   "de": "Sky Crime",
+   "para": "Sky Crime SkyCrime ie SD"
+  },
+  {
+   "id": "SkyCrime.uk@HD",
+   "de": "Sky Crime",
+   "para": "Sky Crime SkyCrime uk HD"
+  },
+  {
+   "id": "SkyCrime.uk@SD",
+   "de": "Sky Crime",
+   "para": "Sky Crime SkyCrime uk SD"
+  },
+  {
+   "id": "SkyDocumentaries.ie@SD",
+   "de": "SkyDocumntrs",
+   "para": "SkyDocumntrs SkyDocumentaries ie SD"
+  },
+  {
+   "id": "SkyDocumentaries.uk@SD",
+   "de": "SkyDocumntrs",
+   "para": "SkyDocumntrs SkyDocumentaries uk SD"
+  },
+  {
+   "id": "SkyMix.ie@HD",
+   "de": "Sky Mix",
+   "para": "Sky Mix SkyMix ie HD"
+  },
+  {
+   "id": "SkyMix.uk@HD",
+   "de": "Sky Mix",
+   "para": "Sky Mix SkyMix uk HD"
+  },
+  {
+   "id": "SkyNature.uk@HD",
+   "de": "Sky Nature",
+   "para": "Sky Nature SkyNature uk HD"
+  },
+  {
+   "id": "SkyNature.uk@SD",
+   "de": "Sky Nature",
+   "para": "Sky Nature SkyNature uk SD"
+  },
+  {
+   "id": "SkyNews.ie@HD",
+   "de": "Sky News",
+   "para": "Sky News SkyNews ie HD"
+  },
+  {
+   "id": "SkyNews.ie@SD",
+   "de": "Sky News",
+   "para": "Sky News SkyNews ie SD"
+  },
+  {
+   "id": "SkyNews.uk@HD",
+   "de": "Sky News",
+   "para": "Sky News SkyNews uk HD"
+  },
+  {
+   "id": "SkyNews.uk@SD",
+   "de": "Sky News",
+   "para": "Sky News SkyNews uk SD"
+  },
+  {
+   "id": "SkySciFi.uk@HD",
+   "de": "Sky Sci-Fi",
+   "para": "Sky Sci-Fi SkySciFi uk HD"
+  },
+  {
+   "id": "SkySciFi.uk@SD",
+   "de": "Sky Sci-Fi",
+   "para": "Sky Sci-Fi SkySciFi uk SD"
+  },
+  {
+   "id": "SkySportsCricket.ie@SD",
+   "de": "SkySp Cricket",
+   "para": "SkySp Cricket SkySportsCricket ie SD"
+  },
+  {
+   "id": "SkySportsCricket.uk@SD",
+   "de": "SkySp Cricket",
+   "para": "SkySp Cricket SkySportsCricket uk SD"
+  },
+  {
+   "id": "SkySportsF1.ie@SD",
+   "de": "SkySp F1",
+   "para": "SkySp F1 SkySportsF1 ie SD"
+  },
+  {
+   "id": "SkySportsF1.uk@HD",
+   "de": "SkySp F1",
+   "para": "SkySp F1 SkySportsF1 uk HD"
+  },
+  {
+   "id": "SkySportsF1.uk@SD",
+   "de": "SkySp F1",
+   "para": "SkySp F1 SkySportsF1 uk SD"
+  },
+  {
+   "id": "SkySportsFootball.ie@SD",
+   "de": "SkySp F'ball",
+   "para": "SkySp F'ball SkySportsFootball ie SD"
+  },
+  {
+   "id": "SkySportsFootball.uk@HD",
+   "de": "SkySp F'ball",
+   "para": "SkySp F'ball SkySportsFootball uk HD"
+  },
+  {
+   "id": "SkySportsFootball.uk@SD",
+   "de": "SkySp F'ball",
+   "para": "SkySp F'ball SkySportsFootball uk SD"
+  },
+  {
+   "id": "SkySportsGolf.ie@HD",
+   "de": "SkySp Golf",
+   "para": "SkySp Golf SkySportsGolf ie HD"
+  },
+  {
+   "id": "SkySportsGolf.ie@SD",
+   "de": "SkySp Golf",
+   "para": "SkySp Golf SkySportsGolf ie SD"
+  },
+  {
+   "id": "SkySportsGolf.uk@HD",
+   "de": "SkySp Golf",
+   "para": "SkySp Golf SkySportsGolf uk HD"
+  },
+  {
+   "id": "SkySportsGolf.uk@SD",
+   "de": "SkySp Golf",
+   "para": "SkySp Golf SkySportsGolf uk SD"
+  },
+  {
+   "id": "SkySportsMainEvent.ie@HD",
+   "de": "SkySpMainEvHD",
+   "para": "SkySpMainEvHD SkySportsMainEvent ie HD"
+  },
+  {
+   "id": "SkySportsMainEvent.uk@HD",
+   "de": "SkySpMainEvHD",
+   "para": "SkySpMainEvHD SkySportsMainEvent uk HD"
+  },
+  {
+   "id": "SkySportsMainEvent.ie@SD",
+   "de": "SkySpMainEv",
+   "para": "SkySpMainEv SkySportsMainEvent ie SD"
+  },
+  {
+   "id": "SkySportsMainEvent.uk@SD",
+   "de": "SkySpMainEv",
+   "para": "SkySpMainEv SkySportsMainEvent uk SD"
+  },
+  {
+   "id": "SkySportsMix.uk@HD",
+   "de": "SkySp Mix",
+   "para": "SkySp Mix SkySportsMix uk HD"
+  },
+  {
+   "id": "SkySportsMix.uk@SD",
+   "de": "SkySp Mix",
+   "para": "SkySp Mix SkySportsMix uk SD"
+  },
+  {
+   "id": "SkySportsNews.ie@HD",
+   "de": "SkySp News",
+   "para": "SkySp News SkySportsNews ie HD"
+  },
+  {
+   "id": "SkySportsNews.ie@SD",
+   "de": "SkySp News",
+   "para": "SkySp News SkySportsNews ie SD"
+  },
+  {
+   "id": "SkySportsNews.uk@HD",
+   "de": "SkySp News",
+   "para": "SkySp News SkySportsNews uk HD"
+  },
+  {
+   "id": "SkySportsNews.uk@SD",
+   "de": "SkySp News",
+   "para": "SkySp News SkySportsNews uk SD"
+  },
+  {
+   "id": "SkySportsNFL.ie@SD",
+   "de": "SkySp Action",
+   "para": "SkySp Action SkySportsNFL ie SD"
+  },
+  {
+   "id": "SkySportsNFL.uk@SD",
+   "de": "SkySp Action",
+   "para": "SkySp Action SkySportsNFL uk SD"
+  },
+  {
+   "id": "SkySportsPremierLeague.ie@HD",
+   "de": "SkySp PL",
+   "para": "SkySp PL SkySportsPremierLeague ie HD"
+  },
+  {
+   "id": "SkySportsPremierLeague.ie@SD",
+   "de": "SkySp PL",
+   "para": "SkySp PL SkySportsPremierLeague ie SD"
+  },
+  {
+   "id": "SkySportsPremierLeague.uk@HD",
+   "de": "SkySp PL",
+   "para": "SkySp PL SkySportsPremierLeague uk HD"
+  },
+  {
+   "id": "SkySportsPremierLeague.uk@SD",
+   "de": "SkySp PL",
+   "para": "SkySp PL SkySportsPremierLeague uk SD"
+  },
+  {
+   "id": "SkySportsRacing.uk@IrelandHD",
+   "de": "SkySp Racing",
+   "para": "SkySp Racing SkySportsRacing uk IrelandHD"
+  },
+  {
+   "id": "SkySportsRacing.uk@UKHD",
+   "de": "SkySp Racing",
+   "para": "SkySp Racing SkySportsRacing uk UKHD"
+  },
+  {
+   "id": "SkySportsTennis.ie@SD",
+   "de": "SkySp Tennis",
+   "para": "SkySp Tennis SkySportsTennis ie SD"
+  },
+  {
+   "id": "SkySportsTennis.uk@SD",
+   "de": "SkySp Tennis",
+   "para": "SkySp Tennis SkySportsTennis uk SD"
+  },
+  {
+   "id": "SkyWitness.ie@HD",
+   "de": "Sky Witness",
+   "para": "Sky Witness SkyWitness ie HD"
+  },
+  {
+   "id": "SkyWitness.ie@SD",
+   "de": "Sky Witness",
+   "para": "Sky Witness SkyWitness ie SD"
+  },
+  {
+   "id": "SkyWitness.uk@HD",
+   "de": "Sky Witness",
+   "para": "Sky Witness SkyWitness uk HD"
+  },
+  {
+   "id": "SkyWitness.uk@SD",
+   "de": "Sky Witness",
+   "para": "Sky Witness SkyWitness uk SD"
+  },
+  {
+   "id": "SonyEntertainmentTelevisionAsia.in@HD",
+   "de": "SONY TV",
+   "para": "SONY TV SonyEntertainmentTelevisionAsia in HD"
+  },
+  {
+   "id": "SonyEntertainmentTelevisionAsia.in@SD",
+   "de": "SONY TV",
+   "para": "SONY TV SonyEntertainmentTelevisionAsia in SD"
+  },
+  {
+   "id": "SonyMax.uk@HD",
+   "de": "SONY MAX",
+   "para": "SONY MAX SonyMax uk HD"
+  },
+  {
+   "id": "SonyMax.uk@SD",
+   "de": "SONY MAX",
+   "para": "SONY MAX SonyMax uk SD"
+  },
+  {
+   "id": "STV.uk@HD",
+   "de": "STV",
+   "para": "STV STV uk HD"
+  },
+  {
+   "id": "STV.uk@SD",
+   "de": "STV",
+   "para": "STV STV uk SD"
+  },
+  {
+   "id": "TLC.uk@HD",
+   "de": "TLC",
+   "para": "TLC TLC uk HD"
+  },
+  {
+   "id": "TLC.uk@SD",
+   "de": "TLC",
+   "para": "TLC TLC uk SD"
+  },
+  {
+   "id": "TRTWorld.tr@HD",
+   "de": "TRT World",
+   "para": "TRT World TRTWorld tr HD"
+  },
+  {
+   "id": "TRTWorld.tr@SD",
+   "de": "TRT World",
+   "para": "TRT World TRTWorld tr SD"
+  },
+  {
+   "id": "UGold.uk@HD",
+   "de": "U&Gold",
+   "para": "U&Gold UGold uk HD"
+  },
+  {
+   "id": "UGold.uk@SD",
+   "de": "U&Gold",
+   "para": "U&Gold UGold uk SD"
+  },
+  {
+   "id": "UtsavGold.in@HD",
+   "de": "Utsav Gold",
+   "para": "Utsav Gold UtsavGold in HD"
+  },
+  {
+   "id": "UtsavGold.in@SD",
+   "de": "Utsav Gold",
+   "para": "Utsav Gold UtsavGold in SD"
+  },
+  {
+   "id": "UtsavPlus.uk@HD",
+   "de": "Utsav Plus",
+   "para": "Utsav Plus UtsavPlus uk HD"
+  },
+  {
+   "id": "UtsavPlus.uk@SD",
+   "de": "Utsav Plus",
+   "para": "Utsav Plus UtsavPlus uk SD"
+  },
+  {
+   "id": "UW.uk@SD",
+   "de": "U&W",
+   "para": "U&W UW uk SD"
+  },
+  {
+   "id": "W.ie@SD",
+   "de": "U&W",
+   "para": "U&W W ie SD"
+  },
+  {
+   "id": "ZeeTVUK.uk@HD",
+   "de": "Zee TV",
+   "para": "Zee TV ZeeTVUK uk HD"
+  },
+  {
+   "id": "ZeeTVUK.uk@SD",
+   "de": "Zee TV",
+   "para": "Zee TV ZeeTVUK uk SD"
+  }
+ ],
+ "recusa_registada": "",
+ "recusas_da_execucao": []
+}

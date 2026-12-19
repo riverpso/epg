@@ -1,0 +1,4679 @@
+{
+ "24Kitchen.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2844",
+  "nome_plataforma": "24Kitchen",
+  "numero": 119,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "f4d3f6637bdb7568051a45f4b98fd4650bda22a280279f2cf6709cb3428cd41e",
+  "prova": "EPG_GUID_ID 2844 igual ao site_id do xmltv_id 24Kitchen.pt; nome da plataforma «24Kitchen» nº 119 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.951
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "ABolaTV.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "5583",
+  "nome_plataforma": "A Bola TV",
+  "numero": 31,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "9de45ff17c013ec668fe4b76349ddb62a75206129357a3a5df6015e85659ec17",
+  "prova": "EPG_GUID_ID 5583 igual ao site_id do xmltv_id ABolaTV.pt; nome da plataforma «A Bola TV» nº 31 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "AMC.pt": {
+  "metodo": "original-sd-sem-hd",
+  "epg_guid_id": "2996",
+  "nome_plataforma": "AMC",
+  "numero": 89,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "964372194490650619ec86408fce2c1c51297e6758dc09ee4862a532ca2838d5",
+  "prova": "EPG_GUID_ID 2996 igual ao site_id do xmltv_id AMC.pt; nome da plataforma «AMC» nº 89 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "original SD sem HD",
+  "nota_melhoria": "variante SD da plataforma Vodafone verificada: AMC SD nº 589 traz o mesmo símbolo sem as letras HD; original SD intacto, sem corte",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 39,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.871
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "AMCBREAK.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "3017",
+  "nome_plataforma": "AMC Break",
+  "numero": 135,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "ac2f227e64d9712f74968730cc5064c9f406e1a496fcaa581a0785657f74cc91",
+  "prova": "EPG_GUID_ID 3017 igual ao site_id do xmltv_id AMCBREAK.pt; nome da plataforma «AMC Break» nº 135 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "AMCCrime.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "8426",
+  "nome_plataforma": "AMC Crime",
+  "numero": 128,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "4fd3154f44846f8b68c7a6391ee9f9283e6e739eb6202a7e1eb33b1cf5696fb0",
+  "prova": "EPG_GUID_ID 8426 igual ao site_id do xmltv_id AMCCrime.pt; nome da plataforma «AMC Crime» nº 128 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "ARTV.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2736",
+  "nome_plataforma": "AR TV",
+  "numero": 154,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "e091f29ce111d9674de575c69569d9fcfea31027f726ee3fd4769f9de889facd",
+  "prova": "EPG_GUID_ID 2736 igual ao site_id do xmltv_id ARTV.pt; nome da plataforma «AR TV» nº 154 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "AXN.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2713",
+  "nome_plataforma": "AXN",
+  "numero": 80,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "035c647496ec7c76b93dba81fc8b670ab18f9cf041c3ef6c4f422729e227bd99",
+  "prova": "EPG_GUID_ID 2713 igual ao site_id do xmltv_id AXN.pt; nome da plataforma «AXN» nº 80 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 38,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.928
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "AXNMovies.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2700",
+  "nome_plataforma": "AXN Movies",
+  "numero": 86,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "aa0ca7b5e6cd07a4ddfd86f7b83992c2800bd87443262c08c97c2a500cad89bd",
+  "prova": "EPG_GUID_ID 2700 igual ao site_id do xmltv_id AXNMovies.pt; nome da plataforma «AXN Movies» nº 86 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.907
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "AXNWhite.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2833",
+  "nome_plataforma": "AXN White",
+  "numero": 85,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "a1d90b1f72d43043ef317846ca8819fc6f7103e73a37fcb81a38ee4813eddc04",
+  "prova": "EPG_GUID_ID 2833 igual ao site_id do xmltv_id AXNWhite.pt; nome da plataforma «AXN White» nº 85 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 39,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.91
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "AfroMusicChannel.pt": {
+  "metodo": "convertido-original-deformado",
+  "epg_guid_id": "590",
+  "nome_plataforma": "AfroMusic",
+  "numero": 113,
+  "tipo_imagem": "1:1",
+  "tamanho_real": [
+   216,
+   216
+  ],
+  "formato": "PNG",
+  "sha256": "907e7010600ae5bf6ac79ef9ff2a8e7d5bf7b03853580b431340e9f303941f1f",
+  "prova": "nome AfroMusic e letras AFRO MUSIC channel lidas no logótipo",
+  "nota": "original Vodafone 216x216 deformado (círculo em oval vertical, diferença de proporção de 42,1%); refeito a partir do oficial a cores: quadrado inclinado branco sem sombras, bola central preta redonda, letras brancas sem sombras nem contorno, por regra",
+  "fonte": "logótipo oficial a cores do pacote original",
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1091,
+   "lim_antes": 440,
+   "lim_depois": 488
+  }
+ },
+ "AlJazeeraEnglish.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2784",
+  "nome_plataforma": "AlJazeera",
+  "numero": 164,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "1da3acbeb1be42287f4dab8602cf54fcc98133047ca9e50948e3863b53a03ad6",
+  "prova": "nome AlJazeera e caligrafia Al Jazeera lida no logótipo",
+  "nota": "ficheiro original intacto"
+ },
+ "ArirangTV.pt": {
+  "metodo": "melhorado-conversao-silhueta",
+  "epg_guid_id": "3019",
+  "nome_plataforma": "ARIRANG TV",
+  "numero": 191,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "c92fcab9e1fb95bb1de7c75257703fcf1df06677d838af79a6192631676545eb",
+  "prova": "nome da plataforma «ARIRANG TV» igual ao nome do EPG «Arirang TV»; nº 191 na grelha Vodafone; EPG_GUID_ID 3019",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 38,
+   "frac_transparente": 0.86
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    415,
+    76
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0966,
+   "lim_antes": 445,
+   "lim_depois": 488
+  }
+ },
+ "BBCWorld.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "a131d87639c9dc12bc38f0edc031ae5f5e6c434f80450312983576c198bb3dc8",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 11,
+   "cobertura": 0.201,
+   "preenchimento_resultado": 0.478
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "BTV.pt": {
+  "metodo": "sem-hd-centrado",
+  "fonte": "pacote original",
+  "sha256": "92777ba6e3c95498b14e26b3a618e15bbae28178a92d2c373b81670f82bc0b64",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 4,
+   "cobertura": 0.047,
+   "preenchimento_resultado": 0.498
+  },
+  "metodo_anterior": "caixa-vazada",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 0,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.934
+  },
+  "antes": {
+   "tamanho_fonte": [
+    512,
+    512
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "BTVMultiCAM1.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "586",
+  "nome_plataforma": "BenficaTV Multicam 1",
+  "numero": 301,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "330897ac714287b096899501ffecc1e69c4832ceb6779dfe06491a50b631677f",
+  "prova": "BenficaTV Multicam 1 nº 301 e logótipo BTV 1 numerado",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores com desenho diferente (texto BTV MultiCAM1)",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.956
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    52
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "BTVMultiCAM2.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "587",
+  "nome_plataforma": "BenficaTV Multicam 2",
+  "numero": 302,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "fc56c6d99c167f1b340e954b98922b54c9e473b05488ac907e9111cdd4a3a814",
+  "prova": "BenficaTV Multicam 2 nº 302 e logótipo BTV 2 numerado",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores com desenho diferente (texto BTV MultiCAM2)",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.955
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    52
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "BTVMultiCAM3.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "588",
+  "nome_plataforma": "BenficaTV Multicam 3",
+  "numero": 303,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "3ff6e910d7d5ff6d5711eee6e2b79f229a9b8aba7a2759a3c22c6e30d2b5c2f2",
+  "prova": "BenficaTV Multicam 3 nº 303 e logótipo BTV 3 numerado",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores com desenho diferente (texto BTV MultiCAM3)",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.955
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    52
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "BTVMultiCAM4.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "589",
+  "nome_plataforma": "BenficaTV Multicam 4",
+  "numero": 304,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "a94e8e32420dd0a1f0ea8c681163e26e69a39c6512639e85abdd8325b980f840",
+  "prova": "BenficaTV Multicam 4 nº 304 e logótipo BTV 4 numerado",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores com desenho diferente (texto BTV MultiCAM4)",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.955
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    419,
+    52
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "BabyTV.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "8781",
+  "nome_plataforma": "BabyTV",
+  "numero": 56,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "cc06841e930b1e82029237c99968313890fce4c1d8b63fd582c5bf56bf9b5b40",
+  "prova": "EPG_GUID_ID 8781 igual ao site_id do xmltv_id BabyTV.pt; nome da plataforma «BabyTV» nº 56 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "fonte a cores com desenho diferente (nuvem com borboleta); letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 37,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.948
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    410,
+    119
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "Bloomberg.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2760",
+  "nome_plataforma": "Bloomberg",
+  "numero": 159,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "9a56c3cfffafc1351c3e9e80e1d5c4a6cf74d0c4be96ea7d2c2a997a66588430",
+  "prova": "nome da plataforma «Bloomberg» igual ao nome do EPG «Bloomberg»; nº 159 na grelha Vodafone; EPG_GUID_ID 2760",
+  "nota": "ficheiro original intacto"
+ },
+ "CMTV.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "3414",
+  "nome_plataforma": "CMTV",
+  "numero": 8,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "435f709c05c30203fcdb4f41af9694c317237ccc32aa0d9932ed82d68e19c67a",
+  "prova": "EPG_GUID_ID 3414 igual ao site_id do xmltv_id CMTV.pt; nome da plataforma «CMTV» nº 8 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "CNBCEurope.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2750",
+  "nome_plataforma": "CNBC Europe",
+  "numero": 163,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "fa132478c709384099e6027b248fe0ac71658623a6879a43e7ed9e3ec726c08c",
+  "prova": "nome da plataforma «CNBC Europe» igual ao nome do EPG «CNBC Europe»; nº 163 na grelha Vodafone; EPG_GUID_ID 2750",
+  "nota": "ficheiro original intacto"
+ },
+ "CNNInternational.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "8396",
+  "nome_plataforma": "CNN",
+  "numero": 156,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "6254ad25e00a61a95624d5c49129ac2de2e7703d8a1abcb7f993426ed9ee2bd4",
+  "prova": "nome CNN nº 156 e letras CNN lidas",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores é CNN Brasil, variante errada",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 0,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.864
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    135
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "CNNPortugal.pt": {
+  "metodo": "original-sd-sem-hd",
+  "epg_guid_id": "5678",
+  "nome_plataforma": "CNN Portugal",
+  "numero": 7,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "9ccf63936ee8411d7dad6f84eb3a8d7befa38083d8d16c95ee81e87e6408128e",
+  "prova": "EPG_GUID_ID 5678 igual ao site_id do xmltv_id CNNPortugal.pt; nome da plataforma «CNN Portugal» nº 7 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "original SD sem HD",
+  "nota_melhoria": "variante SD da plataforma Vodafone verificada: CNN Portugal SD nº 507 traz o mesmo símbolo sem as letras HD; original SD intacto, sem corte",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.75
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "CacaePesca.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "28203bfaf6ef39877777a9ce2b805ce05e8972f19357341e49da5c562496afc0",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 11,
+   "cobertura": 0.178,
+   "preenchimento_resultado": 0.536
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "Cacavision.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "11095560000de21e0740fd575b0b1f6daa896c97ad71ad089576cf474d353295",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 21,
+   "cobertura": 0.046,
+   "preenchimento_resultado": 0.211
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "Canal11.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "5585",
+  "nome_plataforma": "Canal 11",
+  "numero": 11,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "1be9e7e75abd615cd979bd6f9302da6faadb09e905494df4dc1c43343befb7ac",
+  "prova": "EPG_GUID_ID 5585 igual ao site_id do xmltv_id Canal11.pt; nome da plataforma «Canal 11» nº 11 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 0,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.85
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "Canal180.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "90bb3b3e4a61c1078d17fb452c30cc4039febd5a8ffb0681f8fcd6da32ff83bd",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 4,
+   "cobertura": 0.302,
+   "preenchimento_resultado": 0.812
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "CanalHistoria.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "8783",
+  "nome_plataforma": "História",
+  "numero": 125,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "06313f29836332ca5c3d17ee86a2450e5d260d1bd5b66fdee7610c172f2ba174",
+  "prova": "EPG_GUID_ID 8783 igual ao site_id do xmltv_id CanalHistoria.pt; nome da plataforma «História» nº 125 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 39,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.946
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "CanalHollywood.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "3026",
+  "nome_plataforma": "Hollywood",
+  "numero": 76,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "685bbfbddbdb1c502489943194523c042583bd5f01b57d4d71d644f474e7acdd",
+  "prova": "EPG_GUID_ID 3026 igual ao site_id do xmltv_id CanalHollywood.pt; nome da plataforma «Hollywood» nº 76 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "CanalPanda.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "7185",
+  "nome_plataforma": "Panda",
+  "numero": 54,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "19a255c66875707c21d67c19ff8a67b9f783c25bf66024749d702194f9808c67",
+  "prova": "EPG_GUID_ID 7185 igual ao site_id do xmltv_id CanalPanda.pt; nome da plataforma «Panda» nº 54 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores com desenho diferente (cara de panda e CANAL PANDA)",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.924
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    318,
+    54
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "CanalQ.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2902",
+  "nome_plataforma": "Canal Q",
+  "numero": 104,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "8a69930f85de7400770607e5310a765a7f1870ac8eac4cfe91d8ec7baf101deb",
+  "prova": "EPG_GUID_ID 2902 igual ao site_id do xmltv_id CanalQ.pt; nome da plataforma «Canal Q» nº 104 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "CancaoNova.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2709",
+  "nome_plataforma": "Canção Nova",
+  "numero": 210,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "fa8fa32135116c54d7de93aef782167046dda6ac507d514d3b132d22c3f9fe60",
+  "prova": "EPG_GUID_ID 2709 igual ao site_id do xmltv_id CancaoNova.pt; nome da plataforma «Canção Nova» nº 210 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "CartoonNetwork.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "8006",
+  "nome_plataforma": "Cartoon Network",
+  "numero": 53,
+  "tipo_imagem": "cc",
+  "tamanho_real": [
+   384,
+   216
+  ],
+  "formato": "PNG",
+  "sha256": "e56db0817eeac4093907ea2510f6dbbf2141663d4944746690469c74d91903fe",
+  "prova": "EPG_GUID_ID 8006 igual ao site_id do xmltv_id CartoonNetwork.pt; nome da plataforma «Cartoon Network» nº 53 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "conversão sem HD",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova; o HD do original sai com a conversão",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 42,
+   "frac_transparente": 0.588
+  },
+  "antes": {
+   "tamanho_fonte": [
+    384,
+    216
+   ],
+   "caixa_conteudo": [
+    367,
+    203
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0966,
+   "lim_antes": 445,
+   "lim_depois": 488
+  }
+ },
+ "Cartoonito.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "8005",
+  "nome_plataforma": "Cartoonito",
+  "numero": 58,
+  "tipo_imagem": "cc",
+  "tamanho_real": [
+   384,
+   216
+  ],
+  "formato": "PNG",
+  "sha256": "60a0f4f07634432d19488260cff300a6c21c7db2bff4f3043d02c2aa13a0f8fb",
+  "prova": "EPG_GUID_ID 8005 igual ao site_id do xmltv_id Cartoonito.pt; nome da plataforma «Cartoonito» nº 58 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 39,
+   "margem_minima_px": 38,
+   "frac_transparente": 0.878
+  },
+  "antes": {
+   "tamanho_fonte": [
+    384,
+    216
+   ],
+   "caixa_conteudo": [
+    379,
+    86
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "CasaeCozinha.pt": {
+  "metodo": "original-sd-sem-hd-ampliacao",
+  "epg_guid_id": "7090",
+  "nome_plataforma": "Casa e Cozinha",
+  "numero": 120,
+  "tipo_imagem": "cc",
+  "tamanho_real": [
+   384,
+   216
+  ],
+  "formato": "PNG",
+  "sha256": "5de6ae1430d8eb4e5fb106741de5cb7348be7135723535f9632a31bfc33d41be",
+  "prova": "EPG_GUID_ID 7090 igual ao site_id do xmltv_id CasaeCozinha.pt; nome da plataforma «Casa e Cozinha» nº 120 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "original SD sem HD",
+  "nota_melhoria": "variante SD da plataforma Vodafone verificada: Casa e Cozinha SD nº 620 traz o mesmo símbolo sem as letras HD; original SD intacto, sem corte",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.906
+  },
+  "antes": {
+   "tamanho_fonte": [
+    384,
+    216
+   ],
+   "caixa_conteudo": [
+    384,
+    142
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "Cinemundo.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "3027",
+  "nome_plataforma": "Cinemundo",
+  "numero": 77,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "9315a2e121e843bcb588c2937dcce12dd83ee50022075dc04b6c978eb582f2c5",
+  "prova": "EPG_GUID_ID 3027 igual ao site_id do xmltv_id Cinemundo.pt; nome da plataforma «Cinemundo» nº 77 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 54,
+   "frac_transparente": 0.918
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "ContaLa.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "8933",
+  "nome_plataforma": "Conta Lá",
+  "numero": 999,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "62e6ff0b451285cef1ce1fe74c30523f934f75f3afbb7e104ec583a951b56791",
+  "prova": "EPG_GUID_ID 8933 igual ao site_id do xmltv_id ContaLa.pt; nome da plataforma «Conta Lá» nº 999 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "Cubavision.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "300d7927d353032392c98da7653b54d9a89c3c2df7c444f6cbfafc42ac27c224",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 5,
+   "cobertura": 0.371,
+   "preenchimento_resultado": 0.35
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "DAZN1.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "3885",
+  "nome_plataforma": "DAZN 1",
+  "numero": 35,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "dfe276f97d506e4f5e8b1bb98eb58fac22328542671b6c1145e995c33305622a",
+  "prova": "nome da plataforma «DAZN 1» igual ao nome do EPG «DAZN 1»; nº 35 na grelha Vodafone; EPG_GUID_ID 3885",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão deixa as letras DAZN pretas sobre caixa preta, ilegíveis",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.841
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    410,
+    150
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "DAZN2.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "3886",
+  "nome_plataforma": "DAZN 2",
+  "numero": 36,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "8d6e17644c63a4e57098396a65b25f7d88ebd8e69a22fbd9ad9b03f5312967c4",
+  "prova": "nome da plataforma «DAZN 2» igual ao nome do EPG «DAZN 2»; nº 36 na grelha Vodafone; EPG_GUID_ID 3886",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão deixa as letras DAZN pretas sobre caixa preta, ilegíveis",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.848
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    410,
+    150
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "DAZN3.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "3887",
+  "nome_plataforma": "DAZN 3",
+  "numero": 37,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "3ee41b8a737ead46488dfdad6641a4a1c1f171d0f904b84cf51b55c560807df3",
+  "prova": "nome da plataforma «DAZN 3» igual ao nome do EPG «DAZN 3»; nº 37 na grelha Vodafone; EPG_GUID_ID 3887",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão deixa as letras DAZN pretas sobre caixa preta, ilegíveis",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.848
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    410,
+    150
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "DAZN4.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "3888",
+  "nome_plataforma": "DAZN 4",
+  "numero": 38,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "ad7c0e8de1902e4d7b11050e917ea764a80f05f53e63140e6d123518b0955988",
+  "prova": "nome da plataforma «DAZN 4» igual ao nome do EPG «DAZN 4»; nº 38 na grelha Vodafone; EPG_GUID_ID 3888",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão deixa as letras DAZN pretas sobre caixa preta, ilegíveis",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.848
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    410,
+    150
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "DAZN5.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "3889",
+  "nome_plataforma": "DAZN 5",
+  "numero": 39,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "d49268ba6b4adc64803f3cd85fd5ce3f45f8c72c44e261f17303fbd455c78437",
+  "prova": "nome da plataforma «DAZN 5» igual ao nome do EPG «DAZN 5»; nº 39 na grelha Vodafone; EPG_GUID_ID 3889",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão deixa as letras DAZN pretas sobre caixa preta, ilegíveis",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.849
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    410,
+    150
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "DOGTV.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "3b967de058da8b6c62ac8f7e30ca15f89dbef8ec174a6b99f479a7924486a4a5",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 6,
+   "cobertura": 0.351,
+   "preenchimento_resultado": 0.421
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "DWEnglish.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2781",
+  "nome_plataforma": "DW",
+  "numero": 167,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "1450af9f8f94a233555e899348acc401285a617704223fabd8e449c2c500847b",
+  "prova": "nome DW nº 167 e letras DW lidas",
+  "nota": "ficheiro original intacto"
+ },
+ "DayStarEspanol.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "8976",
+  "nome_plataforma": "DayStar Espanol",
+  "numero": 214,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "WEBP",
+  "sha256": "260b08e22687e8db274c9f630c578a8590284de435010369cc7ce1cb7b3e7050",
+  "prova": "nome da plataforma «DayStar Espanol» igual ao nome do EPG «DayStar Español»; nº 214 na grelha Vodafone; EPG_GUID_ID 8976",
+  "nota": "original WEBP reescrito em PNG sem alteração de píxeis"
+ },
+ "DayStarTV.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "8975",
+  "nome_plataforma": "DayStar TV",
+  "numero": 213,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "42e253ebfaa7f5a79c33aef156dd4ac59e335f615f7d5b11962f05fa43b8c263",
+  "prova": "nome da plataforma «DayStar TV» igual ao nome do EPG «DayStar TV»; nº 213 na grelha Vodafone; EPG_GUID_ID 8975",
+  "nota": "ficheiro original intacto"
+ },
+ "DiscoveryChannel.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2914",
+  "nome_plataforma": "Discovery",
+  "numero": 122,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "161b56e191bca6a361b389b52e0009b7828a7d0bb92e939c90e747294816ee39",
+  "prova": "EPG_GUID_ID 2914 igual ao site_id do xmltv_id DiscoveryChannel.pt; nome da plataforma «Discovery» nº 122 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.811
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "DisneyChannel.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "8897",
+  "nome_plataforma": "Disney Channel HD",
+  "numero": 50,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "67f74df4d2dd06c6890928845f7cd56a51582974ab05828364806a4438cf0da3",
+  "prova": "EPG_GUID_ID 8897 igual ao site_id do xmltv_id DisneyChannel.pt; nome da plataforma «Disney Channel HD» nº 50 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.917
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "DisneyJr.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "7522",
+  "nome_plataforma": "Disney Junior",
+  "numero": 51,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "6faf0b44b479ecc3ba4b85d532f60b0ffe69dfb73d35b12b83795751aa5c30e0",
+  "prova": "EPG_GUID_ID 7522 igual ao site_id do xmltv_id DisneyJr.pt; nome da plataforma «Disney Junior» nº 51 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "Dizi.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "8529",
+  "nome_plataforma": "Dizi",
+  "numero": 68,
+  "tipo_imagem": "cc",
+  "tamanho_real": [
+   384,
+   216
+  ],
+  "formato": "PNG",
+  "sha256": "2771a13d13df96cddd6b18eb64cab5597510346c183136a78b7bae6660a65860",
+  "prova": "EPG_GUID_ID 8529 igual ao site_id do xmltv_id Dizi.pt; nome da plataforma «Dizi» nº 68 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores sem a linha TIMELESS DIZI CHANNEL do original",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.766
+  },
+  "antes": {
+   "tamanho_fonte": [
+    384,
+    216
+   ],
+   "caixa_conteudo": [
+    197,
+    216
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "DocuBox.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "2934",
+  "nome_plataforma": "Docubox",
+  "numero": 127,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "f71c1559237866788bbc6284634a8dd0a69acbcb816ee737cae4aff6d1ed1d29",
+  "prova": "EPG_GUID_ID 2934 igual ao site_id do xmltv_id DocuBox.pt; nome da plataforma «Docubox» nº 127 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "conversão com letras DOCU danificadas; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.911
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    128
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "EEntertainment.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2837",
+  "nome_plataforma": "E!",
+  "numero": 137,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "9217d6d9c2e0760e1933fc58fcada4da26fd1ed145586f16def2035d4ae12ab5",
+  "prova": "EPG_GUID_ID 2837 igual ao site_id do xmltv_id EEntertainment.pt; nome da plataforma «E!» nº 137 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 0,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.809
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "EurochannelPT.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "ad6aa95041ccbc091074c9271b799eb21c4694a645c8dfd97d7fb2d005fdd552",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 13,
+   "cobertura": 0.026,
+   "preenchimento_resultado": 0.203
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "EuronewsEnglish.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "1a605d8ff90968e5cebbae38b228fea942a8a6e0cd30f931e3dc8453e715cc1b",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 17,
+   "cobertura": 0.128,
+   "preenchimento_resultado": 0.252
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0966,
+   "lim_antes": 445,
+   "lim_depois": 488
+  }
+ },
+ "EuronewsPT.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2747",
+  "nome_plataforma": "Euronews",
+  "numero": 157,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "e8a0e93accc7247b4474db8e2515140d07abfb497f23202794ded5dc4e7caf25",
+  "prova": "logótipo lê euronews português",
+  "nota": "ficheiro original intacto"
+ },
+ "Eurosport1.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2675",
+  "nome_plataforma": "Eurosport",
+  "numero": 29,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "7979418654857a677726b785741aa50427923441200d397a231d06bc58c95355",
+  "prova": "EPG_GUID_ID 2675 igual ao site_id do xmltv_id Eurosport1.pt; nome da plataforma «Eurosport» nº 29 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.963
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "Eurosport2.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "5043",
+  "nome_plataforma": "EuroSport 2",
+  "numero": 30,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "86dd689fa31cf72842c46172faa9ad8d9e07111e9009c4cee398a75d3e461b7b",
+  "prova": "EPG_GUID_ID 5043 igual ao site_id do xmltv_id Eurosport2.pt; nome da plataforma «EuroSport 2» nº 30 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.961
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "FashionTV.pt": {
+  "metodo": "sem-hd-losango-fechado-sem-rectangulo",
+  "epg_guid_id": "2706",
+  "nome_plataforma": "Fashion TV",
+  "numero": 139,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "de8a1e5ae5971aa3172f9b74eb821c2ec8c59563c97e67e035e0bf66ab0fce00",
+  "prova": "EPG_GUID_ID 2706 igual ao site_id do xmltv_id FashionTV.pt; nome da plataforma «Fashion TV» nº 139 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD no losango",
+  "nota_melhoria": "correcções: versão com rectângulo junto ao risco do losango rejeitada; H retirado por completo sem bloco residual; aresta inferior direita reconstruída das linhas medidas das arestas intactas com espessura de 44,1 píxeis no original e esquadrias nos vértices direito (817,283) e inferior (430,628); interior do losango totalmente transparente com alfa 0 em seis pontos do interior e nos quatro cantos; margem mínima de 51 píxeis; provas fashiontv-prova2-escuro.png, fashiontv-prova2-claro.png e fashiontv-prova2-zoom.png",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_interior_losango": {
+    "135,234": 0,
+    "165,180": 0,
+    "204,307": 0,
+    "340,283": 0,
+    "350,180": 0,
+    "257,351": 0
+   },
+   "margem_minima_px": 51
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "sha256_anterior": "e02414d29992f17d4b7010a4ca90c9421a10ede44df05fed750008fab5c57ca4",
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "FastFunBox.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "9c05d9a66cae8c0d8f632789c561bb54d03290c38dc5334f0a0f9dc91a4969f9",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 9,
+   "cobertura": 0.181,
+   "preenchimento_resultado": 0.471
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0966,
+   "lim_antes": 445,
+   "lim_depois": 488
+  }
+ },
+ "FightNetwork.pt": {
+  "metodo": "melhorado-conversao-silhueta",
+  "epg_guid_id": "2903",
+  "nome_plataforma": "Fight Network",
+  "numero": 44,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "079c84b6866a6f1bd7f8cfa86896b63058baeeac32a4abbb1b9bbaa63a2f5619",
+  "prova": "EPG_GUID_ID 2903 igual ao site_id do xmltv_id FightNetwork.pt; nome da plataforma «Fight Network» nº 44 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 40,
+   "frac_transparente": 0.749
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    419,
+    106
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "Fightbox.pt": {
+  "metodo": "sem-hd-centrado",
+  "fonte": "pacote original",
+  "sha256": "e609e956eb0cdde2fc265cc89464a94549a52fee7698ff123cf9ba5e6baa5968",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 11,
+   "cobertura": 0.123,
+   "preenchimento_resultado": 0.34
+  },
+  "nota": "FIGHT reconstruído em branco total limpo sem textura: ampliação 3x, fecho morfológico de 8 iterações, enchimento de furos e abertura de 2 iterações, sem contorno preto e sem sombra nas letras FIGHT; BOX HD com letras pretas sobre caixa branca; regras",
+  "metodo_anterior": "caixa-vazada",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 0,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.857
+  },
+  "antes": {
+   "tamanho_fonte": [
+    512,
+    512
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "FoodNetwork.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2994",
+  "nome_plataforma": "Food Network",
+  "numero": 121,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "2fc059e7664191fea88491dee488797eccc7f1771e9ad7ea1a5f6a1bc1575fe7",
+  "prova": "EPG_GUID_ID 2994 igual ao site_id do xmltv_id FoodNetwork.pt; nome da plataforma «Food Network» nº 121 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.558
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "France24English.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2769",
+  "nome_plataforma": "France 24 English",
+  "numero": 169,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "db3dfb4a309e08acd1d5d5d807168e0c0b4aaeb2f6ce14780e2a0b12b9de18ee",
+  "prova": "nome da plataforma «France 24 English» igual ao nome do EPG «France 24 English»; nº 169 na grelha Vodafone; EPG_GUID_ID 2769",
+  "nota": "ficheiro original intacto"
+ },
+ "France24FR.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2770",
+  "nome_plataforma": "France 24 FR",
+  "numero": 168,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "842666eeb627eaef2e08c7c9cca4613cb9862c9bc17fc50e2668a738728f6b7e",
+  "prova": "nome da plataforma «France 24 FR» igual ao nome do EPG «France 24 FR»; nº 168 na grelha Vodafone; EPG_GUID_ID 2770",
+  "nota": "ficheiro original intacto"
+ },
+ "Freedom.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "9cf86075acab21be2d3b0bd9c37d3b35cac4a9e956427e143a7132e92adf1901",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 7,
+   "cobertura": 0.064,
+   "preenchimento_resultado": 0.562
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0966,
+   "lim_antes": 445,
+   "lim_depois": 488
+  }
+ },
+ "FuelTV.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2692",
+  "nome_plataforma": "Fuel TV",
+  "numero": 47,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "4a12c7c3e253c2f574f7f821386c38f02715455e7ca708c374ba45e305ccaca0",
+  "prova": "EPG_GUID_ID 2692 igual ao site_id do xmltv_id FuelTV.pt; nome da plataforma «Fuel TV» nº 47 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 0,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.872
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "GLOBO.pt": {
+  "metodo": "original-sd-sem-hd",
+  "epg_guid_id": "3020",
+  "nome_plataforma": "TV Globo",
+  "numero": 10,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "33187aa355b75c340bdd8561c790083e9861903c08ae5f1ef9146395c9eb25a6",
+  "prova": "nome TV Globo nº 10 e marca Globo lida",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "original SD sem HD",
+  "nota_melhoria": "variante SD da plataforma Vodafone verificada: TV Globo SD nº 510 traz o mesmo símbolo sem as letras HD; original SD intacto, sem corte",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.777
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "Gametoon.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "7075",
+  "nome_plataforma": "GameToon",
+  "numero": 152,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "07f9f17bb8131ea09b350d4983bc574c60d2446d76ba0849f7e878f4bf0e45a4",
+  "prova": "EPG_GUID_ID 7075 igual ao site_id do xmltv_id Gametoon.pt; nome da plataforma «GameToon» nº 152 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "conversão com letras GAME danificadas; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.919
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    419,
+    126
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "GinxEsportsTV.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "2a7a0ec5d86a04a01b5207681fe06236c5fd65f1b337e1c76f300f23d945f890",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 8,
+   "cobertura": 0.09,
+   "preenchimento_resultado": 0.644
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0966,
+   "lim_antes": 445,
+   "lim_depois": 488
+  }
+ },
+ "HGTV.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "8775",
+  "nome_plataforma": "HGTV",
+  "numero": 140,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "5a960a8bd62e42ccc1d680959781d639528328c5c829518f68d0d4076f1cb682",
+  "prova": "EPG_GUID_ID 8775 igual ao site_id do xmltv_id HGTV.pt; nome da plataforma «HGTV» nº 140 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "IDInvestigationDiscovery.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "8776",
+  "nome_plataforma": "Disc ID",
+  "numero": 130,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "332188c3b92115b058121e173e50cc035398797758da6301e8696bbf9753f98f",
+  "prova": "EPG_GUID_ID 8776 igual ao site_id do xmltv_id IDInvestigationDiscovery.pt; nome da plataforma «Disc ID» nº 130 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "InsightTV.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2933",
+  "nome_plataforma": "Insight",
+  "numero": 146,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "aee964f5dcb8cdd06677ae35c6df7157cfa47d7cb8097d6f880f4b3f4f346837",
+  "prova": "EPG_GUID_ID 2933 igual ao site_id do xmltv_id InsightTV.pt; nome da plataforma «Insight» nº 146 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "KBSWorld.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "2897",
+  "nome_plataforma": "KBS WORLD",
+  "numero": 190,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "a4dd4a448aee8ddc49cf0448b8826be47b8b9e0bc6d1a733701d958bf0cd55a7",
+  "prova": "nome da plataforma «KBS WORLD» igual ao nome do EPG «KBS World»; nº 190 na grelha Vodafone; EPG_GUID_ID 2897",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "fonte a cores com disposição diferente (barra horizontal); letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.798
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    273,
+    178
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "KuriakosTV.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2927",
+  "nome_plataforma": "Kuriakos TV",
+  "numero": 212,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "18161db8cb998c8d881d836ee378ca4176c1762acd4781f4104dba5b5b22029c",
+  "prova": "EPG_GUID_ID 2927 igual ao site_id do xmltv_id KuriakosTV.pt; nome da plataforma «Kuriakos TV» nº 212 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "LocalvisaoTV.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2843",
+  "nome_plataforma": "Localvisão",
+  "numero": 176,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "c9ea90bdcfad0f5d98ec8b6225b482ecc3f7230e0cf14be6ac567028c533ad84",
+  "prova": "EPG_GUID_ID 2843 igual ao site_id do xmltv_id LocalvisaoTV.pt; nome da plataforma «Localvisão» nº 176 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "LuxeTV.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "78f4239e8f3ca57a3a1f7ac5144d19de88e47d4a9977cf2301dc51874d007961",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 6,
+   "cobertura": 0.069,
+   "preenchimento_resultado": 0.288
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "M6.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "c9d67c2d1de23b4114e2a78d046f5f4002ebed188a257977779a1f1d2ff5415f",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 1,
+   "cobertura": 0.331,
+   "preenchimento_resultado": 0.491
+  },
+  "nota": "M branco e 6 com contorno branco completo de 5 píxeis à volta de todo o contorno do 6, incluindo a parte acima do M, com interior do 6 vazado a preto; regras",
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "MCMPop.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "88c9da4101257e43f16091cc14fc8eee8526c36fbdfecf09d99e30a6b0d1de2d",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 6,
+   "cobertura": 0.163,
+   "preenchimento_resultado": 0.449
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0966,
+   "lim_antes": 445,
+   "lim_depois": 488
+  }
+ },
+ "MCMTop.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "2779",
+  "nome_plataforma": "MCM Top",
+  "numero": 109,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "dfe5e4b412a56961ea6c43e2dede36b213cca711ec4438c06d544ab99a6a9648",
+  "prova": "EPG_GUID_ID 2779 igual ao site_id do xmltv_id MCMTop.pt; nome da plataforma «MCM Top» nº 109 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores com letra diferente (vertical contra itálica)",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.932
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    415,
+    128
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "MEZZO.pt": {
+  "metodo": "silhueta",
+  "fonte": "ícone oficial do canal resolvido (fonte do pacote original estava cortada)",
+  "sha256": "8154f3871717a44d5214120d199e170e9c7ca013f73616561d9d93798c55a060",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 6,
+   "cobertura": 0.232,
+   "preenchimento_resultado": 0.232
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "MTVPortugal.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2925",
+  "nome_plataforma": "MTV",
+  "numero": 105,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "c17d0931e6e5cb772eaf3bd6bff010cb52f72dadaa165723f754e4d01057ad1a",
+  "prova": "EPG_GUID_ID 2925 igual ao site_id do xmltv_id MTVPortugal.pt; nome da plataforma «MTV» nº 105 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 0,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.678
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "MezzoLive.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "2931",
+  "nome_plataforma": "Mezzo Live",
+  "numero": 116,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "1bc7155b5f5500215643e55ec6600136a9c4cf51717ead583cb573d5b1f47a2f",
+  "prova": "EPG_GUID_ID 2931 igual ao site_id do xmltv_id MezzoLive.pt; nome da plataforma «Mezzo Live» nº 116 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "fonte a cores cortada e ilegível; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.948
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    419,
+    119
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "MyZenTV.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "bc8d6b95e53cd6b377737f39cf619e1c752d222c3016aa267d0404ed6c359f7f",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 8,
+   "cobertura": 0.176,
+   "preenchimento_resultado": 0.125
+  },
+  "nota": "letras brancas com o nome legível por inteiro e interior do círculo transparente, com alfa zero no interior fora das letras e do anel, verificado com 0 píxeis residuais; regras",
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "NEWSNOW.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "596",
+  "nome_plataforma": "News Now",
+  "numero": 9,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "54c74ac607611d5dccb74e94f1db81cef9fa75ffc74444df780551091d047e65",
+  "prova": "nome da plataforma «News Now» igual ao nome do EPG «NEWS NOW»; nº 9 na grelha Vodafone; EPG_GUID_ID 596",
+  "nota": "ficheiro original intacto"
+ },
+ "NHKWorldJapan.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2890",
+  "nome_plataforma": "NHK World",
+  "numero": 192,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "79bb83d0be11637ddfc4fafe1ae9b530a6c95edef8347187703d69889aad7014",
+  "prova": "nome NHK World e letras NHK WORLD",
+  "nota": "ficheiro original intacto"
+ },
+ "NationalGeographic.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2741",
+  "nome_plataforma": "National Geographic",
+  "numero": 123,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "c06a261888738e67d2ce3dcbdaef74965549655e9085f85319ce4652ced915d6",
+  "prova": "EPG_GUID_ID 2741 igual ao site_id do xmltv_id NationalGeographic.pt; nome da plataforma «National Geographic» nº 123 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.941
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "NationalGeographicWild.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2846",
+  "nome_plataforma": "National Geographic Wild",
+  "numero": 124,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "c1bfb1f2b98d24f8cc2235489699867d12ca4e984d98ec2b509f39fcc4210598",
+  "prova": "EPG_GUID_ID 2846 igual ao site_id do xmltv_id NationalGeographicWild.pt; nome da plataforma «National Geographic Wild» nº 124 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.905
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "NauticalChannel.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "2765",
+  "nome_plataforma": "Nautical Channel",
+  "numero": 46,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "3a2c8a7c8ada4877b6841dc284f7d4e542b7207993e936445975e84fea545d61",
+  "prova": "EPG_GUID_ID 2765 igual ao site_id do xmltv_id NauticalChannel.pt; nome da plataforma «Nautical Channel» nº 46 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores é só o símbolo circular, sem o texto",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.964
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    117
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "Nickelodeon.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "12ee140991a9d16502b41e2ae40b28154e6278d2354c2844ab979684d044a657",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 11,
+   "cobertura": 0.048,
+   "preenchimento_resultado": 0.486
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "Odisseia.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "3016",
+  "nome_plataforma": "Odisseia",
+  "numero": 126,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "052bc134b33d94e2693191dd348e192198d30e0720ff96d0e7b9818624c670a3",
+  "prova": "EPG_GUID_ID 3016 igual ao site_id do xmltv_id Odisseia.pt; nome da plataforma «Odisseia» nº 126 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.964
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "OneToroTV.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "032fa3f8bdf58e7573687272c77b0970aab0369941a118ad9567cedf1c857d1e",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 9,
+   "cobertura": 0.044,
+   "preenchimento_resultado": 0.234
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "PROTVInternational.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2757",
+  "nome_plataforma": "ProTV",
+  "numero": 189,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "ab98d17c207aea63a2898ab844c5f4fa6cb437eff28091d6c43f4b8da4f5a38d",
+  "prova": "logótipo lê PRO·TV INTERNATIONAL",
+  "nota": "ficheiro original intacto"
+ },
+ "PandaKids.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "7188",
+  "nome_plataforma": "Panda Kids",
+  "numero": 52,
+  "tipo_imagem": "cc",
+  "tamanho_real": [
+   384,
+   216
+  ],
+  "formato": "PNG",
+  "sha256": "d64688e8082fd132657953728e13ac81347e92e0c1fbcce461cae4d294462a67",
+  "prova": "EPG_GUID_ID 7188 igual ao site_id do xmltv_id PandaKids.pt; nome da plataforma «Panda Kids» nº 52 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão perde a palavra PANDA",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.826
+  },
+  "antes": {
+   "tamanho_fonte": [
+    384,
+    216
+   ],
+   "caixa_conteudo": [
+    356,
+    207
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1816,
+   "lim_antes": 413,
+   "lim_depois": 488
+  }
+ },
+ "PhoenixInfoNews.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "2766",
+  "nome_plataforma": "Phoenix",
+  "numero": 171,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "c8934f2941db9b0291c54b6073933452c452172dad725911abfc26f5010d598a",
+  "prova": "nome Phoenix e caracteres de canal de notícias da Phoenix",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores em inglês contra caracteres chineses do original",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.939
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    86
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1787,
+   "lim_antes": 414,
+   "lim_depois": 488
+  }
+ },
+ "PortoCanal.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2768",
+  "nome_plataforma": "Porto Canal",
+  "numero": 41,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "018c441ca4c723833083952af1b257a05d44ff2daa526c4767e323885fa6144e",
+  "prova": "EPG_GUID_ID 2768 igual ao site_id do xmltv_id PortoCanal.pt; nome da plataforma «Porto Canal» nº 41 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "RTL.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "2859",
+  "nome_plataforma": "RTL",
+  "numero": 186,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "d65a57847c810e836d927f7c473c37770ba7cc569a09b71e72fa5c938de4f106",
+  "prova": "nome da plataforma «RTL» igual ao nome do EPG «RTL»; nº 186 na grelha Vodafone; EPG_GUID_ID 2859",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 0,
+   "margem_minima_px": 39,
+   "frac_transparente": 0.825
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    62
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0966,
+   "lim_antes": 445,
+   "lim_depois": 488
+  }
+ },
+ "RTP1.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "110",
+  "nome_plataforma": "RTP1",
+  "numero": 1,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "0f144bd8113c690778da5b607ec905b496e2381e7477713dcf5f736a9de23b04",
+  "prova": "nome da plataforma «RTP1» igual ao nome do EPG «RTP 1»; nº 1 na grelha Vodafone; EPG_GUID_ID 110",
+  "nota": "ficheiro original intacto"
+ },
+ "RTP2.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2825",
+  "nome_plataforma": "RTP2",
+  "numero": 2,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "f04ad1b299a87ce1dd9acb94e80de8523e3d945355a1755a9c2a740eec41a97f",
+  "prova": "EPG_GUID_ID 2825 igual ao site_id do xmltv_id RTP2.pt; nome da plataforma «RTP2» nº 2 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "RTPAcores.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "121350e29f1acfe2fe77244a4663cf35afc333c5a350dfe1e1ae69d20cf9ee43",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 10,
+   "cobertura": 0.115,
+   "preenchimento_resultado": 0.3
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "RTPAfrica.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2728",
+  "nome_plataforma": "RTP África",
+  "numero": 177,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "fcd2ad23173d03fd542df49e28ed3db89d5e13a93db387c11e10a3e28ef7e2b6",
+  "prova": "EPG_GUID_ID 2728 igual ao site_id do xmltv_id RTPAfrica.pt; nome da plataforma «RTP África» nº 177 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "RTPMadeira.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "0f499aa4b033a3af42091ac00f8799d11015ad8185a927437b1e569bad887dfb",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 12,
+   "cobertura": 0.086,
+   "preenchimento_resultado": 0.296
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "RTPMemoria.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2727",
+  "nome_plataforma": "RTP Memória",
+  "numero": 17,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "c7730cb11c11003fa19d7a1fdab49db4e7caf89af1394f6019dec0c314a8cda8",
+  "prova": "EPG_GUID_ID 2727 igual ao site_id do xmltv_id RTPMemoria.pt; nome da plataforma «RTP Memória» nº 17 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "RTPNoticias.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "7187",
+  "nome_plataforma": "RTP Noticias",
+  "numero": 6,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "6dfae7c930caa5f240f25f792ed74b09465a19a6ca825ee4293b67f3e9225623",
+  "prova": "EPG_GUID_ID 7187 igual ao site_id do xmltv_id RTPNoticias.pt; nome da plataforma «RTP Noticias» nº 6 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "Rai1.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2772",
+  "nome_plataforma": "RAI 1",
+  "numero": 184,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "78cd65fc285ee0b9b787ef372e730e9e4179eb5038dfaa7b4c4041a07514cb96",
+  "prova": "nome da plataforma «RAI 1» igual ao nome do EPG «Rai 1»; nº 184 na grelha Vodafone; EPG_GUID_ID 2772",
+  "nota": "ficheiro original intacto"
+ },
+ "RaiNews24.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "9a474975e935cea62713ec3536e9d001ad20eaa318d16ecab4d387e1867dec9d",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 7,
+   "cobertura": 0.091,
+   "preenchimento_resultado": 0.384
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "RecordNews.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2812",
+  "nome_plataforma": "Record News",
+  "numero": 155,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "027d06c4fd2754aca8ae452d248be12f9e46c1f80b8a9eeb50a286a4407d82d7",
+  "prova": "EPG_GUID_ID 2812 igual ao site_id do xmltv_id RecordNews.pt; nome da plataforma «Record News» nº 155 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "RecordTV.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "ícone oficial do canal resolvido",
+  "sha256": "efd2964218c189f0f7531b451b37b4f0ad95bf9b825d01efd078cab71975c8d6",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "nota": "marca oficial é a esfera da Record; sem letras na fonte oficial",
+  "diag": {
+   "componentes": 1,
+   "cobertura": 0.782,
+   "preenchimento_resultado": 0.54
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.127,
+   "lim_antes": 433,
+   "lim_depois": 488
+  }
+ },
+ "S.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "5609",
+  "nome_plataforma": "S+",
+  "numero": 129,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "d32eed31dea2f830cd0ea946ffea87e3763ff0dd2063fe81ced668ca73827314",
+  "prova": "EPG_GUID_ID 5609 igual ao site_id do xmltv_id S.pt; nome da plataforma «S+» nº 129 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.743
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "SETAsia.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "e89433376939c3b0879863030e8f474644b4a5461c80b3564c2bad55ad010ab5",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 1,
+   "cobertura": 0.647,
+   "preenchimento_resultado": 0.474
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1116,
+   "lim_antes": 439,
+   "lim_depois": 488
+  }
+ },
+ "SETMax.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "92363414d64b80d5da25b5008735d0287d667a687fa7a5338514fc4d4f0a710c",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 1,
+   "cobertura": 0.654,
+   "preenchimento_resultado": 0.642
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "SIC.pt": {
+  "metodo": "original-sd-sem-hd",
+  "epg_guid_id": "2670",
+  "nome_plataforma": "SIC",
+  "numero": 3,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "e9695ae1ff535b4301aa271e474cc3c7a70162d0c42a9fbb042b2d993b7d95de",
+  "prova": "EPG_GUID_ID 2670 igual ao site_id do xmltv_id SIC.pt; nome da plataforma «SIC» nº 3 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "original SD sem HD",
+  "nota_melhoria": "variante SD da plataforma Vodafone verificada: SIC SD nº 503 traz o mesmo símbolo sem as letras HD; original SD intacto, sem corte",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.889
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "SICCaras.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2937",
+  "nome_plataforma": "SIC Caras",
+  "numero": 14,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "9de3aa92d5cad4c3413305395d68fcac58e0e543591e5ed05b8c2321cc985436",
+  "prova": "EPG_GUID_ID 2937 igual ao site_id do xmltv_id SICCaras.pt; nome da plataforma «SIC Caras» nº 14 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "SICK.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2938",
+  "nome_plataforma": "SIC K",
+  "numero": 57,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "79154e426ea4a76f65bb3a4d43182d7efdfc8dabd80a523b1c526ae6415ed694",
+  "prova": "EPG_GUID_ID 2938 igual ao site_id do xmltv_id SICK.pt; nome da plataforma «SIC K» nº 57 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "SICMulher.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2936",
+  "nome_plataforma": "SIC Mulher",
+  "numero": 16,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "3dd740cb1a3d1175ed3d1278401da0e350323f219d730b33846cba0a496b255b",
+  "prova": "EPG_GUID_ID 2936 igual ao site_id do xmltv_id SICMulher.pt; nome da plataforma «SIC Mulher» nº 16 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "SICNoticias.pt": {
+  "metodo": "original-sd-sem-hd",
+  "epg_guid_id": "2935",
+  "nome_plataforma": "SIC Notícias",
+  "numero": 5,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "454330a832ec9194854a480243ba5e520bb7b2cadadff20bea0ed79b1f37cf7d",
+  "prova": "EPG_GUID_ID 2935 igual ao site_id do xmltv_id SICNoticias.pt; nome da plataforma «SIC Notícias» nº 5 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "original SD sem HD",
+  "nota_melhoria": "variante SD da plataforma Vodafone verificada: SIC Notícias SD nº 505 traz o mesmo símbolo sem as letras HD; original SD intacto, sem corte",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.919
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "SICNovelas.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "58998ba2d887bed565fd62ba3af08ac5281222334489a490fa2345c8aa555527",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 8,
+   "cobertura": 0.22,
+   "preenchimento_resultado": 0.278
+  },
+  "nota": "símbolo SIC original da Vodafone intacto com novelas por baixo no tamanho do original a cores; fonte equivalente DejaVu Sans com espaçamento, por regra",
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.2876,
+   "lim_antes": 379,
+   "lim_depois": 488
+  }
+ },
+ "SICRadical.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2915",
+  "nome_plataforma": "SIC Radical",
+  "numero": 15,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "e0f00f88234a228ecf988b749e7c3cc59fb4e2fab09b67e07bcd373caf14b508",
+  "prova": "EPG_GUID_ID 2915 igual ao site_id do xmltv_id SICRadical.pt; nome da plataforma «SIC Radical» nº 15 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "SPORTTV.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "2930",
+  "nome_plataforma": "Sport TV +",
+  "numero": 19,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "f7a80c78e82575294f8bc5f5167039520ad645dbcac4617903700bb8d4eb2a58",
+  "prova": "EPG_GUID_ID 2930 igual ao site_id do xmltv_id SPORTTV.pt; nome da plataforma «Sport TV +» nº 19 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 39,
+   "frac_transparente": 0.871
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    419,
+    56
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "SPORTTV1.pt": {
+  "metodo": "partilha-variante",
+  "ficheiro": "SPORTTV.pt.png",
+  "prova": "Sport TV + nº 19 é o canal principal Sport TV; 40 títulos comuns com SPORTTV.pt; partilha o ficheiro de SPORTTV.pt"
+ },
+ "SPORTTV2.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "2688",
+  "nome_plataforma": "Sport TV 2",
+  "numero": 21,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "7b7edae46762d3c4928649db3f7115d634e6e0eb0d33d3e3f867c633081ffd5f",
+  "prova": "nome da plataforma «Sport TV 2» igual ao nome do EPG «SPORT TV 2»; nº 21 na grelha Vodafone; EPG_GUID_ID 2688",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 39,
+   "frac_transparente": 0.871
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    59
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "SPORTTV3.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "2689",
+  "nome_plataforma": "Sport TV 3",
+  "numero": 22,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "085d0cbbb97c435b541afcd0ab4881721ae082225ec0e150eb80ea1d38342818",
+  "prova": "nome da plataforma «Sport TV 3» igual ao nome do EPG «SPORT TV 3»; nº 22 na grelha Vodafone; EPG_GUID_ID 2689",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 39,
+   "frac_transparente": 0.871
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    59
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "SPORTTV4.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "2690",
+  "nome_plataforma": "Sport TV 4",
+  "numero": 23,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "16596574786ea8700d5bc3e093ff08378919676e5b2459acbca27ea6ea021c71",
+  "prova": "nome da plataforma «Sport TV 4» igual ao nome do EPG «SPORT TV 4»; nº 23 na grelha Vodafone; EPG_GUID_ID 2690",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 39,
+   "frac_transparente": 0.871
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    59
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "SPORTTV5.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "2691",
+  "nome_plataforma": "Sport TV 5",
+  "numero": 24,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "d294f234ed1bc1309569586a522f77993b4c090c087ad0f16b66aafe58838d15",
+  "prova": "nome da plataforma «Sport TV 5» igual ao nome do EPG «SPORT TV 5»; nº 24 na grelha Vodafone; EPG_GUID_ID 2691",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 39,
+   "frac_transparente": 0.871
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    59
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "SPORTTV6.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "7250",
+  "nome_plataforma": "Sport TV 6",
+  "numero": 25,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "6740f9a59cc9dc660d7c93ef21a099e5028dfec1b5b57d18e8a96af6c6b94760",
+  "prova": "nome da plataforma «Sport TV 6» igual ao nome do EPG «SPORT TV 6»; nº 25 na grelha Vodafone; EPG_GUID_ID 7250",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 39,
+   "frac_transparente": 0.871
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    418,
+    59
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "SPORTTV7.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "597",
+  "nome_plataforma": "Sport TV 7",
+  "numero": 26,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "3b048c166e80255c666e3ea830bbf868f71d9dbd6097307c582dbfc80e3232f0",
+  "prova": "nome da plataforma «Sport TV 7» igual ao nome do EPG «SPORT TV 7»; nº 26 na grelha Vodafone; EPG_GUID_ID 597",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 39,
+   "frac_transparente": 0.869
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    417,
+    58
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0991,
+   "lim_antes": 444,
+   "lim_depois": 488
+  }
+ },
+ "STARChannel.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2715",
+  "nome_plataforma": "STAR CHANNEL",
+  "numero": 79,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "56d8b6be8c701d370b5b25ecdfff8d2188a40252034a7c8a54837a473024c125",
+  "prova": "EPG_GUID_ID 2715 igual ao site_id do xmltv_id STARChannel.pt; nome da plataforma «STAR CHANNEL» nº 79 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.896
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "STARComedy.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2893",
+  "nome_plataforma": "STAR COMEDY",
+  "numero": 84,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "98364dee6b0aa8b05fddf6cbc6d797f48e93a5fd3c3a753ca9abf49d41ff9056",
+  "prova": "EPG_GUID_ID 2893 igual ao site_id do xmltv_id STARComedy.pt; nome da plataforma «STAR COMEDY» nº 84 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.898
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "STARCrime.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2847",
+  "nome_plataforma": "STAR CRIME",
+  "numero": 82,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "a98b5d6e9d2e5eb9ecf540493871d944e97128a5499f40e2a12d5ceeb5d3c9ac",
+  "prova": "EPG_GUID_ID 2847 igual ao site_id do xmltv_id STARCrime.pt; nome da plataforma «STAR CRIME» nº 82 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 38,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.904
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "STARLife.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2717",
+  "nome_plataforma": "STAR LIFE",
+  "numero": 81,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "2960c781644e175a78bc4e2242abe93c2aea829ae6de4443d7457fd876fa74f7",
+  "prova": "EPG_GUID_ID 2717 igual ao site_id do xmltv_id STARLife.pt; nome da plataforma «STAR LIFE» nº 81 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 39,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.912
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "STARMovies.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2845",
+  "nome_plataforma": "STAR MOVIES",
+  "numero": 78,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "75ecf819e1708ff2a25faf860af306027eaaf99d6286748b5f2daf0c710bc85a",
+  "prova": "EPG_GUID_ID 2845 igual ao site_id do xmltv_id STARMovies.pt; nome da plataforma «STAR MOVIES» nº 78 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 38,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.9
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "SkyNews.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2849",
+  "nome_plataforma": "Sky News",
+  "numero": 160,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "06dff388c50cfb643cf6b36cf9efa70a1a2c64338b4c05a6c14e95198d84818f",
+  "prova": "nome da plataforma «Sky News» igual ao nome do EPG «Sky News»; nº 160 na grelha Vodafone; EPG_GUID_ID 2849",
+  "nota": "ficheiro original intacto"
+ },
+ "SportingTV.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "3004",
+  "nome_plataforma": "Sporting TV",
+  "numero": 34,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "d61c25bac3309b4689a3b06b658f1bcb3042ae62baffb657710c65376cdaf6c1",
+  "prova": "EPG_GUID_ID 3004 igual ao site_id do xmltv_id SportingTV.pt; nome da plataforma «Sporting TV» nº 34 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "StingrayCMusic.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2743",
+  "nome_plataforma": "CMUSIC",
+  "numero": 111,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "860760645800208bd3fbcd97c990dc04213e7fd8bbed3e132083f78bff821a08",
+  "prova": "EPG_GUID_ID 2743 igual ao site_id do xmltv_id StingrayCMusic.pt; nome da plataforma «CMUSIC» nº 111 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "SuperRTL.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "fd5d69bae79fffc769df7658faadff915252786706cd2bd3c00ac3e06d7ba9c6",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 8,
+   "cobertura": 0.118,
+   "preenchimento_resultado": 0.482
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "SyFy.pt": {
+  "metodo": "original-sd-sem-hd-ampliacao",
+  "epg_guid_id": "2701",
+  "nome_plataforma": "SyFy",
+  "numero": 87,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "0eb6462835cba18588402f0939852c12f004564bb9cc3551e54d8c34300ae821",
+  "prova": "EPG_GUID_ID 2701 igual ao site_id do xmltv_id SyFy.pt; nome da plataforma «SyFy» nº 87 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "original SD sem HD",
+  "nota_melhoria": "variante SD da plataforma Vodafone verificada: SyFy SD nº 88 traz o mesmo símbolo sem as letras HD; original SD intacto, sem corte",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 0,
+   "margem_minima_px": 51,
+   "frac_transparente": 0.637
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    354,
+    179
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1845,
+   "lim_antes": 412,
+   "lim_depois": 488
+  }
+ },
+ "TCVInternacional.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "8782",
+  "nome_plataforma": "TCV",
+  "numero": 179,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "f63ce166949ff375a89efc683b3a4ce5b8b2b4759a49954f22110602e08b27bd",
+  "prova": "nome TCV e letras TCV lidas",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 41,
+   "frac_transparente": 0.797
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    395,
+    176
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1041,
+   "lim_antes": 442,
+   "lim_depois": 488
+  }
+ },
+ "TLC.pt": {
+  "metodo": "melhorado-conversao-caixa-vazada",
+  "epg_guid_id": "8398",
+  "nome_plataforma": "TLC",
+  "numero": 136,
+  "tipo_imagem": "cc",
+  "tamanho_real": [
+   384,
+   216
+  ],
+  "formato": "PNG",
+  "sha256": "75705156546061d79bc399553208cd826c2bae784150c3c91791cf2e91406095",
+  "prova": "EPG_GUID_ID 8398 igual ao site_id do xmltv_id TLC.pt; nome da plataforma «TLC» nº 136 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "conversão sem HD",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova; o HD do original sai com a conversão",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 0,
+   "margem_minima_px": 39,
+   "frac_transparente": 0.621
+  },
+  "antes": {
+   "tamanho_fonte": [
+    384,
+    216
+   ],
+   "caixa_conteudo": [
+    365,
+    184
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "TPAi.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2751",
+  "nome_plataforma": "TPA",
+  "numero": 178,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "8b77b284fcd8686bb2d3a4c2bfc1f6a3c345876bc997df6217d11ef3e8563993",
+  "prova": "nome TPA e letras tpa lidas",
+  "nota": "ficheiro original intacto"
+ },
+ "TV5Monde.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2742",
+  "nome_plataforma": "TV5Monde",
+  "numero": 183,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "1ec97ff77388e5be325291684c86750ac40a7f6fd9081c30718a0e6aa20c9d4d",
+  "prova": "nome da plataforma «TV5Monde» igual ao nome do EPG «TV5 Monde»; nº 183 na grelha Vodafone; EPG_GUID_ID 2742",
+  "nota": "ficheiro original intacto"
+ },
+ "TVCNews.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2884",
+  "nome_plataforma": "TVC News",
+  "numero": 170,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "f2536ed70641222ff6d327bbb618216425a6214f6c484d5a88e2ba0174e80096",
+  "prova": "nome da plataforma «TVC News» igual ao nome do EPG «TVC News»; nº 170 na grelha Vodafone; EPG_GUID_ID 2884",
+  "nota": "ficheiro original intacto"
+ },
+ "TVCineAction.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "2832",
+  "nome_plataforma": "TVCine Action",
+  "numero": 73,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "60d19ef5ccb7e4f106d7968549d850b5131f50707b12642fe288dbc96511b858",
+  "prova": "EPG_GUID_ID 2832 igual ao site_id do xmltv_id TVCineAction.pt; nome da plataforma «TVCine Action» nº 73 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores com disposição diferente (lado a lado)",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 38,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.946
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    367,
+    106
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "TVCineEdition.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "3024",
+  "nome_plataforma": "TVCine Edition",
+  "numero": 71,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "eae89b850b2910d00db1ab1fd5bad4109964d01bcda645736847ceededa70d80",
+  "prova": "EPG_GUID_ID 3024 igual ao site_id do xmltv_id TVCineEdition.pt; nome da plataforma «TVCine Edition» nº 71 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores com disposição diferente (lado a lado)",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.949
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    394,
+    104
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "TVCineEmotion.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "2831",
+  "nome_plataforma": "TVCine Emotion",
+  "numero": 72,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "2a1b10f6c406a435e46243da6f16f0b192d556c1364edc7d1d22f3ad17645cef",
+  "prova": "EPG_GUID_ID 2831 igual ao site_id do xmltv_id TVCineEmotion.pt; nome da plataforma «TVCine Emotion» nº 72 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores com disposição diferente (lado a lado)",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.951
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    419,
+    106
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "TVCineTop.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "2712",
+  "nome_plataforma": "TVCine Top",
+  "numero": 70,
+  "tipo_imagem": "21:9",
+  "tamanho_real": [
+   420,
+   180
+  ],
+  "formato": "PNG",
+  "sha256": "ddc0b7272a8b9fe89c3abfa427461794db854872056df84fa1767060e9f4f254",
+  "prova": "EPG_GUID_ID 2712 igual ao site_id do xmltv_id TVCineTop.pt; nome da plataforma «TVCine Top» nº 70 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores com disposição diferente (lado a lado)",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 50,
+   "frac_transparente": 0.936
+  },
+  "antes": {
+   "tamanho_fonte": [
+    420,
+    180
+   ],
+   "caixa_conteudo": [
+    257,
+    104
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "TVE24h.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2749",
+  "nome_plataforma": "TVE 24",
+  "numero": 166,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "755124f319b096c16bb3f7ba7c80e8dc180a19a77f0afb47ef86089ab2c8d57e",
+  "prova": "nome TVE 24 e letras 24h lidas",
+  "nota": "ficheiro original intacto"
+ },
+ "TVEInternacional.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2748",
+  "nome_plataforma": "TVEi",
+  "numero": 182,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "7a69729ae59dcf363910bbc2fb7192aa2c3f2626033e1dd746e17537e6e2e40e",
+  "prova": "nome TVEi e letras tve lidas",
+  "nota": "ficheiro original intacto"
+ },
+ "TVGalicia.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2710",
+  "nome_plataforma": "TV Galícia",
+  "numero": 181,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "d1e826eb825336ca1b0c937b1cb0320e5c9a2f77386da5d7854e75cded146e19",
+  "prova": "nome da plataforma «TV Galícia» igual ao nome do EPG «TV Galicia»; nº 181 na grelha Vodafone; EPG_GUID_ID 2710",
+  "nota": "ficheiro original intacto"
+ },
+ "TVI.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2671",
+  "nome_plataforma": "TVI",
+  "numero": 4,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "dd956993ca1c2908f4e252cecb8f6c3d605a9f53b7132ebf2214070ae3d2256a",
+  "prova": "EPG_GUID_ID 2671 igual ao site_id do xmltv_id TVI.pt; nome da plataforma «TVI» nº 4 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 0,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.922
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "TVIReality.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "8397",
+  "nome_plataforma": "TVI Reality",
+  "numero": 131,
+  "tipo_imagem": "cc",
+  "tamanho_real": [
+   384,
+   216
+  ],
+  "formato": "PNG",
+  "sha256": "a9078bbb1d60b5555da8f58b5abb7fbf18b7ebeb4e600d296b8a49479baba6a3",
+  "prova": "EPG_GUID_ID 8397 igual ao site_id do xmltv_id TVIReality.pt; nome da plataforma «TVI Reality» nº 131 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão com letras danificadas",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.917
+  },
+  "antes": {
+   "tamanho_fonte": [
+    384,
+    216
+   ],
+   "caixa_conteudo": [
+    374,
+    100
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "TraceToca.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "2723",
+  "nome_plataforma": "Trace Toca",
+  "numero": 115,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "d724327c26d4e1fd386e3d2f6d79530e9e688f1c90bc66e50239d6a1b94e2be3",
+  "prova": "EPG_GUID_ID 2723 igual ao site_id do xmltv_id TraceToca.pt; nome da plataforma «Trace Toca» nº 115 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "TraceUrban.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "3015",
+  "nome_plataforma": "Trace Urban",
+  "numero": 114,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "6400c6a227f22e30fc0ce8e371c71870139efbf6254bb7a4d8ab7d7d6008e328",
+  "prova": "EPG_GUID_ID 3015 igual ao site_id do xmltv_id TraceUrban.pt; nome da plataforma «Trace Urban» nº 114 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ },
+ "TravelChannel.pt": {
+  "metodo": "sem-hd-centrado",
+  "epg_guid_id": "2993",
+  "nome_plataforma": "Travel",
+  "numero": 138,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "1e1c7b75f1058492e12355d9569fba798b283fbbfc07521fe662380999c63f89",
+  "prova": "EPG_GUID_ID 2993 igual ao site_id do xmltv_id TravelChannel.pt; nome da plataforma «Travel» nº 138 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "corte de HD",
+  "nota_melhoria": "letras HD separadas retiradas e símbolo centrado na tela de 512; letras HD retiradas e símbolo centrado",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 48,
+   "frac_transparente": 0.849
+  },
+  "antes": {
+   "tamanho_fonte": [
+    1280,
+    720
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1731,
+   "lim_antes": 416,
+   "lim_depois": 488
+  }
+ },
+ "UNIFETV.pt": {
+  "metodo": "melhorado-conversao-silhueta",
+  "epg_guid_id": "8368",
+  "nome_plataforma": "UNIFE TV",
+  "numero": 211,
+  "tipo_imagem": "cc",
+  "tamanho_real": [
+   384,
+   216
+  ],
+  "formato": "PNG",
+  "sha256": "64fae348adfbc24d02c3fcbaffbe162b99f30fefa3bc542ffb9cd853ee5a91d4",
+  "prova": "EPG_GUID_ID 8368 igual ao site_id do xmltv_id UNIFETV.pt; nome da plataforma «UNIFE TV» nº 211 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "conversão do logótipo oficial a cores com a técnica corrigida; desenho igual ao original Vodafone verificado na folha de prova",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 40,
+   "frac_transparente": 0.76
+  },
+  "antes": {
+   "tamanho_fonte": [
+    384,
+    216
+   ],
+   "caixa_conteudo": [
+    374,
+    161
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0966,
+   "lim_antes": 445,
+   "lim_depois": 488
+  }
+ },
+ "UtsavGold.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "4ed8b05f8084e818cfc08fc51ef6062d1201bc69d9bdf46f6add6c467996bc6c",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 14,
+   "cobertura": 0.158,
+   "preenchimento_resultado": 0.272
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0942,
+   "lim_antes": 446,
+   "lim_depois": 488
+  }
+ },
+ "UtsavPlus.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "a4a5aff27d9d1403e4b4b65977b3de34caf5d6bff2e0c04cde1dc2fb50af24c9",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 16,
+   "cobertura": 0.16,
+   "preenchimento_resultado": 0.272
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.0966,
+   "lim_antes": 445,
+   "lim_depois": 488
+  }
+ },
+ "VOX.pt": {
+  "metodo": "caixa-vazada",
+  "fonte": "pacote original",
+  "sha256": "4d4637b3f15bfa28222be0338e84e560e90f5a50afaf99dc70d3e5cfe4e1f2c5",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "diag": {
+   "componentes": 3,
+   "cobertura": 0.112,
+   "preenchimento_resultado": 0.426
+  },
+  "nota": "V e X todos brancos com o O como no desenho corrigido, por regra",
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1091,
+   "lim_antes": 440,
+   "lim_depois": 488
+  }
+ },
+ "VTVI.pt": {
+  "metodo": "melhorado-ampliacao",
+  "epg_guid_id": "8399",
+  "nome_plataforma": "V+ TVI",
+  "numero": 12,
+  "tipo_imagem": "cc",
+  "tamanho_real": [
+   384,
+   216
+  ],
+  "formato": "PNG",
+  "sha256": "0e4b24c6feeaa5b737ed6e534cbae50e28026e775f2782f156252b7038a17881",
+  "prova": "EPG_GUID_ID 8399 igual ao site_id do xmltv_id VTVI.pt; nome da plataforma «V+ TVI» nº 12 na grelha Vodafone",
+  "nota": "ficheiro original intacto",
+  "metodo_anterior": "original-vodafone",
+  "hd_via": "",
+  "nota_melhoria": "fonte a cores sem o distintivo tvi do original",
+  "alfa": {
+   "alfa_cantos": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "alfa_max_vazios_internos": 40,
+   "margem_minima_px": 49,
+   "frac_transparente": 0.88
+  },
+  "antes": {
+   "tamanho_fonte": [
+    384,
+    216
+   ],
+   "caixa_conteudo": [
+    379,
+    173
+   ]
+  },
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1759,
+   "lim_antes": 415,
+   "lim_depois": 488
+  }
+ },
+ "VinTV.pt": {
+  "metodo": "silhueta",
+  "fonte": "pacote original",
+  "sha256": "fa71b4b1aee572d521699a43766e781a1a0f61c44209703583fa55f7079fc1e4",
+  "prova": "sem logótipo original Vodafone na plataforma; conversão do logótipo oficial do canal",
+  "nota": "distintivo branco com letras TV em preto, por leitura visual das letras",
+  "uniformizacao": {
+   "caixa": 488,
+   "escala": 1.1296,
+   "lim_antes": 432,
+   "lim_depois": 488
+  }
+ },
+ "WSport.pt": {
+  "metodo": "original-vodafone",
+  "epg_guid_id": "8901",
+  "nome_plataforma": "W-Sport",
+  "numero": 42,
+  "tipo_imagem": "bg",
+  "tamanho_real": [
+   1280,
+   720
+  ],
+  "formato": "PNG",
+  "sha256": "340a3fad58cac2ec4515745cd69c787c1079a7835e0d31393022535541b0e415",
+  "prova": "EPG_GUID_ID 8901 igual ao site_id do xmltv_id WSport.pt; nome da plataforma «W-Sport» nº 42 na grelha Vodafone",
+  "nota": "ficheiro original intacto"
+ }
+}

@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Operadoras completas: resumos completos, categorias e créditos.
+
+Regra: os ficheiros de operadora
+levam resumos completos sem corte, categorias e créditos onde a
+fonte os traz. Esta etapa corre depois de pacotes_logos.py escrever
+os ficheiros resolvidos epg-<operadora>.xml.gz, com a lista
+completa das 19 operadoras, e enriquece cada programa a partir da
+versão completa reconstruída dessa execução (pool).
+
+Correspondência por canal+início e, em falta, por início+título
+normalizado. O resumo só entra se for mais longo que o actual; a
+categoria e os créditos só entram se o programa ainda não os tiver.
+Horários, títulos e canais não mudam.
+
+Variáveis de ambiente:
+  EPG_OP_DIR   pasta dos ficheiros de operadora (por omissão,
+               EPG_OP_WORK)
+  EPG_FULL     pool completo reconstruído (por omissão,
+               EPG_BASE_POOL)
+
+Saídas: epg-<operadora>-completo.xml.gz (lido por
+final/entradas_operadoras.py) e o mesmo conteúdo sobre
+epg-<operadora>.xml.gz; registo em operadoras-completas-stats.json.
+"""
+import gzip
+import json
+import os
+import re
+import unicodedata
+from xml.sax.saxutils import escape
+
+FULL = os.environ.get("EPG_FULL") or os.environ.get("EPG_BASE_POOL", "")
+BASE = os.environ.get("EPG_OP_DIR") or os.environ.get(
+    "EPG_OP_WORK", os.path.dirname(os.path.abspath(__file__)))
+
+OPS = ["vodafone", "nos", "digi", "vivo", "claro", "oi", "sky",
+       "sky-uk", "virgin-media", "movistar", "orange-es",
+       "canal-plus", "orange-fr", "sky-it", "timvision", "bell",
+       "rogers", "directv", "xfinity"]
+
+prog_re = re.compile(
+    r'<programme start="(\d{14})[^"]*" stop="(\d{14})[^"]*" '
+    r'channel="([^"]+)"')
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "")
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+
+
+def nchan(c):
+    return re.sub(r"[^a-z0-9]", "", (c or "").lower())
+
+
+def unesc(s):
+    return (s.replace("&lt;", "<").replace("&gt;", ">")
+             .replace("&quot;", '"').replace("&apos;", "'")
+             .replace("&amp;", "&"))
+
+
+def process_block(txt, by_chan, by_title):
+    m = prog_re.search(txt)
+    if not m:
+        return
+    tm = re.search(r"<title[^>]*>(.*?)</title>", txt, re.S)
+    if not tm:
+        return
+    dm = re.search(r"<desc[^>]*>(.*?)</desc>", txt, re.S)
+    desc = unesc(dm.group(1)) if dm else ""
+    cats = [unesc(c) for c in
+            re.findall(r"<category[^>]*>(.*?)</category>", txt, re.S)]
+    cm = re.search(r"<credits>.*?</credits>", txt, re.S)
+    credits = cm.group(0) if cm else ""
+    if not desc and not cats and not credits:
+        return
+    val = (desc, cats, credits)
+    by_chan[(nchan(m.group(3)), m.group(1))] = val
+    by_title.setdefault((m.group(1), norm(unesc(tm.group(1)))), val)
+
+
+def main():
+    if not FULL or not os.path.exists(FULL):
+        print(f"pool completo em falta ({FULL}): enriquecimento "
+              f"sem fonte, ficheiros ficam como estão", flush=True)
+        return 1
+    print("a indexar o pool completo...", flush=True)
+    by_chan = {}
+    by_title = {}
+    with gzip.open(FULL, "rt", encoding="utf-8", errors="ignore") as f:
+        block = []
+        inprog = False
+        for line in f:
+            if "<programme " in line and "</programme>" in line:
+                process_block(line, by_chan, by_title)
+            elif "<programme " in line:
+                block = [line]
+                inprog = True
+            elif inprog:
+                block.append(line)
+                if "</programme>" in line:
+                    process_block("".join(block), by_chan, by_title)
+                    inprog = False
+    print("canal+inicio:", len(by_chan), "inicio+titulo:",
+          len(by_title), flush=True)
+
+    stats = {}
+    for op in OPS:
+        src = f"{BASE}/epg-{op}.xml.gz"
+        dst = f"{BASE}/epg-{op}-completo.xml.gz"
+        if not os.path.exists(src):
+            stats[op] = {"estado": "sem-ficheiro-resolvido"}
+            print(op, "sem ficheiro resolvido: fica o publicado "
+                      "anterior", flush=True)
+            continue
+        raw = gzip.open(src, "rt", encoding="utf-8",
+                        errors="ignore").read()
+        st = {"programas": 0, "com_resumo": 0, "resumo_melhorado": 0,
+              "com_categoria": 0, "categoria_adicionada": 0,
+              "com_creditos": 0, "creditos_adicionados": 0,
+              "correspondencias": 0}
+
+        def repl(mo, st=st):
+            txt = mo.group(0)
+            st["programas"] += 1
+            m = prog_re.search(txt)
+            tm = re.search(r"<title[^>]*>(.*?)</title>", txt, re.S)
+            if m and tm:
+                hit = by_chan.get((nchan(m.group(3)), m.group(1))) or \
+                    by_title.get((m.group(1),
+                                  norm(unesc(tm.group(1)))))
+                if hit:
+                    st["correspondencias"] += 1
+                    fdesc, fcats, fcredits = hit
+                    dm = re.search(r"<desc[^>]*>(.*?)</desc>", txt,
+                                   re.S)
+                    cur = unesc(dm.group(1)) if dm else ""
+                    if fdesc and len(fdesc) > len(cur):
+                        nd = f'<desc lang="pt">{escape(fdesc)}</desc>'
+                        txt = (txt[:dm.start()] + nd + txt[dm.end():]) \
+                            if dm else txt.replace(
+                                "</title>", "</title>" + nd, 1)
+                        st["resumo_melhorado"] += 1
+                    if fcats and "<category" not in txt:
+                        txt = txt.replace(
+                            "</programme>",
+                            "".join(f'<category lang="pt">'
+                                    f"{escape(c)}</category>"
+                                    for c in fcats[:4])
+                            + "</programme>", 1)
+                        st["categoria_adicionada"] += 1
+                    if fcredits and "<credits>" not in txt:
+                        txt = txt.replace("</programme>",
+                                          fcredits + "</programme>", 1)
+                        st["creditos_adicionados"] += 1
+            if "<desc" in txt:
+                st["com_resumo"] += 1
+            if "<category" in txt:
+                st["com_categoria"] += 1
+            if "<credits>" in txt:
+                st["com_creditos"] += 1
+            return txt
+
+        out = re.sub(r"<programme .*?</programme>", repl, raw,
+                     flags=re.S)
+        with gzip.open(dst, "wt", encoding="utf-8",
+                       compresslevel=9) as fout:
+            fout.write(out)
+        # o ficheiro publicado da operadora é a versão completa
+        with gzip.open(src, "wt", encoding="utf-8",
+                       compresslevel=9) as fout:
+            fout.write(out)
+        st["bytes"] = os.path.getsize(dst)
+        stats[op] = st
+        print(op, st, flush=True)
+
+    with open(f"{BASE}/operadoras-completas-stats.json", "w",
+              encoding="utf-8") as f:
+        json.dump({"stats": stats}, f, ensure_ascii=False, indent=1)
+    print("feito")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

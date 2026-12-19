@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="mi.tv" site_id="br#tvt-hd" lang="pt" xmltv_id="TVT.br">TVT HD</channel>
+  <channel site="mi.tv" site_id="br#tv-mundial" lang="pt" xmltv_id="Rede.Mundial.br">TV Mundial</channel>
+  <channel site="mi.tv" site_id="br#tv-climatempo" lang="pt" xmltv_id="Climatempo.br">TV Climatempo</channel>
+  <channel site="mi.tv" site_id="br#max" lang="pt" xmltv_id="Max.br">Max (HBO Mundi)</channel>
+  <channel site="mi.tv" site_id="br#maxprime-e" lang="pt" xmltv_id="Max.Prime.2.br">Maxprime*e</channel>
+</channels>

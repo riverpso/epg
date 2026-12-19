@@ -1,0 +1,2277 @@
+{
+ "vivo": {
+  "grelha": 397,
+  "canais": 166,
+  "programas": 31515,
+  "sobreposicoes": 0,
+  "programas_com_resumo": 30876,
+  "programas_com_categoria": 205,
+  "em_falta": [
+   {
+    "nome": "REDE 21",
+    "erros": 0
+   },
+   {
+    "nome": "TV CÂMARA",
+    "erros": 0
+   },
+   {
+    "nome": "TV Aberta",
+    "erros": 0
+   },
+   {
+    "nome": "Canal Universitário",
+    "erros": 0
+   },
+   {
+    "nome": "Canal Educação",
+    "erros": 0
+   },
+   {
+    "nome": "Globo SP HD",
+    "erros": 0
+   },
+   {
+    "nome": "Canal Gov",
+    "erros": 0
+   },
+   {
+    "nome": "CNT",
+    "erros": 0
+   },
+   {
+    "nome": "MTV HD",
+    "erros": 0
+   },
+   {
+    "nome": "Comedy Central HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band Campinas HD",
+    "erros": 0
+   },
+   {
+    "nome": "EPTV Campinas HD",
+    "erros": 0
+   },
+   {
+    "nome": "VTV SBT HD",
+    "erros": 0
+   },
+   {
+    "nome": "Gazeta HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Clube HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band Vale HD",
+    "erros": 0
+   },
+   {
+    "nome": "EPTV Ribeirão HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Vanguarda HD",
+    "erros": 0
+   },
+   {
+    "nome": "Record Litoral HD",
+    "erros": 0
+   },
+   {
+    "nome": "SBT Ribeirão HD",
+    "erros": 0
+   },
+   {
+    "nome": "TVB Band HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Câmara de Ribeirão",
+    "erros": 0
+   },
+   {
+    "nome": "Boa Vontade SJC",
+    "erros": 0
+   },
+   {
+    "nome": "TVB Campinas HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Tribuna Santos HD",
+    "erros": 0
+   },
+   {
+    "nome": "Rede Século 22",
+    "erros": 0
+   },
+   {
+    "nome": "Cultura HD",
+    "erros": 0
+   },
+   {
+    "nome": "Nickelodeon HD",
+    "erros": 0
+   },
+   {
+    "nome": "Paramount Network HD",
+    "erros": 0
+   },
+   {
+    "nome": "TVT SD",
+    "erros": 0
+   },
+   {
+    "nome": "Comutação",
+    "erros": 0
+   },
+   {
+    "nome": "Record Interior HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Thathi",
+    "erros": 0
+   },
+   {
+    "nome": "Santa Cecília TV",
+    "erros": 0
+   },
+   {
+    "nome": "TV Osasco",
+    "erros": 0
+   },
+   {
+    "nome": "Record Paulista HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Sorocaba HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV TEM Sorocaba HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Câmara Sorocaba",
+    "erros": 0
+   },
+   {
+    "nome": "Canal Comunitário de Santos",
+    "erros": 0
+   },
+   {
+    "nome": "TV Câmara Campinas",
+    "erros": 0
+   },
+   {
+    "nome": "TV Camara de SJC",
+    "erros": 0
+   },
+   {
+    "nome": "TV Câmara Piracicaba",
+    "erros": 0
+   },
+   {
+    "nome": "TV Ativa",
+    "erros": 0
+   },
+   {
+    "nome": "TV Câmara de Valinhos",
+    "erros": 0
+   },
+   {
+    "nome": "TVR Regional",
+    "erros": 0
+   },
+   {
+    "nome": "TV Câmara de Americana",
+    "erros": 0
+   },
+   {
+    "nome": "Polishop",
+    "erros": 0
+   },
+   {
+    "nome": "Nick Jr. HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Univap SJC",
+    "erros": 0
+   },
+   {
+    "nome": "HDCM2",
+    "erros": 0
+   },
+   {
+    "nome": "Globo RPC HD",
+    "erros": 0
+   },
+   {
+    "nome": "Rede Massa HD",
+    "erros": 0
+   },
+   {
+    "nome": "SBT Rio HD",
+    "erros": 0
+   },
+   {
+    "nome": "Globo Rio",
+    "erros": 0
+   },
+   {
+    "nome": "Record Rio HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band Rio HD",
+    "erros": 0
+   },
+   {
+    "nome": "RIC TV HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band Curitiba HD",
+    "erros": 0
+   },
+   {
+    "nome": "CNT Americana",
+    "erros": 0
+   },
+   {
+    "nome": "NGT",
+    "erros": 0
+   },
+   {
+    "nome": "Rede Família",
+    "erros": 0
+   },
+   {
+    "nome": "SBT Nova Friburgo",
+    "erros": 0
+   },
+   {
+    "nome": "TV Rede Mais Varginha",
+    "erros": 0
+   },
+   {
+    "nome": "TV Rio Sul HD",
+    "erros": 0
+   },
+   {
+    "nome": "EPTV Sul de Minas",
+    "erros": 0
+   },
+   {
+    "nome": "TV Diário Mogi das Cruzes HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band Minas BH HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Alterosa",
+    "erros": 0
+   },
+   {
+    "nome": "TV Tribuna HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band Brasília HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band Rio Interior HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band Paulista HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV TEM Bauru HD",
+    "erros": 0
+   },
+   {
+    "nome": "Globo Brasília HD",
+    "erros": 0
+   },
+   {
+    "nome": "Record Brasília HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Clube",
+    "erros": 0
+   },
+   {
+    "nome": "SBT Brasília HD",
+    "erros": 0
+   },
+   {
+    "nome": "SBT Central HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Jornal",
+    "erros": 0
+   },
+   {
+    "nome": "TV TEM Itapetininga HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV TEM SJRP HD",
+    "erros": 0
+   },
+   {
+    "nome": "Record TV Rio Preto HD",
+    "erros": 0
+   },
+   {
+    "nome": "Record RS HD",
+    "erros": 0
+   },
+   {
+    "nome": "Record TV Cabralia HD",
+    "erros": 0
+   },
+   {
+    "nome": "Ulbra TV HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band RS HD",
+    "erros": 0
+   },
+   {
+    "nome": "SBT Interior HD",
+    "erros": 0
+   },
+   {
+    "nome": "RBS TV",
+    "erros": 0
+   },
+   {
+    "nome": "SBT RS HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Pampa HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band Bahia HD",
+    "erros": 0
+   },
+   {
+    "nome": "SCC SBT HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Cidade Verde HD",
+    "erros": 0
+   },
+   {
+    "nome": "NSC TV Florianópolis TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "Band Teresina HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Catarina HD",
+    "erros": 0
+   },
+   {
+    "nome": "NDTV HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Antena 10 HD",
+    "erros": 0
+   },
+   {
+    "nome": "Rede Sim",
+    "erros": 0
+   },
+   {
+    "nome": "TV Gazeta HD",
+    "erros": 0
+   },
+   {
+    "nome": "Rede TV! ES HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Vitória HD",
+    "erros": 0
+   },
+   {
+    "nome": "EPTV Central São Carlos HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Globo Belo Horizonte HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band Ceará",
+    "erros": 0
+   },
+   {
+    "nome": "RPC HD",
+    "erros": 0
+   },
+   {
+    "nome": "Record TV Minas BH",
+    "erros": 0
+   },
+   {
+    "nome": "TV Verdes Mares HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Alterosa HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Goiás HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Bahia HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Goiânia HD",
+    "erros": 0
+   },
+   {
+    "nome": "Record TV Itapoan HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Tambaú HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Jornal HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Cidade HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Anhanguera Goiânia HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Globo Recife HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Serra Dourada HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Correio HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Tarobá HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Jangadeiro HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Manaíra HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Aratu HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Alterosa Leste HD",
+    "erros": 0
+   },
+   {
+    "nome": "Inter TV dos Vales HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Leste",
+    "erros": 0
+   },
+   {
+    "nome": "TV Tibagi HD",
+    "erros": 0
+   },
+   {
+    "nome": "RPC Maringá HD",
+    "erros": 0
+   },
+   {
+    "nome": "RIC TV Maringá",
+    "erros": 0
+   },
+   {
+    "nome": "TV Maringá HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Campo Grande HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Morena HD",
+    "erros": 0
+   },
+   {
+    "nome": "Rede MS",
+    "erros": 0
+   },
+   {
+    "nome": "TV Interativa",
+    "erros": 0
+   },
+   {
+    "nome": "TV Gazeta Sul HD",
+    "erros": 0
+   },
+   {
+    "nome": "NSC TV Chapecó - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "TV Integração",
+    "erros": 0
+   },
+   {
+    "nome": "TV Integração HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Sucesso HD",
+    "erros": 0
+   },
+   {
+    "nome": "Band Cuiabá HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Vila Real",
+    "erros": 0
+   },
+   {
+    "nome": "SBT Cuiabá HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Em Tempo",
+    "erros": 0
+   },
+   {
+    "nome": "Rede Amazônica",
+    "erros": 0
+   },
+   {
+    "nome": "Record Manaus",
+    "erros": 0
+   },
+   {
+    "nome": "Band Manaus",
+    "erros": 0
+   },
+   {
+    "nome": "SBT Tocantins HD",
+    "erros": 0
+   },
+   {
+    "nome": "Record TV Tocantins HD",
+    "erros": 0
+   },
+   {
+    "nome": "NSC TV Joinville - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "TV Sergipe HD",
+    "erros": 0
+   },
+   {
+    "nome": "NSC TV Blumenau - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "RBS TV HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Atalaia HD",
+    "erros": 0
+   },
+   {
+    "nome": "RBS TV Pelotas - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "TV Pampa Sul HD - Rede TV",
+    "erros": 0
+   },
+   {
+    "nome": "SBT Belém HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Liberal Belém HD - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "Record TV Belém HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Difusora HD - SBT",
+    "erros": 0
+   },
+   {
+    "nome": "TV Mirante HD - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "TV Metropolitana HD - Band",
+    "erros": 0
+   },
+   {
+    "nome": "TV Vitoriosa HD - SBT",
+    "erros": 0
+   },
+   {
+    "nome": "TV Integração HD - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "TV Paranaíba HD - Record TV",
+    "erros": 0
+   },
+   {
+    "nome": "Band Triângulo HD",
+    "erros": 0
+   },
+   {
+    "nome": "SBT Vale",
+    "erros": 0
+   },
+   {
+    "nome": "Record Tocantins",
+    "erros": 0
+   },
+   {
+    "nome": "Band Maceió HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Ponta Verde HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Pajuçara HD - Record",
+    "erros": 0
+   },
+   {
+    "nome": "TV Tarobá Cascavel HD",
+    "erros": 0
+   },
+   {
+    "nome": "Record - RIC TV OESTE",
+    "erros": 0
+   },
+   {
+    "nome": "SBT - Rede Massa TV Naipi",
+    "erros": 0
+   },
+   {
+    "nome": "TV Alterosa HD - SBT",
+    "erros": 0
+   },
+   {
+    "nome": "RPC Paranavaí HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Globo - RPC Cascavel",
+    "erros": 0
+   },
+   {
+    "nome": "TV Gazeta Noroeste",
+    "erros": 0
+   },
+   {
+    "nome": "TV Gazeta Norte",
+    "erros": 0
+   },
+   {
+    "nome": "Rede Massa HD - SBT",
+    "erros": 0
+   },
+   {
+    "nome": "RPC HD - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "SBT Rondonópolis HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Cidade Rondonópolis HD",
+    "erros": 0
+   },
+   {
+    "nome": "RPC Foz do Iguaçu HD - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "Inter TV Planicíe - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "RBS TV Santa Rosa - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "NSC TV Criciúma - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "TV Capital HD",
+    "erros": 0
+   },
+   {
+    "nome": "TV Cidade de SINOP",
+    "erros": 0
+   },
+   {
+    "nome": "Inter TV Alto Litoral - Globo HD",
+    "erros": 0
+   },
+   {
+    "nome": "MTV LIVE",
+    "erros": 0
+   },
+   {
+    "nome": "TV Borborema HD",
+    "erros": 0
+   },
+   {
+    "nome": "Inter TV Grande Minas",
+    "erros": 0
+   },
+   {
+    "nome": "NSC TV Centro Oeste - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "TV Ponta Negra HD - SBT",
+    "erros": 0
+   },
+   {
+    "nome": "TV Tropical HD - Record",
+    "erros": 0
+   },
+   {
+    "nome": "Band Natal HD",
+    "erros": 0
+   },
+   {
+    "nome": "TESTE 7",
+    "erros": 0
+   },
+   {
+    "nome": "TESTE 8",
+    "erros": 0
+   },
+   {
+    "nome": "RPC Guarapuava HD - TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "Golf Channel",
+    "erros": 0
+   },
+   {
+    "nome": "COM Brasil",
+    "erros": 0
+   },
+   {
+    "nome": "RBS TV Erechim- TV Globo",
+    "erros": 0
+   },
+   {
+    "nome": "RBS TV Bagé - Globo",
+    "erros": 0
+   },
+   {
+    "nome": "CNN",
+    "erros": 0
+   },
+   {
+    "nome": "Canal de Eventos",
+    "erros": 0
+   },
+   {
+    "nome": "LIVE TV",
+    "erros": 0
+   },
+   {
+    "nome": "TV Cultura Paulista",
+    "erros": 0
+   },
+   {
+    "nome": "Rede TV",
+    "erros": 0
+   }
+  ],
+  "fontes": {
+   "Discovery Theater": "Vivo directa",
+   "ESPN 3": "Vivo directa",
+   "Modo Viagem": "Vivo directa",
+   "TV JUSTIÇA": "Vivo directa",
+   "CBI": "Vivo directa",
+   "HBO Pop HD": "Vivo directa",
+   "Megapix HD": "Vivo directa",
+   "BIS HD": "Vivo directa",
+   "Record HD": "Vivo directa",
+   "RedeTV! HD": "Vivo directa",
+   "TV SENADO": "Vivo directa",
+   "SBT HD": "Vivo directa",
+   "Space HD": "Vivo directa",
+   "Telecine Action HD": "Vivo directa",
+   "Telecine Pipoca HD": "Vivo directa",
+   "Telecine HD": "Vivo directa",
+   "Premiere": "Vivo directa",
+   "TNT": "Vivo directa",
+   "Adult Swim": "Vivo directa",
+   "Premiere 2": "Vivo directa",
+   "Band HD": "Vivo directa",
+   "ESPN 4": "Vivo directa",
+   "Gloob HD": "Vivo directa",
+   "History HD": "Vivo directa",
+   "A&E HD": "Vivo directa",
+   "OFF HD": "Vivo directa",
+   "Sony HD": "Vivo directa",
+   "Telecine Touch HD": "Vivo directa",
+   "Telecine Fun HD": "Vivo directa",
+   "Warner HD": "Vivo directa",
+   "AXN HD": "Vivo directa",
+   "HBO HD": "Vivo directa",
+   "Curta!": "Vivo directa",
+   "RIT": "Vivo directa",
+   "ESPN": "Vivo directa",
+   "Globo News HD": "Vivo directa",
+   "GNT HD": "Vivo directa",
+   "Multishow": "Vivo directa",
+   "Sportv": "Vivo directa",
+   "Sportv 2": "Vivo directa",
+   "Telecine Cult HD": "Vivo directa",
+   "HBO2": "Vivo directa",
+   "HBO Family HD": "Vivo directa",
+   "HBO Signature HD": "Vivo directa",
+   "HBO Plus HD": "Vivo directa",
+   "ESPN 2": "Vivo directa",
+   "Canal Teste 2": "Vivo directa",
+   "TNT Novelas": "Vivo directa",
+   "Globoplay Novelas": "Vivo directa",
+   "Discovery HD": "Vivo directa",
+   "Discovery Kids HD": "Vivo directa",
+   "Discovery Home&Health HD": "Vivo directa",
+   "ID": "Vivo directa",
+   "Cartoon HD": "Vivo directa",
+   "ESPN 5": "Vivo directa",
+   "Canal Brasil HD": "Vivo directa",
+   "Cinemax HD": "Vivo directa",
+   "HBO Mundi HD": "Vivo directa",
+   "Universal TV HD": "Vivo directa",
+   "Premiere 3": "Vivo directa",
+   "SporTV 3": "Vivo directa",
+   "Combate": "Vivo directa",
+   "Discovery World": "Vivo directa",
+   "TLC HD": "Vivo directa",
+   "Discovery Turbo HD": "Vivo directa",
+   "Premiere 4": "Vivo directa",
+   "Premiere 5": "Vivo directa",
+   "Canal de Testes": "Vivo directa",
+   "Fox News": "Vivo directa",
+   "Lifetime HD": "Vivo directa",
+   "Chef TV": "Vivo directa",
+   "C3 TV": "Vivo directa",
+   "CNNi": "Vivo directa",
+   "DW": "Vivo directa",
+   "E! HD": "Vivo directa",
+   "Studio Universal": "Vivo directa",
+   "RAI": "Vivo directa",
+   "Record News": "Vivo directa",
+   "USA": "Vivo directa",
+   "Tooncast": "Vivo directa",
+   "TV5Monde": "Vivo directa",
+   "TVE": "Vivo directa",
+   "Woohoo": "Vivo directa",
+   "SIC Internacional": "Vivo directa",
+   "Animal Planet": "Vivo directa",
+   "Premiere 8": "Vivo directa",
+   "Premiere 6": "Vivo directa",
+   "Premiere 7": "Vivo directa",
+   "Bloomberg HD": "Vivo directa",
+   "TV RÁ Tim Bum": "Vivo directa",
+   "Prime Box Brazil HD": "Vivo directa",
+   "History 2": "Vivo directa",
+   "Arte 1 HD": "Vivo directa",
+   "TNT Séries": "Vivo directa",
+   "Cartoonito": "Vivo directa",
+   "Bandnews": "Vivo directa",
+   "Futura HD": "Vivo directa",
+   "Discovery Science HD": "Vivo directa",
+   "Fish TV": "Vivo directa",
+   "Rede Século 21": "Vivo directa",
+   "FashionTV HD": "Vivo directa",
+   "ESPN 6": "Vivo directa",
+   "Rede Vida HD": "Vivo directa",
+   "TV Aparecida HD": "Vivo directa",
+   "TV Brasil HD": "Vivo directa",
+   "NHK HD": "Vivo directa",
+   "Travel Box Brazil HD": "Vivo directa",
+   "Canção Nova": "Vivo directa",
+   "Curta! HD": "Vivo directa",
+   "Dog TV": "Vivo directa",
+   "Gloobinho HD": "Vivo directa",
+   "Food Network HD": "Vivo directa",
+   "HGTV HD": "Vivo directa",
+   "Rede Brasil HD": "Vivo directa",
+   "CNN Brasil HD": "Vivo directa",
+   "REDETV HD": "Vivo directa",
+   "Trace Brasil": "Vivo directa",
+   "Agro+": "Vivo directa",
+   "Music Box Brazil": "Vivo directa",
+   "TESTE 9": "Vivo directa",
+   "TESTE 10": "Vivo directa",
+   "Sabor & Arte": "Vivo directa",
+   "Terra Viva": "Vivo directa",
+   "TV Novo Tempo": "Vivo directa",
+   "Jovem Pan News": "Vivo directa",
+   "BBC World": "Vivo directa",
+   "Eurochannel": "Vivo directa",
+   "AMC": "Vivo directa",
+   "Film & Arts": "Vivo directa",
+   "Dreamworks": "Vivo directa",
+   "dumdum": "Vivo directa",
+   "Box Kids": "Vivo directa",
+   "Premiere 9": "Vivo directa",
+   "Band": "Vivo directa",
+   "Markket": "Vivo directa",
+   "Sportv 4K": "Vivo directa",
+   "Canal Rural": "Vivo directa",
+   "Canal do Criador": "Vivo directa",
+   "SONY Movies": "Vivo directa",
+   "BM&C": "Vivo directa",
+   "RBI": "Vivo directa",
+   "Yupi": "Vivo directa",
+   "LMC+": "Vivo directa",
+   "NSports": "Vivo directa",
+   "Universal Premiere": "Vivo directa",
+   "Universal Reality": "Vivo directa",
+   "CNN Money": "Vivo directa",
+   "TIMES EXCLUSIVO CNBC": "Vivo directa",
+   "UOL": "Vivo directa",
+   "SportyNet +": "Vivo directa",
+   "HBO Xtreme HD": "Vivo directa",
+   "TCM": "Vivo directa",
+   "SBT": "Vivo directa",
+   "Record": "Vivo directa",
+   "Play TV": "Vivo directa",
+   "TBC": "Vivo directa",
+   "CNN Brasil": "Vivo directa",
+   "Xsports": "Vivo directa",
+   "Bandsports HD": "Vivo directa",
+   "GE": "Vivo directa",
+   "RB News": "Vivo directa",
+   "RBTV": "Vivo directa",
+   "TV Evangelizar": "Vivo directa",
+   "Travel & Food": "Vivo directa",
+   "Woohoo Surf": "Vivo directa",
+   "SBT News": "Vivo directa"
+  },
+  "exemplos": [
+   {
+    "canal": "A&E HD",
+    "hora": "19:55",
+    "titulo": "Polícia em Ação"
+   },
+   {
+    "canal": "AMC",
+    "hora": "19:40",
+    "titulo": "Missão Madrinha de Casamento"
+   },
+   {
+    "canal": "AXN HD",
+    "hora": "19:40",
+    "titulo": "CSI : Compulsion"
+   }
+  ]
+ },
+ "claro": {
+  "grelha": 270,
+  "canais": 234,
+  "programas": 48134,
+  "sobreposicoes": 0,
+  "programas_com_resumo": 40664,
+  "programas_com_categoria": 3198,
+  "em_falta": [
+   {
+    "nome": "NICKELODEON HD",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "PARAMOUNT NETWORK",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "NICK JR",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "COMEDY CENTRAL",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "MTV HD",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "BLOOMBERG TV",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Like + | Claro tv+",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "TCM BR",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "GAZETA",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "MTV 00's",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "DW-TV",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "TRAVEL BOX",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "FASHION TV",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "AGROMAIS",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "CULTURA HD",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "TVE INTERNATIONAL",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "MTV LIVE",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "MEZZO HD",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "CGTN",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "LBV",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Travel & Food and Drinks HD",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "MTV HD ³",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Cinecanal HD",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Star Channel",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Jogos Interativos Cartoon",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Nick Jr HD ³",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Trace Brazuca HD",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "STAR CHANNEL HD",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "JP News HD",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Shoptime TV",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Polishop TV",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Música",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Canal do cliente",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "Portal do Futebol",
+    "erros": 0,
+    "fonte": null
+   },
+   {
+    "nome": "CANAL DO CLIENTE HD",
+    "erros": 0,
+    "fonte": null
+   }
+  ],
+  "fontes": {
+   "DISCOVERY KIDS HD": "Vivo recolha completa",
+   "CARTOON HD": "Vivo recolha completa",
+   "BAND SPORTS HD": "epgshare BR2",
+   "BAND NEWS": "epgshare BR2",
+   "DISCOVERY HD": "Vivo recolha completa",
+   "DISCOVERY HOME&HEALTH HD": "Vivo recolha completa",
+   "TNT HD": "Vivo recolha completa",
+   "SPACE HD": "Vivo recolha completa",
+   "CARTOONITO": "Vivo recolha completa",
+   "TLC HD": "Vivo recolha completa",
+   "ID HD": "Vivo recolha completa",
+   "ANIMAL PLANET HD": "Vivo recolha completa",
+   "DISCOVERY TURBO HD": "Vivo recolha completa",
+   "CURTA": "Vivo recolha completa",
+   "TNT SERIES HD": "Vivo recolha completa",
+   "ESPN 4": "Vivo recolha completa",
+   "ESPN 5": "Vivo recolha completa",
+   "ESPN 2": "Vivo recolha completa",
+   "ESPN": "Vivo recolha completa",
+   "SPORTV": "Vivo recolha completa",
+   "SPORTV 2": "Vivo recolha completa",
+   "SPORTV 3": "Vivo recolha completa",
+   "AMC HD": "Vivo recolha completa",
+   "ARTE 1 HD": "Vivo recolha completa",
+   "ESPN 3": "Vivo recolha completa",
+   "FISH TV": "Vivo recolha completa",
+   "WOOHOO HD": "Vivo recolha completa",
+   "DumDum": "Vivo recolha completa",
+   "ESPN 6": "Vivo recolha completa",
+   "FILM & ARTS": "Vivo recolha completa",
+   "FOOD NETWORK HD": "Vivo recolha completa",
+   "CBI": "recolha iptv-org BR",
+   "MUSIC BOX BRAZIL": "Vivo recolha completa",
+   "PLAY TV": "Vivo recolha completa",
+   "PRIME BOX BRAZIL": "Vivo recolha completa",
+   "RAI INTERNATIONAL": "epgshare BR2",
+   "REDE GOSPEL": "recolha iptv-org BR",
+   "REDE VIDA": "Vivo recolha completa",
+   "TV BRASIL": "Vivo recolha completa",
+   "TV RA TIM BUM": "Vivo recolha completa",
+   "TV5 MONDE": "epgshare BR2",
+   "BBC WORLD NEWS": "epgshare BR2",
+   "TELECINE PREMIUM": "recolha iptv-org BR",
+   "TELECINE ACTION": "Vivo recolha completa",
+   "TELECINE TOUCH": "Vivo recolha completa",
+   "TELECINE FUN": "Vivo recolha completa",
+   "TELECINE PIPOCA": "Vivo recolha completa",
+   "TELECINE CULT": "Vivo recolha completa",
+   "CNN BRASIL": "Vivo recolha completa",
+   "GLOBONEWS": "recolha iptv-org BR",
+   "AXN": "Vivo recolha completa",
+   "TRACE BRASIL HD": "Vivo recolha completa",
+   "SONY CHANNEL": "recolha iptv-org BR",
+   "WARNER CHANNEL": "recolha iptv-org BR",
+   "HISTORY": "Vivo recolha completa",
+   "HISTORY 2": "Vivo recolha completa",
+   "A&E": "Vivo recolha completa",
+   "E!": "Vivo recolha completa",
+   "LIFETIME": "Vivo recolha completa",
+   "Paramount+ 1": "recolha iptv-org BR",
+   "Paramount+ 2": "recolha iptv-org BR",
+   "Paramount+ 3": "recolha iptv-org BR",
+   "Paramount+ 4": "recolha iptv-org BR",
+   "GLOOB HD": "Vivo recolha completa",
+   "GLOOBINHO HD": "Vivo recolha completa",
+   "FUTURA HD": "Vivo recolha completa",
+   "OFF HD": "Vivo recolha completa",
+   "GNT HD": "Vivo recolha completa",
+   "MULTISHOW HD": "Vivo recolha completa",
+   "Globoplay Novelas": "Vivo recolha completa",
+   "Modo Viagem": "Vivo recolha completa",
+   "BIS HD": "Vivo recolha completa",
+   "UNIVERSAL TV HD": "Vivo recolha completa",
+   "USA HD": "Vivo recolha completa",
+   "CANAL BRASIL HD": "Vivo recolha completa",
+   "MEGAPIX HD": "Vivo recolha completa",
+   "STUDIO UNIVERSAL HD": "Vivo recolha completa",
+   "PREMIERE CLUBES HD": "recolha iptv-org BR",
+   "PREMIERE 2 HD": "Vivo recolha completa",
+   "PREMIERE 3 HD": "Vivo recolha completa",
+   "PREMIERE 4 HD": "Vivo recolha completa",
+   "PREMIERE 5 HD": "Vivo recolha completa",
+   "PREMIERE 6 HD": "Vivo recolha completa",
+   "PREMIERE 7 HD": "Vivo recolha completa",
+   "COMBATE HD": "Vivo recolha completa",
+   "HGTV HD": "Vivo recolha completa",
+   "DISCOVERY SCIENCE HD": "Vivo recolha completa",
+   "DISCOVERY THEATER HD": "Vivo recolha completa",
+   "DISCOVERY WORLD HD": "Vivo recolha completa",
+   "EUROCHANNEL HD": "Vivo recolha completa",
+   "GLOBO SÃO PAULO": "recolha iptv-org BR",
+   "FRANCE 24 HD": "epgshare BR1",
+   "BAND HD": "Vivo recolha completa",
+   "CNN INTERNATIONAL": "epgshare BR2",
+   "CINEMAX HD": "Vivo recolha completa",
+   "RECORD NEWS": "Vivo recolha completa",
+   "LIKE": "recolha iptv-org BR",
+   "SBT": "Vivo recolha completa",
+   "REDE TV! HD": "epgshare BR2",
+   "JOVEM PAN NEWS": "Vivo recolha completa",
+   "HBO+": "Vivo recolha completa",
+   "HBO2": "Vivo recolha completa",
+   "HBO Family": "Vivo recolha completa",
+   "HBO Signature": "Vivo recolha completa",
+   "HBO Pop": "Vivo recolha completa",
+   "HBO Mundi": "Vivo recolha completa",
+   "HBO Xtreme": "Vivo recolha completa",
+   "DOG TV HD": "Vivo recolha completa",
+   "Sabor & Arte": "Vivo recolha completa",
+   "SportyNet + 1": "recolha iptv-org BR",
+   "SportyNet + 2": "recolha iptv-org BR",
+   "SportyNet + 3": "recolha iptv-org BR",
+   "TNT NOVELAS": "Vivo recolha completa",
+   "CANÇÃO NOVA HD": "Vivo recolha completa",
+   "C3-TV": "Vivo recolha completa",
+   "SportyNet HD": "Vivo recolha completa",
+   "RECORD HD": "Vivo recolha completa",
+   "LMC+HD": "Vivo recolha completa",
+   "TV APARECIDA HD": "Vivo recolha completa",
+   "BM&C HD": "Vivo recolha completa",
+   "Adult Swim HD": "Vivo recolha completa",
+   "UNIVERSAL PREMIERE HD": "Vivo recolha completa",
+   "UNIVERSAL REALITY": "Vivo recolha completa",
+   "CANAL DO BOI": "recolha iptv-org BR",
+   "Nsports HD": "Vivo recolha completa",
+   "TRIP BRASIL CHANNEL": "recolha iptv-org BR",
+   "CANAL RURAL": "Vivo recolha completa",
+   "TIMES | Exclusivo CNBC": "Vivo recolha completa",
+   "SIC INTERNACIONAL": "Vivo recolha completa",
+   "CNN Brasil Money HD": "recolha iptv-org BR",
+   "PREMIERE 8 HD": "Vivo recolha completa",
+   "CANAL UOL": "recolha iptv-org BR",
+   "TV Pai Eterno HD": "recolha iptv-org BR",
+   "Xsports HD": "Vivo recolha completa",
+   "GE TV HD": "recolha iptv-org BR",
+   "MARKKET HD": "Vivo recolha completa",
+   "Discovery Channel": "Claro gatekeeper",
+   "Globo": "Claro gatekeeper",
+   "HBO 2": "Claro gatekeeper",
+   "Sexy Hot": "Claro gatekeeper",
+   "Shoptime": "Claro gatekeeper",
+   "NHK World Premium": "Claro gatekeeper",
+   "Playboy TV": "Claro gatekeeper",
+   "National Geographic": "Claro gatekeeper",
+   "Disney Channel": "Claro gatekeeper",
+   "FX": "Claro gatekeeper",
+   "Cinecanal": "Claro gatekeeper",
+   "TCM": "Claro gatekeeper",
+   "Venus": "Claro gatekeeper",
+   "Syfy": "Claro gatekeeper",
+   "Canal de Vendas NET": "Claro gatekeeper",
+   "Globo HD": "Claro gatekeeper",
+   "Rede 21": "Claro gatekeeper",
+   "TV Korea": "Claro gatekeeper",
+   "Sextreme": "Claro gatekeeper",
+   "Mega TV": "Claro gatekeeper",
+   "Telecine Premium HD ³": "Claro gatekeeper",
+   "Terra Viva": "Claro gatekeeper",
+   "HBO HD ³": "Claro gatekeeper",
+   "BIS HD ³": "Claro gatekeeper",
+   "Telecine Pipoca HD ³": "Claro gatekeeper",
+   "Viva": "Claro gatekeeper",
+   "TNT HD ³": "Claro gatekeeper",
+   "Space HD ³": "Claro gatekeeper",
+   "Discovery Theater HD ³": "Claro gatekeeper",
+   "Megapix HD ³": "Claro gatekeeper",
+   "TLC HD ³": "Claro gatekeeper",
+   "RIT TV": "Claro gatekeeper",
+   "Telecine Action HD ³": "Claro gatekeeper",
+   "Baby Tv": "Claro gatekeeper",
+   "Sony HD ³": "Claro gatekeeper",
+   "Mosaico Multijogos": "Claro gatekeeper",
+   "AXN HD ³": "Claro gatekeeper",
+   "Telecine Fun HD ³": "Claro gatekeeper",
+   "Telecine Touch HD ³": "Claro gatekeeper",
+   "Off HD ³": "Claro gatekeeper",
+   "Disney Channel HD ³": "Claro gatekeeper",
+   "Gloob HD ³": "Claro gatekeeper",
+   "SporTV 2 HD ³": "Claro gatekeeper",
+   "GNT HD ³": "Claro gatekeeper",
+   "ID HD ³": "Claro gatekeeper",
+   "Discovery HD ³": "Claro gatekeeper",
+   "Discovery Home & Health HD ³": "Claro gatekeeper",
+   "Multishow HD ³": "Claro gatekeeper",
+   "GloboNews HD ³": "Claro gatekeeper",
+   "Discovery Kids HD ³": "Claro gatekeeper",
+   "HBO Signature HD ³": "Claro gatekeeper",
+   "Polishop": "Claro gatekeeper",
+   "Band Sports HD ³": "Claro gatekeeper",
+   "Cinemax HD ³": "Claro gatekeeper",
+   "HBO Family HD ³": "Claro gatekeeper",
+   "Telecine Cult HD ³": "Claro gatekeeper",
+   "FX HD ³": "Claro gatekeeper",
+   "Viva HD": "Claro gatekeeper",
+   "Canal Brasil HD ³": "Claro gatekeeper",
+   "Discovery Turbo HD ³": "Claro gatekeeper",
+   "SporTV 3 HD ³": "Claro gatekeeper",
+   "Discovery world HD ³": "Claro gatekeeper",
+   "PREMIERE HD 3 ³": "Claro gatekeeper",
+   "PREMIERE HD 4 ³": "Claro gatekeeper",
+   "PREMIERE HD 5 ³": "Claro gatekeeper",
+   "Canal 2": "Claro gatekeeper",
+   "Boa Vontade TV": "Claro gatekeeper",
+   "Cartoon Network": "Claro gatekeeper",
+   "HBO HD 2 ³": "Claro gatekeeper",
+   "National Geographic HD ³": "Claro gatekeeper",
+   "SIC International": "Claro gatekeeper",
+   "Sony": "Claro gatekeeper",
+   "TV Climatempo": "Claro gatekeeper",
+   "Music Box Brazil HD ³": "Claro gatekeeper",
+   "Prime Box Brazil HD ³": "Claro gatekeeper",
+   "Canal Universitário": "Claro gatekeeper",
+   "TV Câmara": "Claro gatekeeper",
+   "Canal Legislativo": "Claro gatekeeper",
+   "TV Escola": "Claro gatekeeper",
+   "TV Justiça": "Claro gatekeeper",
+   "TV Senado": "Claro gatekeeper",
+   "Canal Comunitário": "Claro gatekeeper",
+   "Syfy HD": "Claro gatekeeper",
+   "Mega TV HD": "Claro gatekeeper",
+   "TV Rá Tim Bum HD ³": "Claro gatekeeper",
+   "Discovery Science HD ³": "Claro gatekeeper",
+   "ZooMoo": "Claro gatekeeper",
+   "ZooMoo HD": "Claro gatekeeper",
+   "The History Channel": "Claro gatekeeper",
+   "Travel Box Brasil HD": "Claro gatekeeper",
+   "Playboy HD": "Claro gatekeeper",
+   "DogTV HD": "Claro gatekeeper",
+   "TV Brasil 2": "Claro gatekeeper",
+   "Agro Mais": "Claro gatekeeper",
+   "Agro Mais HD": "Claro gatekeeper",
+   "TV Aparecida (espelho)": "Claro gatekeeper",
+   "CONMEBOL TV 4 HD": "Claro gatekeeper",
+   "Cartoon Network HD": "Claro gatekeeper"
+  },
+  "exemplos": [
+   {
+    "canal": "A&E",
+    "hora": "19:55",
+    "titulo": "Polícia em Ação"
+   },
+   {
+    "canal": "AMC HD",
+    "hora": "19:40",
+    "titulo": "Missão Madrinha de Casamento"
+   },
+   {
+    "canal": "ANIMAL PLANET HD",
+    "hora": "19:52",
+    "titulo": "Dra. Dee - Veterinária do Alasca : Cirurgias na Lavanderia"
+   }
+  ]
+ },
+ "oi": {
+  "grelha": 180,
+  "canais": 120,
+  "programas": 22083,
+  "sobreposicoes": 0,
+  "programas_com_resumo": 21342,
+  "programas_com_categoria": 1070,
+  "em_falta": [
+   {
+    "nome": "+ Globosat HD",
+    "fonte": null
+   },
+   {
+    "nome": "Agro Mais",
+    "fonte": null
+   },
+   {
+    "nome": "Boomerang",
+    "fonte": null
+   },
+   {
+    "nome": "CNN Espanhol",
+    "fonte": null
+   },
+   {
+    "nome": "CNN Internacional",
+    "fonte": null
+   },
+   {
+    "nome": "CNN en Español",
+    "fonte": null
+   },
+   {
+    "nome": "COM Brasil",
+    "fonte": null
+   },
+   {
+    "nome": "Climatempo",
+    "fonte": null
+   },
+   {
+    "nome": "Comedy Central HD",
+    "fonte": null
+   },
+   {
+    "nome": "Discovery Civilization",
+    "fonte": null
+   },
+   {
+    "nome": "Disney Channel",
+    "fonte": null
+   },
+   {
+    "nome": "Disney Junior",
+    "fonte": null
+   },
+   {
+    "nome": "Disney XD",
+    "fonte": null
+   },
+   {
+    "nome": "ESPN Extra",
+    "fonte": null
+   },
+   {
+    "nome": "FOX HD",
+    "fonte": null
+   },
+   {
+    "nome": "FOX Sports 2 H",
+    "fonte": null
+   },
+   {
+    "nome": "FOX Sports HD",
+    "fonte": null
+   },
+   {
+    "nome": "Fashion TV",
+    "fonte": null
+   },
+   {
+    "nome": "Fox Life HD",
+    "fonte": null
+   },
+   {
+    "nome": "Fox Sports2",
+    "fonte": null
+   },
+   {
+    "nome": "Fx HD",
+    "fonte": null
+   },
+   {
+    "nome": "H2",
+    "fonte": null
+   },
+   {
+    "nome": "I.SAT",
+    "fonte": null
+   },
+   {
+    "nome": "Ideal TV",
+    "fonte": null
+   },
+   {
+    "nome": "Investigação Discovery - ID",
+    "fonte": null
+   },
+   {
+    "nome": "MTV HD",
+    "fonte": null
+   },
+   {
+    "nome": "Max HD",
+    "fonte": null
+   },
+   {
+    "nome": "Max Prime HD",
+    "fonte": null
+   },
+   {
+    "nome": "Mix TV",
+    "fonte": null
+   },
+   {
+    "nome": "Music Box Brasil",
+    "fonte": null
+   },
+   {
+    "nome": "NBR",
+    "fonte": null
+   },
+   {
+    "nome": "NatGeo Kids",
+    "fonte": null
+   },
+   {
+    "nome": "National Geographic HD",
+    "fonte": null
+   },
+   {
+    "nome": "National Geographic Wild HD",
+    "fonte": null
+   },
+   {
+    "nome": "Nick Jr HD",
+    "fonte": null
+   },
+   {
+    "nome": "Nicklodeon HD",
+    "fonte": null
+   },
+   {
+    "nome": "PFC",
+    "fonte": null
+   },
+   {
+    "nome": "Paramount HDTNT",
+    "fonte": null
+   },
+   {
+    "nome": "Playboy TV",
+    "fonte": null
+   },
+   {
+    "nome": "Polishop",
+    "fonte": null
+   },
+   {
+    "nome": "RBI, Rede Brasil",
+    "fonte": null
+   },
+   {
+    "nome": "Rit TV",
+    "fonte": null
+   },
+   {
+    "nome": "Rá-tim-bum",
+    "fonte": null
+   },
+   {
+    "nome": "Series HD",
+    "fonte": null
+   },
+   {
+    "nome": "Sexy Hot",
+    "fonte": null
+   },
+   {
+    "nome": "Shoptime",
+    "fonte": null
+   },
+   {
+    "nome": "SporTV 4",
+    "fonte": null
+   },
+   {
+    "nome": "SporTV 5",
+    "fonte": null
+   },
+   {
+    "nome": "Syfy",
+    "fonte": null
+   },
+   {
+    "nome": "TCMParamount HD",
+    "fonte": null
+   },
+   {
+    "nome": "TV Câmara",
+    "fonte": null
+   },
+   {
+    "nome": "The History Channel",
+    "fonte": null
+   },
+   {
+    "nome": "Theater",
+    "fonte": null
+   },
+   {
+    "nome": "Times Brasil",
+    "fonte": null
+   },
+   {
+    "nome": "Trip Brazil Channel - TBC",
+    "fonte": null
+   },
+   {
+    "nome": "Tru TV HD",
+    "fonte": null
+   },
+   {
+    "nome": "TruTV",
+    "fonte": null
+   },
+   {
+    "nome": "USA Network",
+    "fonte": null
+   },
+   {
+    "nome": "Universal",
+    "fonte": null
+   },
+   {
+    "nome": "VH1 Mega Hits",
+    "fonte": null
+   }
+  ],
+  "fontes": {
+   "A&E HD": "Vivo recolha completa",
+   "AXN": "Vivo recolha completa",
+   "Adult Swim": "Vivo recolha completa",
+   "Animal Planet": "Vivo recolha completa",
+   "Aparecida": "Vivo recolha completa",
+   "Arte 1": "Vivo recolha completa",
+   "Arte1": "Vivo recolha completa",
+   "Baby TV": "epgshare BR2",
+   "Band": "Vivo recolha completa",
+   "Band Sports HD": "epgshare BR2",
+   "BandNews": "Vivo recolha completa",
+   "BandSports": "Vivo recolha completa",
+   "Bis": "Vivo recolha completa",
+   "Bloomberg": "Vivo recolha completa",
+   "C3 TV": "Vivo recolha completa",
+   "CNN Brasil": "Vivo recolha completa",
+   "CNN Brasil Money": "recolha iptv-org BR",
+   "CNT": "mi.tv",
+   "Canal Brasil": "Vivo recolha completa",
+   "Canal Rural": "Vivo recolha completa",
+   "Canal Sony HD": "recolha iptv-org BR",
+   "Canal UOL": "recolha iptv-org BR",
+   "Canal Viva HD": "recolha iptv-org BR",
+   "Canção Nova": "Vivo recolha completa",
+   "Cartoon Network": "recolha iptv-org BR",
+   "Cartoonito": "Vivo recolha completa",
+   "Chef TV": "Vivo recolha completa",
+   "Cinemax": "Vivo recolha completa",
+   "Combate": "Vivo recolha completa",
+   "Curta!": "Vivo recolha completa",
+   "Discovery Channel": "recolha iptv-org BR",
+   "Discovery Kids HD": "Vivo recolha completa",
+   "Discovery Science": "Vivo recolha completa",
+   "Discovery Theater": "Vivo recolha completa",
+   "Discovery Turbo": "Vivo recolha completa",
+   "Discovery World": "Vivo recolha completa",
+   "E!": "Vivo recolha completa",
+   "ESPN": "Vivo recolha completa",
+   "ESPN 2 HD": "Vivo recolha completa",
+   "ESPN 3": "Vivo recolha completa",
+   "ESPN 4": "Vivo recolha completa",
+   "ESPN Brasil HD": "Vivo recolha completa",
+   "Fish TV": "Vivo recolha completa",
+   "Food Network": "Vivo recolha completa",
+   "Fox News": "Vivo recolha completa",
+   "Futura": "Vivo recolha completa",
+   "GNT": "Vivo recolha completa",
+   "Ge TV": "recolha iptv-org BR",
+   "Globo": "epgshare BR2",
+   "Globo News": "Vivo recolha completa",
+   "GloboNews HD": "recolha iptv-org BR",
+   "Globoplay Novelas": "Vivo recolha completa",
+   "Gloob": "Vivo recolha completa",
+   "Gloobinho": "Vivo recolha completa",
+   "HBO": "Vivo recolha completa",
+   "HBO 2 HD": "recolha iptv-org BR",
+   "HBO Family": "Vivo recolha completa",
+   "HBO Mundi": "Vivo recolha completa",
+   "HBO POP": "Vivo recolha completa",
+   "HBO Plus": "Vivo recolha completa",
+   "HBO Signature": "Vivo recolha completa",
+   "HBO Xtreme": "Vivo recolha completa",
+   "HBO2": "Vivo recolha completa",
+   "HGTV": "Vivo recolha completa",
+   "History 2 HD": "Vivo recolha completa",
+   "History Channel HD": "epgshare BR2",
+   "Home & Health": "Vivo recolha completa",
+   "ID HD": "Vivo recolha completa",
+   "Jovem Pan News": "Vivo recolha completa",
+   "Lifetime": "Vivo recolha completa",
+   "Max Up HD": "mi.tv",
+   "Megapix": "Vivo recolha completa",
+   "Modo Viagem": "Vivo recolha completa",
+   "Multishow": "Vivo recolha completa",
+   "Music Box Brazil": "Vivo recolha completa",
+   "Off": "Vivo recolha completa",
+   "Play TV": "Vivo recolha completa",
+   "Prime Box Brazil": "Vivo recolha completa",
+   "RIT": "Vivo recolha completa",
+   "Record": "Vivo recolha completa",
+   "Record News": "Vivo recolha completa",
+   "Rede TV HD": "epgshare BR2",
+   "Rede Vida": "Vivo recolha completa",
+   "RedeTV!": "Vivo recolha completa",
+   "SBT": "Vivo recolha completa",
+   "SBT News": "Vivo recolha completa",
+   "Sabor & Arte": "Vivo recolha completa",
+   "Sony Channel": "recolha iptv-org BR",
+   "Space": "Vivo recolha completa",
+   "SporTV": "Vivo recolha completa",
+   "SporTV 2": "Vivo recolha completa",
+   "SporTV 3": "Vivo recolha completa",
+   "SportyNet": "Vivo recolha completa",
+   "Studio Universal": "Vivo recolha completa",
+   "TBS HD": "epgshare BR2",
+   "TCM": "Vivo recolha completa",
+   "TLC": "Vivo recolha completa",
+   "TNT": "Vivo recolha completa",
+   "TNT Novelas": "Vivo recolha completa",
+   "TNT Séries": "Vivo recolha completa",
+   "TV Brasil": "Vivo recolha completa",
+   "TV Cultura": "recolha iptv-org BR",
+   "TV Escola": "recolha iptv-org BR",
+   "TV Justiça": "recolha iptv-org BR",
+   "TV Pai Eterno": "recolha iptv-org BR",
+   "TV Ra Tim Bum": "Vivo recolha completa",
+   "TV Senado": "recolha iptv-org BR",
+   "Telecine Action": "Vivo recolha completa",
+   "Telecine Cult": "Vivo recolha completa",
+   "Telecine Fun": "Vivo recolha completa",
+   "Telecine Pipoca": "Vivo recolha completa",
+   "Telecine Premium": "recolha iptv-org BR",
+   "Telecine Touch": "Vivo recolha completa",
+   "Tooncast": "Vivo recolha completa",
+   "Travel Box Brazil": "Vivo recolha completa",
+   "Universal TV HD": "Vivo recolha completa",
+   "Warner Channel": "recolha iptv-org BR",
+   "Warner HD": "Vivo recolha completa",
+   "Woohoo": "Vivo recolha completa",
+   "XSports": "Vivo recolha completa"
+  },
+  "exemplos": [
+   {
+    "canal": "A&E HD",
+    "hora": "19:55",
+    "titulo": "Polícia em Ação"
+   },
+   {
+    "canal": "AXN",
+    "hora": "19:40",
+    "titulo": "CSI : Compulsion"
+   },
+   {
+    "canal": "Adult Swim",
+    "hora": "19:32",
+    "titulo": "Dragon Ball Z : The Horror Won't End"
+   }
+  ]
+ },
+ "sky": {
+  "grelha": 198,
+  "canais": 136,
+  "programas": 24952,
+  "sobreposicoes": 0,
+  "programas_com_resumo": 24112,
+  "programas_com_categoria": 1102,
+  "em_falta": [
+   {
+    "nome": "Agro Canal",
+    "fonte": null
+   },
+   {
+    "nome": "AgroMais",
+    "fonte": null
+   },
+   {
+    "nome": "Canal 26",
+    "fonte": null
+   },
+   {
+    "nome": "Canal Comunitário",
+    "fonte": null
+   },
+   {
+    "nome": "CGTN",
+    "fonte": null
+   },
+   {
+    "nome": "Cinecanal",
+    "fonte": null
+   },
+   {
+    "nome": "Climatempo",
+    "fonte": null
+   },
+   {
+    "nome": "Comedy Central",
+    "fonte": null
+   },
+   {
+    "nome": "Disney Channel",
+    "fonte": null
+   },
+   {
+    "nome": "DogTV",
+    "fonte": null
+   },
+   {
+    "nome": "DSports",
+    "fonte": null
+   },
+   {
+    "nome": "El Trece",
+    "fonte": null
+   },
+   {
+    "nome": "ESPN Extra",
+    "fonte": null
+   },
+   {
+    "nome": "ESR",
+    "fonte": null
+   },
+   {
+    "nome": "Fox Sports",
+    "fonte": null
+   },
+   {
+    "nome": "Fox Sports 2",
+    "fonte": null
+   },
+   {
+    "nome": "FX",
+    "fonte": null
+   },
+   {
+    "nome": "GloboSat",
+    "fonte": null
+   },
+   {
+    "nome": "Golf Channel",
+    "fonte": null
+   },
+   {
+    "nome": "Ideal TV",
+    "fonte": null
+   },
+   {
+    "nome": "Max",
+    "fonte": null
+   },
+   {
+    "nome": "Max Prime",
+    "fonte": null
+   },
+   {
+    "nome": "Max Prime 2",
+    "fonte": null
+   },
+   {
+    "nome": "Mix TV",
+    "fonte": null
+   },
+   {
+    "nome": "MTV",
+    "fonte": null
+   },
+   {
+    "nome": "Nat Geo Wild",
+    "fonte": null
+   },
+   {
+    "nome": "National Geographic",
+    "fonte": null
+   },
+   {
+    "nome": "NHK World Premium",
+    "fonte": null
+   },
+   {
+    "nome": "Nick Jr",
+    "fonte": null
+   },
+   {
+    "nome": "Nickelodeon",
+    "fonte": null
+   },
+   {
+    "nome": "Novo Tempo",
+    "fonte": null
+   },
+   {
+    "nome": "Paramount",
+    "fonte": null
+   },
+   {
+    "nome": "Playboy",
+    "fonte": null
+   },
+   {
+    "nome": "Polishop",
+    "fonte": null
+   },
+   {
+    "nome": "RAI Italia",
+    "fonte": null
+   },
+   {
+    "nome": "RBI TV",
+    "fonte": null
+   },
+   {
+    "nome": "Rede 21",
+    "fonte": null
+   },
+   {
+    "nome": "Rede Mundial",
+    "fonte": null
+   },
+   {
+    "nome": "Sesc TV",
+    "fonte": null
+   },
+   {
+    "nome": "Sex Privé",
+    "fonte": null
+   },
+   {
+    "nome": "Sexy Hot",
+    "fonte": null
+   },
+   {
+    "nome": "Shoptime",
+    "fonte": null
+   },
+   {
+    "nome": "Sky News",
+    "fonte": null
+   },
+   {
+    "nome": "SporTV 4",
+    "fonte": null
+   },
+   {
+    "nome": "SporTV 5",
+    "fonte": null
+   },
+   {
+    "nome": "Star Channel",
+    "fonte": null
+   },
+   {
+    "nome": "Star Life",
+    "fonte": null
+   },
+   {
+    "nome": "Sundance TV",
+    "fonte": null
+   },
+   {
+    "nome": "Syfy",
+    "fonte": null
+   },
+   {
+    "nome": "Times Brasil",
+    "fonte": null
+   },
+   {
+    "nome": "TruTV",
+    "fonte": null
+   },
+   {
+    "nome": "TV Acre",
+    "fonte": null
+   },
+   {
+    "nome": "TV Cabo Branco",
+    "fonte": null
+   },
+   {
+    "nome": "TV Câmara",
+    "fonte": null
+   },
+   {
+    "nome": "TV Câmara Distrital",
+    "fonte": null
+   },
+   {
+    "nome": "TV Centro América",
+    "fonte": null
+   },
+   {
+    "nome": "TV Maranata",
+    "fonte": null
+   },
+   {
+    "nome": "TV Roraima",
+    "fonte": null
+   },
+   {
+    "nome": "TV WA",
+    "fonte": null
+   },
+   {
+    "nome": "TVE Internacional",
+    "fonte": null
+   },
+   {
+    "nome": "Universal",
+    "fonte": null
+   },
+   {
+    "nome": "Univesp TV",
+    "fonte": null
+   }
+  ],
+  "fontes": {
+   "A&E": "Vivo recolha completa",
+   "AMC": "Vivo recolha completa",
+   "AMC Séries": "Vivo recolha completa",
+   "Animal Planet": "Vivo recolha completa",
+   "Arte 1": "Vivo recolha completa",
+   "AXN": "Vivo recolha completa",
+   "Band": "Vivo recolha completa",
+   "BandNews": "Vivo recolha completa",
+   "BandSports": "Vivo recolha completa",
+   "BBC World News": "epgshare BR2",
+   "BIS": "Vivo recolha completa",
+   "Bloomberg": "Vivo recolha completa",
+   "Box Kids": "Vivo recolha completa",
+   "C3 TV": "Vivo recolha completa",
+   "Canal Brasil": "Vivo recolha completa",
+   "Canal do Boi": "recolha iptv-org BR",
+   "Canal do Criador": "Vivo recolha completa",
+   "Canal Gov": "Vivo recolha completa",
+   "Canal Rural": "Vivo recolha completa",
+   "Canal UOL": "recolha iptv-org BR",
+   "Canção Nova": "Vivo recolha completa",
+   "Cartoon Network": "recolha iptv-org BR",
+   "Cartoonito": "Vivo recolha completa",
+   "Cinemax": "Vivo recolha completa",
+   "CNN Brasil": "Vivo recolha completa",
+   "CNN Brasil Money": "recolha iptv-org BR",
+   "CNN International": "epgshare BR2",
+   "CNT": "mi.tv",
+   "Combate": "Vivo recolha completa",
+   "Discovery": "Vivo recolha completa",
+   "Discovery Home & Health": "Vivo recolha completa",
+   "Discovery Kids": "Vivo recolha completa",
+   "Discovery Science": "Vivo recolha completa",
+   "Discovery Theater": "Vivo recolha completa",
+   "Discovery Turbo": "Vivo recolha completa",
+   "Discovery World": "Vivo recolha completa",
+   "DumDum": "Vivo recolha completa",
+   "DW": "Vivo recolha completa",
+   "E!": "Vivo recolha completa",
+   "ESPN": "Vivo recolha completa",
+   "ESPN 2": "Vivo recolha completa",
+   "ESPN 3": "Vivo recolha completa",
+   "ESPN 4": "Vivo recolha completa",
+   "ESPN 5": "Vivo recolha completa",
+   "ESPN 6": "Vivo recolha completa",
+   "Fashion TV Brasil": "recolha iptv-org BR",
+   "Film & Arts": "Vivo recolha completa",
+   "Fish TV": "Vivo recolha completa",
+   "Food Network": "Vivo recolha completa",
+   "Futura": "Vivo recolha completa",
+   "Ge TV": "recolha iptv-org BR",
+   "Globo": "epgshare BR2",
+   "GloboNews": "recolha iptv-org BR",
+   "Globoplay Novelas": "Vivo recolha completa",
+   "Gloob": "Vivo recolha completa",
+   "Gloobinho": "Vivo recolha completa",
+   "GNT": "Vivo recolha completa",
+   "HBO": "Vivo recolha completa",
+   "HBO 2": "recolha iptv-org BR",
+   "HBO Family": "Vivo recolha completa",
+   "HBO Mundi": "Vivo recolha completa",
+   "HBO Plus (HBO+)": "Vivo recolha completa",
+   "HBO Pop": "Vivo recolha completa",
+   "HBO Signature": "Vivo recolha completa",
+   "HBO Xtreme": "Vivo recolha completa",
+   "HGTV": "Vivo recolha completa",
+   "History": "Vivo recolha completa",
+   "History 2": "Vivo recolha completa",
+   "ID (Investigação Discovery)": "Vivo recolha completa",
+   "Jovem Pan News": "Vivo recolha completa",
+   "Lifetime": "Vivo recolha completa",
+   "Max Up": "mi.tv",
+   "Megapix": "Vivo recolha completa",
+   "Modo Viagem": "Vivo recolha completa",
+   "Multishow": "Vivo recolha completa",
+   "NSports": "Vivo recolha completa",
+   "OFF": "Vivo recolha completa",
+   "PlayTV": "recolha iptv-org BR",
+   "Premiere": "Vivo recolha completa",
+   "Premiere 2": "Vivo recolha completa",
+   "Premiere 3": "Vivo recolha completa",
+   "Premiere 4": "Vivo recolha completa",
+   "Premiere 5": "Vivo recolha completa",
+   "Premiere 6": "Vivo recolha completa",
+   "Premiere 7": "Vivo recolha completa",
+   "Premiere 8": "Vivo recolha completa",
+   "Premiere Clubes": "recolha iptv-org BR",
+   "Record": "Vivo recolha completa",
+   "Record News": "Vivo recolha completa",
+   "Rede Brasil": "Vivo recolha completa",
+   "Rede Gospel": "recolha iptv-org BR",
+   "Rede Vida": "Vivo recolha completa",
+   "RedeTV!": "Vivo recolha completa",
+   "RIT": "Vivo recolha completa",
+   "Sabor & Arte": "Vivo recolha completa",
+   "SBT": "Vivo recolha completa",
+   "SBT News": "Vivo recolha completa",
+   "SIC Internacional": "Vivo recolha completa",
+   "Sony": "Vivo recolha completa",
+   "Sony Movies": "Vivo recolha completa",
+   "Space": "Vivo recolha completa",
+   "SporTV": "Vivo recolha completa",
+   "SporTV 2": "Vivo recolha completa",
+   "SporTV 3": "Vivo recolha completa",
+   "SportyNet": "Vivo recolha completa",
+   "Studio Universal": "Vivo recolha completa",
+   "TBS": "epgshare BR2",
+   "TCM": "Vivo recolha completa",
+   "Telecine Action": "Vivo recolha completa",
+   "Telecine Cult": "Vivo recolha completa",
+   "Telecine Fun": "Vivo recolha completa",
+   "Telecine Pipoca": "Vivo recolha completa",
+   "Telecine Premium": "recolha iptv-org BR",
+   "Telecine Touch": "Vivo recolha completa",
+   "Terraviva": "recolha iptv-org BR",
+   "TLC": "Vivo recolha completa",
+   "TNT": "Vivo recolha completa",
+   "TNT Novelas": "Vivo recolha completa",
+   "TNT Séries": "Vivo recolha completa",
+   "Tooncast": "Vivo recolha completa",
+   "Trace Brasil": "Vivo recolha completa",
+   "TV Aparecida": "Vivo recolha completa",
+   "TV Brasil": "Vivo recolha completa",
+   "TV Cultura": "recolha iptv-org BR",
+   "TV Escola": "recolha iptv-org BR",
+   "TV Evangelizar": "Vivo recolha completa",
+   "TV Gazeta": "epgshare BR2",
+   "TV Justiça": "recolha iptv-org BR",
+   "TV Pai Eterno": "recolha iptv-org BR",
+   "TV Rá Tim Bum": "Vivo recolha completa",
+   "TV Senado": "recolha iptv-org BR",
+   "TV5Monde": "Vivo recolha completa",
+   "USA": "Vivo recolha completa",
+   "Warner": "Vivo recolha completa",
+   "Woohoo": "Vivo recolha completa",
+   "XSports": "Vivo recolha completa"
+  },
+  "exemplos": [
+   {
+    "canal": "A&E",
+    "hora": "19:55",
+    "titulo": "Polícia em Ação"
+   },
+   {
+    "canal": "AMC Séries",
+    "hora": "19:40",
+    "titulo": "Missão Madrinha de Casamento"
+   },
+   {
+    "canal": "AMC",
+    "hora": "19:40",
+    "titulo": "Missão Madrinha de Casamento"
+   }
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "stats": {
+  "vodafone": {
+   "programas": 44952,
+   "com_resumo": 44952,
+   "resumo_melhorado": 20,
+   "com_categoria": 44952,
+   "categoria_adicionada": 0,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 58,
+   "bytes": 2688934
+  },
+  "nos": {
+   "programas": 40618,
+   "com_resumo": 37584,
+   "resumo_melhorado": 5,
+   "com_categoria": 40618,
+   "categoria_adicionada": 0,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 14,
+   "bytes": 1953800
+  },
+  "digi": {
+   "programas": 26165,
+   "com_resumo": 25530,
+   "resumo_melhorado": 20,
+   "com_categoria": 26165,
+   "categoria_adicionada": 0,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 58,
+   "bytes": 1298937
+  },
+  "vivo": {
+   "programas": 31515,
+   "com_resumo": 30876,
+   "resumo_melhorado": 0,
+   "com_categoria": 205,
+   "categoria_adicionada": 0,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 0,
+   "bytes": 1613441
+  },
+  "claro": {
+   "programas": 48134,
+   "com_resumo": 40664,
+   "resumo_melhorado": 0,
+   "com_categoria": 3198,
+   "categoria_adicionada": 0,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 0,
+   "bytes": 2161618
+  },
+  "oi": {
+   "programas": 22083,
+   "com_resumo": 21342,
+   "resumo_melhorado": 0,
+   "com_categoria": 1070,
+   "categoria_adicionada": 0,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 0,
+   "bytes": 1184170
+  },
+  "sky": {
+   "programas": 24952,
+   "com_resumo": 24112,
+   "resumo_melhorado": 0,
+   "com_categoria": 1102,
+   "categoria_adicionada": 0,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 0,
+   "bytes": 1313832
+  },
+  "sky-uk": {
+   "programas": 105484,
+   "com_resumo": 104861,
+   "resumo_melhorado": 15,
+   "com_categoria": 114,
+   "categoria_adicionada": 114,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 162,
+   "bytes": 8140094
+  },
+  "virgin-media": {
+   "programas": 44909,
+   "com_resumo": 44809,
+   "resumo_melhorado": 0,
+   "com_categoria": 44909,
+   "categoria_adicionada": 0,
+   "com_creditos": 29122,
+   "creditos_adicionados": 0,
+   "correspondencias": 34,
+   "bytes": 4060535
+  },
+  "movistar": {
+   "programas": 21556,
+   "com_resumo": 21394,
+   "resumo_melhorado": 3,
+   "com_categoria": 16,
+   "categoria_adicionada": 16,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 130,
+   "bytes": 1815506
+  },
+  "orange-es": {
+   "programas": 40440,
+   "com_resumo": 39649,
+   "resumo_melhorado": 26,
+   "com_categoria": 40440,
+   "categoria_adicionada": 0,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 58,
+   "bytes": 2243539
+  },
+  "canal-plus": {
+   "programas": 507,
+   "com_resumo": 434,
+   "resumo_melhorado": 0,
+   "com_categoria": 187,
+   "categoria_adicionada": 0,
+   "com_creditos": 94,
+   "creditos_adicionados": 0,
+   "correspondencias": 193,
+   "bytes": 36479
+  },
+  "orange-fr": {
+   "programas": 137,
+   "com_resumo": 137,
+   "resumo_melhorado": 0,
+   "com_categoria": 137,
+   "categoria_adicionada": 0,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 137,
+   "bytes": 3879
+  },
+  "sky-it": {
+   "programas": 448,
+   "com_resumo": 448,
+   "resumo_melhorado": 0,
+   "com_categoria": 448,
+   "categoria_adicionada": 0,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 0,
+   "bytes": 24471
+  },
+  "timvision": {
+   "estado": "sem-ficheiro-resolvido"
+  },
+  "bell": {
+   "estado": "sem-ficheiro-resolvido"
+  },
+  "rogers": {
+   "estado": "sem-ficheiro-resolvido"
+  },
+  "directv": {
+   "programas": 59157,
+   "com_resumo": 54992,
+   "resumo_melhorado": 0,
+   "com_categoria": 58651,
+   "categoria_adicionada": 0,
+   "com_creditos": 0,
+   "creditos_adicionados": 0,
+   "correspondencias": 0,
+   "bytes": 4102972
+  },
+  "xfinity": {
+   "estado": "sem-ficheiro-resolvido"
+  }
+ }
+}

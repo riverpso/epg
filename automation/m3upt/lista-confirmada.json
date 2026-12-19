@@ -1,0 +1,513 @@
+{
+ "lista25": [
+  {
+   "nome": "Africanews",
+   "tvg_id": "AfricanewsEnglish.fr",
+   "prog": 27,
+   "resumos": 27,
+   "categorias": 27,
+   "exemplos": [
+    {
+     "inicio": "20261217040000 +0000",
+     "titulo": "Africanews"
+    },
+    {
+     "inicio": "20261217100000 +0000",
+     "titulo": "Africanews"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "Aragón TV Internacional",
+   "tvg_id": "AragonTVInternacional.es",
+   "prog": 133,
+   "resumos": 133,
+   "categorias": 0,
+   "exemplos": [
+    {
+     "inicio": "20261217001000 +0000",
+     "titulo": "Puentes de Aragón"
+    },
+    {
+     "inicio": "20261217010000 +0000",
+     "titulo": "Pequeños, pero no invisibles"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "Azteca Internacional",
+   "tvg_id": "AztecaInternacional.mx",
+   "prog": 28,
+   "resumos": 28,
+   "categorias": 28,
+   "exemplos": [
+    {
+     "inicio": "20261217004500 +0000",
+     "titulo": "Azteca Internacional"
+    },
+    {
+     "inicio": "20261217014500 +0000",
+     "titulo": "Mujeres rompiendo el silencio"
+    }
+   ],
+   "ja_na_final": true,
+   "dup_final": [
+    "Azteca.Internacional.us",
+    "plex.tv.Azteca.Internacional.plex",
+    "646cce4d1593940008a33f09.mx"
+   ]
+  },
+  {
+   "nome": "Clubbing TV",
+   "tvg_id": "ClubbingTV.us",
+   "prog": 50,
+   "resumos": 50,
+   "categorias": 50,
+   "exemplos": [
+    {
+     "inicio": "20261217000000 +0000",
+     "titulo": "Clubbing Experience"
+    },
+    {
+     "inicio": "20261217010000 +0000",
+     "titulo": "Clubbing Experience"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "CNA International",
+   "tvg_id": "CNAInternational.sg",
+   "prog": 200,
+   "resumos": 200,
+   "categorias": 0,
+   "exemplos": [
+    {
+     "inicio": "20261217020000 +0000",
+     "titulo": "Japans Bear Conquest"
+    },
+    {
+     "inicio": "20261217030000 +0000",
+     "titulo": "Asia Now"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "CNN Brasil",
+   "tvg_id": "CNNBrasil.br",
+   "prog": 155,
+   "resumos": 155,
+   "categorias": 151,
+   "exemplos": [
+    {
+     "inicio": "20261217051500 +0000",
+     "titulo": "WW"
+    },
+    {
+     "inicio": "20261217061500 +0000",
+     "titulo": "CNN Viagem & Gastronomia"
+    }
+   ],
+   "ja_na_final": true,
+   "dup_final": [
+    "CNN.Brasil.br"
+   ]
+  },
+  {
+   "nome": "ConecTV Algarve",
+   "tvg_id": "ConecTVAlgarve.pt",
+   "prog": 167,
+   "resumos": 167,
+   "categorias": 0,
+   "exemplos": [
+    {
+     "inicio": "20261217000000 +0000",
+     "titulo": "Talks empreendedor"
+    },
+    {
+     "inicio": "20261217010000 +0000",
+     "titulo": "Programação CONECTV Brasil"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "Das Erste",
+   "tvg_id": "DasErste.de",
+   "prog": 204,
+   "resumos": 204,
+   "categorias": 202,
+   "exemplos": [
+    {
+     "inicio": "20261217004800 +0000",
+     "titulo": "Tagesschau"
+    },
+    {
+     "inicio": "20261217005000 +0000",
+     "titulo": "Der Liebling des Himmels"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "Euronews DE",
+   "tvg_id": "EuronewsGerman.fr",
+   "prog": 294,
+   "resumos": 294,
+   "categorias": 294,
+   "exemplos": [
+    {
+     "inicio": "20261217000000 +0000",
+     "titulo": "Europa im blickpunkt"
+    },
+    {
+     "inicio": "20261217001205 +0000",
+     "titulo": "News"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "Euronews IT",
+   "tvg_id": "EuronewsItalian.fr",
+   "prog": 294,
+   "resumos": 294,
+   "categorias": 294,
+   "exemplos": [
+    {
+     "inicio": "20261217000000 +0000",
+     "titulo": "Europa il punto"
+    },
+    {
+     "inicio": "20261217001205 +0000",
+     "titulo": "News"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "FIFA+",
+   "tvg_id": "FIFAPlus.uk",
+   "prog": 61,
+   "resumos": 61,
+   "categorias": 61,
+   "exemplos": [
+    {
+     "inicio": "20261217002803 +0000",
+     "titulo": "Portugal v México | Disputa do 3º lugar | FIFA Confederations Cup Rússia 2017™ | Jogo completo"
+    },
+    {
+     "inicio": "20261217030102 +0000",
+     "titulo": "Brasil v Espanha | Final | FIFA Confederations Cup Brasil 2013™ | Jogo completo"
+    }
+   ],
+   "ja_na_final": true,
+   "dup_final": [
+    "66997e8d3a4ad20008e50be9.br",
+    "660c29b5aec9680008f5b4a4.ca",
+    "660bfc032433010008def35a.de",
+    "660bfc7b2433010008def3e3.dk",
+    "660c29f80cd4630008f1547c.es",
+    "660bfd05635c75000823d978.fi",
+    "660c2a2d2433010008df7e92.fr",
+    "660bfc4424e1d000085b5f93.it",
+    "66997d18a1b69e00082ee85f.mx",
+    "660bfca524e1d000085b6007.no",
+    "660bfcd07bcd860008796ae8.se"
+   ]
+  },
+  {
+   "nome": "HispanTV",
+   "tvg_id": "HispanTV.ir",
+   "prog": 363,
+   "resumos": 357,
+   "categorias": 363,
+   "exemplos": [
+    {
+     "inicio": "20261217060000 +0000",
+     "titulo": "Entre líneas"
+    },
+    {
+     "inicio": "20261217063000 +0000",
+     "titulo": "Síntesis"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "ICI Television",
+   "tvg_id": "ICITele.ca",
+   "prog": 261,
+   "resumos": 0,
+   "categorias": 0,
+   "exemplos": [
+    {
+     "inicio": "20261217050000 +0000",
+     "titulo": "Bossbens Show"
+    },
+    {
+     "inicio": "20261217060000 +0000",
+     "titulo": "Mixe-Moi Ça!"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "Italian Fishing TV",
+   "tvg_id": "ItalianFishingTV.it",
+   "prog": 28,
+   "resumos": 28,
+   "categorias": 0,
+   "exemplos": [
+    {
+     "inicio": "20261217050000 +0000",
+     "titulo": "Italian Fishing Tv"
+    },
+    {
+     "inicio": "20261217110000 +0000",
+     "titulo": "Italian Fishing Tv"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "LiveNOW from Fox",
+   "tvg_id": "LiveNOWfromFOX.us",
+   "prog": 69,
+   "resumos": 69,
+   "categorias": 0,
+   "exemplos": [
+    {
+     "inicio": "20261217030000 +0000",
+     "titulo": "LiveNOW from FOX"
+    },
+    {
+     "inicio": "20261217030000 +0000",
+     "titulo": "LiveNOW from FOX"
+    }
+   ],
+   "ja_na_final": true,
+   "dup_final": [
+    "LiveNOW.from.FOX.us"
+   ]
+  },
+  {
+   "nome": "MyTime Movie Network (BR)",
+   "tvg_id": "MyTimeMovieNetwork.br",
+   "prog": 102,
+   "resumos": 102,
+   "categorias": 102,
+   "exemplos": [
+    {
+     "inicio": "20261217001005 +0000",
+     "titulo": "Another Man's Wife"
+    },
+    {
+     "inicio": "20261217015503 +0000",
+     "titulo": "Be Mine"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "NBC News Now",
+   "tvg_id": "NBCNewsNOW.us",
+   "prog": 169,
+   "resumos": 169,
+   "categorias": 0,
+   "exemplos": [
+    {
+     "inicio": "20261217000000 +0000",
+     "titulo": "Top Story With Tom Llamas"
+    },
+    {
+     "inicio": "20261217010000 +0000",
+     "titulo": "Hallie Jackson NOW"
+    }
+   ],
+   "ja_na_final": true,
+   "dup_final": [
+    "NBC.News.NOW.us",
+    "[NBCNN].NBC.News.NOW.PEACOCK",
+    "plex.tv.NBC.News.NOW.plex"
+   ]
+  },
+  {
+   "nome": "RT News",
+   "tvg_id": "RT.ru",
+   "prog": 210,
+   "resumos": 204,
+   "categorias": 210,
+   "exemplos": [
+    {
+     "inicio": "20261217050000 +0000",
+     "titulo": "Headline News"
+    },
+    {
+     "inicio": "20261217053000 +0000",
+     "titulo": "Documentary"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "Shemaroo Bollywood",
+   "tvg_id": "ShemarooBollywood.us",
+   "prog": 70,
+   "resumos": 42,
+   "categorias": 70,
+   "exemplos": [
+    {
+     "inicio": "20261217000056 +0000",
+     "titulo": "EP_04_DAL_MAKHANI_RUMALI_ROTI_NACHOS_HD_SME"
+    },
+    {
+     "inicio": "20261217002812 +0000",
+     "titulo": "Khuda Gawah"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "The Jamie Oliver Channel",
+   "tvg_id": "TheJamieOliverChannel.us",
+   "prog": 53,
+   "resumos": 53,
+   "categorias": 53,
+   "exemplos": [
+    {
+     "inicio": "20261217001100 +0000",
+     "titulo": "Jamie & Jimmy's Food Fight Club"
+    },
+    {
+     "inicio": "20261217010200 +0000",
+     "titulo": "Jamie & Jimmy's Food Fight Club"
+    }
+   ],
+   "ja_na_final": true,
+   "dup_final": [
+    "The.Jamie.Oliver.Channel.us"
+   ]
+  },
+  {
+   "nome": "TV Brasil",
+   "tvg_id": "TVBrasil.br",
+   "prog": 371,
+   "resumos": 361,
+   "categorias": 364,
+   "exemplos": [
+    {
+     "inicio": "20261217060000 +0000",
+     "titulo": "Educação Financeira - Urgente e Essencial"
+    },
+    {
+     "inicio": "20261217063000 +0000",
+     "titulo": "Porque Era Ela"
+    }
+   ],
+   "ja_na_final": true,
+   "dup_final": [
+    "Canal.Brasil.br",
+    "TV.Brasil.br"
+   ]
+  },
+  {
+   "nome": "TV Cultura",
+   "tvg_id": "TVCultura.br",
+   "prog": 431,
+   "resumos": 430,
+   "categorias": 427,
+   "exemplos": [
+    {
+     "inicio": "20261217060000 +0000",
+     "titulo": "Provoca"
+    },
+    {
+     "inicio": "20261217070000 +0000",
+     "titulo": "Inglês com Música"
+    }
+   ],
+   "ja_na_final": true,
+   "dup_final": [
+    "TV.Cultura.br",
+    "Cultura.br"
+   ]
+  },
+  {
+   "nome": "TV Câmara",
+   "tvg_id": "TVCamara.br",
+   "prog": 172,
+   "resumos": 172,
+   "categorias": 172,
+   "exemplos": [
+    {
+     "inicio": "20261217030000 +0000",
+     "titulo": "Comissão"
+    },
+    {
+     "inicio": "20261217090000 +0000",
+     "titulo": "Câmara Debate"
+    }
+   ],
+   "ja_na_final": true,
+   "dup_final": [
+    "TV.Camara.br"
+   ]
+  },
+  {
+   "nome": "TVM Internacional",
+   "tvg_id": "TVMInternacional.mz",
+   "prog": 174,
+   "resumos": 0,
+   "categorias": 174,
+   "exemplos": [
+    {
+     "inicio": "20261217000000 +0000",
+     "titulo": "Televiziona Nasionaly Malagasy"
+    },
+    {
+     "inicio": "20261217010000 +0000",
+     "titulo": "Televiziona Nasionaly Malagasy"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  },
+  {
+   "nome": "XITE",
+   "tvg_id": "XITE.nl",
+   "prog": 66,
+   "resumos": 65,
+   "categorias": 66,
+   "exemplos": [
+    {
+     "inicio": "20261217040000 +0000",
+     "titulo": "Early Birds"
+    },
+    {
+     "inicio": "20261217060000 +0000",
+     "titulo": "Morning Hits"
+    }
+   ],
+   "ja_na_final": false,
+   "dup_final": []
+  }
+ ]
+}

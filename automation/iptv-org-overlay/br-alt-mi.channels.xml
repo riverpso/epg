@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="mi.tv" site_id="br#conmebol-tv-1" lang="pt" xmltv_id="Conmebol.TV.1.br">Conmebol TV 1</channel>
+  <channel site="mi.tv" site_id="br#conmebol-tv-2" lang="pt" xmltv_id="Conmebol.TV.2.br">Conmebol TV 2</channel>
+  <channel site="mi.tv" site_id="br#conmebol-tv-3" lang="pt" xmltv_id="Conmebol.TV.3.br">Conmebol TV 3</channel>
+  <channel site="mi.tv" site_id="br#conmebol-tv-4" lang="pt" xmltv_id="Conmebol.TV.4.br">Conmebol TV 4</channel>
+  <channel site="mi.tv" site_id="br#fox-news-channel" lang="pt" xmltv_id="Fox.News.br">Fox News Channel</channel>
+  <channel site="mi.tv" site_id="br#golf-channel" lang="pt" xmltv_id="Golf.Channel.br">Golf Channel</channel>
+  <channel site="mi.tv" site_id="br#investigacao-discovery" lang="pt" xmltv_id="ID.br">Investigação Discovery</channel>
+  <channel site="mi.tv" site_id="br#mix-tv" lang="pt" xmltv_id="Mix.TV.br">MIX TV</channel>
+  <channel site="mi.tv" site_id="br#nhk-hd" lang="pt" xmltv_id="NHK.World.Premium.br">NHK HD</channel>
+  <channel site="mi.tv" site_id="br#prime-box-brazil" lang="pt" xmltv_id="Prime.Box.Brasil.br">Prime Box Brazil</channel>
+  <channel site="mi.tv" site_id="br#rai" lang="pt" xmltv_id="RAI.Italia.br">Rai Italia</channel>
+  <channel site="mi.tv" site_id="br#sexprive-brasileirinhas" lang="pt" xmltv_id="Sex.Prive.br">SexPrive Brasileirinhas</channel>
+  <channel site="mi.tv" site_id="br#sundance-hd-brasil" lang="pt" xmltv_id="Sundance.TV.br">Sundance HD Brasil</channel>
+  <channel site="mi.tv" site_id="br#tve" lang="es" xmltv_id="TVE.Internacional.br">TVE</channel>
+  <channel site="mi.tv" site_id="br#tvt" lang="pt" xmltv_id="TVT.br">TVT</channel>
+  <channel site="mi.tv" site_id="br#canal-universitario-cnu" lang="pt" xmltv_id="Canal.Universitario.br">Canal Universitário CNU</channel>
+  <channel site="mi.tv" site_id="br#baby-tv" lang="pt" xmltv_id="Baby.TV.br">BABY TV</channel>
+  <channel site="mi.tv" site_id="br#maxprime" lang="pt" xmltv_id="Max.Prime.br">Maxprime</channel>
+  <channel site="mi.tv" site_id="ar#26-tv" lang="es" xmltv_id="Canal.26.br">Canal 26</channel>
+  <channel site="mi.tv" site_id="cl#el-trece-internacional" lang="es" xmltv_id="El.Trece.br">El Trece Internacional</channel>
+  <channel site="mi.tv" site_id="ar#de-pelicula" lang="es" xmltv_id="De.Pelicula.br">De Película</channel>
+  <channel site="mi.tv" site_id="ar#dhe" lang="es" xmltv_id="DHE.br">DHE</channel>
+</channels>

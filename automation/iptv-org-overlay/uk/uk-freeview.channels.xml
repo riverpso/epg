@@ -1,0 +1,267 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="freeview.co.uk" site_id="64257#8460" lang="en" xmltv_id="4seven.uk@HD">4seven</channel>
+  <channel site="freeview.co.uk" site_id="64257#16112" lang="en" xmltv_id="5Action.uk@HD">5ACTION</channel>
+  <channel site="freeview.co.uk" site_id="64257#20256" lang="en" xmltv_id="5SELECT.uk@SD">5SELECT</channel>
+  <channel site="freeview.co.uk" site_id="64257#12928" lang="en" xmltv_id="5STAR.uk@SD">5STAR</channel>
+  <channel site="freeview.co.uk" site_id="64257#12992" lang="en" xmltv_id="5USA.uk@SD">5USA</channel>
+  <channel site="freeview.co.uk" site_id="64392#4860" lang="en" xmltv_id="BBCAlba.uk@HD">BBC ALBA</channel>
+  <channel site="freeview.co.uk" site_id="64257#5952" lang="en" xmltv_id="BBCAsianNetwork.uk@SD">BBC Asian Net.</channel>
+  <channel site="freeview.co.uk" site_id="64257#18048" lang="en" xmltv_id="BBCFour.uk@UKHD">BBC FOUR HD</channel>
+  <channel site="freeview.co.uk" site_id="64257#4352" lang="en" xmltv_id="BBCNews.uk@UKHD">BBC NEWS</channel>
+  <channel site="freeview.co.uk" site_id="64334#17550" lang="en" xmltv_id="BBCOne.uk@ChannelIslandsHD">BBC ONE CI HD</channel>
+  <channel site="freeview.co.uk" site_id="64300#17549" lang="en" xmltv_id="BBCOne.uk@EastHD">BBC ONE EastHD</channel>
+  <channel site="freeview.co.uk" site_id="64344#17542" lang="en" xmltv_id="BBCOne.uk@EastMidlandsHD">BBC ONE EMidHD</channel>
+  <channel site="freeview.co.uk" site_id="64257#17536" lang="en" xmltv_id="BBCOne.uk@LondonHD">BBC ONE Lon HD</channel>
+  <channel site="freeview.co.uk" site_id="64368#17545" lang="en" xmltv_id="BBCOne.uk@NorthEastCumbriaHD">BBC ONE NE&amp;CHD</channel>
+  <channel site="freeview.co.uk" site_id="64376#17544" lang="en" xmltv_id="BBCOne.uk@NorthWestHD">BBC ONE NWstHD</channel>
+  <channel site="freeview.co.uk" site_id="64424#17597" lang="en" xmltv_id="BBCOne.uk@NorthernIrelandHD">BBC ONE NI HD</channel>
+  <channel site="freeview.co.uk" site_id="64392#17596" lang="en" xmltv_id="BBCOne.uk@ScotlandHD">BBC 1 Scot HD</channel>
+  <channel site="freeview.co.uk" site_id="64280#17548" lang="en" xmltv_id="BBCOne.uk@SouthEastHD">BBC ONE SE HD</channel>
+  <channel site="freeview.co.uk" site_id="64272#17539" lang="en" xmltv_id="BBCOne.uk@SouthHD">BBC ONE Sth HD</channel>
+  <channel site="freeview.co.uk" site_id="64328#17538" lang="en" xmltv_id="BBCOne.uk@SouthWestHD">BBC ONE SW HD</channel>
+  <channel site="freeview.co.uk" site_id="64416#17598" lang="en" xmltv_id="BBCOne.uk@WalesHD">BBC 1 Wales HD</channel>
+  <channel site="freeview.co.uk" site_id="64320#17537" lang="en" xmltv_id="BBCOne.uk@WestHD">BBC ONE WestHD</channel>
+  <channel site="freeview.co.uk" site_id="64336#17541" lang="en" xmltv_id="BBCOne.uk@WestMidlandsHD">BBC ONE WMidHD</channel>
+  <channel site="freeview.co.uk" site_id="64357#17546" lang="en" xmltv_id="BBCOne.uk@YorkshireHD">BBC ONE Yks HD</channel>
+  <channel site="freeview.co.uk" site_id="64352#17551" lang="en" xmltv_id="BBCOne.uk@YorkshireLincolnshireHD">BBC ONE Yk&amp;LHD</channel>
+  <channel site="freeview.co.uk" site_id="64257#4736" lang="en" xmltv_id="BBCParliament.uk@HD">BBC Parliament</channel>
+  <channel site="freeview.co.uk" site_id="64257#6720" lang="en" xmltv_id="BBCRadio1.uk@SD">BBC Radio 1</channel>
+  <channel site="freeview.co.uk" site_id="64257#5888" lang="en" xmltv_id="BBCRadio1Xtra.uk@SD">BBC R1X</channel>
+  <channel site="freeview.co.uk" site_id="64257#6784" lang="en" xmltv_id="BBCRadio2.uk@SD">BBC Radio 2</channel>
+  <channel site="freeview.co.uk" site_id="64257#6848" lang="en" xmltv_id="BBCRadio3.uk@SD">BBC Radio 3</channel>
+  <channel site="freeview.co.uk" site_id="64257#6912" lang="en" xmltv_id="BBCRadio4.uk@SD">BBC Radio 4</channel>
+  <channel site="freeview.co.uk" site_id="64257#5824" lang="en" xmltv_id="BBCRadio4Extra.uk@SD">BBC Radio 4 Ex</channel>
+  <channel site="freeview.co.uk" site_id="64257#5632" lang="en" xmltv_id="BBCRadio5Live.uk@SD">BBC R5L</channel>
+  <channel site="freeview.co.uk" site_id="64257#5696" lang="en" xmltv_id="BBCRadio5SportsExtra.uk@SD">BBC 5SX</channel>
+  <channel site="freeview.co.uk" site_id="64257#5760" lang="en" xmltv_id="BBCRadio6Music.uk@SD">BBC 6 Music</channel>
+  <channel site="freeview.co.uk" site_id="64257#6275" lang="en" xmltv_id="BBCRadioBerkshire.uk@SD">BBC Berkshire</channel>
+  <channel site="freeview.co.uk" site_id="64320#6145" lang="en" xmltv_id="BBCRadioBristol.uk@SD">BBC Bristol</channel>
+  <channel site="freeview.co.uk" site_id="64300#6285" lang="en" xmltv_id="BBCRadioCambridge.uk@SD">BBC Cambridge</channel>
+  <channel site="freeview.co.uk" site_id="64328#6146" lang="en" xmltv_id="BBCRadioCornwall.uk@SD">BBC Cornwall</channel>
+  <channel site="freeview.co.uk" site_id="64336#6405" lang="en" xmltv_id="BBCRadioCoventryWarwickshire.uk@SD">BBC CWR</channel>
+  <channel site="freeview.co.uk" site_id="64368#6217" lang="en" xmltv_id="BBCRadioCumbria.uk@SD">BBC Cumbria</channel>
+  <channel site="freeview.co.uk" site_id="64416#6526" lang="en" xmltv_id="BBCRadioCymru.uk@SD">BBC Radio Cymru</channel>
+  <channel site="freeview.co.uk" site_id="64416#6590" lang="en" xmltv_id="BBCRadioCymru2.uk@SD">BBC Radio Cymru 2</channel>
+  <channel site="freeview.co.uk" site_id="64336#6214" lang="en" xmltv_id="BBCRadioDerby.uk@SD">BBC Derby</channel>
+  <channel site="freeview.co.uk" site_id="64328#6210" lang="en" xmltv_id="BBCRadioDevon.uk@SD">BBC Devon</channel>
+  <channel site="freeview.co.uk" site_id="64257#6279" lang="en" xmltv_id="BBCRadioEssex.uk@SD">BBC Essex</channel>
+  <channel site="freeview.co.uk" site_id="64424#6397" lang="en" xmltv_id="BBCRadioFoyle.uk@SD">BBC Radio Foyle</channel>
+  <channel site="freeview.co.uk" site_id="64297#6209" lang="en" xmltv_id="BBCRadioGloucestershire.uk@SD">BBC Gloucestershire</channel>
+  <channel site="freeview.co.uk" site_id="64334#6158" lang="en" xmltv_id="BBCRadioGuernsey.uk@SD">BBC Guernsey</channel>
+  <channel site="freeview.co.uk" site_id="64336#6277" lang="en" xmltv_id="BBCRadioHerefordWorcester.uk@SD">BBC H&amp;W</channel>
+  <channel site="freeview.co.uk" site_id="64352#6223" lang="en" xmltv_id="BBCRadioHumberside.uk@SD">BBC Humberside</channel>
+  <channel site="freeview.co.uk" site_id="64334#6222" lang="en" xmltv_id="BBCRadioJersey.uk@SD">BBC Jersey</channel>
+  <channel site="freeview.co.uk" site_id="64269#6156" lang="en" xmltv_id="BBCRadioKent.uk@SD">BBC Kent</channel>
+  <channel site="freeview.co.uk" site_id="64376#6216" lang="en" xmltv_id="BBCRadioLancashire.uk@SD">BBC Lancashire</channel>
+  <channel site="freeview.co.uk" site_id="64357#6154" lang="en" xmltv_id="BBCRadioLeeds.uk@SD">BBC Leeds</channel>
+  <channel site="freeview.co.uk" site_id="64342#6278" lang="en" xmltv_id="BBCRadioLeicester.uk@SD">BBC Leicester</channel>
+  <channel site="freeview.co.uk" site_id="64342#6159" lang="en" xmltv_id="BBCRadioLincolnshire.uk@SD">BBC Lincolnshire</channel>
+  <channel site="freeview.co.uk" site_id="64257#6148" lang="en" xmltv_id="BBCRadioLondon.uk@SD">BBC Radio London</channel>
+  <channel site="freeview.co.uk" site_id="64376#6152" lang="en" xmltv_id="BBCRadioManchester.uk@SD">BBC Manchester</channel>
+  <channel site="freeview.co.uk" site_id="64376#6280" lang="en" xmltv_id="BBCRadioMerseyside.uk@SD">BBC Merseyside</channel>
+  <channel site="freeview.co.uk" site_id="64368#6153" lang="en" xmltv_id="BBCRadioNewcastle.uk@SD">BBC Newcastle</channel>
+  <channel site="freeview.co.uk" site_id="64300#6151" lang="en" xmltv_id="BBCRadioNorfolk.uk@SD">BBC Norfolk</channel>
+  <channel site="freeview.co.uk" site_id="64300#6221" lang="en" xmltv_id="BBCRadioNorthampton.uk@SD">BBC Northampton</channel>
+  <channel site="freeview.co.uk" site_id="64342#6150" lang="en" xmltv_id="BBCRadioNottingham.uk@SD">BBC Nottingham</channel>
+  <channel site="freeview.co.uk" site_id="64297#6155" lang="en" xmltv_id="BBCRadioOxford.uk@SD">BBC Oxford</channel>
+  <channel site="freeview.co.uk" site_id="64392#6204" lang="en" xmltv_id="BBCRadioScotland.uk@SD">BBC R Scotland</channel>
+  <channel site="freeview.co.uk" site_id="64352#6218" lang="en" xmltv_id="BBCRadioSheffield.uk@SD">BBC Sheffield</channel>
+  <channel site="freeview.co.uk" site_id="64336#6341" lang="en" xmltv_id="BBCRadioShropshire.uk@SD">BBC Shropshire</channel>
+  <channel site="freeview.co.uk" site_id="64265#6147" lang="en" xmltv_id="BBCRadioSolent.uk@SD">BBC Solent</channel>
+  <channel site="freeview.co.uk" site_id="64265#6211" lang="en" xmltv_id="BBCRadioSolentDorset.uk@SD">BBC Solent Dorset</channel>
+  <channel site="freeview.co.uk" site_id="64320#6337" lang="en" xmltv_id="BBCRadioSomerset.uk@SD">BBC Somerset</channel>
+  <channel site="freeview.co.uk" site_id="64336#6213" lang="en" xmltv_id="BBCRadioStoke.uk@SD">BBC Stoke</channel>
+  <channel site="freeview.co.uk" site_id="64304#6215" lang="en" xmltv_id="BBCRadioSuffolk.uk@SD">BBC Suffolk</channel>
+  <channel site="freeview.co.uk" site_id="64257#6284" lang="en" xmltv_id="BBCRadioSurrey.uk@SD">BBC Surrey</channel>
+  <channel site="freeview.co.uk" site_id="64265#6220" lang="en" xmltv_id="BBCRadioSussex.uk@SD">BBC Sussex</channel>
+  <channel site="freeview.co.uk" site_id="64368#6281" lang="en" xmltv_id="BBCRadioTees.uk@SD">BBC Tees</channel>
+  <channel site="freeview.co.uk" site_id="64257#6157" lang="en" xmltv_id="BBCRadioThreeCounties.uk@SD">BBC Three Counties</channel>
+  <channel site="freeview.co.uk" site_id="64424#6333" lang="en" xmltv_id="BBCRadioUlster.uk@SD">BBC Radio Ulster</channel>
+  <channel site="freeview.co.uk" site_id="64336#6149" lang="en" xmltv_id="BBCRadioWM.uk@SD">BBC WM</channel>
+  <channel site="freeview.co.uk" site_id="64416#6462" lang="en" xmltv_id="BBCRadioWales.uk@SD">BBC Radio Wales</channel>
+  <channel site="freeview.co.uk" site_id="64265#6273" lang="en" xmltv_id="BBCRadioWiltshire.uk@SD">BBC Wiltshire</channel>
+  <channel site="freeview.co.uk" site_id="64357#6282" lang="en" xmltv_id="BBCRadioYork.uk@SD">BBC York</channel>
+  <channel site="freeview.co.uk" site_id="64392#6268" lang="en" xmltv_id="BBCRadionanGaidheal.uk@SD">BBC R n Gaidheal</channel>
+  <channel site="freeview.co.uk" site_id="64257#4416" lang="en" xmltv_id="BBCRedButton1.uk@HD">BBC Red Button</channel>
+  <channel site="freeview.co.uk" site_id="64392#17212" lang="en" xmltv_id="BBCScotland.uk@HD">BBC Scotland HD</channel>
+  <channel site="freeview.co.uk" site_id="64257#17920" lang="en" xmltv_id="BBCThree.uk@HD">BBC THREE HD</channel>
+  <channel site="freeview.co.uk" site_id="64257#17472" lang="en" xmltv_id="BBCTwo.uk@HD">BBC TWO HD</channel>
+  <channel site="freeview.co.uk" site_id="64424#17533" lang="en" xmltv_id="BBCTwo.uk@NorthernIrelandHD">BBC TWO NI HD</channel>
+  <channel site="freeview.co.uk" site_id="64416#17534" lang="en" xmltv_id="BBCTwo.uk@WalesHD">BBC 2 Wales HD</channel>
+  <channel site="freeview.co.uk" site_id="64257#6016" lang="en" xmltv_id="BBCWorldService.uk@SD">BBC World Sv.</channel>
+  <channel site="freeview.co.uk" site_id="64257#14388" lang="en" xmltv_id="Blaze.uk@Plus1">Blaze+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#14384" lang="en" xmltv_id="Blaze.uk@SD">Blaze</channel>
+  <channel site="freeview.co.uk" site_id="64257#18112" lang="en" xmltv_id="CBBC.uk@HD">CBBC HD</channel>
+  <channel site="freeview.co.uk" site_id="64257#18176" lang="en" xmltv_id="CBeebies.uk@HD">CBeebies HD</channel>
+  <channel site="freeview.co.uk" site_id="64257#22688" lang="en" xmltv_id="Capital.uk@SD">Capital</channel>
+  <channel site="freeview.co.uk" site_id="64257#34432" lang="en" xmltv_id="CartoonClassics.uk@SD">Cartoon Classics</channel>
+  <channel site="freeview.co.uk" site_id="64257#22226" lang="en" xmltv_id="Challenge.uk@SD">Challenge</channel>
+  <channel site="freeview.co.uk" site_id="64257#17664" lang="en" xmltv_id="Channel4.uk@UKHD">Channel 4 HD</channel>
+  <channel site="freeview.co.uk" site_id="64257#8452" lang="en" xmltv_id="Channel4.uk@UKPlus1">Channel 4+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#17728" lang="en" xmltv_id="Channel5.uk@HD">5 HD</channel>
+  <channel site="freeview.co.uk" site_id="64257#13024" lang="en" xmltv_id="Channel5.uk@Plus1">5 +1</channel>
+  <channel site="freeview.co.uk" site_id="64257#15448" lang="en" xmltv_id="Channelbox.uk@SD">Channelbox</channel>
+  <channel site="freeview.co.uk" site_id="64257#22848" lang="en" xmltv_id="ClassicFM.uk@SD">Classic FM</channel>
+  <channel site="freeview.co.uk" site_id="64257#27680" lang="en" xmltv_id="DMAX.uk@UK">DMAX</channel>
+  <channel site="freeview.co.uk" site_id="64257#8448" lang="en" xmltv_id="E4.uk@HD">E4</channel>
+  <channel site="freeview.co.uk" site_id="64257#8458" lang="en" xmltv_id="E4.uk@Plus1">E4+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#22368" lang="en" xmltv_id="E4Extra.uk@SD">E4 Extra</channel>
+  <channel site="freeview.co.uk" site_id="64257#8385" lang="en" xmltv_id="Film4.uk@HD">Film4</channel>
+  <channel site="freeview.co.uk" site_id="64257#22464" lang="en" xmltv_id="Film4.uk@Plus1">Film4+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#23040" lang="en" xmltv_id="FoodNetwork.uk@SD">Food Network</channel>
+  <channel site="freeview.co.uk" site_id="64257#27360" lang="en" xmltv_id="GBNews.uk@HD">GB News</channel>
+  <channel site="freeview.co.uk" site_id="64257#16170" lang="en" xmltv_id="GIGS.uk@SD">GIGS</channel>
+  <channel site="freeview.co.uk" site_id="64257#15576" lang="en" xmltv_id="GREATaction.uk@SD">Great! Action</channel>
+  <channel site="freeview.co.uk" site_id="64257#27872" lang="en" xmltv_id="GREATmovies.uk@UK">Great! Mystery</channel>
+  <channel site="freeview.co.uk" site_id="64257#15584" lang="en" xmltv_id="GREATmystery.uk@SD">Great! Movies</channel>
+  <channel site="freeview.co.uk" site_id="64257#27296" lang="en" xmltv_id="GREATromance.uk@UK">Great! Romance</channel>
+  <channel site="freeview.co.uk" site_id="64257#27168" lang="en" xmltv_id="GREATtv.uk@SD">Great! TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#24448" lang="en" xmltv_id="Gemporia.uk@SD">Gemporia</channel>
+  <channel site="freeview.co.uk" site_id="64257#28352" lang="en" xmltv_id="GreatPlayer.uk@SD">Great! Player</channel>
+  <channel site="freeview.co.uk" site_id="64257#28384" lang="en" xmltv_id="GreatRomanceMix.uk@SD">Great! Romance Mix</channel>
+  <channel site="freeview.co.uk" site_id="64257#22656" lang="en" xmltv_id="Heart.uk@SD">Heart</channel>
+  <channel site="freeview.co.uk" site_id="64257#34176" lang="en" xmltv_id="HighStreetTV.uk@SD">High Street TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#27840" lang="en" xmltv_id="HobbyMaker.uk@HD">HobbyMaker</channel>
+  <channel site="freeview.co.uk" site_id="64257#27232" lang="en" xmltv_id="HobbycraftTV.uk@SD">Hobbycraft TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#20032" lang="en" xmltv_id="HorrorXtra.uk@SD">LEGEND XTRA</channel>
+  <channel site="freeview.co.uk" site_id="64304#8257" lang="en" xmltv_id="ITV1.uk@AngliaHD">ITV1</channel>
+  <channel site="freeview.co.uk" site_id="64304#8357" lang="en" xmltv_id="ITV1.uk@AngliaPlus1">ITV1+1</channel>
+  <channel site="freeview.co.uk" site_id="64384#8260" lang="en" xmltv_id="ITV1.uk@BorderHD">ITV1 Border England</channel>
+  <channel site="freeview.co.uk" site_id="64384#8360" lang="en" xmltv_id="ITV1.uk@BorderPlus1">ITV1+1</channel>
+  <channel site="freeview.co.uk" site_id="64392#17659" lang="en" xmltv_id="ITV1.uk@BorderScotlandHD">ITV1 HD</channel>
+  <channel site="freeview.co.uk" site_id="64336#17605" lang="en" xmltv_id="ITV1.uk@CentralHD">ITV1 HD</channel>
+  <channel site="freeview.co.uk" site_id="64336#8362" lang="en" xmltv_id="ITV1.uk@CentralPlus1">ITV1+1</channel>
+  <channel site="freeview.co.uk" site_id="64334#8265" lang="en" xmltv_id="ITV1.uk@ChannelTelevisionHD">ITV1</channel>
+  <channel site="freeview.co.uk" site_id="64376#17608" lang="en" xmltv_id="ITV1.uk@GranadaHD">ITV1 HD</channel>
+  <channel site="freeview.co.uk" site_id="64376#8367" lang="en" xmltv_id="ITV1.uk@GranadaPlus1">ITV1+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#17604" lang="en" xmltv_id="ITV1.uk@LondonHD">ITV1 HD</channel>
+  <channel site="freeview.co.uk" site_id="64257#8361" lang="en" xmltv_id="ITV1.uk@LondonPlus1">ITV1+1</channel>
+  <channel site="freeview.co.uk" site_id="64272#17603" lang="en" xmltv_id="ITV1.uk@MeridianHD">ITV1 HD</channel>
+  <channel site="freeview.co.uk" site_id="64272#8370" lang="en" xmltv_id="ITV1.uk@MeridianPlus1">ITV1+1</channel>
+  <channel site="freeview.co.uk" site_id="64368#8274" lang="en" xmltv_id="ITV1.uk@TyneTeesHD">ITV1</channel>
+  <channel site="freeview.co.uk" site_id="64368#8374" lang="en" xmltv_id="ITV1.uk@TyneTeesPlus1">ITV1+1</channel>
+  <channel site="freeview.co.uk" site_id="64416#17663" lang="en" xmltv_id="ITV1.uk@WalesHD">ITV1 Wales HD</channel>
+  <channel site="freeview.co.uk" site_id="64416#8369" lang="en" xmltv_id="ITV1.uk@WalesPlus1">ITV1+1</channel>
+  <channel site="freeview.co.uk" site_id="64320#17662" lang="en" xmltv_id="ITV1.uk@WestCountryHD">ITV1 HD</channel>
+  <channel site="freeview.co.uk" site_id="64320#8368" lang="en" xmltv_id="ITV1.uk@WestCountryPlus1">ITV1+1</channel>
+  <channel site="freeview.co.uk" site_id="64352#17609" lang="en" xmltv_id="ITV1.uk@YorkshireHD">ITV1 HD</channel>
+  <channel site="freeview.co.uk" site_id="64350#8381" lang="en" xmltv_id="ITV1.uk@YorkshirePlus1">ITV1+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#8325" lang="en" xmltv_id="ITV2.uk@HD">ITV2</channel>
+  <channel site="freeview.co.uk" site_id="64257#15952" lang="en" xmltv_id="ITV2.uk@Plus1">ITV2+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#8294" lang="en" xmltv_id="ITV3.uk@HD">ITV3</channel>
+  <channel site="freeview.co.uk" site_id="64257#16016" lang="en" xmltv_id="ITV3.uk@Plus1">ITV3+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#8330" lang="en" xmltv_id="ITV4.uk@HD">ITV4</channel>
+  <channel site="freeview.co.uk" site_id="64257#15920" lang="en" xmltv_id="ITV4.uk@Plus1">ITV4+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#8340" lang="en" xmltv_id="ITVQuiz.uk@HD">ITV Quiz</channel>
+  <channel site="freeview.co.uk" site_id="64257#25920" lang="en" xmltv_id="IdealWorldTV.uk@HD">Ideal World</channel>
+  <channel site="freeview.co.uk" site_id="64257#27200" lang="en" xmltv_id="JewelleryMaker.uk@SD">Jewellery Maker</channel>
+  <channel site="freeview.co.uk" site_id="64270#32870" lang="en" xmltv_id="KMTV.uk@SD">KMTV</channel>
+  <channel site="freeview.co.uk" site_id="64257#16216" lang="en" xmltv_id="KetchupToo.uk@SD">Ketchup Too</channel>
+  <channel site="freeview.co.uk" site_id="64257#22880" lang="en" xmltv_id="LBC.uk@SD">LBC</channel>
+  <channel site="freeview.co.uk" site_id="64275#32839" lang="en" xmltv_id="LatestTV.uk@SD">Latest TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#14480" lang="en" xmltv_id="Legend.uk@SD">LEGEND</channel>
+  <channel site="freeview.co.uk" site_id="64257#32842" lang="en" xmltv_id="LondonLive.uk@SD">London TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#8442" lang="en" xmltv_id="More4.uk@HD">More 4</channel>
+  <channel site="freeview.co.uk" site_id="64257#16218" lang="en" xmltv_id="MusicMemories.uk@SD">Music &amp; Memories</channel>
+  <channel site="freeview.co.uk" site_id="64257#23680" lang="en" xmltv_id="MustHaveIdeas.uk@HD">Must Have Ideas</channel>
+  <channel site="freeview.co.uk" site_id="64257#16360" lang="en" xmltv_id="NewMediaTV.uk@SD">New Media TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#16376" lang="en" xmltv_id="Nosey.uk@SD">Nosey</channel>
+  <channel site="freeview.co.uk" site_id="64257#16194" lang="en" xmltv_id="OdysseyTV.uk@SD">Odyssey TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#15064" lang="en" xmltv_id="OnDemand365.uk@SD">On Demand 365</channel>
+  <channel site="freeview.co.uk" site_id="64257#16224" lang="en" xmltv_id="OutdoorChannel.uk@SD">Outdoor Channel</channel>
+  <channel site="freeview.co.uk" site_id="64257#34048" lang="en" xmltv_id="OutflixProud.uk@SD">OUTflix Proud</channel>
+  <channel site="freeview.co.uk" site_id="64257#27968" lang="en" xmltv_id="PBSAmerica.uk@SD">PBS America</channel>
+  <channel site="freeview.co.uk" site_id="64257#16272" lang="en" xmltv_id="Pop.uk@SD">POP</channel>
+  <channel site="freeview.co.uk" site_id="64257#27424" lang="en" xmltv_id="PopUp.uk@SD">POP UP</channel>
+  <channel site="freeview.co.uk" site_id="64257#28160" lang="en" xmltv_id="PremierRadio.uk@SD">Premier Radio</channel>
+  <channel site="freeview.co.uk" site_id="64257#16400" lang="en" xmltv_id="PurposeMedia.uk@SD">Purpose Media</channel>
+  <channel site="freeview.co.uk" site_id="64257#13120" lang="en" xmltv_id="QVC.uk@HD">QVC</channel>
+  <channel site="freeview.co.uk" site_id="64257#14416" lang="en" xmltv_id="QVC2.uk@SD">QVC2</channel>
+  <channel site="freeview.co.uk" site_id="64257#27328" lang="en" xmltv_id="Quest.uk@HD">QUEST</channel>
+  <channel site="freeview.co.uk" site_id="64257#34752" lang="en" xmltv_id="Quest.uk@Plus1">QUEST+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#23744" lang="en" xmltv_id="QuestRed.uk@SD">Quest Red</channel>
+  <channel site="freeview.co.uk" site_id="64257#22624" lang="en" xmltv_id="RNIBConnect.uk@SD">RNIB Connect</channel>
+  <channel site="freeview.co.uk" site_id="64257#16240" lang="en" xmltv_id="ROK.uk@SD">ROK</channel>
+  <channel site="freeview.co.uk" site_id="64257#23712" lang="en" xmltv_id="Really.uk@SD">Really</channel>
+  <channel site="freeview.co.uk" site_id="64257#16248" lang="en" xmltv_id="RevelationTV.uk@SD">Revelation TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#27744" lang="en" xmltv_id="RewindTV.uk@SD">Rewind TV</channel>
+  <channel site="freeview.co.uk" site_id="64416#17792" lang="en" xmltv_id="S4C.uk@HD">S4C HD</channel>
+  <channel site="freeview.co.uk" site_id="64400#17856" lang="en" xmltv_id="STVCentral.uk@HD">STV HD</channel>
+  <channel site="freeview.co.uk" site_id="64400#8373" lang="en" xmltv_id="STVCentral.uk@Plus1">STV+1</channel>
+  <channel site="freeview.co.uk" site_id="64408#8366" lang="en" xmltv_id="STVNorth.uk@Plus1">STV+1</channel>
+  <channel site="freeview.co.uk" site_id="64408#8266" lang="en" xmltv_id="STVNorth.uk@SD">STV</channel>
+  <channel site="freeview.co.uk" site_id="64257#16394" lang="en" xmltv_id="ShopOnTV.uk@SD">Shop On TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#22144" lang="en" xmltv_id="SkyArts.uk@HD">Sky Arts</channel>
+  <channel site="freeview.co.uk" site_id="64257#22208" lang="en" xmltv_id="SkyMix.uk@HD">Sky Mix</channel>
+  <channel site="freeview.co.uk" site_id="64257#22080" lang="en" xmltv_id="SkyNews.uk@HD">Sky News</channel>
+  <channel site="freeview.co.uk" site_id="64257#26368" lang="en" xmltv_id="SmoothRadio.uk@SD">Smooth Radio</channel>
+  <channel site="freeview.co.uk" site_id="64257#20160" lang="en" xmltv_id="TBNUK.uk@SD">TBN UK</channel>
+  <channel site="freeview.co.uk" site_id="64257#15592" lang="en" xmltv_id="TJC.uk@HD">TJC</channel>
+  <channel site="freeview.co.uk" site_id="64257#28000" lang="en" xmltv_id="TLC.uk@HD">TLC</channel>
+  <channel site="freeview.co.uk" site_id="64257#34688" lang="en" xmltv_id="TLC.uk@Plus1">TLC+1</channel>
+  <channel site="freeview.co.uk" site_id="64377#30465" lang="en" xmltv_id="TVWarehouse.uk@Plus1">TV Warehouse+1</channel>
+  <channel site="freeview.co.uk" site_id="64377#30209" lang="en" xmltv_id="TVWarehouse.uk@SD">TV Warehouse</channel>
+  <channel site="freeview.co.uk" site_id="64337#32846" lang="en" xmltv_id="TalkBirmingham.uk@SD">Birmingham TV</channel>
+  <channel site="freeview.co.uk" site_id="64321#32834" lang="en" xmltv_id="TalkBristol.uk@SD">Bristol TV</channel>
+  <channel site="freeview.co.uk" site_id="64417#32835" lang="en" xmltv_id="TalkCardiff.uk@SD">Cardiff TV</channel>
+  <channel site="freeview.co.uk" site_id="64361#32836" lang="en" xmltv_id="TalkLeeds.uk@SD">Leeds TV</channel>
+  <channel site="freeview.co.uk" site_id="64378#32840" lang="en" xmltv_id="TalkLiverpool.uk@SD">Liverpool TV</channel>
+  <channel site="freeview.co.uk" site_id="64419#32871" lang="en" xmltv_id="TalkNorthWales.uk@SD">North Wales TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#16406" lang="en" xmltv_id="TalkTV.uk@HD">Talk</channel>
+  <channel site="freeview.co.uk" site_id="64370#32869" lang="en" xmltv_id="TalkTeesside.uk@SD">Teesside TV</channel>
+  <channel site="freeview.co.uk" site_id="64369#32837" lang="en" xmltv_id="TalkTyneWear.uk@SD">Tyne &amp; Wear TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#28224" lang="en" xmltv_id="TalkingPicturesTV.uk@SD">TalkingPictures TV</channel>
+  <channel site="freeview.co.uk" site_id="64377#30657" lang="en" xmltv_id="Thats20thCentury.uk@MCRFreeview">That's 20th Century MCR</channel>
+  <channel site="freeview.co.uk" site_id="64257#8700" lang="en" xmltv_id="Thats20thCentury.uk@SD">That's 20th Century</channel>
+  <channel site="freeview.co.uk" site_id="64377#30273" lang="en" xmltv_id="Thats60s.uk@MCRFreeview">That's 60s MCR</channel>
+  <channel site="freeview.co.uk" site_id="64257#28032" lang="en" xmltv_id="Thats60s.uk@SD">That's 60s</channel>
+  <channel site="freeview.co.uk" site_id="64257#23904" lang="en" xmltv_id="Thats70s.uk@SD">That's 70s</channel>
+  <channel site="freeview.co.uk" site_id="64377#30721" lang="en" xmltv_id="ThatsClassics.uk@SD">That's Classics</channel>
+  <channel site="freeview.co.uk" site_id="64377#30785" lang="en" xmltv_id="ThatsEntertainment.uk@SD">That's Entertainment</channel>
+  <channel site="freeview.co.uk" site_id="64377#30337" lang="en" xmltv_id="ThatsOldies.uk@MCRFreeview">That's Oldies MCR</channel>
+  <channel site="freeview.co.uk" site_id="64409#32880" lang="en" xmltv_id="ThatsTV.uk@Aberdeen">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64402#32882" lang="en" xmltv_id="ThatsTV.uk@Ayrshire">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64425#32838" lang="en" xmltv_id="ThatsTV.uk@Belfast">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64313#32858" lang="en" xmltv_id="ThatsTV.uk@Cambridgeshire">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64385#32859" lang="en" xmltv_id="ThatsTV.uk@Cumbria">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64401#32847" lang="en" xmltv_id="ThatsTV.uk@Glasgow">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64290#32857" lang="en" xmltv_id="ThatsTV.uk@Hampshire">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64353#32833" lang="en" xmltv_id="ThatsTV.uk@Humber">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64379#32845" lang="en" xmltv_id="ThatsTV.uk@Lancashire">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64403#32849" lang="en" xmltv_id="ThatsTV.uk@Lothian">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64377#32843" lang="en" xmltv_id="ThatsTV.uk@Manchester">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64305#32841" lang="en" xmltv_id="ThatsTV.uk@Norfolk">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64364#32875" lang="en" xmltv_id="ThatsTV.uk@NorthYorkshire">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64297#32850" lang="en" xmltv_id="ThatsTV.uk@Oxfordshire">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#27936" lang="en" xmltv_id="ThatsTV.uk@SD">That's TV (UK)</channel>
+  <channel site="freeview.co.uk" site_id="64273#32851" lang="en" xmltv_id="ThatsTV.uk@Solent">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64357#32848" lang="en" xmltv_id="ThatsTV.uk@SouthYorkshire">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64258#32863" lang="en" xmltv_id="ThatsTV.uk@Surrey">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64418#32878" lang="en" xmltv_id="ThatsTV.uk@SwanseaBay">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64406#32881" lang="en" xmltv_id="ThatsTV.uk@Tayside">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64289#32873" lang="en" xmltv_id="ThatsTV.uk@ThamesValley">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64377#30081" lang="en" xmltv_id="ThatsTV.uk@UKManchester">That's TV (UK) MCR</channel>
+  <channel site="freeview.co.uk" site_id="64274#32874" lang="en" xmltv_id="ThatsTV.uk@Wiltshire">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64354#32879" lang="en" xmltv_id="ThatsTV.uk@York">That's TV</channel>
+  <channel site="freeview.co.uk" site_id="64377#30401" lang="en" xmltv_id="ThatsTV2.uk@MCRFreeview">That's TV 2 MCR</channel>
+  <channel site="freeview.co.uk" site_id="64257#23152" lang="en" xmltv_id="ThatsTV2.uk@SD">That's TV 2</channel>
+  <channel site="freeview.co.uk" site_id="64257#16280" lang="en" xmltv_id="TinyPop.uk@SD">Tiny Pop</channel>
+  <channel site="freeview.co.uk" site_id="64257#27392" lang="en" xmltv_id="TogetherTV.uk@Plus1">Together TV+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#16364" lang="en" xmltv_id="TogetherTV.uk@SD">Together TV</channel>
+  <channel site="freeview.co.uk" site_id="64257#27808" lang="en" xmltv_id="TogetherTVIP.uk@SD">Together TV IP</channel>
+  <channel site="freeview.co.uk" site_id="64257#16188" lang="en" xmltv_id="Trailblazer.uk@SD">Trailblazer</channel>
+  <channel site="freeview.co.uk" site_id="64257#14448" lang="en" xmltv_id="TrueCrime.uk@SD">TRUE CRIME</channel>
+  <channel site="freeview.co.uk" site_id="64257#14456" lang="en" xmltv_id="TrueCrimeXtra.uk@SD">TRUE CRIME XTRA</channel>
+  <channel site="freeview.co.uk" site_id="64257#22272" lang="en" xmltv_id="UDave.uk@HD">U&amp;Dave</channel>
+  <channel site="freeview.co.uk" site_id="64257#34624" lang="en" xmltv_id="UDaveJaVu.uk@SD">U&amp;DaveJaVu</channel>
+  <channel site="freeview.co.uk" site_id="64257#16208" lang="en" xmltv_id="UDrama.uk@HD">U&amp;Drama</channel>
+  <channel site="freeview.co.uk" site_id="64257#22336" lang="en" xmltv_id="UDrama.uk@Plus1">U&amp;Drama+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#19968" lang="en" xmltv_id="UEden.uk@HD">U&amp;Eden</channel>
+  <channel site="freeview.co.uk" site_id="64424#20096" lang="en" xmltv_id="UTV.uk@HD">UTV HD</channel>
+  <channel site="freeview.co.uk" site_id="64424#8376" lang="en" xmltv_id="UTV.uk@Plus1">UTV+1</channel>
+  <channel site="freeview.co.uk" site_id="64257#12298" lang="en" xmltv_id="UW.uk@HD">U&amp;W</channel>
+  <channel site="freeview.co.uk" site_id="64257#25792" lang="en" xmltv_id="UYesterday.uk@HD">U&amp;Yesterday</channel>
+  <channel site="freeview.co.uk" site_id="64257#33920" lang="en" xmltv_id="WedotvBigStories.uk@SD">wedotv Big Stories</channel>
+  <channel site="freeview.co.uk" site_id="64257#34496" lang="en" xmltv_id="WedotvMoviesUK.uk@SD">wedotv Movies UK</channel>
+  <channel site="freeview.co.uk" site_id="64257#22592" lang="en" xmltv_id="talkSPORT.uk@SD">talkSPORT</channel>
+</channels>

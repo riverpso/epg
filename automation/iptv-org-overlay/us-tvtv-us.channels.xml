@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tvtv.us" site_id="18435" lang="en" xmltv_id="ThrillerMax.us@East">ThrillerMax</channel>
+  <channel site="tvtv.us" site_id="25272" lang="en" xmltv_id="ShowtimeWomen.us@East">SHOWTIME WOMEN</channel>
+  <channel site="tvtv.us" site_id="68409" lang="en" xmltv_id="MGMPlusDriveIn.us@SD">MGM+ Drive-In</channel>
+  <channel site="tvtv.us" site_id="25622" lang="en" xmltv_id="OuterMax.us@East">OuterMax</channel>
+  <channel site="tvtv.us" site_id="10098" lang="en" xmltv_id="CBS.us@East">CBS</channel>
+  <channel site="tvtv.us" site_id="25621" lang="en" xmltv_id="MovieMax.us@East">MovieMax</channel>
+  <channel site="tvtv.us" site_id="51307" lang="en" xmltv_id="MNT.us@East">MyNetworkTV</channel>
+  <channel site="tvtv.us" site_id="10212" lang="en" xmltv_id="Fox.us@East">FOX</channel>
+  <channel site="tvtv.us" site_id="31046" lang="en" xmltv_id="MotorTrend.us@SD">Motor Trend Network</channel>
+  <channel site="tvtv.us" site_id="47540" lang="en" xmltv_id="UniversalKids.us@East">Universal Kids</channel>
+  <channel site="tvtv.us" site_id="33453" lang="en" xmltv_id="PBS.us@East">PBS</channel>
+  <channel site="tvtv.us" site_id="14765" lang="en" xmltv_id="StarzEncoreWesterns.us@East">STARZ ENCORE Westerns</channel>
+  <channel site="tvtv.us" site_id="10991" lang="en" xmltv_id="NBC.us@East">NBC</channel>
+  <channel site="tvtv.us" site_id="10003" lang="en" xmltv_id="ABC.us@East">ABC</channel>
+  <channel site="tvtv.us" site_id="16619" lang="en" xmltv_id="HBOFamily.us@West">HBO Family West</channel>
+  <channel site="tvtv.us" site_id="25620" lang="en" xmltv_id="5StarMax.us@East">5StarMax</channel>
+  <channel site="tvtv.us" site_id="10121" lang="en" xmltv_id="MoreMax.us@East">MoreMax</channel>
+  <channel site="tvtv.us" site_id="17125" lang="en" xmltv_id="StarzEncore.us@West">STARZ Encore West</channel>
+  <channel site="tvtv.us" site_id="66073" lang="en" xmltv_id="MGMPlus.us@West">MGM+ West</channel>
+  <channel site="tvtv.us" site_id="25273" lang="en" xmltv_id="ShowtimeWomen.us@West">SHOWTIME WOMEN West</channel>
+  <channel site="tvtv.us" site_id="16620" lang="en" xmltv_id="MoreMax.us@West">MoreMax West</channel>
+  <channel site="tvtv.us" site_id="18434" lang="en" xmltv_id="ActionMax.us@West">ActionMax West</channel>
+  <channel site="tvtv.us" site_id="18151" lang="en" xmltv_id="CartoonNetwork.us@West">Cartoon Network West</channel>
+  <channel site="tvtv.us" site_id="31556" lang="en" xmltv_id="AMC.us@West">AMC West</channel>
+  <channel site="tvtv.us" site_id="14753" lang="en" xmltv_id="FX.us@West">FX West</channel>
+  <channel site="tvtv.us" site_id="82570" lang="en" xmltv_id="FXX.us@West">FXX West</channel>
+  <channel site="tvtv.us" site_id="61340" lang="en" xmltv_id="TNT.us@West">TNT West</channel>
+  <channel site="tvtv.us" site_id="67890" lang="en" xmltv_id="TBS.us@West">TBS West</channel>
+  <channel site="tvtv.us" site_id="11208" lang="en" xmltv_id="USANetwork.us@West">USA Network West</channel>
+  <channel site="tvtv.us" site_id="65626" lang="en" xmltv_id="Syfy.us@West">Syfy West</channel>
+  <channel site="tvtv.us" site_id="31555" lang="en" xmltv_id="Bravo.us@West">Bravo West</channel>
+  <channel site="tvtv.us" site_id="10919" lang="en" xmltv_id="Lifetime.us@West">Lifetime West</channel>
+  <channel site="tvtv.us" site_id="10150" lang="en" xmltv_id="ComedyCentral.us@West">Comedy Central West</channel>
+  <channel site="tvtv.us" site_id="24483" lang="en" xmltv_id="BET.us@West">BET West</channel>
+  <channel site="tvtv.us" site_id="25595" lang="en" xmltv_id="ESPNDeportes.us@SD">ESPN Deportes</channel>
+  <channel site="tvtv.us" site_id="66879" lang="en" xmltv_id="FoxSoccerPlus.us@SD">FOX Soccer Plus</channel>
+  <channel site="tvtv.us" site_id="89351" lang="en" xmltv_id="NFLRedZone.us@SD">NFL RedZone</channel>
+  <channel site="tvtv.us" site_id="80404" lang="en" xmltv_id="MLBStrikeZone.us@SD">MLB Strike Zone</channel>
+  <channel site="tvtv.us" site_id="76942" lang="en" xmltv_id="beINSportsUSA.us@SD">beIN Sports USA</channel>
+  <channel site="tvtv.us" site_id="76943" lang="en" xmltv_id="beINSportsenEspanol.qa@SD">beIN Sports en Español</channel>
+  <channel site="tvtv.us" site_id="113143" lang="en" xmltv_id="beINSPORTSXTRA.us@SD">beIN SPORTS XTRA</channel>
+  <channel site="tvtv.us" site_id="68605" lang="en" xmltv_id="Willow.us@SD">Willow</channel>
+  <channel site="tvtv.us" site_id="104950" lang="en" xmltv_id="Stadium.us@SD">Stadium</channel>
+  <channel site="tvtv.us" site_id="48099" lang="en" xmltv_id="FightNetwork.us@SD">Fight Network</channel>
+  <channel site="tvtv.us" site_id="33930" lang="en" xmltv_id="SportsmanChannel.us@SD">Sportsman Channel</channel>
+  <channel site="tvtv.us" site_id="60111" lang="en" xmltv_id="PursuitChannel.us@SD">Pursuit Channel</channel>
+  <channel site="tvtv.us" site_id="25148" lang="en" xmltv_id="RFDtv.us@SD">RFD-TV</channel>
+  <channel site="tvtv.us" site_id="45169" lang="en" xmltv_id="MAVTV.us@SD">MAVTV</channel>
+  <channel site="tvtv.us" site_id="71198" lang="en" xmltv_id="BigTenNetworkOverflow2.us@SD">Big Ten Network Overflow 2</channel>
+  <channel site="tvtv.us" site_id="71200" lang="en" xmltv_id="BigTenNetworkOverflow3.us@SD">Big Ten Network Overflow 3</channel>
+  <channel site="tvtv.us" site_id="71202" lang="en" xmltv_id="BigTenNetworkOverflow4.us@SD">Big Ten Network Overflow 4</channel>
+  <channel site="tvtv.us" site_id="92442" lang="en" xmltv_id="beINSports3.qa@USA">beIN SPORTS 3</channel>
+  <channel site="tvtv.us" site_id="92443" lang="en" xmltv_id="beINSports4.qa@USA">beIN SPORTS 4</channel>
+  <channel site="tvtv.us" site_id="92439" lang="en" xmltv_id="beINSports5.qa@USA">beIN SPORTS 5</channel>
+  <channel site="tvtv.us" site_id="92437" lang="en" xmltv_id="beINSports6.qa@USA">beIN SPORTS 6</channel>
+  <channel site="tvtv.us" site_id="92438" lang="en" xmltv_id="beINSports7.qa@USA">beIN SPORTS 7</channel>
+  <channel site="tvtv.us" site_id="92436" lang="en" xmltv_id="beINSports8.qa@USA">beIN SPORTS 8</channel>
+  <channel site="tvtv.us" site_id="44917" lang="en" xmltv_id="NBCSportsCalifornia.us@SD">NBC Sports California</channel>
+  <channel site="tvtv.us" site_id="17596" lang="en" xmltv_id="NBCSportsPhiladelphia.us@SD">NBC Sports Philadelphia</channel>
+  <channel site="tvtv.us" site_id="113776" lang="en" xmltv_id="MarqueeSportsNetwork.us@SD">Marquee Sports Network</channel>
+  <channel site="tvtv.us" site_id="77375" lang="en" xmltv_id="SpectrumSportsNet.us@SD">Spectrum SportsNet</channel>
+  <channel site="tvtv.us" site_id="87023" lang="en" xmltv_id="SpectrumSportsNetLA.us@SD">Spectrum SportsNet LA</channel>
+  <channel site="tvtv.us" site_id="44263" lang="en" xmltv_id="AltitudeSports.us@SD">Altitude Sports</channel>
+  <channel site="tvtv.us" site_id="58320" lang="en" xmltv_id="NewsmaxTV.us@SD">Newsmax TV</channel>
+  <channel site="tvtv.us" site_id="58631" lang="en" xmltv_id="CNNenEspanol.us@SD">CNN en Español</channel>
+  <channel site="tvtv.us" site_id="56193" lang="en" xmltv_id="AccuWeather.us@SD">AccuWeather</channel>
+  <channel site="tvtv.us" site_id="109333" lang="en" xmltv_id="CheddarNews.us@SD">Cheddar News</channel>
+  <channel site="tvtv.us" site_id="104846" lang="en" xmltv_id="CBSNews247.us@SD">CBS News 24/7</channel>
+  <channel site="tvtv.us" site_id="119219" lang="en" xmltv_id="LiveNOWfromFOX.us@SD">LiveNOW from FOX</channel>
+  <channel site="tvtv.us" site_id="26849" lang="en" xmltv_id="CNBCWorld.us@SD">CNBC World</channel>
+  <channel site="tvtv.us" site_id="109553" lang="en" xmltv_id="LawAndCrime.us@SD">Law &amp; Crime</channel>
+  <channel site="tvtv.us" site_id="99630" lang="en" xmltv_id="DiscoveryFamilia.us@SD">Discovery Familia</channel>
+  <channel site="tvtv.us" site_id="33668" lang="en" xmltv_id="HDNetMovies.us@SD">HDNet Movies</channel>
+  <channel site="tvtv.us" site_id="44940" lang="en" xmltv_id="UPtv.us@SD">UPtv</channel>
+  <channel site="tvtv.us" site_id="76126" lang="en" xmltv_id="Aspire.us@SD">Aspire</channel>
+  <channel site="tvtv.us" site_id="110288" lang="en" xmltv_id="CleoTV.us@SD">Cleo TV</channel>
+  <channel site="tvtv.us" site_id="35513" lang="en" xmltv_id="TVOne.us@SD">TV One</channel>
+  <channel site="tvtv.us" site_id="83097" lang="en" xmltv_id="Revolt.us@SD">Revolt</channel>
+  <channel site="tvtv.us" site_id="30419" lang="en" xmltv_id="BETJams.us@SD">BET Jams</channel>
+  <channel site="tvtv.us" site_id="18718" lang="en" xmltv_id="BETSoul.us@SD">BET Soul</channel>
+  <channel site="tvtv.us" site_id="16484" lang="en" xmltv_id="BETGospel.us@SD">BET Gospel</channel>
+  <channel site="tvtv.us" site_id="70248" lang="en" xmltv_id="AntennaTV.us@SD">Antenna TV</channel>
+  <channel site="tvtv.us" site_id="70436" lang="en" xmltv_id="MeTV.us@SD">MeTV</channel>
+  <channel site="tvtv.us" site_id="92091" lang="en" xmltv_id="Laff.us@SD">Laff</channel>
+  <channel site="tvtv.us" site_id="102148" lang="en" xmltv_id="Charge.us@SD">Charge!</channel>
+  <channel site="tvtv.us" site_id="97051" lang="en" xmltv_id="Comet.us@SD">Comet</channel>
+  <channel site="tvtv.us" site_id="109454" lang="en" xmltv_id="StartTV.us@SD">Start TV</channel>
+  <channel site="tvtv.us" site_id="112157" lang="en" xmltv_id="Dabl.us@SD">Dabl</channel>
+  <channel site="tvtv.us" site_id="61775" lang="en" xmltv_id="ThisTV.us@SD">This TV</channel>
+  <channel site="tvtv.us" site_id="113430" lang="en" xmltv_id="Circle.us@SD">Circle</channel>
+  <channel site="tvtv.us" site_id="91496" lang="en" xmltv_id="TrueCrimeNetwork.us@SD">True Crime Network</channel>
+  <channel site="tvtv.us" site_id="106838" lang="en" xmltv_id="Quest.us@SD">Quest</channel>
+  <channel site="tvtv.us" site_id="82563" lang="en" xmltv_id="getTV.us@SD">getTV</channel>
+  <channel site="tvtv.us" site_id="55241" lang="en" xmltv_id="IONPlus.us@East">ION Plus</channel>
+  <channel site="tvtv.us" site_id="107076" lang="en" xmltv_id="Tastemade.us@SD">Tastemade</channel>
+  <channel site="tvtv.us" site_id="78765" lang="en" xmltv_id="DocuBox.us@SD">DocuBox</channel>
+  <channel site="tvtv.us" site_id="17983" lang="en" xmltv_id="Telemundo.us@West">Telemundo West</channel>
+  <channel site="tvtv.us" site_id="29058" lang="en" xmltv_id="UniMas.us@East">UniMás</channel>
+  <channel site="tvtv.us" site_id="18350" lang="en" xmltv_id="Galavision.us@West">Galavisión West</channel>
+  <channel site="tvtv.us" site_id="91880" lang="en" xmltv_id="NBCUniverso.us@West">Universo West</channel>
+  <channel site="tvtv.us" site_id="77033" lang="en" xmltv_id="TUDN.us@SD">TUDN</channel>
+  <channel site="tvtv.us" site_id="74299" lang="en" xmltv_id="TeleXitos.us@SD">TeleXitos</channel>
+  <channel site="tvtv.us" site_id="61776" lang="en" xmltv_id="Pasiones.us@SD">Pasiones</channel>
+  <channel site="tvtv.us" site_id="35401" lang="en" xmltv_id="DePelicula.us@SD">De Película</channel>
+  <channel site="tvtv.us" site_id="33628" lang="en" xmltv_id="DePeliculaClasico.us@SD">De Película Clásico</channel>
+  <channel site="tvtv.us" site_id="19247" lang="en" xmltv_id="DiscoveryenEspanol.us@SD">Discovery en Español</channel>
+  <channel site="tvtv.us" site_id="105678" lang="en" xmltv_id="HistoryenEspanol.us@SD">History en Español</channel>
+  <channel site="tvtv.us" site_id="117788" lang="en" xmltv_id="NatGeoMundo.us@SD">Nat Geo Mundo</channel>
+  <channel site="tvtv.us" site_id="44322" lang="en" xmltv_id="WAPAAmerica.us@SD">WAPA América</channel>
+  <channel site="tvtv.us" site_id="58698" lang="en" xmltv_id="MegaTV.us@SD">Mega TV</channel>
+  <channel site="tvtv.us" site_id="62125" lang="en" xmltv_id="CineEstelar.us@SD">Cine Estelar</channel>
+  <channel site="tvtv.us" site_id="44448" lang="en" xmltv_id="CentroamericaTV.us@SD">Centroamerica TV</channel>
+  <channel site="tvtv.us" site_id="106819" lang="en" xmltv_id="NuestraVision.us@SD">Nuestra Vision</channel>
+  <channel site="tvtv.us" site_id="70830" lang="en" xmltv_id="VmeKids.us@SD">Vme Kids</channel>
+  <channel site="tvtv.us" site_id="17665" lang="en" xmltv_id="CSPAN3.us@SD">C-SPAN 3</channel>
+  <channel site="tvtv.us" site_id="49266" lang="en" xmltv_id="HopeChannel.us@SD">Hope Channel</channel>
+  <channel site="tvtv.us" site_id="62900" lang="en" xmltv_id="CatholicFaithNetwork.us@SD">Catholic Faith Network</channel>
+  <channel site="tvtv.us" site_id="60165" lang="en" xmltv_id="JewishLifeTV.us@SD">Jewish Life TV</channel>
+  <channel site="tvtv.us" site_id="20286" lang="en" xmltv_id="Enlace.us@SD">Enlace</channel>
+  <channel site="tvtv.us" site_id="48990" lang="en" xmltv_id="Create.us@SD">Create</channel>
+  <channel site="tvtv.us" site_id="14948" lang="en" xmltv_id="ShopHQ.us@SD">ShopHQ</channel>
+  <channel site="tvtv.us" site_id="20453" lang="en" xmltv_id="WABCTV71.us@HD">WABC ABC New York</channel>
+  <channel site="tvtv.us" site_id="20459" lang="en" xmltv_id="WNBC471.us@HD">WNBC NBC New York</channel>
+  <channel site="tvtv.us" site_id="16689" lang="en" xmltv_id="WCBSTV21.us@HD">WCBS CBS New York</channel>
+  <channel site="tvtv.us" site_id="20360" lang="en" xmltv_id="WNYW51.us@HD">WNYW FOX New York</channel>
+  <channel site="tvtv.us" site_id="26182" lang="en" xmltv_id="WNET211.us@HD">WNET PBS New York</channel>
+  <channel site="tvtv.us" site_id="20373" lang="en" xmltv_id="WPIX71.us@HD">WPIX CW New York</channel>
+  <channel site="tvtv.us" site_id="19570" lang="en" xmltv_id="KABCTV71.us@HD">KABC ABC Los Angeles</channel>
+  <channel site="tvtv.us" site_id="19568" lang="en" xmltv_id="KNBC41.us@HD">KNBC NBC Los Angeles</channel>
+  <channel site="tvtv.us" site_id="20450" lang="en" xmltv_id="KTTV111.us@HD">KTTV FOX Los Angeles</channel>
+  <channel site="tvtv.us" site_id="24020" lang="en" xmltv_id="KCET581.us@HD">KCET PBS Los Angeles</channel>
+  <channel site="tvtv.us" site_id="19515" lang="en" xmltv_id="KTLA51.us@HD">KTLA CW Los Angeles</channel>
+  <channel site="tvtv.us" site_id="20456" lang="en" xmltv_id="WLSDT1.us@SD">WLS ABC Chicago</channel>
+  <channel site="tvtv.us" site_id="20452" lang="en" xmltv_id="WMAQTV51.us@HD">WMAQ NBC Chicago</channel>
+  <channel site="tvtv.us" site_id="20454" lang="en" xmltv_id="WBBMTV91.us@HD">WBBM CBS Chicago</channel>
+  <channel site="tvtv.us" site_id="20361" lang="en" xmltv_id="WFLD501.us@HD">WFLD FOX Chicago</channel>
+  <channel site="tvtv.us" site_id="30415" lang="en" xmltv_id="WTTW111.us@HD">WTTW PBS Chicago</channel>
+  <channel site="tvtv.us" site_id="20455" lang="en" xmltv_id="WGNDT1.us@SD">WGN CW Chicago</channel>
+  <channel site="tvtv.us" site_id="19612" lang="en" xmltv_id="WPVITV61.us@HD">WPVI ABC Philadelphia</channel>
+  <channel site="tvtv.us" site_id="19613" lang="en" xmltv_id="WCAU621.us@HD">WCAU NBC Philadelphia</channel>
+  <channel site="tvtv.us" site_id="19611" lang="en" xmltv_id="KYWDT1.us@SD">KYW CBS Philadelphia</channel>
+  <channel site="tvtv.us" site_id="19614" lang="en" xmltv_id="WTXFTV291.us@HD">WTXF FOX Philadelphia</channel>
+  <channel site="tvtv.us" site_id="24114" lang="en" xmltv_id="WHYYTV441.us@HD">WHYY PBS Philadelphia</channel>
+  <channel site="tvtv.us" site_id="19626" lang="en" xmltv_id="WFAA81.us@HD">WFAA ABC Dallas</channel>
+  <channel site="tvtv.us" site_id="19627" lang="en" xmltv_id="KXASTV51.us@HD">KXAS NBC Dallas</channel>
+  <channel site="tvtv.us" site_id="20204" lang="en" xmltv_id="KTVT111.us@HD">KTVT CBS Dallas</channel>
+  <channel site="tvtv.us" site_id="19616" lang="en" xmltv_id="KDFW41.us@HD">KDFW FOX Dallas</channel>
+  <channel site="tvtv.us" site_id="20372" lang="en" xmltv_id="KERATV131.us@HD">KERA PBS Dallas</channel>
+  <channel site="tvtv.us" site_id="26636" lang="en" xmltv_id="KDAF331.us@HD">KDAF CW Dallas</channel>
+  <channel site="tvtv.us" site_id="19574" lang="en" xmltv_id="KGODT1.us@SD">KGO ABC San Francisco</channel>
+  <channel site="tvtv.us" site_id="21785" lang="en" xmltv_id="KNTV111.us@HD">KNTV NBC San Francisco</channel>
+  <channel site="tvtv.us" site_id="19572" lang="en" xmltv_id="KPIXTV51.us@HD">KPIX CBS San Francisco</channel>
+  <channel site="tvtv.us" site_id="19571" lang="en" xmltv_id="KTVU41.us@HD">KTVU FOX San Francisco</channel>
+  <channel site="tvtv.us" site_id="24344" lang="en" xmltv_id="KQED91.us@HD">KQED PBS San Francisco</channel>
+  <channel site="tvtv.us" site_id="19573" lang="en" xmltv_id="KRONTV71.us@HD">KRON CW San Francisco</channel>
+  <channel site="tvtv.us" site_id="21251" lang="en" xmltv_id="KTRKTV131.us@HD">KTRK ABC Houston</channel>
+  <channel site="tvtv.us" site_id="21250" lang="en" xmltv_id="KPRCTV391.us@HD">KPRC NBC Houston</channel>
+  <channel site="tvtv.us" site_id="19628" lang="en" xmltv_id="KHOU111.us@HD">KHOU CBS Houston</channel>
+  <channel site="tvtv.us" site_id="21252" lang="en" xmltv_id="KRIV261.us@HD">KRIV FOX Houston</channel>
+  <channel site="tvtv.us" site_id="26193" lang="en" xmltv_id="KUHT81.us@HD">KUHT PBS Houston</channel>
+  <channel site="tvtv.us" site_id="21657" lang="en" xmltv_id="KIAH81.us@HD">KIAH CW Houston</channel>
+  <channel site="tvtv.us" site_id="19579" lang="en" xmltv_id="WJLATV71.us@HD">WJLA ABC Washington</channel>
+  <channel site="tvtv.us" site_id="19578" lang="en" xmltv_id="WRCDT1.us@SD">WRC NBC Washington</channel>
+  <channel site="tvtv.us" site_id="19580" lang="en" xmltv_id="WUSA91.us@HD">WUSA CBS Washington</channel>
+  <channel site="tvtv.us" site_id="19581" lang="en" xmltv_id="WETATV261.us@HD">WETA PBS Washington</channel>
+  <channel site="tvtv.us" site_id="32744" lang="en" xmltv_id="WDCW501.us@HD">WDCW CW Washington</channel>
+  <channel site="tvtv.us" site_id="19596" lang="en" xmltv_id="WCVBTV501.us@SD">WCVB ABC Boston</channel>
+  <channel site="tvtv.us" site_id="20431" lang="en" xmltv_id="WBZDT1.us@SD">WBZ CBS Boston</channel>
+  <channel site="tvtv.us" site_id="20362" lang="en" xmltv_id="WFXT251.us@HD">WFXT FOX Boston</channel>
+  <channel site="tvtv.us" site_id="32633" lang="en" xmltv_id="WLVI71.us@HD">WLVI CW Boston</channel>
+  <channel site="tvtv.us" site_id="19586" lang="en" xmltv_id="WSBDT1.us@SD">WSB ABC Atlanta</channel>
+  <channel site="tvtv.us" site_id="19587" lang="en" xmltv_id="WXIATV111.us@HD">WXIA NBC Atlanta</channel>
+  <channel site="tvtv.us" site_id="24505" lang="en" xmltv_id="WGCLDT1.us@SD">WANF CBS Atlanta</channel>
+  <channel site="tvtv.us" site_id="20430" lang="en" xmltv_id="WAGATV51.us@HD">WAGA FOX Atlanta</channel>
+  <channel site="tvtv.us" site_id="59210" lang="en" xmltv_id="WGTV81.us@HD">WGTV PBS Atlanta</channel>
+  <channel site="tvtv.us" site_id="32793" lang="en" xmltv_id="WUPA691.us@HD">WUPA CW Atlanta</channel>
+  <channel site="tvtv.us" site_id="19629" lang="en" xmltv_id="KOMOTV511.us@HD">KOMO ABC Seattle</channel>
+  <channel site="tvtv.us" site_id="20290" lang="en" xmltv_id="KIROTV71.us@HD">KIRO CBS Seattle</channel>
+  <channel site="tvtv.us" site_id="21254" lang="en" xmltv_id="KCPQ131.us@HD">KCPQ FOX Seattle</channel>
+  <channel site="tvtv.us" site_id="21210" lang="en" xmltv_id="KNXVTV611.us@HD">KNXV ABC Phoenix</channel>
+  <channel site="tvtv.us" site_id="20507" lang="en" xmltv_id="KPNX121.us@HD">KPNX NBC Phoenix</channel>
+  <channel site="tvtv.us" site_id="21293" lang="en" xmltv_id="KPHOTV51.us@HD">KPHO CBS Phoenix</channel>
+  <channel site="tvtv.us" site_id="21209" lang="en" xmltv_id="KSAZTV101.us@HD">KSAZ FOX Phoenix</channel>
+  <channel site="tvtv.us" site_id="25102" lang="en" xmltv_id="KAET81.us@HD">KAET PBS Phoenix</channel>
+  <channel site="tvtv.us" site_id="30818" lang="en" xmltv_id="KASW611.us@HD">KASW CW Phoenix</channel>
+  <channel site="tvtv.us" site_id="19601" lang="en" xmltv_id="WXYZTV71.us@HD">WXYZ ABC Detroit</channel>
+  <channel site="tvtv.us" site_id="20359" lang="en" xmltv_id="WDIVTV41.us@HD">WDIV NBC Detroit</channel>
+  <channel site="tvtv.us" site_id="20376" lang="en" xmltv_id="WWJDT1.us@SD">WWJ CBS Detroit</channel>
+  <channel site="tvtv.us" site_id="19600" lang="en" xmltv_id="WJBK21.us@HD">WJBK FOX Detroit</channel>
+  <channel site="tvtv.us" site_id="25512" lang="en" xmltv_id="WTVS561.us@HD">WTVS PBS Detroit</channel>
+  <channel site="tvtv.us" site_id="25126" lang="en" xmltv_id="WKBDTV501.us@HD">WKBD CW Detroit</channel>
+  <channel site="tvtv.us" site_id="21236" lang="en" xmltv_id="KSTPTV51.us@HD">KSTP ABC Minneapolis</channel>
+  <channel site="tvtv.us" site_id="20505" lang="en" xmltv_id="KARE111.us@HD">KARE NBC Minneapolis</channel>
+  <channel site="tvtv.us" site_id="21234" lang="en" xmltv_id="WCCOTV41.us@HD">WCCO CBS Minneapolis</channel>
+  <channel site="tvtv.us" site_id="114142" lang="en" xmltv_id="KTCATV21.us@HD">KTCA PBS Minneapolis</channel>
+  <channel site="tvtv.us" site_id="34425" lang="en" xmltv_id="WUCW91.us@HD">WUCW CW Minneapolis</channel>
+  <channel site="tvtv.us" site_id="20493" lang="en" xmltv_id="WPLG101.us@HD">WPLG ABC Miami</channel>
+  <channel site="tvtv.us" site_id="21219" lang="en" xmltv_id="WTVJ61.us@HD">WTVJ NBC Miami</channel>
+  <channel site="tvtv.us" site_id="21218" lang="en" xmltv_id="WFORTV41.us@HD">WFOR CBS Miami</channel>
+  <channel site="tvtv.us" site_id="21220" lang="en" xmltv_id="WSVN71.us@HD">WSVN FOX Miami</channel>
+  <channel site="tvtv.us" site_id="26192" lang="en" xmltv_id="WPBT421.us@HD">WPBT PBS Miami</channel>
+  <channel site="tvtv.us" site_id="30304" lang="en" xmltv_id="WSFLTV391.us@HD">WSFL CW Miami</channel>
+  <channel site="tvtv.us" site_id="20293" lang="en" xmltv_id="KMGHTV71.us@HD">KMGH ABC Denver</channel>
+  <channel site="tvtv.us" site_id="21297" lang="en" xmltv_id="KCNCTV41.us@HD">KCNC CBS Denver</channel>
+  <channel site="tvtv.us" site_id="21319" lang="en" xmltv_id="KDVR311.us@HD">KDVR FOX Denver</channel>
+  <channel site="tvtv.us" site_id="20370" lang="en" xmltv_id="KWGNTV91.us@HD">KWGN CW Denver</channel>
+  <channel site="tvtv.us" site_id="20491" lang="en" xmltv_id="WFTV91.us@HD">WFTV ABC Orlando</channel>
+  <channel site="tvtv.us" site_id="21647" lang="en" xmltv_id="WESH241.us@HD">WESH NBC Orlando</channel>
+  <channel site="tvtv.us" site_id="21299" lang="en" xmltv_id="WKMGTV61.us@HD">WKMG CBS Orlando</channel>
+  <channel site="tvtv.us" site_id="21221" lang="en" xmltv_id="WOFL651.us@HD">WOFL FOX Orlando</channel>
+  <channel site="tvtv.us" site_id="26588" lang="en" xmltv_id="WKCF21.us@HD">WKCF CW Orlando</channel>
+  <channel site="tvtv.us" site_id="20775" lang="en" xmltv_id="KXTV101.us@HD">KXTV ABC Sacramento</channel>
+  <channel site="tvtv.us" site_id="20451" lang="en" xmltv_id="KCRATV581.us@HD">KCRA NBC Sacramento</channel>
+  <channel site="tvtv.us" site_id="21214" lang="en" xmltv_id="KOVR131.us@HD">KOVR CBS Sacramento</channel>
+  <channel site="tvtv.us" site_id="21211" lang="en" xmltv_id="KTXL401.us@HD">KTXL FOX Sacramento</channel>
+  <channel site="tvtv.us" site_id="34197" lang="en" xmltv_id="KVIE61.us@HD">KVIE PBS Sacramento</channel>
+  <channel site="tvtv.us" site_id="43352" lang="en" xmltv_id="KMAXTV311.us@HD">KMAX CW Sacramento</channel>
+  <channel site="tvtv.us" site_id="21237" lang="en" xmltv_id="KDNLTV301.us@HD">KDNL ABC St. Louis</channel>
+  <channel site="tvtv.us" site_id="20513" lang="en" xmltv_id="KSDK51.us@HD">KSDK NBC St. Louis</channel>
+  <channel site="tvtv.us" site_id="20506" lang="en" xmltv_id="KMOV41.us@HD">KMOV CBS St. Louis</channel>
+  <channel site="tvtv.us" site_id="21300" lang="en" xmltv_id="KTVI21.us@HD">KTVI FOX St. Louis</channel>
+  <channel site="tvtv.us" site_id="32057" lang="en" xmltv_id="KETC91.us@HD">KETC PBS St. Louis</channel>
+  <channel site="tvtv.us" site_id="34808" lang="en" xmltv_id="KPLRTV51.us@HD">KPLR CW St. Louis</channel>
+  <channel site="tvtv.us" site_id="34325" lang="en" xmltv_id="WLIW471.us@HD">WLIW PBS New York</channel>
+  <channel site="tvtv.us" site_id="34544" lang="en" xmltv_id="KOCETV501.us@HD">KOCE PBS Los Angeles</channel>
+  </channels>

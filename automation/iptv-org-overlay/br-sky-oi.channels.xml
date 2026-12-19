@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels>
+  <channel site="mi.tv" site_id="br#espn-extra" lang="pt" xmltv_id="ESPNExtra.br@SD">ESPN Extra</channel>
+  <channel site="mi.tv" site_id="br#espn-extra-hd" lang="pt" xmltv_id="ESPNExtra.br@HD">ESPN Extra HD</channel>
+  <channel site="mi.tv" site_id="br#fox-life-hd" lang="pt" xmltv_id="StarLife.br@HD">Star Life HD</channel>
+  <channel site="mi.tv" site_id="br#sundance-hd-brasil" lang="pt" xmltv_id="SundanceTV.br@HD">Sundance HD Brasil</channel>
+  <channel site="mi.tv" site_id="br#mix-tv" lang="pt" xmltv_id="MixTV.br@SD">MIX TV</channel>
+  <channel site="mi.tv" site_id="br#tv-centro-america" lang="pt" xmltv_id="TVCentroAmerica.br@SD">TV Centro América</channel>
+  <channel site="mi.tv" site_id="br#tv-centro-america-cuiaba" lang="pt" xmltv_id="TVCentroAmericaCuiaba.br@SD">TV Centro América Cuiabá</channel>
+  <channel site="mi.tv" site_id="br#tv-roraima-hd" lang="pt" xmltv_id="TVRoraima.br@HD">TV Roraima HD</channel>
+  <channel site="mi.tv" site_id="br#sexprive-brasileirinhas" lang="pt" xmltv_id="SexPrive.br@SD">SexPrive Brasileirinhas</channel>
+  <channel site="mi.tv" site_id="br#globosat" lang="pt" xmltv_id="GloboSat.br@SD">+ Globosat</channel>
+<channel site="mi.tv" site_id="br#max-up-1" lang="pt" xmltv_id="MaxUp.br@SD">Max Up</channel><channel site="mi.tv" site_id="br#tv-comunitaria" lang="pt" xmltv_id="TVComunitaria.br@SD">TV Comunitária</channel><channel site="mi.tv" site_id="br#tv-assembleia-de-minas-gerais" lang="pt" xmltv_id="TVAssembleiaMinasGerais.br@SD">TV Assembleia de Minas Gerais</channel><channel site="mi.tv" site_id="br#assembleia-legislativa-ceara-hd" lang="pt" xmltv_id="TVAssembleiaCeara.br@HD">Assembleia Legislativa Ceará HD</channel><channel site="mi.tv" site_id="br#nat-geo-kids" lang="pt" xmltv_id="NatGeoKids.br@SD">Nat Geo Kids</channel><channel site="mi.tv" site_id="br#nat-geo-wild" lang="pt" xmltv_id="NatGeoWild.br@SD">National Geographic Wild</channel><channel site="mi.tv" site_id="br#amc-brasil" lang="pt" xmltv_id="AMC.br@SD">AMC Brasil</channel><channel site="mi.tv" site_id="cl#el-trece-internacional" lang="es" xmltv_id="ElTrece.br@SD">El Trece Internacional</channel><channel site="mi.tv" site_id="ar#26-tv" lang="es" xmltv_id="Canal26.br@SD">Canal 26</channel><channel site="vivoplay.com.br" site_id="lch86" lang="pt" xmltv_id="CanalGov.br@SD">Canal Gov</channel><channel site="vivoplay.com.br" site_id="lch5576" lang="pt" xmltv_id="COMBrasil.br@SD">COM Brasil</channel></channels>

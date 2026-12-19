@@ -1,0 +1,357 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="directv.com" site_id="94cb65bc-f81e-4840-be7a-7e5af654678d" lang="en" xmltv_id="CookingChannel.us@SD">Cooking Channel</channel>
+  <channel site="directv.com" site_id="5cb6a6db-9440-40c2-8759-6f3475f9b6ea" lang="en" xmltv_id="NBATV.us@SD">NBA TV</channel>
+  <channel site="directv.com" site_id="4b524e42-aee7-448b-968a-a05f83bebe49" lang="en" xmltv_id="ComedyCentral.us@East">Comedy Central</channel>
+  <channel site="directv.com" site_id="5e034b4a-569e-4baf-bf87-8abaabc613b8" lang="en" xmltv_id="Univision.us@East">Univision</channel>
+  <channel site="directv.com" site_id="4ec976b6-089d-45b5-ab45-89a88778f27e" lang="en" xmltv_id="MTV2.us@East">MTV2</channel>
+  <channel site="directv.com" site_id="6d7bde13-2992-4f23-8b3d-ec02eaa17d4f" lang="en" xmltv_id="ShowtimeFamilyZone.us@East">SHOWTIME FAMILY ZONE</channel>
+  <channel site="directv.com" site_id="ecf02663-f12d-4e5b-954e-fcc64ed4c295" lang="en" xmltv_id="StarzEncoreBlack.us@East">STARZ ENCORE Black</channel>
+  <channel site="directv.com" site_id="2d59507f-9a2f-442b-bc83-00938909250f" lang="en" xmltv_id="InvestigationDiscovery.us@East">Investigation Discovery</channel>
+  <channel site="directv.com" site_id="58e441dc-f9fe-41a5-af33-aac1f03d3ed1" lang="en" xmltv_id="OWN.us@East">OWN</channel>
+  <channel site="directv.com" site_id="3f31ce5a-dac9-4ada-acb3-b9016c4c2bb5" lang="en" xmltv_id="Bravo.us@East">Bravo</channel>
+  <channel site="directv.com" site_id="69429991-b95f-4bef-8d71-ff6ba44d1824" lang="en" xmltv_id="StarzEncoreClassic.us@East">STARZ ENCORE Classic</channel>
+  <channel site="directv.com" site_id="300563d0-a917-4813-be4e-1a800bd5331d" lang="en" xmltv_id="DiscoveryFamily.us@SD">Discovery Family</channel>
+  <channel site="directv.com" site_id="9e503771-1090-4748-8b67-b852c88103a1" lang="en" xmltv_id="IFC.us@East">IFC</channel>
+  <channel site="directv.com" site_id="7d83b2a7-c1d8-4052-82ea-5624a19667d9" lang="en" xmltv_id="Syfy.us@East">Syfy</channel>
+  <channel site="directv.com" site_id="8c6223d2-9bf7-4449-8ee6-a9f1cc2cc880" lang="en" xmltv_id="NFLNetwork.us@SD">NFL Network</channel>
+  <channel site="directv.com" site_id="dd2088cf-9555-45bc-914b-5ed4d4c7bb88" lang="en" xmltv_id="BigTenNetwork.us@SD">Big Ten Network</channel>
+  <channel site="directv.com" site_id="9c05f5fd-529d-4e3a-8683-33003c243914" lang="en" xmltv_id="NationalGeographicWild.us@East">National Geographic Wild</channel>
+  <channel site="directv.com" site_id="544994e6-90f7-4d23-a475-7261ef9e0f03" lang="en" xmltv_id="CartoonNetwork.us@East">Cartoon Network</channel>
+  <channel site="directv.com" site_id="c424f16f-aadd-414f-a9ba-c40e6a634977" lang="en" xmltv_id="DisneyXD.us@East">Disney XD</channel>
+  <channel site="directv.com" site_id="b8ce8d20-0304-4c27-b6aa-2074fa4cfbb8" lang="en" xmltv_id="ShowtimeExtreme.us@East">SHOWTIME EXTREME</channel>
+  <channel site="directv.com" site_id="4faa526d-e733-4bcc-9be5-d405f799c7fe" lang="en" xmltv_id="HBO.us@East">HBO</channel>
+  <channel site="directv.com" site_id="cd1d9255-2292-45eb-9700-bb6b338e8649" lang="en" xmltv_id="AE.us@East">A&amp;E</channel>
+  <channel site="directv.com" site_id="38fa4074-8901-45d1-be15-2fcaf7e54f24" lang="en" xmltv_id="BBCNews.uk@NorthAmerica">BBC News</channel>
+  <channel site="directv.com" site_id="ed5ec2b7-b51a-4bf0-92b0-965232c6c5e0" lang="en" xmltv_id="Oxygen.us@East">Oxygen</channel>
+  <channel site="directv.com" site_id="d52ff6be-47ed-488b-bcf2-d483245671b0" lang="en" xmltv_id="FX.us@East">FX</channel>
+  <channel site="directv.com" site_id="2c66bc77-c723-46fb-a602-50730b111b39" lang="en" xmltv_id="ESPN.us@SD">ESPN</channel>
+  <channel site="directv.com" site_id="3914ef4b-2eb7-48f5-99fb-8216ee8e37ad" lang="en" xmltv_id="Nickelodeon.us@East">Nickelodeon</channel>
+  <channel site="directv.com" site_id="4cec7218-4a47-45b9-9f4a-64c050dd9479" lang="en" xmltv_id="Freeform.us@East">Freeform</channel>
+  <channel site="directv.com" site_id="7eedc616-4a44-41c5-a42a-1270266bb9c4" lang="en" xmltv_id="ESPNews.us@SD">ESPN News</channel>
+  <channel site="directv.com" site_id="d920e05c-e03f-449c-962a-a16bea9fb5a3" lang="en" xmltv_id="TeenNick.us@East">TeenNick</channel>
+  <channel site="directv.com" site_id="a159f96b-b98b-4772-af97-dff13b11a0d2" lang="en" xmltv_id="StarzKidsFamily.us@East">STARZ Kids &amp; Family</channel>
+  <channel site="directv.com" site_id="703c22aa-7be9-43b4-a3fb-d828479bc421" lang="en" xmltv_id="HBOComedy.us@East">HBO Comedy</channel>
+  <channel site="directv.com" site_id="84df7371-69e0-49be-a058-bf2f6e8bac84" lang="en" xmltv_id="FoxBusinessNetwork.us@SD">Fox Business Network</channel>
+  <channel site="directv.com" site_id="c7296581-8b43-4e1f-bbd6-484c5e1713a6" lang="en" xmltv_id="MLBNetwork.us@SD">MLB Network</channel>
+  <channel site="directv.com" site_id="617c60e0-eee2-4788-9865-3851ec6570db" lang="en" xmltv_id="DestinationAmerica.us@SD">Destination America</channel>
+  <channel site="directv.com" site_id="8f79eb33-17b6-4c95-a687-f9823230e6d5" lang="en" xmltv_id="MGMPlus.us@East">MGM+</channel>
+  <channel site="directv.com" site_id="96d103cb-6037-4c2d-a4c0-821d1992b3d7" lang="en" xmltv_id="CNBC.us@SD">CNBC</channel>
+  <channel site="directv.com" site_id="237c0fe0-d6db-4084-81f2-56c44ca019aa" lang="en" xmltv_id="truTV.us@East">truTV</channel>
+  <channel site="directv.com" site_id="f141d0e0-d2ae-4a99-8a95-1d01b4ba4f0c" lang="en" xmltv_id="GreatAmericanFamily.us@SD">Great American Family</channel>
+  <channel site="directv.com" site_id="92f13716-7093-49a7-8f6a-335f0b30e9e4" lang="en" xmltv_id="StarzEncore.us@East">STARZ ENCORE</channel>
+  <channel site="directv.com" site_id="bfc46e01-73b9-4571-8357-f8298d2b2ced" lang="en" xmltv_id="FoxSports2.us@HD">FOX Sports 2</channel>
+  <channel site="directv.com" site_id="60a7043a-e7f9-4c08-9b6d-87dba36ff3e4" lang="en" xmltv_id="Reelz.us@SD">Reelz</channel>
+  <channel site="directv.com" site_id="0e89f29b-17a7-4e9e-8edd-bbe2de49cb56" lang="en" xmltv_id="StarzEncoreSuspense.us@East">STARZ ENCORE Suspense</channel>
+  <channel site="directv.com" site_id="f25513f5-3685-40aa-a172-c07265006b5b" lang="en" xmltv_id="StarzEncoreFamily.us@East">STARZ ENCORE Family</channel>
+  <channel site="directv.com" site_id="6e0e284f-e971-414e-8cbe-bb813257ed58" lang="en" xmltv_id="StarzInBlack.us@East">STARZ InBlack</channel>
+  <channel site="directv.com" site_id="81eb963b-d26c-4a45-a525-1bdcd7655dda" lang="en" xmltv_id="Telemundo.us@East">Telemundo</channel>
+  <channel site="directv.com" site_id="dcb531c5-fe52-426f-a160-f03068225351" lang="en" xmltv_id="CMT.us@East">CMT</channel>
+  <channel site="directv.com" site_id="1538b39f-3303-44d0-a98f-dbfb77ce13df" lang="en" xmltv_id="E.us@East">E!</channel>
+  <channel site="directv.com" site_id="5a24a595-c58b-4144-9a95-928f1c648d91" lang="en" xmltv_id="ESPN2.us@SD">ESPN2</channel>
+  <channel site="directv.com" site_id="29f35d32-a695-40de-9fbb-56d5c0204822" lang="en" xmltv_id="FanDuelTV.us@SD">FanDuel TV</channel>
+  <channel site="directv.com" site_id="1303fc1c-3394-4985-9bea-efa21366241a" lang="en" xmltv_id="MagnoliaNetwork.us@East">MAGNOLIA Network</channel>
+  <channel site="directv.com" site_id="e6daa895-a3e0-4584-bcf5-a639ef703013" lang="en" xmltv_id="BBCAmerica.us@East">BBC America</channel>
+  <channel site="directv.com" site_id="91afef58-5b68-4a58-aa3e-e3383521621b" lang="en" xmltv_id="MTV.us@East">MTV</channel>
+  <channel site="directv.com" site_id="cb4259f1-c227-41e7-8542-1d08a47cf49d" lang="en" xmltv_id="HallmarkChannel.us@East">Hallmark Channel</channel>
+  <channel site="directv.com" site_id="bf3ed883-db9f-40d0-afaa-77ca71911e24" lang="en" xmltv_id="ActionMax.us@East">ActionMax</channel>
+  <channel site="directv.com" site_id="8e30858c-4f59-4e13-b297-091bafa7f91f" lang="en" xmltv_id="Showtime.us@East">Paramount+ with Showtime</channel>
+  <channel site="directv.com" site_id="d391259d-6f0f-4f00-85a3-cc91b13ac9b5" lang="en" xmltv_id="HLN.us@SD">HLN</channel>
+  <channel site="directv.com" site_id="4128313f-fce9-474d-b5fe-c709c4e1e07d" lang="en" xmltv_id="ShowtimeNext.us@East">SHOWTIME NEXT</channel>
+  <channel site="directv.com" site_id="d7ef9aa1-c645-4829-868d-0c2de357e8dc" lang="en" xmltv_id="ACCNetwork.us@SD">ACC Network</channel>
+  <channel site="directv.com" site_id="cebcc32e-32d6-495d-989b-99f1062b1624" lang="en" xmltv_id="TennisChannel.us@SD">Tennis Channel</channel>
+  <channel site="directv.com" site_id="ae82036e-3af0-4f54-8a86-bb9c433ba8f4" lang="en" xmltv_id="TCM.us@East">Turner Classic Movies</channel>
+  <channel site="directv.com" site_id="bbb883d9-cec7-45c3-943e-6e22dad6e181" lang="en" xmltv_id="Showtime2.us@East">SHOWTIME 2</channel>
+  <channel site="directv.com" site_id="02001ea9-bd8a-4185-b05d-82ea8fdc42d6" lang="en" xmltv_id="WeTV.us@East">WE tv</channel>
+  <channel site="directv.com" site_id="d2fa44ae-2225-45f7-bad8-25dce913ecf4" lang="en" xmltv_id="DisneyChannel.us@East">Disney Channel</channel>
+  <channel site="directv.com" site_id="7a69165d-3a82-4674-9103-b2b30962e10e" lang="en" xmltv_id="AnimalPlanet.us@East">Animal Planet</channel>
+  <channel site="directv.com" site_id="ed015ad5-de85-4784-802e-79e812e5d5b4" lang="en" xmltv_id="FXX.us@East">FXX</channel>
+  <channel site="directv.com" site_id="5bc45a0d-29b8-4cdc-a0b2-c694a29c51f2" lang="en" xmltv_id="Science.us@East">Science Channel</channel>
+  <channel site="directv.com" site_id="d9507af3-62d5-4f24-b733-7fef236d6c59" lang="en" xmltv_id="GameShowNetwork.us@East">Game Show Network</channel>
+  <channel site="directv.com" site_id="128de99f-f5e8-4eda-8c34-989e743b8c09" lang="en" xmltv_id="Lifetime.us@East">Lifetime</channel>
+  <channel site="directv.com" site_id="09460ae7-c7de-4587-b0a9-f95d741cafe2" lang="en" xmltv_id="FYI.us@East">FYI</channel>
+  <channel site="directv.com" site_id="520ba247-660d-481d-97e5-b231d3256723" lang="en" xmltv_id="Pop.us@East">Pop Network</channel>
+  <channel site="directv.com" site_id="41a3b6f2-8fbd-416d-9c61-b150d4006711" lang="en" xmltv_id="Nicktoons.us@East">Nicktoons</channel>
+  <channel site="directv.com" site_id="811a9bcb-279f-4362-8a9b-2845fe3eb636" lang="en" xmltv_id="MGMPlusMarquee.us@SD">MGM+ Marquee HD</channel>
+  <channel site="directv.com" site_id="a8a891ae-7b6c-4195-9863-fc261d5a0d77" lang="en" xmltv_id="BETHer.us@East">BET Her</channel>
+  <channel site="directv.com" site_id="810fc6fc-3c81-4537-ab56-facfe8980dd6" lang="en" xmltv_id="TravelChannel.us@East">Travel Channel</channel>
+  <channel site="directv.com" site_id="cc8b6744-9ba8-4a89-a90a-d4f6dc09a232" lang="en" xmltv_id="VH1.us@East">VH1</channel>
+  <channel site="directv.com" site_id="8c29ea39-968a-491b-8ca1-8caa98b619d4" lang="en" xmltv_id="Flix.us@East">Flix</channel>
+  <channel site="directv.com" site_id="6d38dc98-d69c-4449-8de3-f4c5a4216a93" lang="en" xmltv_id="TBS.us@East">TBS</channel>
+  <channel site="directv.com" site_id="772f7eca-a5ff-4072-b3d8-6a082f4586fd" lang="en" xmltv_id="FoxNewsChannel.us@SD">Fox News</channel>
+  <channel site="directv.com" site_id="a26e1629-c5c5-4bd1-a44d-a911bde51139" lang="en" xmltv_id="SundanceTV.us@East">Sundance TV</channel>
+  <channel site="directv.com" site_id="b7dd0c3c-d22b-4a6b-b360-dcaf56deab7f" lang="en" xmltv_id="SmithsonianChannel.us@East">Smithsonian Channel</channel>
+  <channel site="directv.com" site_id="01a62748-de51-4c3d-b4ad-1167e6983492" lang="en" xmltv_id="VICETV.us@SD">VICE TV</channel>
+  <channel site="directv.com" site_id="47cdf02d-0661-4250-9b8e-c11b8902e1cb" lang="en" xmltv_id="NationalGeographic.us@East">National Geographic</channel>
+  <channel site="directv.com" site_id="245d3ba9-2d23-4999-b31f-b91ad0760d2b" lang="en" xmltv_id="HBO2.us@East">HBO 2</channel>
+  <channel site="directv.com" site_id="a0c52f45-a7c5-41ce-ab29-47e73f222a1b" lang="en" xmltv_id="OutdoorChannel.us@SD">Outdoor</channel>
+  <channel site="directv.com" site_id="c7cca5a8-98ee-44bb-9af6-91aa79e37652" lang="en" xmltv_id="StarzComedy.us@East">STARZ Comedy</channel>
+  <channel site="directv.com" site_id="000a4fef-16ba-4a86-8a45-ca4ac4d30684" lang="en" xmltv_id="CrimePlusInvestigation.us@SD">Crime &amp; Investigation Network</channel>
+  <channel site="directv.com" site_id="463bedb2-ce78-4c4e-9c3b-9b13fdee54cd" lang="en" xmltv_id="ShowtimeShowcase.us@East">SHOWTIME SHOWCASE</channel>
+  <channel site="directv.com" site_id="935e3fe1-7db2-4757-9cd3-17250f1b01c9" lang="en" xmltv_id="DiscoveryChannel.us@East">Discovery Channel</channel>
+  <channel site="directv.com" site_id="f740634f-0413-4404-bc74-f38b2cf73836" lang="en" xmltv_id="HGTV.us@East">HGTV</channel>
+  <channel site="directv.com" site_id="00fe3c8a-dade-497c-ba7a-67b32bcddbfa" lang="en" xmltv_id="USANetwork.us@East">USA Network</channel>
+  <channel site="directv.com" site_id="37a0a48a-3ca8-465f-8c4e-cbce36dd0ff3" lang="en" xmltv_id="TLC.us@East">TLC</channel>
+  <channel site="directv.com" site_id="198f2a0b-7546-4986-8444-fb1a8b029e82" lang="en" xmltv_id="GolfChannel.us@SD">Golf Channel</channel>
+  <channel site="directv.com" site_id="bab6fd9e-72e5-4a8a-abca-99ecc45f1f6b" lang="en" xmltv_id="TVLand.us@East">TV Land</channel>
+  <channel site="directv.com" site_id="6f9320fa-1b8e-4319-9cb5-ca2ace386f55" lang="en" xmltv_id="StarzEncoreAction.us@East">STARZ ENCORE Action</channel>
+  <channel site="directv.com" site_id="17e01f38-d5e2-4d4b-89c6-5f36d76224cf" lang="en" xmltv_id="BET.us@East">BET</channel>
+  <channel site="directv.com" site_id="6bb55705-16e0-416a-bdde-8617d4f91bc6" lang="en" xmltv_id="CSPAN.us@SD">C-SPAN</channel>
+  <channel site="directv.com" site_id="9bbe980e-451e-42f1-8ffa-c12f7f4ddabe" lang="en" xmltv_id="NickJr.us@East">Nick Jr.</channel>
+  <channel site="directv.com" site_id="46ffcf64-998d-4037-8741-5ed260b08303" lang="en" xmltv_id="History.us@East">History</channel>
+  <channel site="directv.com" site_id="2954a159-3d15-46c5-863e-116de74b3763" lang="en" xmltv_id="HBOSignature.us@East">HBO Signature</channel>
+  <channel site="directv.com" site_id="78487d44-75e4-42a9-9a43-2c3ea9736d3e" lang="en" xmltv_id="StarzCinema.us@East">STARZ Cinema</channel>
+  <channel site="directv.com" site_id="454a64a1-89a7-415b-a315-c3c3ac505198" lang="en" xmltv_id="FoxSports1.us@HD">FOX Sports 1</channel>
+  <channel site="directv.com" site_id="0a89b977-d5e0-419d-aa75-5af7ab193dab" lang="en" xmltv_id="SECNetwork.us@SD">SEC Network</channel>
+  <channel site="directv.com" site_id="8ee8d3ba-e481-47d7-9651-21b39b1ca140" lang="en" xmltv_id="FoodNetwork.us@East">Food Network</channel>
+  <channel site="directv.com" site_id="08501d13-3285-41a4-80f8-729d20cb0348" lang="en" xmltv_id="NHLNetwork.us@SD">NHL Network</channel>
+  <channel site="directv.com" site_id="9e23d3ae-2671-4f37-bae2-476220f2db6c" lang="en" xmltv_id="DisneyJunior.us@East">Disney Junior</channel>
+  <channel site="directv.com" site_id="0c8d3bdf-b53b-42d8-bbda-5c1f742e235b" lang="en" xmltv_id="LifetimeMovies.us@East">Lifetime Movie Network (LMN)</channel>
+  <channel site="directv.com" site_id="577da2f8-1c59-4297-8956-c24d30b1d967" lang="en" xmltv_id="Cinemax.us@East">Cinemax</channel>
+  <channel site="directv.com" site_id="9cc69dee-d1f4-4f2d-a646-657b2ddbc5f7" lang="en" xmltv_id="HBOZone.us@East">HBO Zone</channel>
+  <channel site="directv.com" site_id="ccd6fd6a-c746-44de-bbc2-05e31ecfd851" lang="en" xmltv_id="HallmarkFamily.us@SD">Hallmark Family</channel>
+  <channel site="directv.com" site_id="b1b5893b-9eac-4c60-995a-b8106412a718" lang="en" xmltv_id="Ovation.us@SD">Ovation</channel>
+  <channel site="directv.com" site_id="109f98f5-33b9-4fc0-b039-061672bd5917" lang="en" xmltv_id="StarzEdge.us@East">STARZ Edge</channel>
+  <channel site="directv.com" site_id="d31f04b3-4d19-443d-8c23-bf3c2233937d" lang="en" xmltv_id="ESPNU.us@SD">ESPNU</channel>
+  <channel site="directv.com" site_id="97c42c68-6aca-4e70-8368-381efcb10cbf" lang="en" xmltv_id="Fuse.us@East">Fuse HD</channel>
+  <channel site="directv.com" site_id="15d23b4b-a9df-4094-ba16-cebfca650cd1" lang="en" xmltv_id="TheMovieChannelXtra.us@East">The Movie Channel Xtra</channel>
+  <channel site="directv.com" site_id="ca68b631-34c4-4e31-a4b3-ef0b031eace7" lang="en" xmltv_id="TNT.us@East">TNT</channel>
+  <channel site="directv.com" site_id="4b1c3363-8495-4f3d-a319-b0a9e1ab0697" lang="en" xmltv_id="AMC.us@East">AMC</channel>
+  <channel site="directv.com" site_id="175bd340-10e5-49e4-ae44-c479e4784c38" lang="en" xmltv_id="IONTV.us@East">ION Television</channel>
+  <channel site="directv.com" site_id="c6dc4d77-8cc4-4de1-9b69-8b27577c49c2" lang="en" xmltv_id="CinemaxClassics.us@East">Cinemax Classics</channel>
+  <channel site="directv.com" site_id="bacabf02-88d4-489a-bd0a-a356730aeed0" lang="en" xmltv_id="CBSSportsNetworkUSA.us@SD">CBS Sports Network</channel>
+  <channel site="directv.com" site_id="ad07532c-0e59-4fd0-9536-7f858b223b53" lang="en" xmltv_id="NewsNation.us@SD">NewsNation</channel>
+  <channel site="directv.com" site_id="c56bfe8a-9078-4646-9b33-ba89e2efa9cb" lang="en" xmltv_id="HallmarkMoviesMysteries.us@East">Hallmark Mystery</channel>
+  <channel site="directv.com" site_id="14ec4f80-2045-4d80-8bf4-36a57123d642" lang="en" xmltv_id="Logo.us@East">LOGO</channel>
+  <channel site="directv.com" site_id="94e444e1-e188-46a0-b5d4-913a3945fa7a" lang="en" xmltv_id="MGMPlusHits.us@East">MGM+ Hits HD</channel>
+  <channel site="directv.com" site_id="2b37e536-052a-4969-b5c9-2bc1455d8c51" lang="en" xmltv_id="Starz.us@East">STARZ</channel>
+  <channel site="directv.com" site_id="f7c51034-f830-4d00-a55e-e79981af9edd" lang="en" xmltv_id="ParamountNetwork.us@East">Paramount Network</channel>
+  <channel site="directv.com" site_id="ed9bff75-8aad-433e-9b94-34d9f80aa777" lang="en" xmltv_id="CNN.us@SD">CNN</channel>
+  <channel site="directv.com" site_id="3aa82652-2a94-49db-a4a3-76d5f1c6d843" lang="en" xmltv_id="TheWeatherChannel.us@SD">The Weather Channel</channel>
+  <channel site="directv.com" site_id="5372d13d-fe7d-4b4f-b1e9-b28435f3a7c7" lang="en" xmltv_id="DiscoveryLife.us@SD">Discovery Life</channel>
+  <channel site="directv.com" site_id="d7088b74-3db2-4672-825e-6c7cb8ff41ec" lang="en" xmltv_id="FXMovieChannel.us@SD">FX Movie</channel>
+  <channel site="directv.com" site_id="abe265fc-942d-4f2c-b03d-39eb96f02a4a" lang="en" xmltv_id="TheMovieChannel.us@East">The Movie Channel</channel>
+  <channel site="directv.com" site_id="a7ddef69-0fc3-456a-8516-6803a3fd8910" lang="en" xmltv_id="CinemaxHits.us@East">Cinemax Hits</channel>
+  <channel site="directv.com" site_id="a1cc44bc-a1d3-4cfc-9561-f79244ddd509" lang="en" xmltv_id="AmericanHeroesChannel.us@SD">American Heroes</channel>
+  <channel site="directv.com" site_id="e868d507-c1c5-4a98-8251-9638991a692d" lang="en" xmltv_id="BloombergTV.us@US">Bloomberg TV</channel>
+  <channel site="directv.com" site_id="efabe7f5-d961-4434-b4a6-339d13b7c4e9" lang="en" xmltv_id="Boomerang.us@SD">Boomerang</channel>
+  <channel site="directv.com" site_id="8f4b91e5-a872-4caa-80c2-b817cf80f69d" lang="en" xmltv_id="ShoxBet.us@East">SHOxBET</channel>
+  <channel site="directv.com" site_id="0ec985b3-ff79-4bca-8a07-09a164888201" lang="en" xmltv_id="HBO.us@West">HBO West</channel>
+  <channel site="directv.com" site_id="09bc1016-83a8-47f8-8e80-1d21f136fdaa" lang="en" xmltv_id="HBOLatino.us@East">HBO Latino</channel>
+  <channel site="directv.com" site_id="2b7762fc-4740-49fd-be4e-c144528d9b1b" lang="en" xmltv_id="Cinemax.us@West">Cinemax West</channel>
+  <channel site="directv.com" site_id="1c4e1fec-a588-42e2-b068-e04ad332824c" lang="en" xmltv_id="Showtime.us@West">Paramount+ with Showtime West</channel>
+  <channel site="directv.com" site_id="17b336f5-9ead-4b76-8526-54bc8688e6e9" lang="en" xmltv_id="Starz.us@West">STARZ West</channel>
+  <channel site="directv.com" site_id="3db92850-0314-4bd9-a517-7af91523d3ea" lang="en" xmltv_id="StarzEncore.us@West">STARZ Encore West</channel>
+  <channel site="directv.com" site_id="689ce7db-1803-4433-947c-943c3241b518" lang="en" xmltv_id="StarzEncoreEspanol.us@East">STARZ Encore Español</channel>
+  <channel site="directv.com" site_id="8995127b-a5ba-469e-926a-4a2d8a6ce3cf" lang="en" xmltv_id="TheMovieChannel.us@West">The Movie Channel West</channel>
+  <channel site="directv.com" site_id="e0811c53-5460-4731-a8dd-1e3e3543a4c1" lang="en" xmltv_id="DisneyChannel.us@West">Disney Channel West</channel>
+  <channel site="directv.com" site_id="63c40d47-aab6-4ba9-b1ad-de7a646e4ce9" lang="en" xmltv_id="Nickelodeon.us@West">Nickelodeon West</channel>
+  <channel site="directv.com" site_id="2c8f5f1d-ca3e-44a3-80ee-a30bf8060aa2" lang="en" xmltv_id="CartoonNetwork.us@West">Cartoon Network West</channel>
+  <channel site="directv.com" site_id="fb089f4f-0b1a-481c-adb1-d624884f51f2" lang="en" xmltv_id="TNT.us@West">TNT West</channel>
+  <channel site="directv.com" site_id="385801f7-606a-457d-8116-e1a73cf77484" lang="en" xmltv_id="TBS.us@West">TBS West</channel>
+  <channel site="directv.com" site_id="6aec9a4e-7824-4869-b75f-fb1c648d207e" lang="en" xmltv_id="ComedyCentral.us@West">Comedy Central West</channel>
+  <channel site="directv.com" site_id="e3190daa-5f8a-41e8-b8ff-0d9eae7bb347" lang="en" xmltv_id="MTV.us@West">MTV West</channel>
+  <channel site="directv.com" site_id="4acb50cc-b347-45c1-941c-50d65fb25271" lang="en" xmltv_id="BET.us@West">BET West</channel>
+  <channel site="directv.com" site_id="535fb7d4-b50b-42b0-a465-96b1d7b06799" lang="en" xmltv_id="OWN.us@West">OWN West</channel>
+  <channel site="directv.com" site_id="2ec64545-91c5-4f3a-9934-d9633962fe3b" lang="en" xmltv_id="ESPNDeportes.us@SD">ESPN Deportes</channel>
+  <channel site="directv.com" site_id="45c68715-9c20-4897-9235-8ec996d2af97" lang="en" xmltv_id="FoxDeportes.us@SD">FOX Deportes</channel>
+  <channel site="directv.com" site_id="dea4e7c2-bf52-40d8-8918-ba137e608f6d" lang="en" xmltv_id="FoxSoccerPlus.us@SD">FOX Soccer Plus</channel>
+  <channel site="directv.com" site_id="1f16d48c-530d-446f-a759-2d7c7a8a527a" lang="en" xmltv_id="NFLRedZone.us@SD">NFL RedZone</channel>
+  <channel site="directv.com" site_id="47c10a14-e199-4bdf-82ef-78deb343d8d8" lang="en" xmltv_id="MLBStrikeZone.us@SD">MLB Strike Zone</channel>
+  <channel site="directv.com" site_id="07451ee9-2ed8-428f-bec1-12b35bed6ccc" lang="en" xmltv_id="NHLNetworkAlternate.us@SD">NHL Network Alternate</channel>
+  <channel site="directv.com" site_id="2ad8b4d0-8c6f-4360-84e5-79f5f1874aee" lang="en" xmltv_id="TennisChannel.us@Plus2">Tennis Channel 2</channel>
+  <channel site="directv.com" site_id="be076527-86af-4537-a165-56839e0eea0b" lang="en" xmltv_id="beINSPORTSXTRA.us@SD">beIN SPORTS XTRA</channel>
+  <channel site="directv.com" site_id="90a0ccfd-61b9-4904-999a-c97a9befe3cc" lang="en" xmltv_id="Willow.us@SD">Willow</channel>
+  <channel site="directv.com" site_id="28cb5863-af10-473d-9625-fb6fd2206fe6" lang="en" xmltv_id="SportsGrid.us@SD">SportsGrid</channel>
+  <channel site="directv.com" site_id="d21c2609-c765-4efd-a9d3-d739d4a42289" lang="en" xmltv_id="Stadium.us@SD">Stadium</channel>
+  <channel site="directv.com" site_id="ea4a382a-356e-4693-9a4d-36782f1f2713" lang="en" xmltv_id="FightNetwork.us@SD">Fight Network</channel>
+  <channel site="directv.com" site_id="d1351812-e633-4da7-8fbf-972d52d869b5" lang="en" xmltv_id="Speedvision.us@SD">Speedvision</channel>
+  <channel site="directv.com" site_id="21e41317-1a4e-4302-b43e-b916fa1e7534" lang="en" xmltv_id="RACERNetwork.us@SD">RACER Network</channel>
+  <channel site="directv.com" site_id="35c1ba7e-1007-4171-a7a1-a04912e8149f" lang="en" xmltv_id="SportsmanChannel.us@SD">Sportsman Channel</channel>
+  <channel site="directv.com" site_id="8a176c5d-4164-4ccc-992b-072d6c8eb1fb" lang="en" xmltv_id="PursuitChannel.us@SD">Pursuit Channel</channel>
+  <channel site="directv.com" site_id="8f4c4f53-92ad-4430-9d67-fe21808384af" lang="en" xmltv_id="CowboyChannel.us@SD">Cowboy Channel</channel>
+  <channel site="directv.com" site_id="33b33049-4d09-4ad9-8c25-b1862f8a7600" lang="en" xmltv_id="RFDtv.us@SD">RFD-TV</channel>
+  <channel site="directv.com" site_id="bcf92b51-1468-4e05-ba16-cd2b17a6194b" lang="en" xmltv_id="NextLevelSports.us@SD">Next Level Sports</channel>
+  <channel site="directv.com" site_id="d1a19b75-96ab-4546-8cf5-82abe21c553c" lang="en" xmltv_id="DraftKingsNetwork.us@SD">DraftKings Network</channel>
+  <channel site="directv.com" site_id="01aead45-ac59-49b6-9ee0-a513c60e373f" lang="en" xmltv_id="PlayersTV.us@SD">Players TV</channel>
+  <channel site="directv.com" site_id="d351ef21-b01e-434f-acec-712e62b6d093" lang="en" xmltv_id="PickleballTV.us@SD">Pickleball TV</channel>
+  <channel site="directv.com" site_id="f90768ab-a273-4808-9460-30818f1839f9" lang="en" xmltv_id="SwerveCombat.us@SD">Swerve Combat</channel>
+  <channel site="directv.com" site_id="2845f7ff-fdd9-4de7-80e2-884c39e7d7f3" lang="en" xmltv_id="IMPACTTV.us@SD">IMPACT TV</channel>
+  <channel site="directv.com" site_id="3d550255-c27b-4d12-b681-343bcbaa7fe5" lang="en" xmltv_id="PokerGO.us@SD">PokerGO</channel>
+  <channel site="directv.com" site_id="e6dd5b81-803d-4602-b8c9-90bb65a6f0af" lang="en" xmltv_id="BilliardTV.us@SD">Billiard TV</channel>
+  <channel site="directv.com" site_id="d8e10041-feec-44fa-983f-dd8ae07323fe" lang="en" xmltv_id="RacingAmerica.us@SD">Racing America</channel>
+  <channel site="directv.com" site_id="b9a635df-c9a1-459a-b714-a6ca56d137a3" lang="en" xmltv_id="NBCSportsNow.us@SD">NBC Sports Now</channel>
+  <channel site="directv.com" site_id="bcb689af-ff7b-48fa-bd72-3cadd3c89ad8" lang="en" xmltv_id="Big12.us@SD">Big 12</channel>
+  <channel site="directv.com" site_id="8f5ed95b-f56d-4fa6-a231-4823486a971b" lang="en" xmltv_id="ACCDigitalNetwork.us@SD">ACC Digital Network</channel>
+  <channel site="directv.com" site_id="27133a31-573d-4d7b-bb3c-fcf2d7e46360" lang="en" xmltv_id="GolfPass.us@SD">GolfPass</channel>
+  <channel site="directv.com" site_id="c62eb2bb-9bf9-4a14-a7c6-488c000257ff" lang="en" xmltv_id="BigTenNetworkOverflow2.us@SD">Big Ten Network Overflow 2</channel>
+  <channel site="directv.com" site_id="31586baa-0f1e-482a-a6e6-b055cf02c106" lang="en" xmltv_id="BigTenNetworkOverflow3.us@SD">Big Ten Network Overflow 3</channel>
+  <channel site="directv.com" site_id="622d354a-dd46-4cb5-904d-f5d81bb4f2bc" lang="en" xmltv_id="BigTenNetworkOverflow4.us@SD">Big Ten Network Overflow 4</channel>
+  <channel site="directv.com" site_id="3a81415c-9855-4c7d-866f-5852a636e8d5" lang="en" xmltv_id="ESPNPlus1.us@SD">ESPN+ 1</channel>
+  <channel site="directv.com" site_id="20be2ce7-2069-47a6-9965-e45e302e142e" lang="en" xmltv_id="ESPNPlus2.us@SD">ESPN+ 2</channel>
+  <channel site="directv.com" site_id="ae8449d2-f57d-436a-936d-414a232dbf5a" lang="en" xmltv_id="ESPNPlus3.us@SD">ESPN+ 3</channel>
+  <channel site="directv.com" site_id="2a52c1df-ee7e-4525-a7a8-05eb32f748b6" lang="en" xmltv_id="ESPNPlus4.us@SD">ESPN+ 4</channel>
+  <channel site="directv.com" site_id="e81e1c93-a8c5-4f40-8193-7795ab6a5cbb" lang="en" xmltv_id="ESPNPlus5.us@SD">ESPN+ 5</channel>
+  <channel site="directv.com" site_id="3cc8d07b-8366-4c4a-8839-3940e7bcafaf" lang="en" xmltv_id="ESPNPlus6.us@SD">ESPN+ 6</channel>
+  <channel site="directv.com" site_id="9327d69a-3362-49b4-b131-9aa12fe541f6" lang="en" xmltv_id="ESPNPlus7.us@SD">ESPN+ 7</channel>
+  <channel site="directv.com" site_id="51f982aa-155c-40ca-a9b2-d8b8fa1d6bca" lang="en" xmltv_id="YESNetwork.us@SD">YES Network</channel>
+  <channel site="directv.com" site_id="78673916-6fd6-45cd-b5f2-fdad66eb8288" lang="en" xmltv_id="SNY.us@SD">SportsNet New York (SNY)</channel>
+  <channel site="directv.com" site_id="be2fe9b9-6477-4971-aec7-70c0f5370952" lang="en" xmltv_id="MSG.us@SD">MSG Network</channel>
+  <channel site="directv.com" site_id="2640bccd-4920-433e-be0e-a4e013a56248" lang="en" xmltv_id="MSGSportsnet.us@SD">MSG Sportsnet</channel>
+  <channel site="directv.com" site_id="b483a61d-4b7a-48ba-8446-d0729df61697" lang="en" xmltv_id="NESN.us@SD">NESN</channel>
+  <channel site="directv.com" site_id="5900f38f-1973-4a53-9168-980fa39474ab" lang="en" xmltv_id="NESNPlus.us@SD">NESN+</channel>
+  <channel site="directv.com" site_id="0a0b9eee-e635-4d0c-a901-4b9d20cc3f14" lang="en" xmltv_id="NBCSportsBoston.us@SD">NBC Sports Boston</channel>
+  <channel site="directv.com" site_id="d81e8266-2da9-45c2-a40f-13bd27742daa" lang="en" xmltv_id="NBCSportsBayArea.us@SD">NBC Sports Bay Area</channel>
+  <channel site="directv.com" site_id="14a95a61-2e2e-4081-9d3c-940ca78b7766" lang="en" xmltv_id="NBCSportsCalifornia.us@SD">NBC Sports California</channel>
+  <channel site="directv.com" site_id="6a1a59a4-a7c2-4d19-9284-02d62b6e2776" lang="en" xmltv_id="ChicagoSportsNetwork.us@SD">Chicago Sports Network</channel>
+  <channel site="directv.com" site_id="de0be721-1adc-4b48-b27b-807865641810" lang="en" xmltv_id="MarqueeSportsNetwork.us@SD">Marquee Sports Network</channel>
+  <channel site="directv.com" site_id="505c4489-465a-4c7b-8436-255ae534a80a" lang="en" xmltv_id="SpaceCityHomeNetwork.us@SD">Space City Home Network</channel>
+  <channel site="directv.com" site_id="8daed9b5-1b79-4654-b395-d6be84e12ff4" lang="en" xmltv_id="SpectrumSportsNet.us@SD">Spectrum SportsNet</channel>
+  <channel site="directv.com" site_id="dcbda44e-b993-495f-b28d-5f9a1dddcb34" lang="en" xmltv_id="SpectrumSportsNetLA.us@SD">Spectrum SportsNet LA</channel>
+  <channel site="directv.com" site_id="f7b1faf6-5a72-45f5-a8e6-c9f267b2a4c3" lang="en" xmltv_id="MASN.us@SD">MASN</channel>
+  <channel site="directv.com" site_id="fd7bb93b-6935-4eb7-bf9f-e7b7546f60b7" lang="en" xmltv_id="MASN2.us@SD">MASN2</channel>
+  <channel site="directv.com" site_id="2321d9f1-a28a-494d-b3bc-cd50a156299a" lang="en" xmltv_id="MonumentalSportsNetwork.us@SD">Monumental Sports Network</channel>
+  <channel site="directv.com" site_id="47d82811-c906-40dc-bafb-a3090ec7433b" lang="en" xmltv_id="AltitudeSports.us@SD">Altitude Sports</channel>
+  <channel site="directv.com" site_id="b40add45-90b2-4f4a-b75e-3adb8d2c09e5" lang="en" xmltv_id="SportsNetPittsburgh.us@SD">SportsNet Pittsburgh</channel>
+  <channel site="directv.com" site_id="91bb64ee-9d42-4c0b-b4a8-475f08b3b5e2" lang="en" xmltv_id="TexasRangers.us@SD">Texas Rangers</channel>
+  <channel site="directv.com" site_id="ac4489f7-ba81-450c-a58a-37125bdb2bab" lang="en" xmltv_id="FanDuelSportsNetworkCincinnati.us@SD">FanDuel Sports Network Cincinnati</channel>
+  <channel site="directv.com" site_id="2d65625a-e82e-4779-8af5-f587d25176e2" lang="en" xmltv_id="FanDuelSportsNetworkDetroit.us@SD">FanDuel Sports Network Detroit</channel>
+  <channel site="directv.com" site_id="49c576a8-2f09-408c-863e-4dfb38403b48" lang="en" xmltv_id="FanDuelSportsNetworkFlorida.us@SD">FanDuel Sports Network Florida</channel>
+  <channel site="directv.com" site_id="46c91959-a087-41ce-86d9-076509300da7" lang="en" xmltv_id="FanDuelSportsNetworkIndiana.us@SD">FanDuel Sports Network Indiana</channel>
+  <channel site="directv.com" site_id="a323b01c-8253-412f-a4f7-b9e24754fd5c" lang="en" xmltv_id="FanDuelSportsNetworkKansasCity.us@SD">FanDuel Sports Network Kansas City</channel>
+  <channel site="directv.com" site_id="701cde1a-a123-48ec-aabc-f2dac654c69f" lang="en" xmltv_id="FanDuelSportsNetworkMidwest.us@SD">FanDuel Sports Network Midwest</channel>
+  <channel site="directv.com" site_id="33bdaae8-a265-4cfc-9fdd-f4aad69cdc14" lang="en" xmltv_id="FanDuelSportsNetworkNorth.us@SD">FanDuel Sports Network North</channel>
+  <channel site="directv.com" site_id="5c8740f1-c238-4dd6-8426-261ff9975673" lang="en" xmltv_id="FanDuelSportsNetworkOhio.us@SD">FanDuel Sports Network Ohio</channel>
+  <channel site="directv.com" site_id="6b6b735e-1b94-44a8-a9fe-5b4c040bd815" lang="en" xmltv_id="FanDuelSportsNetworkOklahoma.us@SD">FanDuel Sports Network Oklahoma</channel>
+  <channel site="directv.com" site_id="23aea6b5-14d0-478f-84cd-a4628797c34d" lang="en" xmltv_id="FanDuelSportsNetworkSoCal.us@SD">FanDuel Sports Network SoCal</channel>
+  <channel site="directv.com" site_id="990b73eb-dd88-4596-b7b9-6fdd65e67a17" lang="en" xmltv_id="FanDuelSportsNetworkSouth.us@SD">FanDuel Sports Network South</channel>
+  <channel site="directv.com" site_id="b782b702-16b6-45d6-bfba-5f7bfb547cad" lang="en" xmltv_id="FanDuelSportsNetworkSoutheast.us@SD">FanDuel Sports Network Southeast</channel>
+  <channel site="directv.com" site_id="33e40a74-4f60-4496-95a5-863ed29fe282" lang="en" xmltv_id="FanDuelSportsNetworkSouthwest.us@SD">FanDuel Sports Network Southwest</channel>
+  <channel site="directv.com" site_id="db75789c-591a-48de-9b06-651fd4ba5b50" lang="en" xmltv_id="FanDuelSportsNetworkSun.us@SD">FanDuel Sports Network Sun</channel>
+  <channel site="directv.com" site_id="870d3551-2665-4c21-95fd-bfd86fb46816" lang="en" xmltv_id="FanDuelSportsNetworkWest.us@SD">FanDuel Sports Network West</channel>
+  <channel site="directv.com" site_id="69b8913d-314c-4611-9427-c67ae6d58561" lang="en" xmltv_id="FanDuelSportsNetworkWisconsin.us@SD">FanDuel Sports Network Wisconsin</channel>
+  <channel site="directv.com" site_id="721d9f3b-9737-498e-8537-323f96ef0551" lang="en" xmltv_id="MLBTeamDiamondbacks.us@SD">MLB Arizona Diamondbacks</channel>
+  <channel site="directv.com" site_id="80e3f07d-16dd-478a-b11c-6c3e5fe1c8ce" lang="en" xmltv_id="MLBTeamGuardians.us@SD">MLB Cleveland Guardians</channel>
+  <channel site="directv.com" site_id="3b6e4fbc-b525-4def-84f0-a48acbd811be" lang="en" xmltv_id="MLBTeamRockies.us@SD">MLB Colorado Rockies</channel>
+  <channel site="directv.com" site_id="bffb8d79-2618-4770-be49-45af8c91332f" lang="en" xmltv_id="MLBTeamTwins.us@SD">MLB Minnesota Twins</channel>
+  <channel site="directv.com" site_id="4ec4b0d8-4e8f-4466-a80e-485b20852614" lang="en" xmltv_id="MLBTeamPadres.us@SD">MLB San Diego Padres</channel>
+  <channel site="directv.com" site_id="e07fc535-1a24-41b2-a9e3-9676f8f03b64" lang="en" xmltv_id="NBABlazers.us@SD">NBA Blazers</channel>
+  <channel site="directv.com" site_id="a5dba334-ab91-4dd3-8418-1705a3a5d6dd" lang="en" xmltv_id="NBAMavs.us@SD">NBA Mavs</channel>
+  <channel site="directv.com" site_id="77845822-cf14-4eda-be95-ec822b1edd2f" lang="en" xmltv_id="NHLKraken.us@SD">NHL Kraken</channel>
+  <channel site="directv.com" site_id="ef6c96e0-8287-4976-9276-4e325095efc6" lang="en" xmltv_id="NHLLightning.us@SD">NHL Tampa Bay Lightning</channel>
+  <channel site="directv.com" site_id="f8cccfab-d96c-40b0-9687-afe703819e99" lang="en" xmltv_id="NewsmaxTV.us@SD">Newsmax TV</channel>
+  <channel site="directv.com" site_id="7f7c3e96-628e-43df-bb90-7307f3878140" lang="en" xmltv_id="CNNInternational.us@NorthAmerica">CNN International</channel>
+  <channel site="directv.com" site_id="a5c240be-3eea-4446-9aa9-7acfeb94d765" lang="en" xmltv_id="CNNenEspanol.us@SD">CNN en Español</channel>
+  <channel site="directv.com" site_id="3eb71a0d-48b1-459a-be81-c229062bb18c" lang="en" xmltv_id="FoxWeather.us@SD">FOX Weather</channel>
+  <channel site="directv.com" site_id="a368c1d1-d258-4e80-9448-b9ef3a8271c7" lang="en" xmltv_id="AccuWeather.us@SD">AccuWeather</channel>
+  <channel site="directv.com" site_id="95622e62-7b62-4eea-bf32-691abc764c77" lang="en" xmltv_id="CheddarNews.us@SD">Cheddar News</channel>
+  <channel site="directv.com" site_id="0efea3bb-d064-4de1-b4e0-9b374f028af5" lang="en" xmltv_id="ScrippsNews.us@SD">Scripps News</channel>
+  <channel site="directv.com" site_id="ba49e669-31ec-499c-9ede-3c766016226e" lang="en" xmltv_id="ABCNewsLive.us@SD">ABC News Live</channel>
+  <channel site="directv.com" site_id="13037afa-9397-4f2a-b015-069621319ced" lang="en" xmltv_id="NBCNewsNow.us@SD">NBC News Now</channel>
+  <channel site="directv.com" site_id="cbc01bc2-bd52-4380-8b7e-f991a03b65f1" lang="en" xmltv_id="CNBCWorld.us@SD">CNBC World</channel>
+  <channel site="directv.com" site_id="80c25768-273c-4298-a307-a6255e60cf7f" lang="en" xmltv_id="TheFirst.us@SD">The First</channel>
+  <channel site="directv.com" site_id="202c9e76-c1ca-40f0-ace1-89b626ae1ca2" lang="en" xmltv_id="CourtTV.us@SD">Court TV</channel>
+  <channel site="directv.com" site_id="6e4cfd3d-56dd-4463-8f48-9620c2e6ab5d" lang="en" xmltv_id="FOXSoul.us@SD">FOX Soul</channel>
+  <channel site="directv.com" site_id="46c15402-92e9-4aee-9b2d-e8512c33696a" lang="en" xmltv_id="PBSKids.us@East">PBS Kids</channel>
+  <channel site="directv.com" site_id="dc38a660-5e22-4813-8495-72b44dabedb2" lang="en" xmltv_id="BabyFirst.us@SD">BabyFirst</channel>
+  <channel site="directv.com" site_id="e68a9f77-7585-4b8a-a365-efffe5531d25" lang="en" xmltv_id="BabyTV.us@SD">BabyTV</channel>
+  <channel site="directv.com" site_id="13598f84-d7e2-4ecc-aba5-d3720db52ade" lang="en" xmltv_id="ZooMoo.us@SD">ZooMoo</channel>
+  <channel site="directv.com" site_id="5b4cf873-77d4-41e0-8641-6bd7c852399b" lang="en" xmltv_id="DiscoveryFamilia.us@SD">Discovery Familia</channel>
+  <channel site="directv.com" site_id="d4791ed5-5e7e-4596-bbe6-1884f80bf100" lang="en" xmltv_id="FamilyMovieClassics.us@SD">Family Movie Classics</channel>
+  <channel site="directv.com" site_id="44483b11-87ac-4da6-a420-538a462f45e0" lang="en" xmltv_id="AXSTV.us@SD">AXS TV</channel>
+  <channel site="directv.com" site_id="bb69566a-8bcb-46a4-badb-1e6705d4041b" lang="en" xmltv_id="HDNetMovies.us@SD">HDNet Movies</channel>
+  <channel site="directv.com" site_id="9fecfd4b-8efb-4466-90e4-dbb97388d621" lang="en" xmltv_id="INSP.us@SD">INSP</channel>
+  <channel site="directv.com" site_id="843f6a76-f055-46ad-9371-c70b15fd55c8" lang="en" xmltv_id="UPtv.us@SD">UPtv</channel>
+  <channel site="directv.com" site_id="181271ae-0aa6-4974-83e2-c80759427ae3" lang="en" xmltv_id="Aspire.us@SD">Aspire</channel>
+  <channel site="directv.com" site_id="d3349098-3608-45d6-8efb-24ebae2be28c" lang="en" xmltv_id="CleoTV.us@SD">Cleo TV</channel>
+  <channel site="directv.com" site_id="8c312c97-15af-45d1-b754-9770c854f177" lang="en" xmltv_id="TVOne.us@SD">TV One</channel>
+  <channel site="directv.com" site_id="8fff1531-0549-4bf4-8bd0-8e52ce8545e3" lang="en" xmltv_id="Revolt.us@SD">Revolt</channel>
+  <channel site="directv.com" site_id="1e160544-00bc-4b3c-88df-455fb4af26e2" lang="en" xmltv_id="ElReyRebel.us@SD">El Rey Rebel</channel>
+  <channel site="directv.com" site_id="1d36c051-d7cd-42a5-8a79-5c9ceac2fca8" lang="en" xmltv_id="JusticeCentral.us@SD">Justice Central</channel>
+  <channel site="directv.com" site_id="038e34a5-d895-44cb-81da-f5d0b860fd06" lang="en" xmltv_id="MeTV.us@SD">MeTV</channel>
+  <channel site="directv.com" site_id="c919b444-d041-4a55-aeff-44e681878ae4" lang="en" xmltv_id="MeTVToons.us@SD">MeTV Toons</channel>
+  <channel site="directv.com" site_id="c725c691-7980-4353-8580-c261fb6900b8" lang="en" xmltv_id="CoziTV.us@SD">Cozi TV</channel>
+  <channel site="directv.com" site_id="82539a74-53de-49ba-bcb4-1a43775803f9" lang="en" xmltv_id="BounceTV.us@SD">Bounce TV</channel>
+  <channel site="directv.com" site_id="e70487a5-cc3f-479e-9271-882db3d66ae9" lang="en" xmltv_id="Grit.us@SD">Grit</channel>
+  <channel site="directv.com" site_id="d833c43a-5f3c-45a1-9c4d-2861c71da177" lang="en" xmltv_id="StartTV.us@SD">Start TV</channel>
+  <channel site="directv.com" site_id="6107dde2-4d9f-4c2e-9cb7-75e49ce72ea9" lang="en" xmltv_id="HeroesAndIcons.us@SD">Heroes &amp; Icons</channel>
+  <channel site="directv.com" site_id="848b354b-681b-482b-a86b-bd4368b7c84e" lang="en" xmltv_id="Buzzr.us@SD">Buzzr</channel>
+  <channel site="directv.com" site_id="927bdde6-1594-4fd6-9216-b62832020831" lang="en" xmltv_id="FETV.us@SD">FETV</channel>
+  <channel site="directv.com" site_id="da089b0b-d5bf-4aba-a0ae-9d79962ceb3f" lang="en" xmltv_id="Positiv.us@SD">Positiv</channel>
+  <channel site="directv.com" site_id="c546d353-7526-4d4d-9cf3-e7afefad7f44" lang="en" xmltv_id="theGrio.us@SD">theGrio</channel>
+  <channel site="directv.com" site_id="d1557f70-9718-4365-aca6-0fdc7b6c94c6" lang="en" xmltv_id="MTVClassic.us@SD">MTV Classic</channel>
+  <channel site="directv.com" site_id="40d3f0f0-6504-4d54-b5dd-3ba65f2bb4e1" lang="en" xmltv_id="MTVLive.us@SD">MTV Live</channel>
+  <channel site="directv.com" site_id="41d6d859-3dd5-406f-9fa3-1fa25de472c7" lang="en" xmltv_id="AMCPlus.us@SD">AMC+</channel>
+  <channel site="directv.com" site_id="ce82713c-0896-4d7a-a0f2-771ade24ec10" lang="en" xmltv_id="StoriesByAMC.us@SD">Stories by AMC</channel>
+  <channel site="directv.com" site_id="d4e0c914-4a66-4aa8-9c6b-26a6ba499dcf" lang="en" xmltv_id="GreatAmericanRomcoms.us@SD">Great American Romcoms</channel>
+  <channel site="directv.com" site_id="f6dbe792-f9fd-4cb7-a8f2-4e9cc342700e" lang="en" xmltv_id="TheDesignNetwork.us@SD">The Design Network</channel>
+  <channel site="directv.com" site_id="ca0a1649-7452-498b-a1c6-647938cc0e3d" lang="en" xmltv_id="Tastemade.us@SD">Tastemade</channel>
+  <channel site="directv.com" site_id="4bd216f2-8d04-416d-92ed-ed9c394a227c" lang="en" xmltv_id="RecipeTV.us@SD">Recipe TV</channel>
+  <channel site="directv.com" site_id="a8ed3781-bab6-4379-b811-5c4a8182c7b5" lang="en" xmltv_id="EarthX.us@SD">EarthX</channel>
+  <channel site="directv.com" site_id="3d9c81e7-7124-4de1-a978-a013a4d40947" lang="en" xmltv_id="MagellanTVWildest.us@SD">MagellanTV Wildest</channel>
+  <channel site="directv.com" site_id="22f9cdd5-fcae-4f86-af5e-ce4105209af6" lang="en" xmltv_id="LoveNature.us@SD">Love Nature</channel>
+  <channel site="directv.com" site_id="b67cde95-4ba4-4ada-b6c6-be81221957a3" lang="en" xmltv_id="Univision.us@West">Univision West</channel>
+  <channel site="directv.com" site_id="b6319342-0343-4b72-82bf-54239c87f363" lang="en" xmltv_id="Telemundo.us@West">Telemundo West</channel>
+  <channel site="directv.com" site_id="dad499f5-14e2-43f8-a98a-333022817223" lang="en" xmltv_id="UniMas.us@West">UniMás West</channel>
+  <channel site="directv.com" site_id="187cc33f-28cc-404d-b2ab-c2b317a982f0" lang="en" xmltv_id="Galavision.us@East">Galavisión East</channel>
+  <channel site="directv.com" site_id="b0453ac3-7a84-462d-8ef0-c1d66810b72c" lang="en" xmltv_id="NBCUniverso.us@East">Universo East</channel>
+  <channel site="directv.com" site_id="64d08230-b1b3-4261-b3ac-211a02f2d4e6" lang="en" xmltv_id="TUDN.us@SD">TUDN</channel>
+  <channel site="directv.com" site_id="f7ef160c-dbba-4d72-b426-a99bf20778ce" lang="en" xmltv_id="EstrellaTV.us@SD">Estrella TV</channel>
+  <channel site="directv.com" site_id="4120dd0a-1c5f-42ba-80c6-3fb269edb45e" lang="en" xmltv_id="Pasiones.us@SD">Pasiones</channel>
+  <channel site="directv.com" site_id="68468e32-5d35-4998-890f-481e574e243e" lang="en" xmltv_id="CineLatino.us@SD">Cine Latino</channel>
+  <channel site="directv.com" site_id="245dfb72-b8f8-42d8-b78e-ed03904821fb" lang="en" xmltv_id="DePelicula.us@SD">De Película</channel>
+  <channel site="directv.com" site_id="a89729e1-5207-4a33-9cdd-e4182b0ce1f4" lang="en" xmltv_id="DePeliculaClasico.us@SD">De Película Clásico</channel>
+  <channel site="directv.com" site_id="1d69d262-270e-410e-93f8-fc30f16dce87" lang="en" xmltv_id="DiscoveryenEspanol.us@SD">Discovery en Español</channel>
+  <channel site="directv.com" site_id="927e8333-b28c-4464-913f-9017fb9da939" lang="en" xmltv_id="HistoryenEspanol.us@SD">History en Español</channel>
+  <channel site="directv.com" site_id="efeb88ef-f6ff-4688-8604-5dcf3e3d005f" lang="en" xmltv_id="NatGeoMundo.us@SD">Nat Geo Mundo</channel>
+  <channel site="directv.com" site_id="6feed8e2-5530-440d-9ce7-314447b54f5f" lang="en" xmltv_id="HITN.us@SD">HITN</channel>
+  <channel site="directv.com" site_id="d3cb96a7-c699-4ddd-bd3b-e9d654704897" lang="en" xmltv_id="WAPAAmerica.us@SD">WAPA América</channel>
+  <channel site="directv.com" site_id="888e3a20-6838-46e6-a68d-fb33cafd4f33" lang="en" xmltv_id="MegaTV.us@SD">Mega TV</channel>
+  <channel site="directv.com" site_id="9deec11c-482b-4f94-b1dc-be9365a5f8a7" lang="en" xmltv_id="Vme.us@SD">Vme</channel>
+  <channel site="directv.com" site_id="68f91c91-2e0b-4eec-817b-fe362a6f9ede" lang="en" xmltv_id="CineMexicano.us@SD">Cine Mexicano</channel>
+  <channel site="directv.com" site_id="bd54e604-74c0-4b4a-99d6-29e533a3372b" lang="en" xmltv_id="CineEstelar.us@SD">Cine Estelar</channel>
+  <channel site="directv.com" site_id="a778edc5-9569-4db9-a1f8-bc10a93a5b0d" lang="en" xmltv_id="SonyCine.us@SD">Sony Cine</channel>
+  <channel site="directv.com" site_id="113ffc23-cef3-4ad3-85f3-7f741a1d337e" lang="en" xmltv_id="FOROtv.us@SD">FOROtv</channel>
+  <channel site="directv.com" site_id="74c41fde-6f1e-4920-8429-16d9d4fa259c" lang="en" xmltv_id="Tr3s.us@SD">Tr3s</channel>
+  <channel site="directv.com" site_id="83788be3-54b2-4e29-baf1-3b48a3b5f0e2" lang="en" xmltv_id="CentroamericaTV.us@SD">Centroamerica TV</channel>
+  <channel site="directv.com" site_id="f712dac3-1041-4564-908e-165ef9093b83" lang="en" xmltv_id="NuestraVision.us@SD">Nuestra Vision</channel>
+  <channel site="directv.com" site_id="63ba40e0-454c-4cbf-a485-cd7412cda1d5" lang="en" xmltv_id="SomosNovelas.us@SD">Somos Novelas</channel>
+  <channel site="directv.com" site_id="1bbdd13d-6561-4b64-b441-4b6023ded388" lang="en" xmltv_id="UnivisionTelenovelas.us@SD">Univision Telenovelas</channel>
+  <channel site="directv.com" site_id="8ecf03e0-a6a1-44a2-bcd8-f43e55588ddd" lang="en" xmltv_id="EstrellaNews.us@SD">Estrella News</channel>
+  <channel site="directv.com" site_id="5482a6ae-a603-47e3-a543-4ff86f6e0b0a" lang="en" xmltv_id="NuestraTele.us@SD">Nuestra Tele</channel>
+  <channel site="directv.com" site_id="aa91c124-7b85-4e0c-a2a2-ec6bd7e4cc14" lang="en" xmltv_id="MultimediosUSA.us@SD">Multimedios USA</channel>
+  <channel site="directv.com" site_id="fdb542e6-fbea-4c9d-875b-2252c1623023" lang="en" xmltv_id="CSPAN2.us@SD">C-SPAN 2</channel>
+  <channel site="directv.com" site_id="d2f0861d-1db9-4d78-8213-d6f5676689ab" lang="en" xmltv_id="TBN.us@SD">TBN</channel>
+  <channel site="directv.com" site_id="c26f8f09-66fb-452a-ab90-86e90a69d599" lang="en" xmltv_id="EWTN.us@SD">EWTN</channel>
+  <channel site="directv.com" site_id="5972cb2f-63d7-47fb-bec3-e1f956f15ceb" lang="en" xmltv_id="Daystar.us@SD">Daystar</channel>
+  <channel site="directv.com" site_id="4bfae50c-9f91-4613-8847-02181340006f" lang="en" xmltv_id="BYUtv.us@SD">BYUtv</channel>
+  <channel site="directv.com" site_id="dd9680df-bb6b-4499-8a05-5f95c586669b" lang="en" xmltv_id="SonLife.us@SD">SonLife</channel>
+  <channel site="directv.com" site_id="1c8226dd-f0c7-4b69-bbb4-142a6deff392" lang="en" xmltv_id="TCTNetwork.us@SD">TCT Network</channel>
+  <channel site="directv.com" site_id="c8173e6e-bf8f-492d-a992-c3b4baf8d799" lang="en" xmltv_id="HopeChannel.us@SD">Hope Channel</channel>
+  <channel site="directv.com" site_id="47d77232-55e0-44e5-bb00-f26d5b9e732c" lang="en" xmltv_id="JewishLifeTV.us@SD">Jewish Life TV</channel>
+  <channel site="directv.com" site_id="3c6bb192-dc04-48de-862b-71fb9e12cd1f" lang="en" xmltv_id="NRB.us@SD">NRB</channel>
+  <channel site="directv.com" site_id="54039c6f-c2b7-4a78-93d9-cef292f2e997" lang="en" xmltv_id="GodTV.us@SD">God TV</channel>
+  <channel site="directv.com" site_id="d9cfd282-ed6a-4c87-9e22-de51d14e9557" lang="en" xmltv_id="EWTNEspanol.us@SD">EWTN Español</channel>
+  <channel site="directv.com" site_id="5be62e9b-3bac-43a5-9115-85dd0dc929a4" lang="en" xmltv_id="DaystarEspanol.us@SD">Daystar Español</channel>
+  <channel site="directv.com" site_id="1043de21-ff86-4496-907c-ae5d31595923" lang="en" xmltv_id="Enlace.us@SD">Enlace</channel>
+  <channel site="directv.com" site_id="6aeb8ae6-2f8b-48fb-a746-2f963ea8e86d" lang="en" xmltv_id="FreeSpeechTV.us@SD">Free Speech TV</channel>
+  <channel site="directv.com" site_id="f6b8efa2-124b-4238-b42f-970d3a854dda" lang="en" xmltv_id="QVC.us@SD">QVC</channel>
+  <channel site="directv.com" site_id="d1d47246-2807-4675-b3ce-ed179689fec5" lang="en" xmltv_id="QVC2.us@SD">QVC2</channel>
+  <channel site="directv.com" site_id="cdc92164-5416-44a1-a03a-3dc5713c0cd0" lang="en" xmltv_id="QVC3.us@SD">QVC3</channel>
+  <channel site="directv.com" site_id="b4163eb0-abb6-4753-b830-e95334a7c96c" lang="en" xmltv_id="HSN.us@SD">HSN</channel>
+  <channel site="directv.com" site_id="173aa1c2-5e38-4ac4-b7b0-fbb749bf9f93" lang="en" xmltv_id="HSN2.us@SD">HSN2</channel>
+  <channel site="directv.com" site_id="2f0d7833-e695-43a7-8432-82812cdfc532" lang="en" xmltv_id="ShopLC.us@SD">Shop LC</channel>
+  <channel site="directv.com" site_id="e320dc82-26db-4e64-8548-f9180bd7f0c3" lang="en" xmltv_id="JewelryTelevision.us@SD">Jewelry Television</channel>
+  <channel site="directv.com" site_id="dcc2ae44-f2a3-4293-9f0a-f2425a7bf63e" lang="en" xmltv_id="AmericasValueChannel.us@SD">America's Value Channel</channel>
+  <channel site="directv.com" site_id="ec38798e-ed88-43b5-8e1b-182c280945b8" lang="en" xmltv_id="WABCTV71.us@HD">WABC ABC New York</channel>
+  <channel site="directv.com" site_id="51220e77-5010-4812-bc7f-b22d99b455a1" lang="en" xmltv_id="WNBC471.us@HD">WNBC NBC New York</channel>
+  <channel site="directv.com" site_id="c1c37837-0e6e-4000-be5a-c2461e4a00c1" lang="en" xmltv_id="WCBSTV21.us@HD">WCBS CBS New York</channel>
+  <channel site="directv.com" site_id="29878ad9-e93b-4b30-9d3f-cf04ca853914" lang="en" xmltv_id="WNYW51.us@HD">WNYW FOX New York</channel>
+  <channel site="directv.com" site_id="5dacb0b6-fbef-43e4-afb5-90d9956d4062" lang="en" xmltv_id="WNET211.us@HD">WNET PBS New York</channel>
+  <channel site="directv.com" site_id="e12080fd-377a-4472-9e51-08559a5d9f9e" lang="en" xmltv_id="WPIX71.us@HD">WPIX CW New York</channel>
+  <channel site="directv.com" site_id="f7a30314-2f97-4fba-a293-db97cac8262a" lang="en" xmltv_id="KABCTV71.us@HD">KABC ABC Los Angeles</channel>
+  <channel site="directv.com" site_id="f51589d0-374c-423f-874c-eee8d9c44f87" lang="en" xmltv_id="KNBC41.us@HD">KNBC NBC Los Angeles</channel>
+  <channel site="directv.com" site_id="b2ef58c3-fe74-4da6-a1f9-8da54760a310" lang="en" xmltv_id="KCBSTV21.us@HD">KCBS CBS Los Angeles</channel>
+  <channel site="directv.com" site_id="6e4cf914-7e73-4c69-8d10-54e7812423f7" lang="en" xmltv_id="KTTV111.us@HD">KTTV FOX Los Angeles</channel>
+  <channel site="directv.com" site_id="99ec43e9-7cbb-4cd7-86a1-0f8482da754b" lang="en" xmltv_id="KTLA51.us@HD">KTLA CW Los Angeles</channel>
+  <channel site="directv.com" site_id="5a568125-a300-4a2f-9a41-4af7064129e8" lang="en" xmltv_id="WLIW471.us@HD">WLIW PBS New York</channel>
+  </channels>

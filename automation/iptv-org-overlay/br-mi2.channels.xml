@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="mi.tv" site_id="br#agromais-hd" lang="pt" xmltv_id="AgroMais.br@SD">Agromais HD</channel>
+  <channel site="mi.tv" site_id="br#cgtn" lang="en" xmltv_id="CGTN.cn@SD">CGTN</channel>
+  <channel site="mi.tv" site_id="br#comedy-central" lang="pt" xmltv_id="ComedyCentralLatinAmerica.us@Brazil">Comedy Central</channel>
+  <channel site="mi.tv" site_id="br#discovery" lang="pt" xmltv_id="DiscoveryChannelLatinAmerica.us@Brazil">Discovery</channel>
+  <channel site="mi.tv" site_id="br#dogtv" lang="pt" xmltv_id="DogTV.us@SD">DOGTV</channel>
+  <channel site="mi.tv" site_id="br#eptv-sul-de-minas-hd" lang="pt" xmltv_id="EPTVSuldeMinas.br@SD">EPTV Sul de Minas HD</channel>
+  <channel site="mi.tv" site_id="br#fox" lang="pt" xmltv_id="StarChannel.br@SD">FOX Channel</channel>
+  <channel site="mi.tv" site_id="br#fox-sports-2" lang="pt" xmltv_id="FoxSports2.br@SD">FOX Sports 2</channel>
+  <channel site="mi.tv" site_id="br#fx" lang="pt" xmltv_id="FXLatinAmerica.us@Brazil">FX</channel>
+  <channel site="mi.tv" site_id="br#globo-belem-liberal" lang="pt" xmltv_id="TVLiberal.br@SD">Globo Belém Liberal</channel>
+  <channel site="mi.tv" site_id="br#globo-brasilia" lang="pt" xmltv_id="TVGloboBrasilia.br@SD">Globo Brasília</channel>
+  <channel site="mi.tv" site_id="br#globosat" lang="pt" xmltv_id="MaisnaTela.br@SD">+ Globosat</channel>
+  <channel site="mi.tv" site_id="br#intertv-alto-literal-hd" lang="pt" xmltv_id="InterTVAltoLitoral.br@SD">InterTV Alto Literal HD</channel>
+  <channel site="mi.tv" site_id="br#music-box-brasil" lang="pt" xmltv_id="MusicBoxBrazil.br@SD">Music Box Brasil</channel>
+  <channel site="mi.tv" site_id="br#nick-jr" lang="pt" xmltv_id="NickJr.br@SD">Nick Jr.</channel>
+  <channel site="mi.tv" site_id="br#nickelodeon" lang="pt" xmltv_id="Nickelodeon.br@SD">Nick</channel>
+  <channel site="mi.tv" site_id="br#nsc-tv-blumenau-hd" lang="pt" xmltv_id="NSCTVBlumenau.br@SD">NSC TV Blumenau HD</channel>
+  <channel site="mi.tv" site_id="br#nsc-tv-chapeco-hd" lang="pt" xmltv_id="NSCTVChapeco.br@SD">NSC TV Chapecó HD</channel>
+  <channel site="mi.tv" site_id="br#nsc-tv-criciuma" lang="pt" xmltv_id="NSCTVCriciuma.br@SD">NSC TV Criciúma</channel>
+  <channel site="mi.tv" site_id="br#nsc-tv-florianopolis-hd" lang="pt" xmltv_id="NSCTVFlorianopolis.br@SD">NSC TV Florianópolis HD</channel>
+  <channel site="mi.tv" site_id="br#nsc-tv-joinville-hd" lang="pt" xmltv_id="NSCTVJoinville.br@SD">NSC TV Joinville HD</channel>
+  <channel site="mi.tv" site_id="br#playboy" lang="pt" xmltv_id="PlayboyTV.br@SD">Playboy</channel>
+  <channel site="mi.tv" site_id="br#rbi" lang="pt" xmltv_id="RBITV.br@SD">RBI</channel>
+  <channel site="mi.tv" site_id="br#rede-21-hd" lang="pt" xmltv_id="Rede21.br@SD">Rede 21 HD</channel>
+  <channel site="mi.tv" site_id="br#sesctv" lang="pt" xmltv_id="SESCTV.br@SD">Sesctv</channel>
+  <channel site="mi.tv" site_id="br#trutv" lang="pt" xmltv_id="truTV.br@SD">TruTV</channel>
+  <channel site="mi.tv" site_id="br#tv-antena-10" lang="pt" xmltv_id="TVAntena10.br@SD">TV Antena 10</channel>
+  <channel site="mi.tv" site_id="br#tv-jornal" lang="pt" xmltv_id="TVJornalCaruaru.br@SD">TV Jornal</channel>
+  <channel site="mi.tv" site_id="br#tv-paranaiba-hd" lang="pt" xmltv_id="TVParanaiba.br@SD">TV Paranaíba HD</channel>
+  <channel site="mi.tv" site_id="br#tvt" lang="pt" xmltv_id="TVT.br@SD">TVT</channel>
+  <channel site="mi.tv" site_id="br#universal" lang="pt" xmltv_id="UniversalTVLatinAmerica.us@Brazil">Universal</channel>
+  </channels>

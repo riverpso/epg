@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="clarotvmais.com.br" site_id="13" lang="pt" xmltv_id="ID.br">ID HD</channel>
+  <channel site="clarotvmais.com.br" site_id="57" lang="pt" xmltv_id="Prime.Box.Brasil.br">PRIME BOX BRAZIL</channel>
+  <channel site="clarotvmais.com.br" site_id="58" lang="pt" xmltv_id="RAI.Italia.br">RAI INTERNATIONAL</channel>
+  <channel site="clarotvmais.com.br" site_id="176" lang="pt" xmltv_id="TVE.Internacional.br">TVE INTERNATIONAL</channel>
+  <channel site="clarotvmais.com.br" site_id="188" lang="pt" xmltv_id="Mezzo.br">MEZZO HD</channel>
+  <channel site="clarotvmais.com.br" site_id="339" lang="pt" xmltv_id="Times.Brasil.br">TIMES | Exclusivo CNBC</channel>
+  <channel site="clarotvmais.com.br" site_id="21" lang="pt" xmltv_id="Comedy.Central.br">COMEDY CENTRAL</channel>
+  <channel site="clarotvmais.com.br" site_id="64" lang="pt" xmltv_id="MTV.00s.br">MTV 00's</channel>
+  <channel site="clarotvmais.com.br" site_id="179" lang="pt" xmltv_id="MTV.Live.br">MTV LIVE</channel>
+</channels>

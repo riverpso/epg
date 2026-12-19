@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="mi.tv" site_id="br#baby-tv" lang="pt" xmltv_id="Baby.TV.br">Baby TV</channel>
+  <channel site="mi.tv" site_id="br#band-amazonas" lang="pt" xmltv_id="Band.Manaus.br">Band Manaus</channel>
+  <channel site="mi.tv" site_id="br#band-natal-hd" lang="pt" xmltv_id="Band.Natal.br">Band Natal</channel>
+  <channel site="mi.tv" site_id="br#band-piaui" lang="pt" xmltv_id="Band.Teresina.br">Band Teresina</channel>
+  <channel site="mi.tv" site_id="br#conmebol-tv-1" lang="pt" xmltv_id="Conmebol.TV.1.br">Conmebol TV 1</channel>
+  <channel site="mi.tv" site_id="br#conmebol-tv-2" lang="pt" xmltv_id="Conmebol.TV.2.br">Conmebol TV 2</channel>
+  <channel site="mi.tv" site_id="br#conmebol-tv-3" lang="pt" xmltv_id="Conmebol.TV.3.br">Conmebol TV 3</channel>
+  <channel site="mi.tv" site_id="br#conmebol-tv-4" lang="pt" xmltv_id="Conmebol.TV.4.br">Conmebol TV 4</channel>
+  <channel site="mi.tv" site_id="br#golf-channel-hd" lang="pt" xmltv_id="Golf.Channel.br">Golf Channel</channel>
+  <channel site="mi.tv" site_id="br#maxprime" lang="pt" xmltv_id="Max.Prime.br">Max Prime</channel>
+  <channel site="mi.tv" site_id="br#mix-tv" lang="pt" xmltv_id="Mix.TV.br">Mix TV</channel>
+  <channel site="mi.tv" site_id="br#natgeo-wild-hd" lang="pt" xmltv_id="Nat.Geo.Wild.br">Nat Geo Wild</channel>
+  <channel site="mi.tv" site_id="br#record-belem" lang="pt" xmltv_id="Record.Belem.br">Record Belém</channel>
+  <channel site="mi.tv" site_id="br#record-tv-brasilia-hd" lang="pt" xmltv_id="Record.Brasilia.br">Record Brasília</channel>
+  <channel site="mi.tv" site_id="br#record-tv-cabralia-hd" lang="pt" xmltv_id="Record.Cabralia.br">Record Cabrália</channel>
+  <channel site="mi.tv" site_id="br#recordtv-tocantins" lang="pt" xmltv_id="Record.Tocantins.br">Record Tocantins</channel>
+  <channel site="mi.tv" site_id="br#sbt-ms-hd" lang="pt" xmltv_id="Rede.MS.br">Rede MS</channel>
+  <channel site="mi.tv" site_id="br#tv-mundial-hd" lang="pt" xmltv_id="Rede.Mundial.br">Rede Mundial</channel>
+  <channel site="mi.tv" site_id="br#sbt-belem-hd" lang="pt" xmltv_id="SBT.Belem.br">SBT Belém</channel>
+  <channel site="mi.tv" site_id="br#sbt-brasilia-hd" lang="pt" xmltv_id="SBT.Brasilia.br">SBT Brasília</channel>
+  <channel site="mi.tv" site_id="br#sexprive-brasileirinhas" lang="pt" xmltv_id="Sex.Prive.br">Sex Privé</channel>
+  <channel site="mi.tv" site_id="br#fox-life-hd" lang="pt" xmltv_id="Star.Life.br">Star Life</channel>
+  <channel site="mi.tv" site_id="br#sundance-hd-brasil" lang="pt" xmltv_id="Sundance.TV.br">Sundance TV</channel>
+  <channel site="mi.tv" site_id="br#tv-borborema" lang="pt" xmltv_id="TV.Borborema.br">TV Borborema</channel>
+  <channel site="mi.tv" site_id="br#tv-cidade-verde-hd" lang="pt" xmltv_id="TV.Cidade.Verde.br">TV Cidade Verde</channel>
+  <channel site="mi.tv" site_id="br#tv-difusora-s-o-luis" lang="pt" xmltv_id="TV.Difusora.br">TV Difusora</channel>
+  <channel site="mi.tv" site_id="br#band-tv-goiania-hd" lang="pt" xmltv_id="TV.Goiania.br">TV Goiânia</channel>
+  <channel site="mi.tv" site_id="br#record-tv-goias-hd" lang="pt" xmltv_id="TV.Goias.br">TV Goiás</channel>
+  <channel site="mi.tv" site_id="br#record-tv-itapoan-hd" lang="pt" xmltv_id="TV.Itapoan.br">TV Itapoan</channel>
+  <channel site="mi.tv" site_id="br#sbt-tv-ponta-verde-hd" lang="pt" xmltv_id="TV.Ponta.Verde.br">TV Ponta Verde</channel>
+  <channel site="mi.tv" site_id="br#tv-roraima-hd" lang="pt" xmltv_id="TV.Roraima.br">TV Roraima</channel>
+  <channel site="mi.tv" site_id="br#sucesso" lang="pt" xmltv_id="TV.Sucesso.br">TV Sucesso</channel>
+  <channel site="mi.tv" site_id="br#tvt-hd" lang="pt" xmltv_id="TVT.br">TVT</channel>
+</channels>

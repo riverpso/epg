@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tvinsider.com" site_id="the-cw" lang="en" xmltv_id="TheCW.us@SD">The CW</channel>
+  <channel site="tvinsider.com" site_id="hbo-latino" lang="en" xmltv_id="HBOLatino.us@East">HBO Latino</channel>
+  <channel site="tvinsider.com" site_id="5-star-max" lang="en" xmltv_id="5StarMax.us@East">5StarMax</channel>
+  <channel site="tvinsider.com" site_id="bein-sports" lang="en" xmltv_id="beINSportsUSA.us@SD">beIN Sports USA</channel>
+  <channel site="tvinsider.com" site_id="world-fishing-network" lang="en" xmltv_id="WorldFishingNetwork.us@SD">World Fishing Network</channel>
+  <channel site="tvinsider.com" site_id="mavtv" lang="en" xmltv_id="MAVTV.us@SD">MAVTV</channel>
+  <channel site="tvinsider.com" site_id="next-level-sports" lang="en" xmltv_id="NextLevelSports.us@SD">Next Level Sports</channel>
+  <channel site="tvinsider.com" site_id="impact" lang="en" xmltv_id="IMPACTTV.us@SD">IMPACT TV</channel>
+  <channel site="tvinsider.com" site_id="nbc-sports-philadelphia" lang="en" xmltv_id="NBCSportsPhiladelphia.us@SD">NBC Sports Philadelphia</channel>
+  <channel site="tvinsider.com" site_id="fanduel-sports-detroit" lang="en" xmltv_id="FanDuelSportsNetworkDetroit.us@SD">FanDuel Sports Network Detroit</channel>
+  <channel site="tvinsider.com" site_id="fanduel-sports-indiana" lang="en" xmltv_id="FanDuelSportsNetworkIndiana.us@SD">FanDuel Sports Network Indiana</channel>
+  <channel site="tvinsider.com" site_id="fanduel-sports-kansas-city" lang="en" xmltv_id="FanDuelSportsNetworkKansasCity.us@SD">FanDuel Sports Network Kansas City</channel>
+  <channel site="tvinsider.com" site_id="fanduel-sports-midwest" lang="en" xmltv_id="FanDuelSportsNetworkMidwest.us@SD">FanDuel Sports Network Midwest</channel>
+  <channel site="tvinsider.com" site_id="fanduel-sports-ohio" lang="en" xmltv_id="FanDuelSportsNetworkOhio.us@SD">FanDuel Sports Network Ohio</channel>
+  <channel site="tvinsider.com" site_id="fanduel-sports-oklahoma" lang="en" xmltv_id="FanDuelSportsNetworkOklahoma.us@SD">FanDuel Sports Network Oklahoma</channel>
+  <channel site="tvinsider.com" site_id="fanduel-sports-south" lang="en" xmltv_id="FanDuelSportsNetworkSouth.us@SD">FanDuel Sports Network South</channel>
+  <channel site="tvinsider.com" site_id="fanduel-sports-southeast" lang="en" xmltv_id="FanDuelSportsNetworkSoutheast.us@SD">FanDuel Sports Network Southeast</channel>
+  <channel site="tvinsider.com" site_id="fanduel-sports-sun" lang="en" xmltv_id="FanDuelSportsNetworkSun.us@SD">FanDuel Sports Network Sun</channel>
+  <channel site="tvinsider.com" site_id="real-americas-voice" lang="en" xmltv_id="RealAmericasVoice.us@SD">Real America's Voice</channel>
+  <channel site="tvinsider.com" site_id="law-and-crime" lang="en" xmltv_id="LawAndCrime.us@SD">Law &amp; Crime</channel>
+  <channel site="tvinsider.com" site_id="pbs-kids" lang="en" xmltv_id="PBSKids.us@East">PBS Kids</channel>
+  <channel site="tvinsider.com" site_id="babyfirst" lang="en" xmltv_id="BabyFirst.us@SD">BabyFirst</channel>
+  <channel site="tvinsider.com" site_id="zoomoo" lang="en" xmltv_id="ZooMoo.us@SD">ZooMoo</channel>
+  <channel site="tvinsider.com" site_id="primo-tv" lang="en" xmltv_id="PrimoTV.us@SD">Primo TV</channel>
+  <channel site="tvinsider.com" site_id="smile" lang="en" xmltv_id="Smile.us@SD">Smile</channel>
+  <channel site="tvinsider.com" site_id="family-movie-classics" lang="en" xmltv_id="FamilyMovieClassics.us@SD">Family Movie Classics</channel>
+  <channel site="tvinsider.com" site_id="bet-jams" lang="en" xmltv_id="BETJams.us@SD">BET Jams</channel>
+  <channel site="tvinsider.com" site_id="bet-soul" lang="en" xmltv_id="BETSoul.us@SD">BET Soul</channel>
+  <channel site="tvinsider.com" site_id="bet-gospel" lang="en" xmltv_id="BETGospel.us@SD">BET Gospel</channel>
+  <channel site="tvinsider.com" site_id="justice-central" lang="en" xmltv_id="JusticeCentral.us@SD">Justice Central</channel>
+  <channel site="tvinsider.com" site_id="antenna-tv" lang="en" xmltv_id="AntennaTV.us@SD">Antenna TV</channel>
+  <channel site="tvinsider.com" site_id="metv-toons" lang="en" xmltv_id="MeTVToons.us@SD">MeTV Toons</channel>
+  <channel site="tvinsider.com" site_id="bounce-tv" lang="en" xmltv_id="BounceTV.us@SD">Bounce TV</channel>
+  <channel site="tvinsider.com" site_id="laff" lang="en" xmltv_id="Laff.us@SD">Laff</channel>
+  <channel site="tvinsider.com" site_id="charge" lang="en" xmltv_id="Charge.us@SD">Charge!</channel>
+  <channel site="tvinsider.com" site_id="comet" lang="en" xmltv_id="Comet.us@SD">Comet</channel>
+  <channel site="tvinsider.com" site_id="heroes-icons" lang="en" xmltv_id="HeroesAndIcons.us@SD">Heroes &amp; Icons</channel>
+  <channel site="tvinsider.com" site_id="movies" lang="en" xmltv_id="Movies.us@SD">Movies!</channel>
+  <channel site="tvinsider.com" site_id="catchy-comedy" lang="en" xmltv_id="CatchyComedy.us@SD">Catchy Comedy</channel>
+  <channel site="tvinsider.com" site_id="dabl" lang="en" xmltv_id="Dabl.us@SD">Dabl</channel>
+  <channel site="tvinsider.com" site_id="this-tv" lang="en" xmltv_id="ThisTV.us@SD">This TV</channel>
+  <channel site="tvinsider.com" site_id="tbd" lang="en" xmltv_id="TBD.us@SD">TBD</channel>
+  <channel site="tvinsider.com" site_id="circle" lang="en" xmltv_id="Circle.us@SD">Circle</channel>
+  <channel site="tvinsider.com" site_id="story-television" lang="en" xmltv_id="StoryTelevision.us@SD">Story Television</channel>
+  <channel site="tvinsider.com" site_id="rewind-tv" lang="en" xmltv_id="RewindTV.us@SD">Rewind TV</channel>
+  <channel site="tvinsider.com" site_id="true-crime-network" lang="en" xmltv_id="TrueCrimeNetwork.us@SD">True Crime Network</channel>
+  <channel site="tvinsider.com" site_id="gettv" lang="en" xmltv_id="getTV.us@SD">getTV</channel>
+  <channel site="tvinsider.com" site_id="ion-mystery" lang="en" xmltv_id="IONMystery.us@SD">ION Mystery</channel>
+  <channel site="tvinsider.com" site_id="ion-plus" lang="en" xmltv_id="IONPlus.us@East">ION Plus</channel>
+  <channel site="tvinsider.com" site_id="thegrio" lang="en" xmltv_id="theGrio.us@SD">theGrio</channel>
+  <channel site="tvinsider.com" site_id="mtv-classic" lang="en" xmltv_id="MTVClassic.us@SD">MTV Classic</channel>
+  <channel site="tvinsider.com" site_id="great-american-faith-and-living" lang="en" xmltv_id="GreatAmericanFaithAndLiving.us@SD">Great American Faith &amp; Living</channel>
+  <channel site="tvinsider.com" site_id="merit-street" lang="en" xmltv_id="MeritStreet.us@SD">Merit Street</channel>
+  <channel site="tvinsider.com" site_id="the-design-network" lang="en" xmltv_id="TheDesignNetwork.us@SD">The Design Network</channel>
+  <channel site="tvinsider.com" site_id="recipe-tv" lang="en" xmltv_id="RecipeTV.us@SD">Recipe TV</channel>
+  <channel site="tvinsider.com" site_id="unimas" lang="en" xmltv_id="UniMas.us@East">UniMás</channel>
+  <channel site="tvinsider.com" site_id="telexitos" lang="en" xmltv_id="TeleXitos.us@SD">TeleXitos</channel>
+  <channel site="tvinsider.com" site_id="c-span-3" lang="en" xmltv_id="CSPAN3.us@SD">C-SPAN 3</channel>
+  <channel site="tvinsider.com" site_id="trinity-broadcast-network" lang="en" xmltv_id="TBN.us@SD">TBN</channel>
+  <channel site="tvinsider.com" site_id="daystar" lang="en" xmltv_id="Daystar.us@SD">Daystar</channel>
+  <channel site="tvinsider.com" site_id="catholic-faith-network" lang="en" xmltv_id="CatholicFaithNetwork.us@SD">Catholic Faith Network</channel>
+  <channel site="tvinsider.com" site_id="world-channel" lang="en" xmltv_id="WorldChannel.us@SD">World Channel</channel>
+  <channel site="tvinsider.com" site_id="create" lang="en" xmltv_id="Create.us@SD">Create</channel>
+  </channels>

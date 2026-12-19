@@ -1,0 +1,182 @@
+{
+ "nos": {
+  "grelha": 164,
+  "canais": 164,
+  "programas": 40618,
+  "sobreposicoes": 0,
+  "em_falta": [],
+  "exemplos": [
+   {
+    "canal": "1+1 International",
+    "hora": "15:05",
+    "titulo": "The World Inside Out"
+   },
+   {
+    "canal": "1+1",
+    "hora": "07:01",
+    "titulo": "United News"
+   },
+   {
+    "canal": "TVE 24h",
+    "hora": "14:32",
+    "titulo": "Teledeporte 1"
+   }
+  ]
+ },
+ "digi": {
+  "grelha": 89,
+  "canais": 81,
+  "programas": 26165,
+  "sobreposicoes": 0,
+  "em_falta": [
+   {
+    "nome": "RTP1"
+   },
+   {
+    "nome": "RTP2"
+   },
+   {
+    "nome": "France 24 (Espanhol)"
+   },
+   {
+    "nome": "FilmBox+ Festival"
+   },
+   {
+    "nome": "Kanuca TV"
+   },
+   {
+    "nome": "Jazz Premium"
+   },
+   {
+    "nome": "Bom Som TV"
+   },
+   {
+    "nome": "360 TuneBox"
+   }
+  ],
+  "fontes": {
+   "SIC": "Vodafone directa",
+   "TVI": "Vodafone directa",
+   "RTP África": "Vodafone directa",
+   "SIC Notícias": "Vodafone directa",
+   "RTP Notícias": "Vodafone directa",
+   "CNN Portugal": "Vodafone directa",
+   "CMTV": "Vodafone directa",
+   "NOW News": "Vodafone directa",
+   "Record News": "Vodafone directa",
+   "BBC News": "epgshare RO1",
+   "CNN International": "Vodafone directa",
+   "Euronews (Inglês)": "Vodafone directa",
+   "Euronews (Português)": "Vodafone directa",
+   "France 24 (Inglês)": "Vodafone directa",
+   "France 24 (Francês)": "Vodafone directa",
+   "DIGI 24": "epgshare RO1",
+   "RTP Açores": "Vodafone directa",
+   "RTP Madeira": "Vodafone directa",
+   "ARTV": "Vodafone directa",
+   "TV5 Monde": "Vodafone directa",
+   "Eurosport 1": "Vodafone directa",
+   "Eurosport 2": "Vodafone directa",
+   "A Bola TV": "Vodafone directa",
+   "W-Sport": "Vodafone directa",
+   "Fast&FunBox HD": "Vodafone directa",
+   "FightBox HD": "Vodafone directa",
+   "Gametoon": "Vodafone directa",
+   "VinTV": "Vodafone directa",
+   "STAR Channel": "Vodafone directa",
+   "STAR Movies": "Vodafone directa",
+   "Canal Hollywood": "Vodafone directa",
+   "Cinemundo": "Vodafone directa",
+   "AMC": "Vodafone directa",
+   "AXN": "Vodafone directa",
+   "AXN Movies": "Vodafone directa",
+   "AXN White": "Vodafone directa",
+   "STAR Comedy": "Vodafone directa",
+   "STAR Life": "Vodafone directa",
+   "STAR Crime": "Vodafone directa",
+   "Dizi": "Vodafone directa",
+   "Disney Channel": "Vodafone directa",
+   "Disney Junior": "Vodafone directa",
+   "Baby TV": "Vodafone directa",
+   "Cartoon Network": "Vodafone directa",
+   "Cartoonito": "Vodafone directa",
+   "Panda": "Vodafone directa",
+   "Panda Kids": "Vodafone directa",
+   "SIC K": "Vodafone directa",
+   "Globo": "Vodafone directa",
+   "V+": "Vodafone directa",
+   "SIC Mulher": "Vodafone directa",
+   "SIC Caras": "Vodafone directa",
+   "SIC Radical": "Vodafone directa",
+   "RTP Memória": "Vodafone directa",
+   "National Geographic": "Vodafone directa",
+   "National Geographic Wild": "Vodafone directa",
+   "Discovery Channel": "Vodafone directa",
+   "ID - Investigation Discovery": "Vodafone directa",
+   "AMC Crime": "Vodafone directa",
+   "Odisseia": "Vodafone directa",
+   "História": "Vodafone directa",
+   "DocuBox HD": "Vodafone directa",
+   "TVI Reality": "Vodafone directa",
+   "Record TV": "NOS directa",
+   "AMC Break": "Vodafone directa",
+   "Canal Q": "Vodafone directa",
+   "FunBox HD": "epgshare RO1",
+   "Kuriakos TV": "Vodafone directa",
+   "Canção Nova": "Vodafone directa",
+   "Canal 180": "Vodafone directa",
+   "24Kitchen": "Vodafone directa",
+   "Casa e Cozinha": "Vodafone directa",
+   "TLC": "Vodafone directa",
+   "HGTV": "Vodafone directa",
+   "Luxe TV": "Vodafone directa",
+   "FashionBox HD": "epgshare RO1",
+   "My Zen TV": "Vodafone directa",
+   "Mezzo": "Vodafone directa",
+   "Stingray iConcerts": "NOS directa",
+   "UTV": "epgshare RO1",
+   "Music Channel": "epgshare RO1"
+  },
+  "exemplos": [
+   {
+    "canal": "24Kitchen",
+    "hora": "12:11",
+    "titulo": "Os Segredos da Tia Cátia"
+   },
+   {
+    "canal": "A Bola TV",
+    "hora": "10:05",
+    "titulo": "Vamos Falar de F1"
+   },
+   {
+    "canal": "AMC Break",
+    "hora": "12:48",
+    "titulo": "Lance Certo"
+   }
+  ]
+ },
+ "vodafone": {
+  "grelha": 161,
+  "canais": 161,
+  "programas": 44952,
+  "sobreposicoes": 0,
+  "em_falta": [],
+  "exemplos": [
+   {
+    "canal": "24Kitchen",
+    "hora": "12:11",
+    "titulo": "Os Segredos da Tia Cátia"
+   },
+   {
+    "canal": "A Bola TV",
+    "hora": "10:05",
+    "titulo": "Vamos Falar de F1"
+   },
+   {
+    "canal": "AMC",
+    "hora": "10:44",
+    "titulo": "Um Príncipe em Nova Iorque"
+   }
+  ]
+ }
+}

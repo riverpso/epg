@@ -1,0 +1,846 @@
+{
+ "mapping": {
+  "RTP1.pt@HD": {
+   "final": "RTP.1.HD.pt",
+   "aliases": []
+  },
+  "RTP2.pt@HD": {
+   "final": "RTP.2.HD.pt",
+   "aliases": []
+  },
+  "SIC.pt@SD": {
+   "final": "SIC.HD.pt",
+   "aliases": []
+  },
+  "TVI.pt@SD": {
+   "final": "TVI.HD.pt",
+   "aliases": []
+  },
+  "SICNoticias.pt@SD": {
+   "final": "SIC.Notícias.HD.pt",
+   "aliases": []
+  },
+  "RTPNoticias.pt@HD": {
+   "final": "RTP.Notícias.HD.pt",
+   "aliases": []
+  },
+  "CNNPortugal.pt@SD": {
+   "final": "CNN.Portugal.HD.pt",
+   "aliases": []
+  },
+  "CMTV.pt@SD": {
+   "final": "CMTV.HD.pt",
+   "aliases": []
+  },
+  "NewsNow.pt@SD": {
+   "final": "NewsNOW.pt",
+   "aliases": []
+  },
+  "SportTVPlus.pt@SD": {
+   "final": "SPORT.TV+.HD.pt",
+   "aliases": []
+  },
+  "Canal11.pt@SD": {
+   "final": "Canal.11.HD.pt",
+   "aliases": []
+  },
+  "Globo.pt@SD": {
+   "final": "Globo.HD.pt",
+   "aliases": []
+  },
+  "TVIReality.pt@SD": {
+   "final": "TVI.Reality.HD.pt",
+   "aliases": []
+  },
+  "SICMulher.pt@SD": {
+   "final": "SIC.Mulher.HD.pt",
+   "aliases": []
+  },
+  "SICCaras.pt@SD": {
+   "final": "SIC.Caras.HD.pt",
+   "aliases": []
+  },
+  "SICRadical.pt@SD": {
+   "final": "SIC.Radical.HD.pt",
+   "aliases": []
+  },
+  "NosStudios.pt@SD": {
+   "final": "NOS.Studios.HD.pt",
+   "aliases": []
+  },
+  "VPlusTVI.pt@SD": {
+   "final": "V+.pt",
+   "aliases": [
+    "V+TVI.pt"
+   ]
+  },
+  "CanalConvidado.pt@SD": {
+   "final": "Canal.Convidado.pt",
+   "aliases": []
+  },
+  "SportTV1.pt@SD": {
+   "final": "SPORT.TV1.HD.pt",
+   "aliases": []
+  },
+  "SportTV2.pt@SD": {
+   "final": "SPORT.TV2.HD.pt",
+   "aliases": []
+  },
+  "SportTV3.pt@SD": {
+   "final": "SPORT.TV3.HD.pt",
+   "aliases": []
+  },
+  "SportTV4.pt@SD": {
+   "final": "SPORT.TV4.HD.pt",
+   "aliases": []
+  },
+  "SportTV5.pt@SD": {
+   "final": "SPORT.TV5.HD.pt",
+   "aliases": []
+  },
+  "SportTV6.pt@SD": {
+   "final": "Sport.TV.6.HD.pt",
+   "aliases": []
+  },
+  "SportTV7.pt@SD": {
+   "final": "Sport.TV.7.HD.pt",
+   "aliases": []
+  },
+  "BenficaTV.pt@SD": {
+   "final": "BTV1.HD.pt",
+   "aliases": []
+  },
+  "PortoCanal.pt@SD": {
+   "final": "Porto.Canal.HD.pt",
+   "aliases": []
+  },
+  "SportingTV.pt@SD": {
+   "final": "Sporting.TV.HD.pt",
+   "aliases": []
+  },
+  "DAZN.1.pt": {
+   "final": "DAZN.1.pt",
+   "aliases": []
+  },
+  "DAZN.2.pt": {
+   "final": "DAZN.2.pt",
+   "aliases": []
+  },
+  "DAZN.3.pt": {
+   "final": "DAZN.3.pt",
+   "aliases": []
+  },
+  "DAZN.4.pt": {
+   "final": "DAZN.4.pt",
+   "aliases": []
+  },
+  "DAZN.5.pt": {
+   "final": "DAZN.5.pt",
+   "aliases": []
+  },
+  "ABolaTV.pt@SD": {
+   "final": "A.Bola.TV.pt",
+   "aliases": []
+  },
+  "WSport.za@SD": {
+   "final": "W-Sport.pt",
+   "aliases": []
+  },
+  "Eurosport1.fr@France": {
+   "final": "Eurosport.1.pt",
+   "aliases": [
+    "Eurosport.1.HD.pt"
+   ]
+  },
+  "Eurosport2.fr@France": {
+   "final": "Eurosport.2.pt",
+   "aliases": [
+    "Eurosport.2.HD.pt"
+   ]
+  },
+  "DisneyJunior.pt@SD": {
+   "final": "Disney.Junior.HD.pt",
+   "aliases": []
+  },
+  "NickJr.pt@SD": {
+   "final": "Nick.Jr..pt",
+   "aliases": []
+  },
+  "CanalPanda.pt@SD": {
+   "final": "Canal.Panda.HD.pt",
+   "aliases": []
+  },
+  "PandaKids.pt@SD": {
+   "final": "Panda.KIDS.pt",
+   "aliases": []
+  },
+  "Cartoonito.pt@SD": {
+   "final": "Cartoonito.pt",
+   "aliases": []
+  },
+  "DisneyChannel.pt@SD": {
+   "final": "Disney.Channel.HD.pt",
+   "aliases": []
+  },
+  "Nickelodeon.pt@SD": {
+   "final": "Nickelodeon.pt",
+   "aliases": []
+  },
+  "CartoonNetworkWesternEurope.uk@Portugal": {
+   "final": "Cartoon.Network.HD.pt",
+   "aliases": []
+  },
+  "SICK.pt@SD": {
+   "final": "SIC.K.HD.pt",
+   "aliases": []
+  },
+  "BabyTV.uk@UK": {
+   "final": "Baby.TV.pt",
+   "aliases": [
+    "Baby.TV.HD.pt"
+   ]
+  },
+  "TVCineTop.pt@SD": {
+   "final": "TVCine.TOP.HD.pt",
+   "aliases": []
+  },
+  "TVCineEdition.pt@SD": {
+   "final": "TVCine.EDITION.HD.pt",
+   "aliases": []
+  },
+  "TVCineEmotion.pt@SD": {
+   "final": "TVCine.EMOTION.HD.pt",
+   "aliases": []
+  },
+  "TVCineAction.pt@SD": {
+   "final": "TVCine.ACTION.HD.pt",
+   "aliases": []
+  },
+  "CanalHollywood.pt@SD": {
+   "final": "Canal.Hollywood.HD.pt",
+   "aliases": []
+  },
+  "Canal.NOS.HD.pt": {
+   "final": "Canal.NOS.HD.pt",
+   "aliases": []
+  },
+  "AMCEurope.uk@Portugal": {
+   "final": "AMC.HD.pt",
+   "aliases": []
+  },
+  "StarComedy.pt@SD": {
+   "final": "Star.Comedy.HD.pt",
+   "aliases": []
+  },
+  "AXN.pt@SD": {
+   "final": "AXN.HD.pt",
+   "aliases": []
+  },
+  "AXNMovies.pt@SD": {
+   "final": "AXN.Movies.HD.pt",
+   "aliases": []
+  },
+  "StarLife.pt@SD": {
+   "final": "Star.Life.HD.pt",
+   "aliases": []
+  },
+  "StarChannel.pt@SD": {
+   "final": "Star.Channel.HD.pt",
+   "aliases": []
+  },
+  "Syfy.pt@SD": {
+   "final": "SciFi.pt",
+   "aliases": []
+  },
+  "StarCrime.pt@SD": {
+   "final": "Star.Crime.HD.pt",
+   "aliases": []
+  },
+  "StarMovies.pt@SD": {
+   "final": "Star.Movies.HD.pt",
+   "aliases": []
+  },
+  "AXNWhite.us@Portugal": {
+   "final": "AXN.White.HD.pt",
+   "aliases": []
+  },
+  "VinTV.pt@HD": {
+   "final": "VinTV.pt",
+   "aliases": []
+  },
+  "TimelessDiziChannel.ro@SD": {
+   "final": "Dizi.pt",
+   "aliases": []
+  },
+  "DiscoveryChannel.pt@SD": {
+   "final": "Discovery.HD.pt",
+   "aliases": []
+  },
+  "NationalGeographic.pt@SD": {
+   "final": "National.Geographic.HD.pt",
+   "aliases": []
+  },
+  "NationalGeographicWild.pt@SD": {
+   "final": "National.Geographic.WILD.HD.pt",
+   "aliases": []
+  },
+  "Odisseia.pt@SD": {
+   "final": "ODISSEIA.HD.pt",
+   "aliases": []
+  },
+  "TravelChannelEMEA.uk@SD": {
+   "final": "Travel.Channel.HD.pt",
+   "aliases": []
+  },
+  "Historia.pt@SD": {
+   "final": "Canal.História.HD.pt",
+   "aliases": []
+  },
+  "AMCCrime.pt@SD": {
+   "final": "AMC.Crime.HD.pt",
+   "aliases": []
+  },
+  "AMCBreak.pt@SD": {
+   "final": "AMC.Break.HD.pt",
+   "aliases": []
+  },
+  "InvestigationDiscoveryEurope.us@SD": {
+   "final": "ID.Investigation.Discovery.pt",
+   "aliases": []
+  },
+  "ContaLa.pt@HD": {
+   "final": "Conta.Lá.pt",
+   "aliases": []
+  },
+  "CanalGaleria.pt@SD": {
+   "final": "Canal.Galeria.pt",
+   "aliases": []
+  },
+  "MyZenTV.fr@SD": {
+   "final": "MyZen.TV.pt",
+   "aliases": []
+  },
+  "SPlus.pt@SD": {
+   "final": "S+.HD.pt",
+   "aliases": []
+  },
+  "RTPMemoria.pt@SD": {
+   "final": "RTP.Memória.pt",
+   "aliases": []
+  },
+  "SICNovelas.pt@SD": {
+   "final": "SIC.Novelas.pt",
+   "aliases": []
+  },
+  "TLC.pt@SD": {
+   "final": "TLC.pt",
+   "aliases": []
+  },
+  "E.fr@SD": {
+   "final": "E!.Entertainment.HD.pt",
+   "aliases": []
+  },
+  "FashionTVHD.fr@SD": {
+   "final": "FTV.HD.pt",
+   "aliases": []
+  },
+  "CasaeCozinha.pt@SD": {
+   "final": "Casa.e.Cozinha.HD.pt",
+   "aliases": []
+  },
+  "24Kitchen.us@Portugal": {
+   "final": "24Kitchen.HD.pt",
+   "aliases": []
+  },
+  "FoodNetworkEMEA.us@SD": {
+   "final": "Food.Network.HD.pt",
+   "aliases": []
+  },
+  "HGTV.us@Portugal": {
+   "final": "HGTV.pt",
+   "aliases": []
+  },
+  "CanalQ.pt@SD": {
+   "final": "Canal.Q.pt",
+   "aliases": []
+  },
+  "MTV.pt@SD": {
+   "final": "MTV.Portugal.HD.pt",
+   "aliases": []
+  },
+  "FUELTV.pt@EMEA": {
+   "final": "Fuel.TV.HD.pt",
+   "aliases": []
+  },
+  "Motorvision.de@SD": {
+   "final": "Motorvision.HD.pt",
+   "aliases": []
+  },
+  "NauticalChannel.it@SD": {
+   "final": "Nautical.Channel.pt",
+   "aliases": []
+  },
+  "HorseTV.us@SD": {
+   "final": "Horse.TV.pt",
+   "aliases": []
+  },
+  "FightNetwork.ca@SD": {
+   "final": "Fight.Network.HD.pt",
+   "aliases": [
+    "Kombat.Sport.pt",
+    "Fight.Network.pt"
+   ]
+  },
+  "MCMTop.fr@SD": {
+   "final": "MCM.Top.pt",
+   "aliases": []
+  },
+  "MCMPop.fr@SD": {
+   "final": "MCM.Pop.pt",
+   "aliases": []
+  },
+  "Mezzo.fr@SD": {
+   "final": "Mezzo.pt",
+   "aliases": []
+  },
+  "MezzoLive.fr@SD": {
+   "final": "Mezzo.Live.HD.pt",
+   "aliases": []
+  },
+  "StingrayiConcerts.ca@SD": {
+   "final": "Stingray.iConcerts.HD.pt",
+   "aliases": []
+  },
+  "AfroMusicChannel.ao@SD": {
+   "final": "Afro.Music.Channel.pt",
+   "aliases": []
+  },
+  "TraceToca.fr@SD": {
+   "final": "Trace.Toca.pt",
+   "aliases": []
+  },
+  "TraceUrban.fr@SD": {
+   "final": "Trace.Urban.HD.pt",
+   "aliases": []
+  },
+  "TraceBrazuca.fr@SD": {
+   "final": "Trace.Brasil.pt",
+   "aliases": []
+  },
+  "TV.Brasil.Internacional.pt": {
+   "final": "TV.Brasil.Internacional.pt",
+   "aliases": []
+  },
+  "NewBrasil.br@SD": {
+   "final": "New.Brasil.pt",
+   "aliases": []
+  },
+  "RecordNews.br@SD": {
+   "final": "Record.News.pt",
+   "aliases": []
+  },
+  "RecordTVEuropa.pt@SD": {
+   "final": "Record.pt",
+   "aliases": []
+  },
+  "LocalVisaoTV.pt@SD": {
+   "final": "Localvisão.TV.HD.pt",
+   "aliases": []
+  },
+  "Canal180.pt@SD": {
+   "final": "Canal.180.pt",
+   "aliases": []
+  },
+  "ARTV.pt@SD": {
+   "final": "ARTV.pt",
+   "aliases": []
+  },
+  "DaystarTVEspanol.us@SD": {
+   "final": "Daystar.Español.pt",
+   "aliases": []
+  },
+  "DaystarTV.us@SD": {
+   "final": "Daystar.pt",
+   "aliases": []
+  },
+  "UnifeTV.pt@SD": {
+   "final": "Unifé.TV.pt",
+   "aliases": []
+  },
+  "KuriakosTV.pt@SD": {
+   "final": "Kuriakos.TV.pt",
+   "aliases": []
+  },
+  "TVCancaoNova.pt@SD": {
+   "final": "Canção.Nova.pt",
+   "aliases": []
+  },
+  "VITECAzoresTV.pt@SD": {
+   "final": "Azores.TV.pt",
+   "aliases": []
+  },
+  "RTPMadeira.pt@HD": {
+   "final": "RTP.Madeira.pt",
+   "aliases": []
+  },
+  "RTPAcores.pt@HD": {
+   "final": "RTP.Açores.pt",
+   "aliases": []
+  },
+  "RTPAfrica.pt@SD": {
+   "final": "RTP.África.pt",
+   "aliases": []
+  },
+  "TPAi.ao@SD": {
+   "final": "TPA.Notícias.pt",
+   "aliases": []
+  },
+  "ZapViva.ao@SD": {
+   "final": "ZAP.Viva.HD.pt",
+   "aliases": []
+  },
+  "TVZimboInternacional.ao@HD": {
+   "final": "TV.Zimbo.pt",
+   "aliases": []
+  },
+  "TCVInternacional.cv@SD": {
+   "final": "TCV.Internacional.pt",
+   "aliases": []
+  },
+  "STVNoticias.mz@SD": {
+   "final": "STV.Notícias.pt",
+   "aliases": []
+  },
+  "TVEInternacionalEuropeAsia.es@SD": {
+   "final": "TVEi.pt",
+   "aliases": []
+  },
+  "24Horas.es@SD": {
+   "final": "TVE.24h.pt",
+   "aliases": []
+  },
+  "GaliciaTVEuropa.es@SD": {
+   "final": "TV.Galicia.pt",
+   "aliases": []
+  },
+  "RaiItalia.it@EuropeAfrica": {
+   "final": "Rai.Italia.pt",
+   "aliases": []
+  },
+  "EuronewsPortuguese.fr@SD": {
+   "final": "Euronews.pt",
+   "aliases": []
+  },
+  "CNNInternational.us@MENA": {
+   "final": "CNN.pt",
+   "aliases": []
+  },
+  "SkyNewsAustralia.au@SD": {
+   "final": "Sky.News.pt",
+   "aliases": []
+  },
+  "AlJazeera.qa@Arabic": {
+   "final": "Al.Jazeera.pt",
+   "aliases": []
+  },
+  "France24.fr@English": {
+   "final": "France.24.(I).pt",
+   "aliases": []
+  },
+  "DW.de@English": {
+   "final": "DW.pt",
+   "aliases": []
+  },
+  "CNBCEurope.uk@SD": {
+   "final": "CNBC.pt",
+   "aliases": []
+  },
+  "BloombergTV.us@Europe": {
+   "final": "Bloomberg.pt",
+   "aliases": []
+  },
+  "CGTN.cn@SD": {
+   "final": "CGTN.pt",
+   "aliases": []
+  },
+  "CanalMacau.mo@SD": {
+   "final": "TDM.pt",
+   "aliases": []
+  },
+  "CubavisionInternacional.cu@SD": {
+   "final": "Cubavisión.Internacional.pt",
+   "aliases": []
+  },
+  "Telesur.ve@SD": {
+   "final": "TeleSUR.pt",
+   "aliases": []
+  },
+  "M6.fr@HD": {
+   "final": "M6.pt",
+   "aliases": []
+  },
+  "TV5.Monde.pt": {
+   "final": "TV5.Monde.pt",
+   "aliases": []
+  },
+  "arte.fr@SD": {
+   "final": "ARTE.(Français).pt",
+   "aliases": []
+  },
+  "France24.fr@French": {
+   "final": "France.24.(F).pt",
+   "aliases": []
+  },
+  "BVN.nl@SD": {
+   "final": "BVN.pt",
+   "aliases": []
+  },
+  "RTL.hr@SD": {
+   "final": "RTL.pt",
+   "aliases": []
+  },
+  "arte.de@SD": {
+   "final": "ARTE.(Deutsch).pt",
+   "aliases": []
+  },
+  "BNTWorld.bg@SD": {
+   "final": "BNT.World.pt",
+   "aliases": [
+    "BNT.4.pt"
+   ]
+  },
+  "OTV.pt": {
+   "final": "OTV.pt",
+   "aliases": []
+  },
+  "11.International.pt": {
+   "final": "1+1.International.pt",
+   "aliases": []
+  },
+  "1Plus1International.ua@SD": {
+   "final": "1+1.pt",
+   "aliases": []
+  },
+  "TVRInternational.ro@SD": {
+   "final": "TVR.Internacional.pt",
+   "aliases": [
+    "TVR.International.pt"
+   ]
+  },
+  "CCTV4Europe.cn@SD": {
+   "final": "CCTV.4.pt",
+   "aliases": []
+  },
+  "KBSWorld.kr@SD": {
+   "final": "KBS.World.HD.pt",
+   "aliases": []
+  },
+  "NHKWorldJapan.jp@SD": {
+   "final": "NHK.World.TV.pt",
+   "aliases": []
+  },
+  "SonyEntertainmentTelevisionAsia.in@SD": {
+   "final": "SET.Asia.pt",
+   "aliases": []
+  },
+  "Zee.TV.pt": {
+   "final": "Zee.TV.pt",
+   "aliases": []
+  },
+  "SonyMax.uk@SD": {
+   "final": "MAX.pt",
+   "aliases": []
+  },
+  "DogTV.us@SD": {
+   "final": "DOGTV.pt",
+   "aliases": []
+  },
+  "OneToroTV.es@SD": {
+   "final": "OneToro.TV.pt",
+   "aliases": []
+  },
+  "CacaePesca.pt@SD": {
+   "final": "Caça.e.Pesca.pt",
+   "aliases": []
+  },
+  "RTRPlaneta.ru@Europe": {
+   "final": "RTR.Planeta.pt",
+   "aliases": []
+  },
+  "RT.ru@SD": {
+   "final": "Russia.Today.pt",
+   "aliases": []
+  },
+  "CanalNos.pt@SD": {
+   "final": "Canal.NOS.HD.pt",
+   "aliases": []
+  }
+ },
+ "names": {
+  "RTP1.pt@HD": "RTP 1 HD",
+  "RTP2.pt@HD": "RTP 2 HD",
+  "SIC.pt@SD": "SIC HD",
+  "TVI.pt@SD": "TVI HD",
+  "SICNoticias.pt@SD": "SIC Notícias HD",
+  "RTPNoticias.pt@HD": "RTP Notícias HD",
+  "CNNPortugal.pt@SD": "CNN Portugal HD",
+  "CMTV.pt@SD": "CMTV HD",
+  "NewsNow.pt@SD": "NewsNOW",
+  "SportTVPlus.pt@SD": "SPORT TV+ HD",
+  "Canal11.pt@SD": "Canal 11 HD",
+  "Globo.pt@SD": "Globo HD",
+  "TVIReality.pt@SD": "TVI Reality HD",
+  "SICMulher.pt@SD": "SIC Mulher HD",
+  "SICCaras.pt@SD": "SIC Caras HD",
+  "SICRadical.pt@SD": "SIC Radical HD",
+  "NosStudios.pt@SD": "NOS Studios HD",
+  "VPlusTVI.pt@SD": "V+TVI",
+  "CanalConvidado.pt@SD": "Canal Convidado",
+  "SportTV1.pt@SD": "SPORT TV1 HD",
+  "SportTV2.pt@SD": "SPORT TV2 HD",
+  "SportTV3.pt@SD": "SPORT TV3 HD",
+  "SportTV4.pt@SD": "SPORT TV4 HD",
+  "SportTV5.pt@SD": "SPORT TV5 HD",
+  "SportTV6.pt@SD": "Sport TV 6 HD",
+  "SportTV7.pt@SD": "Sport TV 7 HD",
+  "BenficaTV.pt@SD": "BTV1 HD",
+  "PortoCanal.pt@SD": "Porto Canal HD",
+  "SportingTV.pt@SD": "Sporting TV HD",
+  "DAZN.1.pt": "DAZN 1",
+  "DAZN.2.pt": "DAZN 2",
+  "DAZN.3.pt": "DAZN 3",
+  "DAZN.4.pt": "DAZN 4",
+  "DAZN.5.pt": "DAZN 5",
+  "ABolaTV.pt@SD": "A Bola TV",
+  "WSport.za@SD": "W-Sport",
+  "Eurosport1.fr@France": "Eurosport 1 HD",
+  "Eurosport2.fr@France": "Eurosport 2 HD",
+  "DisneyJunior.pt@SD": "Disney Junior HD",
+  "NickJr.pt@SD": "Nick Jr.",
+  "CanalPanda.pt@SD": "Canal Panda HD",
+  "PandaKids.pt@SD": "Panda KIDS",
+  "Cartoonito.pt@SD": "Cartoonito",
+  "DisneyChannel.pt@SD": "Disney Channel HD",
+  "Nickelodeon.pt@SD": "Nickelodeon",
+  "CartoonNetworkWesternEurope.uk@Portugal": "Cartoon Network HD",
+  "SICK.pt@SD": "SIC K HD",
+  "BabyTV.uk@UK": "Baby TV",
+  "TVCineTop.pt@SD": "TVCine TOP HD",
+  "TVCineEdition.pt@SD": "TVCine EDITION HD",
+  "TVCineEmotion.pt@SD": "TVCine EMOTION HD",
+  "TVCineAction.pt@SD": "TVCine ACTION HD",
+  "CanalHollywood.pt@SD": "Canal Hollywood HD",
+  "Canal.NOS.HD.pt": "Canal NOS HD",
+  "AMCEurope.uk@Portugal": "AMC HD",
+  "StarComedy.pt@SD": "Star Comedy HD",
+  "AXN.pt@SD": "AXN HD",
+  "AXNMovies.pt@SD": "AXN Movies HD",
+  "StarLife.pt@SD": "Star Life HD",
+  "StarChannel.pt@SD": "Star Channel HD",
+  "Syfy.pt@SD": "SciFi",
+  "StarCrime.pt@SD": "Star Crime HD",
+  "StarMovies.pt@SD": "Star Movies HD",
+  "AXNWhite.us@Portugal": "AXN White HD",
+  "VinTV.pt@HD": "VinTV",
+  "TimelessDiziChannel.ro@SD": "Dizi",
+  "DiscoveryChannel.pt@SD": "Discovery HD",
+  "NationalGeographic.pt@SD": "National Geographic HD",
+  "NationalGeographicWild.pt@SD": "National Geographic WILD HD",
+  "Odisseia.pt@SD": "ODISSEIA HD",
+  "TravelChannelEMEA.uk@SD": "Travel Channel HD",
+  "Historia.pt@SD": "Canal História HD",
+  "AMCCrime.pt@SD": "AMC Crime HD",
+  "AMCBreak.pt@SD": "AMC Break HD",
+  "InvestigationDiscoveryEurope.us@SD": "ID Investigation Discovery",
+  "ContaLa.pt@HD": "Conta Lá",
+  "CanalGaleria.pt@SD": "Canal Galeria",
+  "MyZenTV.fr@SD": "MyZen TV",
+  "SPlus.pt@SD": "S+ HD",
+  "RTPMemoria.pt@SD": "RTP Memória",
+  "SICNovelas.pt@SD": "SIC Novelas",
+  "TLC.pt@SD": "TLC",
+  "E.fr@SD": "E! Entertainment HD",
+  "FashionTVHD.fr@SD": "FTV HD",
+  "CasaeCozinha.pt@SD": "Casa e Cozinha HD",
+  "24Kitchen.us@Portugal": "24Kitchen HD",
+  "FoodNetworkEMEA.us@SD": "Food Network HD",
+  "HGTV.us@Portugal": "HGTV",
+  "CanalQ.pt@SD": "Canal Q",
+  "MTV.pt@SD": "MTV Portugal HD",
+  "FUELTV.pt@EMEA": "Fuel TV HD",
+  "Motorvision.de@SD": "Motorvision HD",
+  "NauticalChannel.it@SD": "Nautical Channel",
+  "HorseTV.us@SD": "Horse TV",
+  "FightNetwork.ca@SD": "Fight Network HD",
+  "MCMTop.fr@SD": "MCM Top",
+  "MCMPop.fr@SD": "MCM Pop",
+  "Mezzo.fr@SD": "Mezzo",
+  "MezzoLive.fr@SD": "Mezzo Live HD",
+  "StingrayiConcerts.ca@SD": "Stingray iConcerts HD",
+  "AfroMusicChannel.ao@SD": "Afro Music Channel",
+  "TraceToca.fr@SD": "Trace Toca",
+  "TraceUrban.fr@SD": "Trace Urban HD",
+  "TraceBrazuca.fr@SD": "Trace Brasil",
+  "TV.Brasil.Internacional.pt": "TV Brasil Internacional",
+  "NewBrasil.br@SD": "New Brasil",
+  "RecordNews.br@SD": "Record News",
+  "RecordTVEuropa.pt@SD": "Record",
+  "LocalVisaoTV.pt@SD": "Localvisão TV HD",
+  "Canal180.pt@SD": "Canal 180",
+  "ARTV.pt@SD": "ARTV",
+  "DaystarTVEspanol.us@SD": "Daystar Español",
+  "DaystarTV.us@SD": "Daystar",
+  "UnifeTV.pt@SD": "Unifé TV",
+  "KuriakosTV.pt@SD": "Kuriakos TV",
+  "TVCancaoNova.pt@SD": "Canção Nova",
+  "VITECAzoresTV.pt@SD": "Azores TV",
+  "RTPMadeira.pt@HD": "RTP Madeira",
+  "RTPAcores.pt@HD": "RTP Açores",
+  "RTPAfrica.pt@SD": "RTP África",
+  "TPAi.ao@SD": "TPA Notícias",
+  "ZapViva.ao@SD": "ZAP Viva HD",
+  "TVZimboInternacional.ao@HD": "TV Zimbo",
+  "TCVInternacional.cv@SD": "TCV Internacional",
+  "STVNoticias.mz@SD": "STV Notícias",
+  "TVEInternacionalEuropeAsia.es@SD": "TVEi",
+  "24Horas.es@SD": "TVE 24h",
+  "GaliciaTVEuropa.es@SD": "TV Galicia",
+  "RaiItalia.it@EuropeAfrica": "Rai Italia",
+  "EuronewsPortuguese.fr@SD": "Euronews",
+  "CNNInternational.us@MENA": "CNN",
+  "SkyNewsAustralia.au@SD": "Sky News",
+  "AlJazeera.qa@Arabic": "Al Jazeera",
+  "France24.fr@English": "France 24 (I)",
+  "DW.de@English": "DW",
+  "CNBCEurope.uk@SD": "CNBC",
+  "BloombergTV.us@Europe": "Bloomberg",
+  "CGTN.cn@SD": "CGTN",
+  "CanalMacau.mo@SD": "TDM",
+  "CubavisionInternacional.cu@SD": "Cubavisión Internacional",
+  "Telesur.ve@SD": "TeleSUR",
+  "M6.fr@HD": "M6",
+  "TV5.Monde.pt": "TV5 Monde",
+  "arte.fr@SD": "ARTE (Français)",
+  "France24.fr@French": "France 24 (F)",
+  "BVN.nl@SD": "BVN",
+  "RTL.hr@SD": "RTL",
+  "arte.de@SD": "ARTE (Deutsch)",
+  "BNTWorld.bg@SD": "BNT 4",
+  "OTV.pt": "OTV",
+  "11.International.pt": "1+1 International",
+  "1Plus1International.ua@SD": "1+1",
+  "TVRInternational.ro@SD": "TVR Internacional",
+  "CCTV4Europe.cn@SD": "CCTV 4",
+  "KBSWorld.kr@SD": "KBS World HD",
+  "NHKWorldJapan.jp@SD": "NHK World TV",
+  "SonyEntertainmentTelevisionAsia.in@SD": "SET Asia",
+  "Zee.TV.pt": "Zee TV",
+  "SonyMax.uk@SD": "MAX",
+  "DogTV.us@SD": "DOGTV",
+  "OneToroTV.es@SD": "OneToro TV",
+  "CacaePesca.pt@SD": "Caça e Pesca",
+  "RTRPlaneta.ru@Europe": "RTR Planeta",
+  "RT.ru@SD": "Russia Today",
+  "CanalNos.pt@SD": "Canal NOS HD"
+ }
+}
