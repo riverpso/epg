@@ -398,11 +398,18 @@ def main():
         entrada = {"ficheiro": ficheiro, "origem": "", "fonte": url or "",
                    "metodo": "", "canonico": "", "nota": ""}
         try:
-            if cid in mapa_pt and os.path.exists(
+            if cid in mapa_pt and anterior.get("origem") in (
+                    "criado", "criado-numerado", "") and \
+                    os.path.exists(
                     os.path.join(args.pack, mapa_pt[cid] + ".png")):
-                # canal da grelha Vodafone: logótipo original da
-                # Vodafone, com a qualidade do pacote da
-                # operadora; sem conversão nova nem texto inventado
+                # canal da grelha Vodafone sem logótipo aproveitável
+                # (texto inventado ou sem registo): logótipo
+                # original da Vodafone do pacote da operadora.
+                # Logótipos melhorados ou corrigidos já guardados
+                # (ampliação, correcções RTP 2026, compostos
+                # aprovados, identidade nova) ficam como estão:
+                # o original Vodafone de baixa qualidade ou com
+                # marca antiga não os substitui.
                 _op_file = os.path.join(args.pack,
                                         mapa_pt[cid] + ".png")
                 if os.path.abspath(_op_file) != os.path.abspath(destino):
