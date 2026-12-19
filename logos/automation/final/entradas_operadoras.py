@@ -1,0 +1,845 @@
+#!/usr/bin/env python3
+"""Entradas por operadora no EPG único.
+
+- Ficheiro único epg.xml.gz, sem epg-cores separado.
+- Portugueses: prioridade Vodafone na programação e no logótipo
+  branco da entrada principal; NOS e DIGI preenchem canais e
+  programas em falta. As três operadoras coexistem com entradas
+  próprias: principal (Vodafone, branco), canal.nos.pt (NOS, a
+  cores) e canal.digi.pt (DIGI, a cores), nome com a operadora.
+- Brasileiros: entradas próprias Vivo, Claro, Oi e Sky com
+  identificadores canal.operadora.br, programação e logótipo a
+  cores da operadora; entrada principal com logótipo oficial a
+  cores.
+- Vodafone e Pluto TV mantêm logótipos brancos intactos.
+- SIC Replay e SIC Alta Definição (decisão): a entrada predefinida usa a versão
+  Vodafone aprovada, símbolo SIC da Vodafone com REPLAY e ALTA
+  DEFINIÇÃO por baixo; a versão a cores fica na entrada NOS com
+  identificador técnico SIC.Replay.NOS.pt e
+  SIC.Alta.Definição.NOS.pt, nome de exibição sem operadora e
+  programação da entrada base.
+- Sem trocas de logótipos entre operadoras; ficheiros repetidos
+  entre DIGI e NOS ficam em cada pasta.
+- Restantes países: logótipo oficial a cores; Pluto branco.
+- Países novos das operadoras a cores (Sky UK, Virgin Media,
+  Movistar Plus+, Orange TV ES, Canal+, Orange FR, Sky Italia,
+  TIMvision, Bell, Rogers, DirecTV e Xfinity): as entradas
+  por operadora seguem as mesmas
+  regras das portuguesas e brasileiras — entrada predefinida
+  branca, entradas de operadora a cores com identificador técnico
+  distinto, nomes de exibição sem operadora. O mecanismo genérico
+  está escrito abaixo (OPS_PAISES). A forma das entradas novas é
+  completa: sem cortes de resumos, sem retirar créditos nem
+  categorias em nenhum país. Decisão registada: no EPG único
+  as entradas base de todos os países são as brancas, com os
+  desenhos white-logos existentes e sem alterações; as
+  entradas de operadora a cores são adicionais, com
+  identificadores próprios, sem dependência de operadora
+  predefinida.
+  e a pendência fica no relatório.
+"""
+import argparse, gzip, hashlib, json, os, re, shutil, sys, unicodedata
+import xml.etree.ElementTree as ET
+from collections import Counter, defaultdict
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_cores as bc # noqa: E402
+from pluto_nomes import mapa_nomes as pluto_mapa_nomes # noqa: E402
+from PIL import Image # noqa: E402
+
+OP_DIR = os.environ.get("EPG_OP_WORK", bc.OP_DIR)
+RAW = "https://raw.githubusercontent.com/riverpso/epg/main/logos/"
+OPS_PT = ("vodafone", "nos", "digi")
+OPS_BR = ("vivo", "claro", "oi", "sky")
+OP_NOME = {"vodafone": "Vodafone", "nos": "NOS", "digi": "DIGI",
+           "vivo": "Vivo", "claro": "Claro", "oi": "Oi", "sky": "Sky"}
+
+# Mecanismo genérico das entradas dos países novos.
+# "predefinida" fica "branco": a entrada base de todos os
+# países é a branca, com os desenhos white-logos existentes;
+# nenhuma operadora é a entrada base.
+# no relatório sem entradas criadas. "forma" é completa: sem
+# cortes de resumos, sem retirar créditos nem categorias.
+OPS_PAISES = {
+    "sky-uk": {"sufixo": ".uk", "predefinida": "branco", "forma": "completa"},
+    "virgin-media": {"sufixo": ".uk", "predefinida": "branco",
+                     "forma": "completa"},
+    "movistar": {"sufixo": ".es", "predefinida": "branco", "forma": "completa"},
+    "orange-es": {"sufixo": ".es", "predefinida": "branco", "forma": "completa"},
+    "canal-plus": {"sufixo": ".fr", "predefinida": "branco",
+                   "forma": "completa"},
+    "orange-fr": {"sufixo": ".fr", "predefinida": "branco",
+                  "forma": "completa"},
+    "sky-it": {"sufixo": ".it", "predefinida": "branco", "forma": "completa"},
+    "timvision": {"sufixo": ".it", "predefinida": "branco",
+                  "forma": "completa"},
+    "bell": {"sufixo": ".ca", "predefinida": "branco", "forma": "completa"},
+    "rogers": {"sufixo": ".ca", "predefinida": "branco", "forma": "completa"},
+    "directv": {"sufixo": ".us", "predefinida": "branco", "forma": "completa"},
+    "xfinity": {"sufixo": ".us", "predefinida": "branco", "forma": "completa"},
+}
+
+_QUALIDADE = {"hd", "sd", "uhd", "4k", "fhd"}
+_OPERADORAS_SEG = {"vodafone", "nos", "digi", "vivo", "claro", "oi",
+                   "sky"}
+_PAISES_SEG = {"pt", "br", "uk", "us", "us2", "ca", "ca2", "es",
+               "fr", "it", "de", "dk", "fi", "no", "se", "au", "mx",
+               "ie", "in", "plex", "us_locals1"}
+_RENOMEACOES_NOME = {"RTP.Internacional.pt": "RTP Mundo"}
+
+
+
+_MARCAS_EMPRESA = (
+    "France Télévisions", "National Geographic", "Warner Bros",
+    "NBCUniversal", "NBC Universal", "ViacomCBS", "Viacom",
+    "Paramount", "Disney", "Warner", "Sony", "Fox", "BBC", "Sky",
+    "Canal+", "Discovery", "Euronews", "Mediaset", "Atresmedia",
+    "Televisa", "Univision", "Telemundo", "Azteca", "Caracol",
+    "RCN", "Globo", "Record", "SBT", "Band", "RTP", "SIC", "TVI",
+    "Movistar", "Orange", "Vodafone", "Bell", "Rogers",
+    "Xfinity", "DirecTV", "Virgin", "TIMvision", "TIM", "Claro",
+    "Vivo", "Oi", "M6", "TF1", "RTL", "RAI", "AMC", "A&E",
+)
+
+
+def sem_marca_empresa(nome):
+    """Marca de empresa ou de plataforma no fim do nome, sem
+    integrar o nome do canal, sai do nome de exibição."""
+    n = (nome or "").strip()
+    for marca in _MARCAS_EMPRESA:
+        m = re.search(r"(?i)\s+" + re.escape(marca) + r"\s*$", n)
+        if m and n[:m.start()].strip():
+            return n[:m.start()].strip()
+    return n
+
+def limpar_nome_exibicao(cid, nome):
+    """Nome de exibição apenas com o nome do canal: sem
+    operadora, sem identificador técnico e sem HD, SD ou UHD
+    final. Perante nome igual ao identificador ou em forma
+    técnica, o nome deriva do identificador sem sufixo de país,
+    sem segmento de operadora e sem segmentos de qualidade."""
+    if cid in _RENOMEACOES_NOME:
+        return _RENOMEACOES_NOME[cid]
+    nome = (nome or "").strip()
+    tecnico = nome == cid or (
+        "." in nome and " " not in nome and
+        (nome.rsplit(".", 1)[-1].lower() in _PAISES_SEG or
+         "@" in nome))
+    if tecnico:
+        base = cid.split("@", 1)[0]
+        partes = [p for p in base.split(".") if p]
+        while partes and partes[-1].lower() in _PAISES_SEG:
+            partes.pop()
+        partes = [p for p in partes
+                  if p.lower() not in _OPERADORAS_SEG
+                  and p.lower() not in _QUALIDADE]
+        nome = " ".join(partes).strip() or nome
+    nome = re.sub(r"\s+(HD|SD|UHD|4K|FHD)(\s+\S{1,2})?\s*$", "",
+                  nome, flags=re.I)
+    nome = re.sub(r"[.\s]+(HD|SD|UHD|4K|FHD)\s*$", "", nome,
+                  flags=re.I)
+    # marcas e atribuições de empresa fora dos nomes de
+    # exibição: sufixo de atribuição com by seguido de marca de
+    # empresa sai, no padrão Paramount+ by Viacom para
+    # Paramount+; marca de plataforma repetida no fim do nome
+    # sai também, com o nome do canal mantido
+    nome = re.sub(r"(?i)\s+by\s+[A-ZÀ-Þ][^|]*$", "", nome)
+    nome = sem_marca_empresa(nome)
+    _toks = nome.split()
+    if len(_toks) >= 2 and _toks[-1].lower() == _toks[0].lower():
+        nome = " ".join(_toks[:-1])
+    # marca Pluto TV fora dos nomes de exibição em todas as
+    # formas: início, meio e fim, com ou sem by, on ou x
+    if "pluto" in (cid or "").lower() or re.search(
+            r"(?i)pluto", nome):
+        nome = re.sub(r"(?i)\bby\s+pluto\s*tv\b", " ", nome)
+        nome = re.sub(r"(?i)\bby\s+pluto\b", " ", nome)
+        nome = re.sub(r"(?i)\bon\s+pluto\s*tv\b", " ", nome)
+        nome = re.sub(r"(?i)\bx\s+pluto\s*tv\b", " ", nome)
+        nome = re.sub(r"(?i)\bpluto\s*tv\b", " ", nome)
+        nome = re.sub(r"(?i)\bplutotv\b", " ", nome)
+        nome = re.sub(r"(?i)\bpluto\b", " ", nome)
+        nome = re.sub(r"(?i)plutotv(?=[A-Z])", "", nome)
+        nome = re.sub(r"\s+", " ", nome).strip(" -|·")
+    return nome.strip() or (cid or "")
+
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "")
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = re.sub(r"\b(hd|sd|uhd|4k|fhd)\b", " ", s.lower())
+    return re.sub(r"[^a-z0-9]", "", s)
+
+def parse_ts(s):
+    return s or ""
+
+def reparar_stop(el):
+    from datetime import datetime, timedelta
+    ini = el.get("start") or ""
+    fim = el.get("stop") or ""
+    def _p(s):
+        try:
+            return datetime.strptime(s[:14], "%Y%m%d%H%M%S")
+        except Exception:
+            return None
+    st, sp = _p(ini), _p(fim)
+    if st is not None and (sp is None or sp <= st):
+        novo = st + timedelta(minutes=30)
+        sufixo = ini[14:] if len(ini) > 14 else " +0000"
+        el.set("stop", novo.strftime("%Y%m%d%H%M%S") + sufixo)
+
+def carregar_programas(path, canais_alvo=None):
+    """cid -> [(start, stop, xml_bytes)]"""
+    progs = defaultdict(list)
+    with gzip.open(path, "rb") as f:
+        for _ev, el in ET.iterparse(f, events=("end",)):
+            if el.tag == "programme":
+                reparar_stop(el)
+                cid = el.get("channel")
+                if canais_alvo is None or cid in canais_alvo:
+                    progs[cid].append((el.get("start") or "",
+                                       el.get("stop") or "",
+                                       ET.tostring(el, encoding="utf-8")))
+                el.clear()
+            elif el.tag == "channel":
+                el.clear()
+    return progs
+
+def mapear(oc, pool):
+    """operadora cid -> base cid (exacto, depois norm único/preferido)."""
+    bynorm = defaultdict(list)
+    for c, n in pool.items():
+        bynorm[norm(c)].append(c)
+        bynorm[norm(n)].append(c)
+    mapa = {}
+    sem = []
+    for c, n in oc.items():
+        if c in pool:
+            mapa[c] = c
+            continue
+        cand = []
+        for chave in (norm(c), norm(n)):
+            cand.extend(bynorm.get(chave, []))
+        cand = sorted(set(cand), key=lambda x: (".HD." in x, len(x), x))
+        if cand:
+            mapa[c] = cand[0]
+        else:
+            sem.append(c)
+    return mapa, sem
+
+def sem_sobreposicao(candidatos, ocupados):
+    saida = []
+    intervalos = sorted(ocupados)
+    for (s, e, xml) in candidatos:
+        if any(s < e2 and s2 < e for (s2, e2) in intervalos):
+            continue
+        saida.append((s, e, xml))
+        intervalos.append((s, e))
+        intervalos.sort()
+    return saida
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--epg", required=True)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--cores-pack", required=True)
+    ap.add_argument("--manifest", required=True)
+    ap.add_argument("--relatorio", required=True)
+    ap.add_argument("--branco-pack", default=os.path.join(bc.FINAL_DIR, "logos", "vodafone"))
+    ap.add_argument("--fontes-cache", default=os.path.join(bc.FINAL_DIR, "fontes-cache"))
+    ap.add_argument("--pluto-epg", default="",
+                    help="epg-pluto.xml.gz já reescrito pela etapa "
+                         "pluto-pastas, fonte dos nomes novos")
+    args = ap.parse_args()
+
+    canais, order = bc.ler_canais(args.epg)
+    manifest = json.load(open(args.manifest, encoding="utf-8"))
+    fontes = bc.Fontes(args.fontes_cache)
+    pluto_ids = bc.conjunto_pluto(canais, order)
+    # canais Pluto do ficheiro separado entram no conjunto,
+    # para o ícone apontar para pluto-branco mesmo quando o
+    # canal base traz outra pasta
+    if getattr(args, "pluto_epg", None) and \
+            os.path.exists(args.pluto_epg):
+        _pc_u, _ = bc.ler_canais(args.pluto_epg)
+        for _c in _pc_u:
+            if _c in canais:
+                pluto_ids.setdefault(
+                    _c, _c.rsplit(".", 1)[-1])
+    exacts, mapas = {}, {}
+    for op in OPS_PT + OPS_BR:
+        exacts[op], mapas[op] = bc.mapa_operadora(op)
+    mapa_orig = bc.mapa_original()
+
+    pt_pool = {c: canais[c]["nome"] for c in order if c.endswith(".pt")}
+    br_pool = {c: canais[c]["nome"] for c in order if c.endswith(".br")}
+    op_canais = {}
+    op_mapa = {}
+    op_sem = {}
+    for op in OPS_PT:
+        oc, _ = bc.ler_canais(os.path.join(OP_DIR, f"epg-{op}-completo.xml.gz"))
+        op_canais[op] = oc
+        op_mapa[op], op_sem[op] = mapear(
+            {c: i["nome"] for c, i in oc.items()}, pt_pool)
+    for op in OPS_BR:
+        oc, _ = bc.ler_canais(os.path.join(OP_DIR, f"epg-{op}-completo.xml.gz"))
+        op_canais[op] = oc
+        op_mapa[op], op_sem[op] = mapear(
+            {c: i["nome"] for c, i in oc.items()}, br_pool)
+    for op in OPS_PT + OPS_BR:
+        print(op, "mapeados", len(op_mapa[op]), "sem mapa", len(op_sem[op]), flush=True)
+
+    # programas: base PT e BR, operadoras
+    base_pt_progs = carregar_programas(args.epg, set(pt_pool) | set(br_pool))
+    op_progs = {}
+    for op in OPS_PT + OPS_BR:
+        op_progs[op] = carregar_programas(
+            os.path.join(OP_DIR, f"epg-{op}-completo.xml.gz"))
+        print(op, "programas", sum(len(v) for v in op_progs[op].values()), flush=True)
+
+    # operadoras dos países novos: canais e programas completos,
+    # quando o ficheiro da execução existe
+    paises_pendentes = {}
+    paises_activos = {}
+    for op, cfg in OPS_PAISES.items():
+        caminho_op = os.path.join(OP_DIR, f"epg-{op}-completo.xml.gz")
+        if not os.path.exists(caminho_op):
+            paises_pendentes[op] = {
+                "razao": "sem ficheiro completo da operadora nesta "
+                         "execução",
+                "predefinida": cfg["predefinida"],
+                "forma": cfg["forma"]}
+            continue
+        oc, _ = bc.ler_canais(caminho_op)
+        op_canais[op] = oc
+        pool_pais = {c: canais[c]["nome"] for c in order
+                     if c.endswith(cfg["sufixo"])}
+        op_mapa[op], op_sem[op] = mapear(
+            {c: i["nome"] for c, i in oc.items()}, pool_pais)
+        op_progs[op] = carregar_programas(caminho_op)
+        print(op, "mapeados", len(op_mapa[op]), "sem mapa",
+              len(op_sem[op]), flush=True)
+        # decisão registada: entradas base brancas em todos
+        # os países novos, com os desenhos white-logos
+        # existentes e sem alterações; as entradas de
+        # operadora a cores são adicionais, com
+        # identificadores próprios, sem dependência de
+        # operadora predefinida
+        paises_activos[op] = cfg
+
+    # canais novos (principais) a partir de operadoras sem mapa
+    novos_canais = {} # cid -> {nome, url}
+    novos_progs = defaultdict(list)
+    contagens = Counter()
+    # inverso base -> operadora cid
+    inv = {op: {} for op in OPS_PT + OPS_BR}
+    for op in OPS_PT + OPS_BR:
+        for ocid, bcid in op_mapa[op].items():
+            inv[op].setdefault(bcid, ocid)
+    for op in paises_activos:
+        inv[op] = {}
+        for ocid, bcid in op_mapa[op].items():
+            inv[op].setdefault(bcid, ocid)
+
+    def logo_operadora_url(op, ocid):
+        info = op_canais[op].get(ocid, {})
+        url = info.get("url") or ""
+        ficheiro = url.rsplit("/", 1)[-1] if url else ocid + ".png"
+        return RAW + op + "/" + ficheiro
+
+    def base_de(op, ocid):
+        if ocid in op_mapa[op]:
+            return op_mapa[op][ocid]
+        # canal novo: principal com o id da operadora
+        sufixo = ".pt" if op in OPS_PT else ".br"
+        base = ocid if ocid.endswith(sufixo) else ocid + sufixo
+        if base not in canais and base not in novos_canais:
+            nome = op_canais[op][ocid]["nome"]
+            if op in OPS_PT:
+                # principal portuguesa: logótipo branco convertido
+                # do oficial a cores da operadora, para o pacote
+                # vodafone (publicado com o EPG). Repetidos na pasta
+                # Vodafone: com o mesmo hash do ficheiro com o nome
+                # técnico original da fonte Vodafone, o endereço
+                # fica o do original; com desenho diferente, o
+                # ficheiro novo fica <nome>.pt.alt.png.
+                caminho = exacts[op].get(ocid)
+                destino = os.path.join(args.branco_pack, base + ".png")
+                url = RAW + "vodafone/" + base + ".png"
+                if caminho and not os.path.exists(destino):
+                    sys.path.insert(0, os.environ.get(
+                        "EPG_OP_SCRIPTS", OP_DIR))
+                    from conversao_branco import converter
+                    img, _m, _d = converter(Image.open(caminho).convert("RGBA"))
+                    ocid_vdf = inv["vodafone"].get(base)
+                    principal = (ocid_vdf + ".png") if ocid_vdf else None
+                    caminho_principal = (os.path.join(
+                        args.branco_pack, principal)
+                        if principal else None)
+                    if caminho_principal and os.path.exists(
+                            caminho_principal) and principal != base + ".png":
+                        import io as _io
+                        _buf = _io.BytesIO()
+                        img.save(_buf, format="PNG")
+                        _h_novo = hashlib.sha256(
+                            _buf.getvalue()).hexdigest()
+                        _h_principal = hashlib.sha256(open(
+                            caminho_principal, "rb").read()).hexdigest()
+                        if _h_novo == _h_principal:
+                            url = RAW + "vodafone/" + principal
+                        else:
+                            alt = ocid_vdf + ".alt.png"
+                            destino_alt = os.path.join(
+                                args.branco_pack, alt)
+                            if not os.path.exists(destino_alt):
+                                img.save(destino_alt)
+                            url = RAW + "vodafone/" + alt
+                    else:
+                        img.save(destino)
+                elif caminho:
+                    pass
+                else:
+                    url = logo_operadora_url(op, ocid)
+                novos_canais[base] = {"nome": nome, "url": url}
+                contagens["principais_novos_pt"] += 1
+            else:
+                # principal brasileira: versão branca e
+                # monocromática da Vivo (predefinição brasileira)
+                caminho = exacts[op].get(ocid)
+                ficheiro = bc.fname_for(base, {})
+                vb_pack = os.path.join(os.path.dirname(args.cores_pack),
+                                       "vivo-branco")
+                os.makedirs(vb_pack, exist_ok=True)
+                destino = os.path.join(vb_pack, ficheiro)
+                if os.path.exists(destino):
+                    url = RAW + "vivo-branco/" + ficheiro
+                elif caminho:
+                    sys.path.insert(0, os.environ.get(
+                    "EPG_OP_SCRIPTS", OP_DIR))
+                    from conversao_branco import converter as _conv
+                    img, _m, _d = _conv(Image.open(caminho).convert("RGBA"))
+                    img.save(destino)
+                    url = RAW + "vivo-branco/" + ficheiro
+                else:
+                    url = logo_operadora_url(op, ocid)
+                novos_canais[base] = {"nome": nome, "url": url}
+                contagens["principais_novos_br"] += 1
+            novos_progs[base] = list(op_progs[op].get(ocid, []))
+        return base
+
+    # entradas de operadora (a predefinida é a entrada base:
+    # Vodafone em Portugal, Vivo no Brasil)
+    entradas_op = {} # novo cid -> {nome, url, op, base}
+    for op in ("nos", "digi", "claro", "oi", "sky"):
+        sufixo = ".pt" if op in OPS_PT else ".br"
+        for ocid in op_canais[op]:
+            base = base_de(op, ocid)
+            novo_id = base[: -len(sufixo)] + f".{op}" + sufixo
+            if novo_id in canais or novo_id in entradas_op:
+                continue
+            nome_base = (canais.get(base) or novos_canais.get(base) or
+                         {"nome": op_canais[op][ocid]["nome"]})["nome"]
+            # Correcção: nome de exibição só
+            # com o nome do canal; a operadora fica apenas no
+            # identificador técnico e no ficheiro de logótipo.
+            entradas_op[novo_id] = {
+                "nome": nome_base,
+                "url": logo_operadora_url(op, ocid),
+                "op": op, "base": base, "ocid": ocid}
+            contagens[f"entradas_{op}"] += 1
+
+    # Entradas genéricas dos países novos: identificador
+    # técnico base.<slug><sufixo>, logótipo a cores próprio da
+    # pasta da operadora, nome de exibição só com o nome do
+    # canal. Decisão registada: a entrada base de todos os
+    # países é a branca, com os desenhos white-logos
+    # existentes e sem alterações; nenhuma operadora é a
+    # entrada base, e todas as entradas de operadora a cores
+    # são adicionais.
+    for op, cfg in paises_activos.items():
+        sufixo = cfg["sufixo"]
+        for ocid in op_canais[op]:
+            base = op_mapa[op].get(ocid)
+            if not base:
+                continue
+            novo_id = base[: -len(sufixo)] + f".{op}" + sufixo \
+                if base.endswith(sufixo) else base + f".{op}"
+            if novo_id in canais or novo_id in entradas_op:
+                continue
+            entradas_op[novo_id] = {
+                "nome": canais[base]["nome"],
+                "url": logo_operadora_url(op, ocid),
+                "op": op, "base": base, "ocid": ocid}
+            contagens[f"entradas_{op}"] += 1
+
+    # SIC Replay e SIC Alta Definição: canais NOS sem entrada na
+    # grelha NOS recolhida. Por decisão, a predefinida branca é a versão Vodafone
+    # aprovada e a versão a cores fica nesta entrada NOS, com
+    # identificador técnico .NOS.pt, nome de exibição sem
+    # operadora e programação da entrada base.
+    sic_nos = {
+        "SIC.Replay.pt": "SICReplay.pt.png",
+        "SIC.Alta.Definição.pt": "SICAltaDefinicao.pt.png",
+    }
+    # os logótipos a cores destas entradas vivem na pasta
+    # pública logos/nos; só se cria perante ficheiro em falta
+    nos_pack = os.path.join(os.path.dirname(args.branco_pack), "nos")
+    for base, ficheiro_nos in sic_nos.items():
+        if base not in canais:
+            continue
+        novo_id = base[:-len(".pt")] + ".NOS.pt"
+        if novo_id in canais or novo_id in entradas_op:
+            continue
+        destino_nos = os.path.join(nos_pack, ficheiro_nos)
+        if not os.path.exists(destino_nos):
+            os.makedirs(nos_pack, exist_ok=True)
+            criado = False
+            caminho = bc.procurar(mapa_orig, base,
+                                  canais[base]["nome"])
+            if caminho:
+                bc.normalizar(Image.open(caminho)).save(destino_nos)
+                criado = True
+            if not criado:
+                url_fonte = manifest.get(base, {}).get("fonte") or ""
+                if url_fonte.startswith("http"):
+                    try:
+                        bc.normalizar(
+                            fontes.img(url_fonte)).save(destino_nos)
+                        criado = True
+                    except Exception:  # noqa: BLE001
+                        pass
+            if not criado:
+                branco = os.path.join(
+                    args.branco_pack,
+                    manifest.get(base, {}).get("ficheiro", ""))
+                if os.path.exists(branco):
+                    shutil.copyfile(branco, destino_nos)
+        entradas_op[novo_id] = {
+            "nome": canais[base]["nome"],
+            "url": RAW + "nos/" + ficheiro_nos,
+            "op": "nos", "base": base, "ocid": base,
+            "programas_base": True}
+        contagens["entradas_nos"] += 1
+        contagens["entradas_nos_sic"] += 1
+
+    # programação principal PT com prioridade Vodafone
+    pt_main_progs = {}
+    fonte_pt = Counter()
+    for bcid in pt_pool:
+        progs = []
+        ocupados = []
+        ocid_v = inv["vodafone"].get(bcid)
+        if ocid_v:
+            progs = list(op_progs["vodafone"].get(ocid_v, []))
+            ocupados = [(s, e) for (s, e, _x) in progs]
+            fonte_pt["vodafone"] += 1
+        # preenchimento com a base (NOS/DIGI) sem sobreposição
+        resto = sem_sobreposicao(base_pt_progs.get(bcid, []), ocupados)
+        if resto and ocid_v:
+            fonte_pt["vodafone_com_preenchimento"] += 1
+        elif not ocid_v:
+            fonte_pt["sem_vodafone_base"] += 1
+        progs = sorted(progs + resto)
+        # sem sobreposições finais
+        limpos = []
+        occ = []
+        for (s, e, xml) in progs:
+            if any(s < e2 and s2 < e for (s2, e2) in occ):
+                continue
+            limpos.append((s, e, xml))
+            occ.append((s, e))
+        pt_main_progs[bcid] = limpos
+    print("fontes PT principais:", dict(fonte_pt), flush=True)
+
+    # programação principal BR com prioridade Vivo (predefinição)
+    br_main_progs = {}
+    fonte_br = Counter()
+    for bcid in br_pool:
+        progs = []
+        ocupados = []
+        ocid_v = inv["vivo"].get(bcid)
+        if ocid_v:
+            progs = list(op_progs["vivo"].get(ocid_v, []))
+            ocupados = [(s, e) for (s, e, _x) in progs]
+            fonte_br["vivo"] += 1
+        resto = sem_sobreposicao(base_pt_progs.get(bcid, []), ocupados)
+        if resto and ocid_v:
+            fonte_br["vivo_com_preenchimento"] += 1
+        elif not ocid_v:
+            fonte_br["sem_vivo_base"] += 1
+        progs = sorted(progs + resto)
+        limpos = []
+        occ = []
+        for (s, e, xml) in progs:
+            if any(s < e2 and s2 < e for (s2, e2) in occ):
+                continue
+            limpos.append((s, e, xml))
+            occ.append((s, e))
+        br_main_progs[bcid] = limpos
+    print("fontes BR principais:", dict(fonte_br), flush=True)
+
+    # programação das entradas base dos países novos: fica a
+    # programação base, sem prioridade de operadora; as
+    # entradas de operadora a cores levam a programação
+    # completa da própria operadora
+    pais_main_progs = {}
+    pools_activos = set()
+
+    # ícones dos canais principais e restantes países
+    def fonte_url(cid):
+        v = manifest.get(cid, {})
+        url = v.get("fonte") or ""
+        if url.startswith("http"):
+            return url
+        canon = v.get("canonico")
+        if canon:
+            u2 = manifest.get(canon, {}).get("fonte") or ""
+            if u2.startswith("http"):
+                return u2
+        return None
+
+    def oficial_cor(cid, nome):
+        caminho = bc.procurar(mapa_orig, cid, nome)
+        if caminho:
+            return bc.normalizar(Image.open(caminho)), "cores-original"
+        url = fonte_url(cid)
+        if url:
+            return bc.normalizar(fontes.img(url)), "cores-fonte"
+        raise ValueError("sem fonte oficial a cores")
+
+    used = {}
+    icones = {}
+    origens = Counter()
+    falhas = []
+    # pré-recolha paralela
+    urls = {fonte_url(c) for c in order if c not in pluto_ids}
+    urls.discard(None)
+    from concurrent.futures import ThreadPoolExecutor
+    def _baixar(u):
+        try:
+            fontes.img(u)
+        except Exception:
+            pass
+    with ThreadPoolExecutor(max_workers=16) as ex:
+        list(ex.map(_baixar, urls))
+
+    vivo_branco_pack = os.path.join(os.path.dirname(args.cores_pack),
+                                    "vivo-branco")
+    os.makedirs(vivo_branco_pack, exist_ok=True)
+    sys.path.insert(0, os.environ.get(
+                    "EPG_OP_SCRIPTS", OP_DIR))
+    from conversao_branco import converter as converter_branco
+
+    def vivo_branco(cid, nome):
+        """Versão branca e monocromática da Vivo para a entrada
+        base brasileira: conversão do logótipo a cores da Vivo
+        quando existe; senão do oficial a cores do canal."""
+        ficheiro = bc.fname_for(cid, {})
+        destino = os.path.join(vivo_branco_pack, ficheiro)
+        if os.path.exists(destino):
+            return RAW + "vivo-branco/" + ficheiro, "vivo-branco-existente"
+        ocid_v = inv["vivo"].get(cid)
+        caminho = exacts["vivo"].get(ocid_v) if ocid_v else None
+        if caminho:
+            src = Image.open(caminho).convert("RGBA")
+            origem = "vivo-branco"
+        else:
+            caminho2 = bc.procurar(mapa_orig, cid, nome)
+            if caminho2:
+                src = Image.open(caminho2).convert("RGBA")
+            else:
+                url = fonte_url(cid)
+                if not url:
+                    raise ValueError("sem fonte para branco Vivo")
+                src = fontes.img(url)
+            origem = "vivo-branco-fonte-oficial"
+        img, _m, _d = converter_branco(src)
+        if img is None or not bc.margem_ok(img):
+            raise ValueError("conversão branca Vivo sem margem")
+        img.save(destino)
+        return RAW + "vivo-branco/" + ficheiro, origem
+
+    # Nomes dos ficheiros Pluto TV pelo nome do canal e código do
+    # país: no EPG único, os ícones
+    # Pluto apontam para logos/pluto-branco com os nomes novos. A
+    # fonte dos nomes é o epg-pluto.xml.gz reescrito pela etapa
+    # pluto-pastas; sem ele, os nomes derivam do agrupamento por
+    # ficheiro antigo com a mesma função de pluto_nomes.py.
+    _novo_pluto = {}
+    if args.pluto_epg and os.path.exists(args.pluto_epg):
+        _pc, _po = bc.ler_canais(args.pluto_epg)
+        for _cid, _info in _pc.items():
+            _u = _info.get("url") or ""
+            if "/logos/pluto-branco/" in _u and _u.endswith(".png"):
+                _novo_pluto[_cid] = _u.rsplit("/", 1)[-1]
+    _grupos_pluto = defaultdict(list)
+    _ficheiro_pluto = {}
+    for cid in pluto_ids:
+        if cid in _novo_pluto:
+            continue
+        _url = canais[cid].get("url") or ""
+        _fn = _url.rsplit("/", 1)[-1] if _url.endswith(".png") else cid + ".png"
+        _ficheiro_pluto[cid] = _fn
+        _grupos_pluto[_fn].append((cid, canais[cid]["nome"]))
+    _mapa_pluto = pluto_mapa_nomes(dict(_grupos_pluto)) if _grupos_pluto else {}
+    for cid, _fn in _ficheiro_pluto.items():
+        _novo_pluto[cid] = _mapa_pluto[_fn]
+
+    def icone_operadora(cid):
+        """Canais base com sufixo de operadora no identificador
+        (ex.: SIC.nos.pt, SIC.Replay.NOS.pt) são entradas de
+        operadora: logótipo a cores da operadora, não o branco
+        Vodafone da entrada principal."""
+        for op in ("nos", "digi", "claro", "oi", "sky"):
+            sufixo = ".pt" if op in OPS_PT else ".br"
+            for marca in (f".{op}{sufixo}", f".{op.upper()}{sufixo}"):
+                if cid.endswith(marca):
+                    base = cid[: -len(marca)] + sufixo
+                    if base not in canais:
+                        return None  # canal com nome da operadora
+                    if op == "nos" and base in sic_nos:
+                        return RAW + "nos/" + sic_nos[base]
+                    ocid = inv.get(op, {}).get(base)
+                    if ocid:
+                        return logo_operadora_url(op, ocid)
+                    return RAW + op + "/" + base + ".png"
+        return None
+
+    for cid in order:
+        nome = canais[cid]["nome"]
+        if cid in pluto_ids:
+            icones[cid] = RAW + "pluto-branco/" + _novo_pluto[cid]
+            origens["branco-pluto"] += 1
+            continue
+        _op_url = icone_operadora(cid)
+        if _op_url:
+            icones[cid] = _op_url
+            origens["cores-operadora-base"] += 1
+            continue
+        if cid.endswith(".pt"):
+            icones[cid] = canais[cid]["url"]
+            origens["branco-vodafone-pt"] += 1
+            continue
+        if cid.endswith(".br"):
+            try:
+                url, origem = vivo_branco(cid, nome)
+                icones[cid] = url
+                origens[origem] += 1
+            except Exception as e: # noqa: BLE001
+                falhas.append([cid, f"{type(e).__name__}: {e}"[:160]])
+                icones[cid] = canais[cid]["url"]
+                origens["branco-sem-fonte-vivo"] += 1
+            continue
+        # restantes países: entrada base branca com os
+        # desenhos white-logos existentes, sem alterações
+        _url_b = canais[cid]["url"] or ""
+        _fn_b = _url_b.rsplit("/", 1)[-1] if _url_b else cid + ".png"
+        _wl = os.path.join(os.path.dirname(args.branco_pack),
+                           "white-logos", _fn_b)
+        if "/white-logos/" in _url_b or os.path.exists(_wl):
+            icones[cid] = RAW + "white-logos/" + _fn_b
+        else:
+            icones[cid] = _url_b
+        origens["branco-base"] += 1
+
+    # escrita
+    todos_canais = []
+    for cid in order:
+        todos_canais.append((cid, canais[cid]["nome"], icones[cid]))
+    for cid, info in novos_canais.items():
+        todos_canais.append((cid, info["nome"], info["url"]))
+    for cid, info in entradas_op.items():
+        todos_canais.append((cid, info["nome"], info["url"]))
+
+    def xml_canal(cid, nome, url):
+        el = ET.Element("channel", {"id": cid})
+        dn = ET.SubElement(el, "display-name")
+        dn.text = limpar_nome_exibicao(cid, nome)
+        if url:
+            ic = ET.SubElement(el, "icon", {"src": url})
+        return ET.tostring(el, encoding="utf-8")
+
+    def _sem_espacos(el):
+        for _e in el.iter():
+            if _e.tail and not _e.tail.strip():
+                _e.tail = None
+        el.tail = None
+        return el
+
+    def xml_prog(xml_bytes, novo_cid=None):
+        el = ET.fromstring(xml_bytes)
+        if novo_cid is not None:
+            el.set("channel", novo_cid)
+        return ET.tostring(_sem_espacos(el), encoding="utf-8")
+
+    total_progs = 0
+    with gzip.open(args.out, "wb") as fout:
+        fout.write(b'<?xml version="1.0" encoding="UTF-8"?>\n<tv>\n')
+        for cid, nome, url in todos_canais:
+            fout.write(xml_canal(cid, nome, url) + b"\n")
+        # programas base (sem PT principais, tratados à parte)
+        with gzip.open(args.epg, "rb") as fin:
+            for _ev, el in ET.iterparse(fin, events=("end",)):
+                if el.tag == "programme":
+                    reparar_stop(el)
+                    cid = el.get("channel")
+                    if cid not in pt_pool and cid not in br_pool \
+                            and cid not in pools_activos:
+                        fout.write(ET.tostring(_sem_espacos(el), encoding="utf-8") + b"\n")
+                        total_progs += 1
+                    el.clear()
+                elif el.tag == "channel":
+                    el.clear()
+        for bcid, progs in pt_main_progs.items():
+            for (_s, _e, xml) in progs:
+                fout.write(xml_prog(xml, bcid) + b"\n")
+                total_progs += 1
+        for bcid, progs in br_main_progs.items():
+            for (_s, _e, xml) in progs:
+                fout.write(xml_prog(xml, bcid) + b"\n")
+                total_progs += 1
+        for bcid, progs in pais_main_progs.items():
+            for (_s, _e, xml) in progs:
+                fout.write(xml_prog(xml, bcid) + b"\n")
+                total_progs += 1
+        for cid, progs in novos_progs.items():
+            for (_s, _e, xml) in progs:
+                fout.write(xml_prog(xml, cid) + b"\n")
+                total_progs += 1
+        for novo_id, info in entradas_op.items():
+            if info.get("programas_base"):
+                fonte_progs = pt_main_progs.get(info["base"], [])
+            else:
+                fonte_progs = op_progs[info["op"]].get(info["ocid"], [])
+            for (_s, _e, xml) in fonte_progs:
+                fout.write(xml_prog(xml, novo_id) + b"\n")
+                total_progs += 1
+        fout.write(b"</tv>\n")
+
+    rel = {
+        "canais_base": len(order),
+        "canais_total": len(todos_canais),
+        "programas_total": total_progs,
+        "entradas_por_operadora": {op: contagens[f"entradas_{op}"]
+                                   for op in ("nos", "digi", "claro",
+                                              "oi", "sky")},
+        "principais_pt_por_fonte": dict(fonte_pt),
+        "principais_br_por_fonte": dict(fonte_br),
+        "principais_novos_pt": contagens["principais_novos_pt"],
+        "principais_novos_br": contagens["principais_novos_br"],
+        "origens_icones": dict(origens),
+        "pluto_canais": len(pluto_ids),
+        "falhas": falhas,
+        "sem_mapa": {op: op_sem[op] for op in OPS_PT + OPS_BR},
+        "entradas_paises": {op: contagens[f"entradas_{op}"]
+                            for op in paises_activos},
+        "paises_decisoes_pendentes": paises_pendentes,
+    }
+    with open(args.relatorio, "w", encoding="utf-8") as f:
+        json.dump(rel, f, ensure_ascii=False, indent=1)
+    print(json.dumps({k: v for k, v in rel.items() if k != "sem_mapa"},
+                     ensure_ascii=False)[:1000], flush=True)
+
+if __name__ == "__main__":
+    main()
