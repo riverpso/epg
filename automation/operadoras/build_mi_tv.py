@@ -133,6 +133,10 @@ DROP_TOKENS = ['amazonas', 'bahia', 'belem', 'brasilia', 'curitiba', 'maceio',
                'comunicac']
 DROP_SLUGS = {'sic', 'sic-tv', 'rtpi-brasil', 'rtpi-radiotv-portuguesa-int-l',
               'telefe', 'tv-al'}
+# nome oficial do canal público brasileiro da Câmara dos Deputados:
+# a fonte mi.tv lista TV Cidadania; o nome de exibição é Canal da
+# Cidadania, com o identificador técnico TvCidadania.br mantido
+DISPLAY_OVERRIDES = {'tv-cidadania': 'Canal da Cidadania'}
 DEDUP = {'band-rj-hd': 'band-rio', 'globo-rio-hd': 'globo-rj',
          'recordtv-s-o-paulo-hd': 'record', 'rede-gazeta': 'gazeta-hd',
          'multicultura-educac-o': 'cultura', 'tv-educativa': 'cultura',
@@ -283,7 +287,8 @@ lines = ['<?xml version="1.0" encoding="UTF-8"?>',
 for c in sorted(final, key=lambda x: x['id']):
     lines.append(
         f'<channel id="{esc(c["id"])}"><display-name lang="pt">'
-        f'{esc(clean_display(c["name"]))}</display-name>'
+        f'{esc(DISPLAY_OVERRIDES.get(c["slug"], clean_display(c["name"])))}'
+        '</display-name>'
         f'<icon src="{RAW}/logos/mi-tv/{urllib.parse.quote(c["id"])}.png" /></channel>')
 nprog = 0
 for c in sorted(final, key=lambda x: x['id']):
