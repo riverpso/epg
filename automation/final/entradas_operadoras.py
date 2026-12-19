@@ -414,6 +414,7 @@ def main():
     novos_canais = {} # cid -> {nome, url}
     novos_progs = defaultdict(list)
     contagens = Counter()
+    faltas_logos = []
     # inverso base -> operadora cid
     inv = {op: {} for op in OPS_PT + OPS_BR}
     for op in OPS_PT + OPS_BR:
@@ -446,41 +447,30 @@ def main():
                 # técnico original da fonte Vodafone, o endereço
                 # fica o do original; com desenho diferente, o
                 # ficheiro novo fica <nome>.pt.alt.png.
+                # Desenho final: leitura apenas. Sem conversão nem
+                # criação: ficheiro branco guardado, ou ficheiro
+                # principal guardado do mesmo canal, ou endereço
+                # do ficheiro guardado da operadora.
                 caminho = exacts[op].get(ocid)
                 destino = os.path.join(args.branco_pack, base + ".png")
-                url = RAW + "vodafone/" + base + ".png"
-                if caminho and not os.path.exists(destino):
-                    sys.path.insert(0, os.environ.get(
-                        "EPG_OP_SCRIPTS", OP_DIR))
-                    from conversao_branco import converter
-                    img, _m, _d = converter(Image.open(caminho).convert("RGBA"))
-                    ocid_vdf = inv["vodafone"].get(base)
-                    principal = (ocid_vdf + ".png") if ocid_vdf else None
-                    caminho_principal = (os.path.join(
-                        args.branco_pack, principal)
-                        if principal else None)
-                    if caminho_principal and os.path.exists(
-                            caminho_principal) and principal != base + ".png":
-                        import io as _io
-                        _buf = _io.BytesIO()
-                        img.save(_buf, format="PNG")
-                        _h_novo = hashlib.sha256(
-                            _buf.getvalue()).hexdigest()
-                        _h_principal = hashlib.sha256(open(
-                            caminho_principal, "rb").read()).hexdigest()
-                        if _h_novo == _h_principal:
-                            url = RAW + "vodafone/" + principal
-                        else:
-                            alt = ocid_vdf + ".alt.png"
-                            destino_alt = os.path.join(
-                                args.branco_pack, alt)
-                            if not os.path.exists(destino_alt):
-                                img.save(destino_alt)
-                            url = RAW + "vodafone/" + alt
-                    else:
-                        img.save(destino)
+                ocid_vdf = inv["vodafone"].get(base)
+                principal = (ocid_vdf + ".png") if ocid_vdf else None
+                caminho_principal = (os.path.join(
+                    args.branco_pack, principal) if principal else None)
+                if os.path.exists(destino):
+                    url = RAW + "vodafone/" + base + ".png"
+                elif caminho_principal and os.path.exists(
+                        caminho_principal):
+                    url = RAW + "vodafone/" + principal
                 elif caminho:
-                    pass
+                    url = logo_operadora_url(op, ocid)
+                    faltas_logos.append({
+                        "canal_id": base, "nome_exibicao": nome,
+                        "pacote": "vodafone", "pais": "PT",
+                        "ficheiro_esperado": base + ".png",
+                        "guia": "epg.xml.gz",
+                        "razao": "sem ficheiro branco guardado; "
+                                 "endereço da operadora mantido"})
                 else:
                     url = logo_operadora_url(op, ocid)
                 novos_canais[base] = {"nome": nome, "url": url}
@@ -492,19 +482,18 @@ def main():
                 ficheiro = bc.fname_for(base, {})
                 vb_pack = os.path.join(os.path.dirname(args.cores_pack),
                                        "vivo-branco")
-                os.makedirs(vb_pack, exist_ok=True)
                 destino = os.path.join(vb_pack, ficheiro)
                 if os.path.exists(destino):
                     url = RAW + "vivo-branco/" + ficheiro
-                elif caminho:
-                    sys.path.insert(0, os.environ.get(
-                    "EPG_OP_SCRIPTS", OP_DIR))
-                    from conversao_branco import converter as _conv
-                    img, _m, _d = _conv(Image.open(caminho).convert("RGBA"))
-                    img.save(destino)
-                    url = RAW + "vivo-branco/" + ficheiro
                 else:
                     url = logo_operadora_url(op, ocid)
+                    faltas_logos.append({
+                        "canal_id": base, "nome_exibicao": nome,
+                        "pacote": "vivo-branco", "pais": "BR",
+                        "ficheiro_esperado": ficheiro,
+                        "guia": "epg.xml.gz",
+                        "razao": "sem ficheiro branco Vivo guardado; "
+                                 "endereço da operadora mantido"})
                 novos_canais[base] = {"nome": nome, "url": url}
                 contagens["principais_novos_br"] += 1
             novos_progs[base] = list(op_progs[op].get(ocid, []))
@@ -595,32 +584,20 @@ def main():
         # nem dos programas restaurados
         preexistente_sic = novo_id in canais
         destino_nos = os.path.join(nos_pack, ficheiro_nos)
-        if not os.path.exists(destino_nos):
-            os.makedirs(nos_pack, exist_ok=True)
-            criado = False
-            caminho = bc.procurar(mapa_orig, base,
-                                  canais[base]["nome"])
-            if caminho:
-                bc.normalizar(Image.open(caminho)).save(destino_nos)
-                criado = True
-            if not criado:
-                url_fonte = manifest.get(base, {}).get("fonte") or ""
-                if url_fonte.startswith("http"):
-                    try:
-                        bc.normalizar(
-                            fontes.img(url_fonte)).save(destino_nos)
-                        criado = True
-                    except Exception:  # noqa: BLE001
-                        pass
-            if not criado:
-                branco = os.path.join(
-                    args.branco_pack,
-                    manifest.get(base, {}).get("ficheiro", ""))
-                if os.path.exists(branco):
-                    shutil.copyfile(branco, destino_nos)
+        if os.path.exists(destino_nos):
+            url_nos = RAW + "nos/" + ficheiro_nos
+        else:
+            url_nos = ""
+            faltas_logos.append({
+                "canal_id": novo_id,
+                "nome_exibicao": canais[base]["nome"],
+                "pacote": "nos", "pais": "PT",
+                "ficheiro_esperado": ficheiro_nos,
+                "guia": "epg.xml.gz",
+                "razao": "ficheiro em falta na pasta"})
         entradas_op[novo_id] = {
             "nome": canais[base]["nome"],
-            "url": RAW + "nos/" + ficheiro_nos,
+            "url": url_nos,
             "op": "nos", "base": base, "ocid": base,
             "programas_base": True,
             "preexistente": preexistente_sic}
@@ -706,65 +683,39 @@ def main():
         return None
 
     def oficial_cor(cid, nome):
+        # Leitura apenas: endereço do ficheiro guardado no pacote
+        # original perante existência; sem criação nem conversão.
         caminho = bc.procurar(mapa_orig, cid, nome)
         if caminho:
-            return bc.normalizar(Image.open(caminho)), "cores-original"
-        url = fonte_url(cid)
-        if url:
-            return bc.normalizar(fontes.img(url)), "cores-fonte"
-        raise ValueError("sem fonte oficial a cores")
+            return RAW + "original/" + os.path.basename(caminho), \
+                "cores-original"
+        raise ValueError("sem ficheiro guardado no pacote original")
 
     used = {}
     icones = {}
     origens = Counter()
     falhas = []
-    # pré-recolha paralela
-    urls = {fonte_url(c) for c in order if c not in pluto_ids}
-    urls.discard(None)
-    from concurrent.futures import ThreadPoolExecutor
-    def _baixar(u):
-        try:
-            fontes.img(u)
-        except Exception:
-            pass
-    with ThreadPoolExecutor(max_workers=16) as ex:
-        list(ex.map(_baixar, urls))
-
+    # Sem pré-recolha nem descarregamento: a construção diária lê
+    # apenas os ficheiros guardados nas pastas.
     vivo_branco_pack = os.path.join(os.path.dirname(args.cores_pack),
                                     "vivo-branco")
-    os.makedirs(vivo_branco_pack, exist_ok=True)
-    sys.path.insert(0, os.environ.get(
-                    "EPG_OP_SCRIPTS", OP_DIR))
-    from conversao_branco import converter as converter_branco
 
     def vivo_branco(cid, nome):
-        """Versão branca e monocromática da Vivo para a entrada
-        base brasileira: conversão do logótipo a cores da Vivo
-        quando existe; senão do oficial a cores do canal."""
+        """Endereço do branco Vivo guardado. Perante ficheiro em
+        falta levanta ValueError e o chamador mantém o endereço
+        actual do canal, com a falta registada: nenhuma conversão
+        é feita na construção diária."""
         ficheiro = bc.fname_for(cid, {})
         destino = os.path.join(vivo_branco_pack, ficheiro)
         if os.path.exists(destino):
-            return RAW + "vivo-branco/" + ficheiro, "vivo-branco-existente"
-        ocid_v = inv["vivo"].get(cid)
-        caminho = exacts["vivo"].get(ocid_v) if ocid_v else None
-        if caminho:
-            src = Image.open(caminho).convert("RGBA")
-            origem = "vivo-branco"
-        else:
-            caminho2 = bc.procurar(mapa_orig, cid, nome)
-            if caminho2:
-                src = Image.open(caminho2).convert("RGBA")
-            else:
-                url = fonte_url(cid)
-                if not url:
-                    raise ValueError("sem fonte para branco Vivo")
-                src = fontes.img(url)
-            origem = "vivo-branco-fonte-oficial"
-        img, _m, _d = converter_branco(src)
-        if img is None or not bc.margem_ok(img):
-            raise ValueError("conversão branca Vivo sem margem")
-        img.save(destino)
-        return RAW + "vivo-branco/" + ficheiro, origem
+            return RAW + "vivo-branco/" + ficheiro, \
+                "vivo-branco-existente"
+        faltas_logos.append({
+            "canal_id": cid, "nome_exibicao": nome,
+            "pacote": "vivo-branco", "pais": "BR",
+            "ficheiro_esperado": ficheiro, "guia": "epg.xml.gz",
+            "razao": "ficheiro em falta na pasta"})
+        raise ValueError("sem ficheiro branco Vivo guardado")
 
     # Nomes dos ficheiros Pluto TV pelo nome do canal e código do
     # país: no EPG único, os ícones
@@ -1423,6 +1374,7 @@ def main():
         "principais_novos_pt": contagens["principais_novos_pt"],
         "principais_novos_br": contagens["principais_novos_br"],
         "origens_icones": dict(origens),
+        "faltas_logos": faltas_logos,
         "pluto_canais": len(pluto_ids),
         "falhas": falhas,
         "sem_mapa": {op: op_sem[op] for op in OPS_PT + OPS_BR},

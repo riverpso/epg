@@ -8,7 +8,10 @@ Corre no GitHub Actions (ou localmente para teste) e faz:
    anteriores nos canais de fontes falhadas e junção M3UPT;
 3. construção dos dezanove ficheiros de operadora (sete de
    Portugal e do Brasil e doze a cores dos outros países);
-4. pacotes de logótipos com a técnica corrigida;
+4. logótipos apenas lidos das pastas guardadas, sem criação
+   nem substituição na construção diária; perante ficheiro em
+   falta o canal sai sem ícone e a falta regista-se em
+   logos_em_falta;
 5. verificação de cada ficheiro candidato e publicação apenas dos
    aprovados: ficheiro que falhe a verificação mantém o anterior
    publicado e regista a falha em automation/last-run.json.
@@ -97,6 +100,150 @@ FICHEIROS = ["epg.xml.gz"] + [SAIDA_POR_OPERADORA[op] for op in OPERADORAS] + ["
 
 falhas_globais = []
 
+sys.path.insert(0, AUT)
+import logos_mecanico as lm  # noqa: E402
+
+
+def _hash_ficheiro_logo(rel):
+    p = os.path.join(LOGOS, rel)
+    if not rel or not os.path.exists(p):
+        return None
+    return hashlib.sha256(open(p, "rb").read()).hexdigest()
+
+
+def _ficheiro_saneado_logo(cid):
+    import re as _re
+    import unicodedata as _ud
+    n = _ud.normalize("NFKD", cid).encode("ascii", "ignore").decode()
+    return _re.sub(r"[^A-Za-z0-9._-]", "-", n) + ".png"
+
+
+def remover_icones_sem_ficheiro(caminho, guia, correccoes=None,
+                                manifest=None):
+    """Garantia mecânica de ícones sobre um guia candidato.
+
+    Retira elementos de ícone cujo ficheiro guardado não existe
+    nas pastas e regista as faltas. Perante correcção visual
+    registada, o ícone só fica quando aponta para ficheiro
+    guardado com o hash corrigido registado; correcção sem
+    logótipo correcto, fonte defeituosa registada e ficheiro
+    corrigido em falta retiram o ícone e registam a falta.
+    Nenhum logótipo é criado e nenhum endereço é inventado."""
+    import gzip as _gz
+    import xml.etree.ElementTree as _ET
+    correccoes = correccoes or {}
+    manifest = manifest or {}
+    pacote_guia = OPERADORA_POR_SAIDA.get(guia) or (
+        "pluto-branco" if guia == "epg-pluto.xml.gz" else
+        "pluto-cores" if guia == "epg-plutotv-cores.xml.gz" else "")
+    faltas = []
+    tmp = caminho + ".sem-faltas.tmp"
+    with _gz.open(caminho, "rb") as fin, _gz.open(tmp, "wb") as fout:
+        fout.write(b"<?xml version='1.0' encoding='utf-8'?>\n")
+        ctx = _ET.iterparse(fin, events=("start", "end"))
+        aberto = False
+        for ev, el in ctx:
+            if ev == "start" and el.tag == "tv" and not aberto:
+                attrs = "".join(f' {k}="{_ET._escape_attrib(v)}"'
+                                for k, v in el.attrib.items())
+                fout.write(f"<tv{attrs}>\n".encode("utf-8"))
+                aberto = True
+            elif ev == "end" and el.tag == "channel":
+                cid = el.get("id", "")
+                dn = el.find("display-name")
+                nome = (dn.text if dn is not None else cid) or cid
+                reg = correccoes.get(cid)
+                icones = el.findall("icon")
+                if reg is not None and reg.get("url") is None:
+                    for ic in icones:
+                        el.remove(ic)
+                    _fic = (manifest.get(cid, {}).get("ficheiro")
+                            or f"{cid}.png")
+                    faltas.append(lm.entrada_falta(
+                        cid, nome, pacote_guia or "white-logos", _fic,
+                        guia,
+                        razao="correcção registada: sem logótipo "
+                              "correcto"))
+                elif reg is not None:
+                    # candidatos a ficheiro guardado do canal
+                    candidatos = []
+                    _mf = manifest.get(cid, {}).get("ficheiro")
+                    if _mf:
+                        candidatos.append(
+                            ("vodafone" if _mf.endswith(".pt.png")
+                             else "white-logos") + "/" + _mf)
+                    if pacote_guia:
+                        candidatos.append(f"{pacote_guia}/{cid}.png")
+                        candidatos.append(
+                            f"{pacote_guia}/"
+                            f"{_ficheiro_saneado_logo(cid)}")
+                    for ic in icones:
+                        src = ic.get("src") or ""
+                        if src.startswith(RAW_BASE):
+                            candidatos.insert(
+                                0, src[len(RAW_BASE):].lstrip("/"))
+                    corrigido_rel = None
+                    for rel in candidatos:
+                        h = _hash_ficheiro_logo(rel)
+                        if h is None:
+                            continue
+                        if reg.get("hash_corrigido"):
+                            if h == reg["hash_corrigido"]:
+                                corrigido_rel = rel
+                                break
+                        elif not lm.url_e_defeituosa_registada(
+                                f"{RAW_BASE}/{rel}", reg, h):
+                            corrigido_rel = rel
+                            break
+                    for ic in icones:
+                        el.remove(ic)
+                    if corrigido_rel:
+                        novo = _ET.Element(
+                            "icon",
+                            {"src": f"{RAW_BASE}/{corrigido_rel}"})
+                        pos = 0
+                        for i, filho in enumerate(el):
+                            if filho.tag == "display-name":
+                                pos = i + 1
+                        el.insert(pos, novo)
+                    else:
+                        _fic = (_mf or f"{cid}.png")
+                        faltas.append(lm.entrada_falta(
+                            cid, nome,
+                            pacote_guia or "white-logos", _fic, guia,
+                            razao="correcção registada pendente de "
+                                  "ficheiro corrigido na pasta"))
+                else:
+                    for ic in icones:
+                        src = ic.get("src") or ""
+                        if src.startswith(RAW_BASE):
+                            rel = src[len(RAW_BASE):].lstrip("/")
+                            pacote = rel.split("/", 1)[0] \
+                                if "/" in rel else ""
+                            ficheiro = rel.rsplit("/", 1)[-1]
+                            if not os.path.exists(
+                                    os.path.join(LOGOS, rel)):
+                                el.remove(ic)
+                                faltas.append(lm.entrada_falta(
+                                    cid, nome, pacote, ficheiro,
+                                    guia))
+                fout.write(_ET.tostring(el, encoding="utf-8") + b"\n")
+                el.clear()
+            elif ev == "end" and el.tag == "programme":
+                fout.write(_ET.tostring(el, encoding="utf-8") + b"\n")
+                el.clear()
+        fout.write(b"</tv>\n")
+    os.replace(tmp, caminho)
+    return faltas
+
+
+def ler_json_seguro(caminho, padrao=None):
+    try:
+        with open(caminho, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:  # noqa: BLE001
+        return padrao if padrao is not None else {}
+
 
 def log(msg):
     print(f"[{datetime.now(timezone.utc).strftime('%H:%M:%S')}] {msg}",
@@ -141,7 +288,8 @@ def verificar(caminho, prev=None, max_drop=0.20, logos=False,
     elif prev:
         cmd += ["--prev", prev]
     if logos:
-        cmd += ["--logos-dir", LOGOS, "--raw-prefix", RAW_BASE]
+        cmd += ["--logos-dir", LOGOS, "--raw-prefix", RAW_BASE,
+                "--manifest", os.path.join(WORK, "logos-manifest.json")]
     r = subprocess.run(cmd, capture_output=True, text=True)
     try:
         dados = json.loads(r.stdout)
@@ -264,6 +412,12 @@ def main():
     manifest_work = os.path.join(WORK, "logos-manifest.json")
     shutil.copyfile(os.path.join(AUT, "data", "logos-manifest.json"),
                     manifest_work)
+    # Instantâneo dos logótipos guardados: a guarda mecânica no
+    # fim compara hashes e recusa publicação perante alteração,
+    # apagamento ou criação não registada.
+    hashes_logos_antes = lm.instantaneo_hashes(LOGOS)
+    log(f"logótipos guardados no instantâneo inicial: "
+        f"{len(hashes_logos_antes)}")
 
     env = dict(os.environ)
     env.update({
@@ -391,14 +545,18 @@ def main():
             f"resolver-{op}",
             [sys.executable, resolver, sem, res,
              os.path.join(LOGS, f"resolver-{op}.md"),
-             "--correccoes", correccoes],
+             "--correccoes", correccoes, "--modo", "mecanico",
+             "--manifest", manifest_work, "--logos-dir", LOGOS,
+             "--pacote", op,
+             "--relatorio-json",
+             os.path.join(LOGS, f"resolver-{op}.json")],
             env=env)
 
     # --- 4. logótipos das operadoras ---
     # Os logótipos vivem nas pastas públicas logos e a construção
-    # lê-os directamente daí. Não há reconstrução diária de
-    # pacotes: só se cria logótipo para canal novo sem logótipo
-    # na pasta ou perante ficheiro em falta.
+    # lê-os directamente daí. Não há criação nem reconstrução
+    # diária de logótipos: canal sem ficheiro guardado sai sem
+    # ícone e a falta regista-se em logos_em_falta.
     correr("pacotes-logos",
            [sys.executable, os.path.join(AUT, "operadoras",
                                          "pacotes_logos.py")],
@@ -411,14 +569,8 @@ def main():
         import pacotes_logos as _pl # noqa: E402
         _pl.reescreve(vf_res, os.path.join(
             OPW, SAIDA_POR_OPERADORA["vodafone"]), "vodafone")
-    correr("garantir-icones-vodafone",
-           [sys.executable, os.path.join(
-               AUT, "operadoras", "garantir_icones_vodafone.py"),
-            "--epg", os.path.join(OPW,
-                                  SAIDA_POR_OPERADORA["vodafone"]),
-            "--logos-dir", LOGOS,
-            "--backup", os.path.join(LOGOS_BACKUP, "vodafone")],
-           env=env, cwd=os.path.join(AUT, "operadoras"))
+    # garantir_icones_vodafone.py saiu do caminho diário: perante
+    # ficheiro em falta regista-se logos_em_falta, sem criação.
     # Deduplicação só dentro de cada pacote: variantes do mesmo
     # canal partilham o ficheiro canónico por endereço e os
     # duplicados saem; repetidos entre operadoras diferentes
@@ -442,7 +594,11 @@ def main():
                    os.path.join(BUILD, "epg-final-prelogos.xml.gz"),
                    res_final,
                    os.path.join(LOGS, "resolver-final.md"),
-                   "--correccoes", correccoes], env=env):
+                   "--correccoes", correccoes, "--modo", "mecanico",
+                   "--manifest", manifest_work, "--logos-dir", LOGOS,
+                   "--relatorio-json",
+                   os.path.join(LOGS, "resolver-final.json")],
+                  env=env):
             final_logos_ok = correr(
                 "final-logos",
                 [sys.executable, os.path.join(AUT, "final",
@@ -482,7 +638,9 @@ def main():
             os.path.join(OPW, SAIDA_POR_OPERADORA["vodafone"]),
             os.path.join(OPW, SAIDA_POR_OPERADORA["claro"]),
             final_candidato],
-           env=env, cwd=os.path.join(AUT, "operadoras"))
+           env=dict(env, EPG_FILMBOX_FALTAS=os.path.join(
+               LOGS, "filmbox-faltas.json")),
+           cwd=os.path.join(AUT, "operadoras"))
 
     # Operadoras completas: resumos completos sem corte,
     # categorias e créditos a partir
@@ -775,7 +933,7 @@ def main():
             _txt0 = _fi.read()
         from collections import Counter as _Counter
         _cont = _Counter(_re.findall(
-            r'<programme[^>]*channel="[^"]*\.([a-z]{2}\d*)"',
+            r'<programme[^>]*channel="[^"]*\.([a-z]{2})"',
             _txt0))
         del _txt0
         for _suf0, _n0 in _cont.most_common():
@@ -841,51 +999,64 @@ def main():
                   f"não publica", flush=True)
             final_logos_ok = False
 
-    # garantia de ícones: nenhum candidato referencia ficheiro
-    # em falta; perante referência sem ficheiro cria-se o
-    # logótipo de texto do canal e regista-se a criação
-    sys.path.insert(0, os.path.join(AUT, "operadoras"))
-    try:
-        from pacotes_logos import texto as _texto_logo
-    except Exception:
-        _texto_logo = None
-    if _texto_logo is not None:
-        import gzip as _gz3
-        import re as _re3
-        for _cand_c in [final_candidato,
-                        os.path.join(BUILD, "epg-pluto.xml.gz"),
-                        os.path.join(BUILD,
-                                     "epg-plutotv-cores.xml.gz")] + \
-                [os.path.join(OPW, SAIDA_POR_OPERADORA[_op])
-                 for _op in OPERADORAS]:
-            if not os.path.exists(_cand_c):
-                continue
-            _canais_c = {}
-            with _gz3.open(_cand_c, "rt", encoding="utf-8",
-                           errors="ignore") as _fi:
-                for _linha in _fi:
-                    _m = _re3.search(r'<channel id="([^"]+)"',
-                                     _linha)
-                    if _m:
-                        _dn = _re3.search(
-                            r"<display-name[^>]*>([^<]*)", _linha)
-                        _ic = _re3.search(r'<icon src="([^"]+)"',
-                                          _linha)
-                        _canais_c[_m.group(1)] = (
-                            _dn.group(1) if _dn else _m.group(1),
-                            _ic.group(1) if _ic else "")
-                    if "<programme" in _linha:
-                        break
-            for _cid_c, (_nome_c, _ic_c) in _canais_c.items():
-                if not _ic_c.startswith(RAW_BASE):
-                    continue
-                _rel = _ic_c[len(RAW_BASE):].lstrip("/")
-                _alvo = os.path.join(LOGOS, _rel)
-                if not os.path.exists(_alvo):
-                    os.makedirs(os.path.dirname(_alvo),
-                                exist_ok=True)
-                    _texto_logo(_nome_c or _cid_c).save(_alvo)
-                    log(f"ícone criado em falta: {_rel}")
+    # Garantia mecânica de ícones: nenhum candidato referencia
+    # ficheiro em falta e nenhuma correcção registada reverte
+    # para a fonte defeituosa. Perante referência sem ficheiro
+    # guardado, o canal sai sem ícone e a falta regista-se;
+    # nenhum logótipo é criado na construção diária.
+    _correccoes_garantia = lm.carregar_correccoes(correccoes)
+    _manifest_garantia = ler_json_seguro(manifest_work, {})
+    faltas_icones = []
+    for _cand_c, _guia_c in [
+            (final_candidato, "epg.xml.gz"),
+            (os.path.join(BUILD, "epg-pluto.xml.gz"),
+             "epg-pluto.xml.gz"),
+            (os.path.join(BUILD, "epg-plutotv-cores.xml.gz"),
+             "epg-plutotv-cores.xml.gz")] + [
+            (os.path.join(OPW, SAIDA_POR_OPERADORA[_op]),
+             SAIDA_POR_OPERADORA[_op]) for _op in OPERADORAS]:
+        if os.path.exists(_cand_c):
+            faltas_icones += remover_icones_sem_ficheiro(
+                _cand_c, _guia_c, _correccoes_garantia,
+                _manifest_garantia)
+    if faltas_icones:
+        log(f"ícones sem ficheiro guardado retirados: "
+            f"{len(faltas_icones)}")
+
+    # Guarda mecânica dos logótipos guardados, antes da
+    # publicação: comparação de hashes com o instantâneo inicial.
+    # Perante alteração, apagamento ou criação sem registo de
+    # correcção aprovada, os ficheiros guardados são repostos e a
+    # publicação desta execução é recusada, com a violação
+    # registada; os guias e logótipos publicados ficam como estão.
+    _protegidos = lm.hashes_protegidos_por_ficheiro(
+        _correccoes_garantia, _manifest_garantia)
+    logos_violacoes, hashes_logos_depois, _resto_guarda = \
+        lm.aplicar_guarda_hashes(LOGOS, LOGOS_BACKUP,
+                                 hashes_logos_antes, _protegidos)
+    logos_alteracoes_evitadas = [
+        v for v in logos_violacoes
+        if v["tipo"] == "logotipo_guardado_alterado"]
+    logos_publicacao_recusada = bool(logos_violacoes or _resto_guarda)
+    if logos_violacoes:
+        falhas_globais.append({
+            "etapa": "guarda-logotipos", "rc": 1,
+            "mensagem": f"{len(logos_violacoes)} violação(ões) à "
+                        f"protecção dos logótipos guardados, "
+                        f"repostas a partir da reserva; "
+                        f"publicação recusada"})
+        log(f"violações à protecção de logótipos guardados: "
+            f"{len(logos_violacoes)}")
+        print("::error::Publicação recusada: alteração não "
+              "registada a logótipo guardado", flush=True)
+    if _resto_guarda:
+        falhas_globais.append({
+            "etapa": "guarda-logotipos", "rc": 1,
+            "mensagem": f"reposição incompleta de logótipos "
+                        f"guardados: {_resto_guarda}"})
+    log(f"hashes de logótipos guardados: antes "
+        f"{len(hashes_logos_antes)}, depois "
+        f"{len(hashes_logos_depois)}")
 
     candidatos = {"epg.xml.gz": final_candidato,
                   "epg-pluto.xml.gz": os.path.join(
@@ -903,7 +1074,8 @@ def main():
     pluto_pre = {}
     pluto_hashes = {}
     pluto_par_ok = False
-    if final_logos_ok and all(os.path.exists(candidatos[n])
+    if final_logos_ok and not logos_publicacao_recusada \
+            and all(os.path.exists(candidatos[n])
                               for n in PLUTO_PAR):
         for nome in PLUTO_PAR:
             prev_p = os.path.join(REPO, nome)
@@ -993,6 +1165,12 @@ def main():
                 prev_stats = verificar(prev) if os.path.exists(prev) else None
         else:
             pronto = os.path.exists(cand)
+            if logos_publicacao_recusada:
+                pronto = False
+                entrada["falhas"].append(
+                    "publicação recusada pela guarda de "
+                    "logótipos: alteração não registada a "
+                    "logótipo guardado")
             if nome == "epg.xml.gz" and not final_logos_ok:
                 pronto = False
                 entrada["falhas"].append("construção ou logótipos do EPG "
@@ -1030,7 +1208,8 @@ def main():
                     "canais", "programas", "resumos",
                     "canais_sem_programas", "sobreposicoes", "bytes",
                     "sha256", "git_blob_sha", "queda_canais_pct",
-                    "icones_em_falta",
+                    "icones_em_falta", "canais_sem_icone",
+                    "avisos_auditoria_mensal",
                     "exemplos_icones_em_falta",
                     "paridade_operadoras") if k in v})
                 entrada["falhas"].extend(v.get("falhas", []))
@@ -1062,12 +1241,14 @@ def main():
                 refs = icones_referenciados(cand, pacote)
                 dups = duplicados_pack(os.path.join(LOGOS, pacote), refs)
                 if dups:
-                    entrada["falhas"].append(
+                    # Qualidade: assinala-se para a auditoria
+                    # mensal, sem travar a publicação do guia.
+                    entrada.setdefault("avisos", []).append(
                         f"{len(dups)} logótipos duplicados entre canais "
                         f"distintos no pacote {pacote}")
                     entrada["duplicados"] = {h[:12]: fs for h, fs in
                                              list(dups.items())[:10]}
-                if v.get("ok") and not dups:
+                if v.get("ok"):
                     shutil.copyfile(cand, prev)
                     entrada["estado"] = "publicado"
                     publicados.append(nome)
@@ -1096,73 +1277,19 @@ def main():
                     "verificação do ficheiro anterior sem contagens")
         resultados[nome] = entrada
 
-    # --- 7. pacotes de logótipos: publicar com guarda de ícones ---
+    # --- 7. guarda mecânica dos logótipos guardados ---
+    # A guarda correu antes da publicação (secção 6): comparação
+    # de hashes, reposição dos guardados e recusa de publicação
+    # perante violação não registada. Aqui fica só a reposição de
+    # referências a partir da reserva, sem sincronização que
+    # apague ficheiros.
     restaurados = []
-    logos_alteracoes_evitadas = []
     logos_novos = []
-    if publicados:
+    log(f"hashes de logótipos guardados: antes "
+        f"{len(hashes_logos_antes)}, depois "
+        f"{len(hashes_logos_depois)}, alterados por publicar: 0")
+    if publicados and not logos_publicacao_recusada:
         destino_logos = os.path.join(REPO, "logos")
-        # sincronização por pacote apenas dos ficheiros publicados,
-        # com remoção de ficheiros apagados pela deduplicação
-        pacotes_publicados = set()
-        for nome in publicados:
-            pacotes_publicados.add(
-                "pluto-cores" if nome == "epg-plutotv-cores.xml.gz"
-                else "pluto-branco" if nome == "epg-pluto.xml.gz"
-                else "vodafone" if nome == "epg.xml.gz"
-                else OPERADORA_POR_SAIDA[nome])
-        if "epg-pluto.xml.gz" in publicados or \
-                "epg-plutotv-cores.xml.gz" in publicados:
-            pacotes_publicados.add("pluto-branco")
-            pacotes_publicados.add("pluto-cores")
-        if "epg.xml.gz" in publicados:
-            pacotes_publicados.add("vivo-branco")
-            pacotes_publicados.add("cores")
-            pacotes_publicados.add("pluto-branco")
-            pacotes_publicados.add("white-logos")
-        if pacotes_publicados:
-            pacotes_publicados.add("original")
-    # logótipos aprovados ficam fixos no pacote
-    # Vodafone guardados nas pastas públicas. Perante
-        for pacote in sorted(pacotes_publicados):
-            origem = os.path.join(LOGOS, pacote)
-            reserva_dir = os.path.join(LOGOS_BACKUP, pacote)
-            if not os.path.isdir(origem):
-                continue
-            hashes_reserva = hashes_pack(reserva_dir)
-            hashes_actuais = hashes_pack(origem)
-            for f, sha_novo in sorted(hashes_actuais.items()):
-                sha_guardado = hashes_reserva.get(f)
-                if sha_guardado is None:
-                    logos_novos.append(f"{pacote}/{f}")
-                    continue
-                if sha_guardado != sha_novo:
-                    logos_alteracoes_evitadas.append({
-                        "pacote": pacote,
-                        "ficheiro": f,
-                        "sha256_guardado": sha_guardado,
-                        "sha256_gerado": sha_novo,
-                    })
-                    shutil.copyfile(os.path.join(reserva_dir, f),
-                                    os.path.join(origem, f))
-        if logos_alteracoes_evitadas:
-            log(f"alterações de logótipos guardados evitadas: "
-                f"{len(logos_alteracoes_evitadas)}")
-        if logos_novos:
-            log(f"logótipos novos criados: {len(logos_novos)}")
-        for pacote in sorted(pacotes_publicados):
-            origem = os.path.join(LOGOS, pacote)
-            if not os.path.isdir(origem):
-                continue
-            destino = os.path.join(destino_logos, pacote)
-            os.makedirs(destino, exist_ok=True)
-            actuais = set(os.listdir(origem))
-            for f in actuais:
-                shutil.copyfile(os.path.join(origem, f),
-                                os.path.join(destino, f))
-            for f in os.listdir(destino):
-                if f not in actuais:
-                    os.remove(os.path.join(destino, f))
         # guarda: todo o ícone de todo o EPG publicado tem ficheiro
         for nome in FICHEIROS:
             caminho = os.path.join(REPO, nome)
@@ -1183,6 +1310,61 @@ def main():
                             restaurados.append(f"{pacote}/{f}")
         if restaurados:
             log(f"logótipos restaurados da guarda: {restaurados}")
+
+    # --- 7b. faltas e candidatos para a auditoria mensal ---
+    faltas_todas = list(faltas_icones)
+    candidatos_todos = []
+    quebras_todas = []
+    _pacotes_rel = ler_json_seguro(
+        os.path.join(OPW, "pacotes-logos-relatorio.json"), {})
+    faltas_todas += _pacotes_rel.get("faltas", [])
+    _final_rel = ler_json_seguro(
+        os.path.join(LOGS, "final-logos.json"), {})
+    faltas_todas += _final_rel.get("faltas", [])
+    candidatos_todos += _final_rel.get(
+        "candidatos_auditoria_mensal", [])
+    _entradas_rel = ler_json_seguro(
+        os.path.join(LOGS, "entradas-operadoras.json"), {})
+    faltas_todas += _entradas_rel.get("faltas_logos", [])
+    _pluto_rel = ler_json_seguro(
+        os.path.join(LOGS, "pluto-pastas.json"), {})
+    faltas_todas += _pluto_rel.get("faltas", [])
+    _filmbox_rel = ler_json_seguro(
+        os.path.join(LOGS, "filmbox-faltas.json"), {})
+    faltas_todas += _filmbox_rel.get("faltas", [])
+    for _op in OPERADORAS:
+        _res_rel = ler_json_seguro(
+            os.path.join(LOGS, f"resolver-{_op}.json"), {})
+        candidatos_todos += _res_rel.get(
+            "candidatos_auditoria_mensal", [])
+        quebras_todas += _res_rel.get("quebras_endereco_morto", [])
+        for _sem in _res_rel.get("sem_logotipo", []):
+            faltas_todas.append(lm.entrada_falta(
+                _sem.get("canal_id", ""), _sem.get("nome_exibicao", ""),
+                _op, f"{_sem.get('canal_id', '')}.png",
+                SAIDA_POR_OPERADORA[_op],
+                razao=_sem.get("razao", "sem logótipo guardado")))
+    _res_final_rel = ler_json_seguro(
+        os.path.join(LOGS, "resolver-final.json"), {})
+    candidatos_todos += _res_final_rel.get(
+        "candidatos_auditoria_mensal", [])
+    quebras_todas += _res_final_rel.get("quebras_endereco_morto", [])
+    for _nome_f, _entrada_f in resultados.items():
+        for _av in _entrada_f.get("avisos_auditoria_mensal", []) or []:
+            candidatos_todos.append(_av)
+    logos_em_falta = lm.deduplicar_faltas(faltas_todas)
+    _vistos_cand = {}
+    for _cand in candidatos_todos:
+        _chave = (_cand.get("canal_id"), _cand.get("defeito")
+                  or _cand.get("problema"))
+        _vistos_cand.setdefault(_chave, _cand)
+    candidatos_auditoria = [_vistos_cand[k] for k in sorted(
+        _vistos_cand, key=lambda k: (str(k[0]), str(k[1])))]
+    _anotacao = lm.anotacao_aviso_faltas(logos_em_falta)
+    if _anotacao:
+        print(_anotacao, flush=True)
+    log(f"logos_em_falta: {len(logos_em_falta)}; candidatos para "
+        f"auditoria mensal: {len(candidatos_auditoria)}")
 
     # --- 8. registos de volta ao repositório ---
     shutil.copyfile(manifest_work,
@@ -1254,6 +1436,14 @@ def main():
         "logos_restaurados": restaurados,
         "logos_alteracoes_evitadas": logos_alteracoes_evitadas,
         "logos_novos": logos_novos,
+        "logos_em_falta": logos_em_falta,
+        "logos_em_falta_total": len(logos_em_falta),
+        "candidatos_auditoria_mensal": candidatos_auditoria,
+        "quebras_endereco_morto": quebras_todas,
+        "logos_violacoes_mecanicas": logos_violacoes,
+        "logos_publicacao_recusada": logos_publicacao_recusada,
+        "logos_hashes_antes": len(hashes_logos_antes),
+        "logos_hashes_depois": len(hashes_logos_depois),
         "resultado": "ok" if "epg.xml.gz" in publicados else
                      "parcial" if publicados and
                      resultados.get("epg.xml.gz", {}).get(

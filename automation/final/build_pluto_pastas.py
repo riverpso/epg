@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Pastas Pluto TV branco/cores e EPG Pluto TV a cores.
 
-logos/pluto-branco: cópia dos brancos corrigidos actuais do pacote
-vodafone para os canais Pluto. logos/pluto-cores: logótipos oficiais
-a cores sem marca Pluto TV (semente em data/pluto-cores; canais novos
-buscam colorLogoPNG à API Pluto e são enquadrados em 512x512 com
-caixa de 488 e margem mínima de 12 píxeis). epg-plutotv-cores.xml.gz:
-o EPG Pluto separado com ícones a apontar para logos/pluto-cores.
+Desenho final (19 de Dezembro de 2026): leitura apenas. Nenhum
+logótipo é copiado, descarregado ou enquadrado nesta etapa. Os
+ícones apontam para ficheiros guardados em logos/pluto-branco e
+logos/pluto-cores perante existência; perante ficheiro em falta o
+canal sai sem ícone e a falta regista-se nas estatísticas para o
+campo logos_em_falta. epg-plutotv-cores.xml.gz: o EPG Pluto
+separado com ícones a apontar para logos/pluto-cores.
 
 Nomes dos ficheiros: cada logótipo
 Pluto TV chama-se pelo nome do canal e pelo código do país, no
@@ -112,7 +113,12 @@ for cid, fn in file_of.items():
 mapa = mapa_nomes(grupos)
 novo_de = {cid: mapa[fn] for cid, fn in file_of.items()}
 
+def _exigir_ferramenta():
+    if os.environ.get('EPG_FERRAMENTA_LOGOS') != '1':
+        raise RuntimeError('criação de logótipos fora do caminho diário')
+
 def enquadrar(im):
+    _exigir_ferramenta()
     im = im.convert('RGBA')
     arr = np.array(im)
     ys, xs = np.where(arr[:, :, 3] > 10)
@@ -126,6 +132,7 @@ def enquadrar(im):
     return tela
 
 def buscar_cor(cid):
+    _exigir_ferramenta()
     hexid = re.match(r'([0-9a-f]{24})', cid)
     if not hexid:
         return None
@@ -147,83 +154,55 @@ cores = os.path.join(a.logos_dir, 'pluto-cores')
 vod = os.path.join(a.logos_dir, 'vodafone')
 os.makedirs(branco, exist_ok=True)
 os.makedirs(cores, exist_ok=True)
-stats = {'canais': len(file_of), 'ficheiros': len(files), 'branco_copiados': 0,
-         'cores_semente': 0, 'cores_api': 0, 'cores_em_falta': [], 'branco_em_falta': [],
+stats = {'canais': len(file_of), 'ficheiros': len(files),
+         'branco_guardados': 0, 'cores_guardados': 0,
+         'cores_em_falta': [], 'branco_em_falta': [], 'faltas': [],
          'renomeados': sum(1 for k, v in mapa.items() if k != v)}
 chan_by_file = {}
 for cid, fn in file_of.items():
     chan_by_file.setdefault(fn, cid)
-for fn in files:
-    novo = mapa[fn]
-    # logótipo guardado na pasta pública fica como está; a
-    # cópia do branco Vodafone só cria perante ficheiro em falta
-    if os.path.exists(os.path.join(branco, novo)):
-        stats['branco_copiados'] += 1
-    else:
-        src = None
-        for _cand in (os.path.join(branco, fn),
-                      os.path.join(a.logos_dir, 'white-logos', fn),
-                      os.path.join(vod, fn),
-                      os.path.join(a.logos_dir, 'white-logos', novo)):
-            if os.path.exists(_cand):
-                src = _cand
-                break
-        if src:
-            shutil.copyfile(src, os.path.join(branco, novo))
-            stats['branco_copiados'] += 1
-        else:
-            stats['branco_em_falta'].append(fn)
-    seed = os.path.join(a.seed, novo)
-    if not os.path.exists(seed):
-        seed = os.path.join(a.seed, fn)
-    if not os.path.exists(seed):
-        seed = os.path.join(cores, fn)
-    if not os.path.exists(seed):
-        # semente por nome normalizado: o nome novo pode diferir
-        # do nome guardado por limpeza do nome de exibição
-        def _norm_stem(_s):
-            return re.sub(r'[^a-z0-9]', '', _s.lower())
-        _alvos = {_norm_stem(novo[:-4]), _norm_stem(fn[:-4])}
-        for _f in os.listdir(a.seed):
-            if _f.endswith('.png') and _norm_stem(_f[:-4]) in _alvos:
-                seed = os.path.join(a.seed, _f)
-                break
-    if os.path.exists(seed):
-        if os.path.abspath(seed) != os.path.abspath(os.path.join(cores, novo)):
-            shutil.copyfile(seed, os.path.join(cores, novo))
-        stats['cores_semente'] += 1
-        continue
-    im = buscar_cor(chan_by_file.get(fn, ''))
-    if im is not None:
-        enquadrar(im).save(os.path.join(cores, novo))
-        stats['cores_api'] += 1
-        continue
-    # recurso: logótipo oficial a cores do pacote original
-    _orig = None
-    for _cand in (os.path.join(a.logos_dir, 'original', fn),
-                  os.path.join(a.logos_dir, 'original', novo)):
-        if os.path.exists(_cand):
-            _orig = _cand
-            break
-    if _orig:
-        enquadrar(Image.open(_orig)).save(os.path.join(cores, novo))
-        stats['cores_api'] += 1
-        continue
-    # último recurso registado: o branco corrigido, para o
-    # ícone ter ficheiro; a falta de fonte a cores fica no registo
-    _branco = os.path.join(branco, novo)
-    if os.path.exists(_branco):
-        shutil.copyfile(_branco, os.path.join(cores, novo))
-        stats.setdefault('cores_branco_recurso', []).append(fn)
-        continue
-    stats['cores_em_falta'].append(fn)
 
-def reescrever_icones(destino, pasta):
+def _pais(cid):
+    tok = cid.rsplit('.', 1)[-1].lower() if '.' in cid else ''
+    return {'pt': 'PT', 'br': 'BR', 'us': 'US', 'uk': 'GB', 'es': 'ES',
+            'fr': 'FR', 'it': 'IT', 'ca': 'CA'}.get(tok, '??')
+
+def _falta(cid, pacote, ficheiro, guia):
+    stats['faltas'].append({
+        'canal_id': cid, 'nome_exibicao': nome_of.get(cid, cid),
+        'pacote': pacote, 'pais': _pais(cid),
+        'ficheiro_esperado': ficheiro, 'guia': guia,
+        'razao': 'ficheiro em falta na pasta'})
+
+branco_de = {}
+cores_de = {}
+for cid, fn in file_of.items():
+    novo = mapa[fn]
+    if os.path.exists(os.path.join(branco, novo)):
+        branco_de[cid] = novo
+        stats['branco_guardados'] += 1
+    elif os.path.exists(os.path.join(branco, fn)):
+        branco_de[cid] = fn
+        stats['branco_guardados'] += 1
+    else:
+        stats['branco_em_falta'].append(fn)
+        _falta(cid, 'pluto-branco', novo, 'epg-pluto.xml.gz')
+    if os.path.exists(os.path.join(cores, novo)):
+        cores_de[cid] = novo
+        stats['cores_guardados'] += 1
+    elif os.path.exists(os.path.join(cores, fn)):
+        cores_de[cid] = fn
+        stats['cores_guardados'] += 1
+    else:
+        stats['cores_em_falta'].append(fn)
+        _falta(cid, 'pluto-cores', novo, 'epg-plutotv-cores.xml.gz')
+
+def reescrever_icones(destino, pasta, mapa_icones):
     # repetidos exactos pelo mesmo hash partilham o endereço do
     # ficheiro canónico; os ficheiros guardados ficam como estão
     import hashlib as _hashlib
     _por_hash = {}
-    for _fn in set(novo_de.values()):
+    for _fn in set(mapa_icones.values()):
         _p = os.path.join(a.logos_dir, pasta, _fn)
         if os.path.exists(_p):
             _h = _hashlib.sha256(open(_p, 'rb').read()).hexdigest()
@@ -249,11 +228,14 @@ def reescrever_icones(destino, pasta):
             if el.tag == 'channel':
                 cid = el.get('id') or ''
                 if cid in novo_de:
-                    url = f'{RAW}/{pasta}/{_canonico.get(novo_de[cid], novo_de[cid])}'
                     ic = el.find('icon')
-                    if ic is None:
-                        ic = ET.SubElement(el, 'icon')
-                    ic.set('src', url)
+                    if cid in mapa_icones:
+                        url = f'{RAW}/{pasta}/{_canonico.get(mapa_icones[cid], mapa_icones[cid])}'
+                        if ic is None:
+                            ic = ET.SubElement(el, 'icon')
+                        ic.set('src', url)
+                    elif ic is not None:
+                        el.remove(ic)
                     dn = el.find('display-name')
                     _actual = (dn.text or '').strip() if dn is not None else ''
                     _novo = nome_of.get(cid) or limpar_nome_exibicao(_actual, cid) \
@@ -314,9 +296,9 @@ def guardar_igualdade(caminho_branco, caminho_cores):
     return hb, hc, nb, d255b
 
 
-stats['epg_cores_canais'] = reescrever_icones(a.out_epg, 'pluto-cores')
+stats['epg_cores_canais'] = reescrever_icones(a.out_epg, 'pluto-cores', cores_de)
 if a.out_pluto_epg:
-    stats['epg_branco_canais'] = reescrever_icones(a.out_pluto_epg, 'pluto-branco')
+    stats['epg_branco_canais'] = reescrever_icones(a.out_pluto_epg, 'pluto-branco', branco_de)
 _branco_final = a.out_pluto_epg or a.pluto_epg
 try:
     _hb, _hc, _nprog, _d255 = guardar_igualdade(_branco_final, a.out_epg)
@@ -337,4 +319,4 @@ except ValueError as _e:
 if a.stats:
     json.dump(stats, open(a.stats, 'w'), indent=1)
 print(json.dumps(stats)[:500])
-sys.exit(0 if not stats['cores_em_falta'] and not stats['branco_em_falta'] else 1)
+sys.exit(0)  # faltas registadas não travam a publicação; a guarda de igualdade acima sai com erro perante divergência
