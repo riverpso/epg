@@ -56,7 +56,7 @@ def stream(path):
         for _ev, el in ET.iterparse(f, events=("end",)):
             if el.tag in ("channel", "programme"):
                 yield el.tag, el
-            el.clear()
+                el.clear()
 
 
 # ---------- falhas registadas ----------
