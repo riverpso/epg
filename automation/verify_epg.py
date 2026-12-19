@@ -75,6 +75,8 @@ def analisar(path):
     titulos = 0
     nomes_tecnicos = 0
     categorias = 0
+    usca_com_icon_programa = 0
+    resumos_por_canal = {}
     por_canal = {}
     minimo = None
     maximo = None
@@ -117,8 +119,14 @@ def analisar(path):
                     titulos += 1
                 if (el.findtext("desc") or "").strip():
                     resumos += 1
+                    resumos_por_canal[cid] = \
+                        resumos_por_canal.get(cid, 0) + 1
                 if el.find("category") is not None:
                     categorias += 1
+                if cid and cid.endswith((".us", ".us2", ".us_locals1",
+                                         ".ca", ".ca2")) \
+                        and el.find("icon") is not None:
+                    usca_com_icon_programa += 1
                 el.clear()
     sobreposicoes = 0
     for cid, ivs in por_canal.items():
@@ -150,6 +158,10 @@ def analisar(path):
         "programas_orfaos": orfaos,
         "ids_canal_repetidos": ids_repetidos,
         "programas_stop_invalido": stop_invalido,
+        "usca_programas_com_icon": usca_com_icon_programa,
+        "_resumos_por_canal": resumos_por_canal,
+        "_programas_por_canal": {c: len(v)
+                                 for c, v in por_canal.items()},
         "_canais": canais,
     }
 
@@ -374,6 +386,23 @@ def main():
     if res["ids_canal_repetidos"] > 0:
         falhas.append(f"{res['ids_canal_repetidos']} ids de canal "
                       f"repetidos")
+    if res.get("usca_programas_com_icon", 0) > 0:
+        falhas.append(
+            f"{res['usca_programas_com_icon']} programas US/CA com "
+            f"icon de programa, elemento sem uso no TiviMate")
+    _cheddar_total = res.get("_programas_por_canal", {}).get(
+        "Cheddar.News.us", 0)
+    if _cheddar_total > 0:
+        _cheddar_resumos = res.get("_resumos_por_canal", {}).get(
+            "Cheddar.News.us", 0)
+        res["cheddar_news_resumos"] = _cheddar_resumos
+        res["cheddar_news_programas"] = _cheddar_total
+        if _cheddar_resumos / _cheddar_total < 0.5:
+            falhas.append(
+                f"Cheddar.News.us com {_cheddar_resumos} resumos em "
+                f"{_cheddar_total} programas, abaixo de metade")
+    res.pop("_resumos_por_canal", None)
+    res.pop("_programas_por_canal", None)
     if res["programas"] > 0:
         sem_titulo_pct = res["programas_sem_titulo"] / res["programas"]
         res["programas_sem_titulo_pct"] = round(sem_titulo_pct * 100, 2)
