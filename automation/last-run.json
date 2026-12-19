@@ -1,33 +1,24 @@
 {
- "inicio_utc": "2026-12-19T00:20:43.023778+00:00",
- "fim_utc": "2026-12-19T03:15:47.207096+00:00",
+ "inicio_utc": "2026-12-19T04:08:31.013651+00:00",
+ "fim_utc": "2026-12-19T07:23:48.479625+00:00",
  "janela": {
   "inicio": "2026-12-19",
   "dias": 8
  },
  "evento": "workflow_dispatch",
- "run_id": "50417146994",
- "run_url": "https://github.com/riverpso/epg/actions/runs/50417146994",
+ "run_id": "50441436304",
+ "run_url": "https://github.com/riverpso/epg/actions/runs/50441436304",
  "iptv_org_commit": "803342c069ba7ee30bb3f434469e31af1e698ed1",
  "ficheiros": {
   "epg.xml.gz": {
-   "estado": "publicado",
-   "falhas": [],
-   "canais": 15133,
-   "programas": 1644333,
-   "resumos": 158446,
-   "canais_sem_programas": 0,
-   "sobreposicoes": 0,
-   "bytes": 19748420,
-   "sha256": "26ad52c119d0e9123e5d471da3e67f5e4b015a084747dee1deb9fb57750d02b4",
-   "git_blob_sha": "87c290e0826b6fbdc189305fd7fade3b16b09836",
-   "queda_canais_pct": -0.39,
-   "icones_em_falta": 0,
-   "exemplos_icones_em_falta": [],
-   "canais_publicados": 15133,
-   "programas_publicados": 1644333,
-   "sha256_publicado": "26ad52c119d0e9123e5d471da3e67f5e4b015a084747dee1deb9fb57750d02b4",
-   "git_blob_sha_publicado": "87c290e0826b6fbdc189305fd7fade3b16b09836"
+   "estado": "mantido",
+   "falhas": [
+    "construção ou logótipos do EPG único falharam"
+   ],
+   "canais_publicados": 15076,
+   "programas_publicados": 1700290,
+   "sha256_publicado": "f659d00d76563c8a0dd1e5a2f968feb3da438670e839378a1cb6e0dbf61a01bc",
+   "git_blob_sha_publicado": "7c249d81a9abe0eec985468d3a3e2f82639b342d"
   },
   "epg-vodafone.xml.gz": {
    "estado": "publicado",
@@ -37,28 +28,30 @@
    "resumos": 39166,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2348020,
-   "sha256": "7b8afecb6086811146898c2be636e5c26c9c8958edc689c9a769da45df0c332f",
-   "git_blob_sha": "3c1424f97d2a933a28e264de34e7337829fd0ce9",
+   "bytes": 2470089,
+   "sha256": "b87d518a5bca6a8d0ff1dbcaf286864a6635df4ae3fbb88147bfc3b7bb3ada3f",
+   "git_blob_sha": "ef6f6e2b862f871b742ce407a08c280bcf27b645",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 161,
    "programas_publicados": 39166,
-   "sha256_publicado": "7b8afecb6086811146898c2be636e5c26c9c8958edc689c9a769da45df0c332f",
-   "git_blob_sha_publicado": "3c1424f97d2a933a28e264de34e7337829fd0ce9"
+   "sha256_publicado": "b87d518a5bca6a8d0ff1dbcaf286864a6635df4ae3fbb88147bfc3b7bb3ada3f",
+   "git_blob_sha_publicado": "ef6f6e2b862f871b742ce407a08c280bcf27b645"
   },
   "epg-nos.xml.gz": {
-   "estado": "publicado",
-   "falhas": [],
+   "estado": "mantido",
+   "falhas": [
+    "164 entradas de operadora sem o logótipo a cores da operadora"
+   ],
    "canais": 164,
    "programas": 39584,
-   "resumos": 36536,
+   "resumos": 36592,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1898212,
-   "sha256": "d6c59abae40b57ea16c36bd8c339740728a233267eb6ada24e42c05709cd733f",
-   "git_blob_sha": "7613b65ce384c516e20832b7b5cadfea0acc32c1",
+   "bytes": 1917004,
+   "sha256": "fcf3b011bee031dc816b4179b5f3924b0c7e4cbdef6274d296c3ceaaf7ddb7a2",
+   "git_blob_sha": "0a196d795ca9741111e97dec6b6849cf2dba1150",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
@@ -68,17 +61,19 @@
    "git_blob_sha_publicado": "7613b65ce384c516e20832b7b5cadfea0acc32c1"
   },
   "epg-digi.xml.gz": {
-   "estado": "publicado",
-   "falhas": [],
-   "canais": 81,
-   "programas": 22737,
-   "resumos": 22265,
+   "estado": "mantido",
+   "falhas": [
+    "88 entradas de operadora sem o logótipo a cores da operadora"
+   ],
+   "canais": 88,
+   "programas": 23604,
+   "resumos": 23171,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1139894,
-   "sha256": "78ff814532b6756f9e48364dd9a409f19405facc6489ee28200cc6451ad92912",
-   "git_blob_sha": "b29ef15171bb6dbeb7131bc2593d48dd0885e24c",
-   "queda_canais_pct": 0.0,
+   "bytes": 1227629,
+   "sha256": "8fca6e293acb02206ab988ba386f6471342989e91665f57df0f8528c752d506b",
+   "git_blob_sha": "b7cc1d8a731d47eca1d2b00ae6a2252ff6692f66",
+   "queda_canais_pct": -8.64,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 81,
@@ -90,33 +85,35 @@
    "estado": "publicado",
    "falhas": [],
    "canais": 166,
-   "programas": 31933,
-   "resumos": 31216,
+   "programas": 32012,
+   "resumos": 31394,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1627454,
-   "sha256": "fe972d642e7be9b41846deb90d6647ce60203883c61acb7b1269c2f311a08bec",
-   "git_blob_sha": "7edb22a1ec1f50c9d973ca5f315630f0b14cc10a",
+   "bytes": 1663113,
+   "sha256": "af59eccaece3f5bbe1844529522f8933e12446ca89475ca352e5f69cd7a503e6",
+   "git_blob_sha": "e6db4fc2a9a06f0600fd95e69be0bfaec4d50bbc",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 166,
-   "programas_publicados": 31933,
-   "sha256_publicado": "fe972d642e7be9b41846deb90d6647ce60203883c61acb7b1269c2f311a08bec",
-   "git_blob_sha_publicado": "7edb22a1ec1f50c9d973ca5f315630f0b14cc10a"
+   "programas_publicados": 32012,
+   "sha256_publicado": "af59eccaece3f5bbe1844529522f8933e12446ca89475ca352e5f69cd7a503e6",
+   "git_blob_sha_publicado": "e6db4fc2a9a06f0600fd95e69be0bfaec4d50bbc"
   },
   "epg-claro.xml.gz": {
-   "estado": "publicado",
-   "falhas": [],
-   "canais": 234,
-   "programas": 47538,
-   "resumos": 39620,
+   "estado": "mantido",
+   "falhas": [
+    "249 entradas de operadora sem o logótipo a cores da operadora"
+   ],
+   "canais": 249,
+   "programas": 51026,
+   "resumos": 43408,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2125178,
-   "sha256": "ff5aeea82ada6ac95398f2975199309fc30e4f2dea964588a68c0f6d19dc80c6",
-   "git_blob_sha": "18a62d499e08cafed395f3dcb7849464cd495f23",
-   "queda_canais_pct": 0.0,
+   "bytes": 2395708,
+   "sha256": "21279eee95108710ec844d05707b6de235e66f0e57e8da34b4f97794af0070cd",
+   "git_blob_sha": "afef968c22d2330465a7b057e47d8dfc582f2b44",
+   "queda_canais_pct": -6.41,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 234,
@@ -125,17 +122,19 @@
    "git_blob_sha_publicado": "18a62d499e08cafed395f3dcb7849464cd495f23"
   },
   "epg-oi.xml.gz": {
-   "estado": "publicado",
-   "falhas": [],
-   "canais": 120,
-   "programas": 22325,
-   "resumos": 21489,
+   "estado": "mantido",
+   "falhas": [
+    "150 entradas de operadora sem o logótipo a cores da operadora"
+   ],
+   "canais": 150,
+   "programas": 28856,
+   "resumos": 27137,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1190789,
-   "sha256": "1183b513bd8ca5c370fd0280339daf6f54c359489c7854b44bc9a3f01dff74d7",
-   "git_blob_sha": "e0cc40f775e9742207ba571f36e01877915e9f34",
-   "queda_canais_pct": 0.0,
+   "bytes": 1638188,
+   "sha256": "1371744eb1e4795b5a137ce6ca0841ef1daa6119773489e50e48b364babdbd0e",
+   "git_blob_sha": "8e8f4d7da18f20848f7b1e543cdc31e8ca8a9267",
+   "queda_canais_pct": -25.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 120,
@@ -144,17 +143,19 @@
    "git_blob_sha_publicado": "e0cc40f775e9742207ba571f36e01877915e9f34"
   },
   "epg-sky.xml.gz": {
-   "estado": "publicado",
-   "falhas": [],
-   "canais": 136,
-   "programas": 25240,
-   "resumos": 24324,
+   "estado": "mantido",
+   "falhas": [
+    "175 entradas de operadora sem o logótipo a cores da operadora"
+   ],
+   "canais": 175,
+   "programas": 32395,
+   "resumos": 30872,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1322206,
-   "sha256": "6c37f9cdd35cac084200b2a3a71845991eaffbc28f2a66400b5fba76dc80c29f",
-   "git_blob_sha": "0276572620e42496a8db098e4814a9a5a8bc35e3",
-   "queda_canais_pct": 0.0,
+   "bytes": 1780892,
+   "sha256": "13949a41a4f12c9e9ca14b296245d72e1beee0fc3b00fa4bb30ecfaf05d2faf7",
+   "git_blob_sha": "3ae982cfbbaadb7ee94befb7b6d465563051e9ad",
+   "queda_canais_pct": -28.68,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 136,
@@ -166,92 +167,92 @@
    "estado": "publicado",
    "falhas": [],
    "canais": 466,
-   "programas": 104852,
-   "resumos": 104231,
+   "programas": 104855,
+   "resumos": 104459,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 8060917,
-   "sha256": "ff4063f565002a26a811ad30c0434230f04da83094592aa18c73b78197466fb8",
-   "git_blob_sha": "79f67ed29b8017d558c83edd16cf07ab569d8e2d",
+   "bytes": 8334040,
+   "sha256": "7a265947175ed68034475fbdda7ba506446938295bd9d12505dd8db33024eea9",
+   "git_blob_sha": "073f6e75c049aaa8b73ab2c5d47bfbf5a2be12f2",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 466,
-   "programas_publicados": 104852,
-   "sha256_publicado": "ff4063f565002a26a811ad30c0434230f04da83094592aa18c73b78197466fb8",
-   "git_blob_sha_publicado": "79f67ed29b8017d558c83edd16cf07ab569d8e2d"
+   "programas_publicados": 104855,
+   "sha256_publicado": "7a265947175ed68034475fbdda7ba506446938295bd9d12505dd8db33024eea9",
+   "git_blob_sha_publicado": "073f6e75c049aaa8b73ab2c5d47bfbf5a2be12f2"
   },
   "epg-virgin-media.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 194,
-   "programas": 44652,
-   "resumos": 44543,
+   "programas": 44646,
+   "resumos": 44559,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 4019557,
-   "sha256": "81106d52fdacd45a119ccbcdb4fef79f08358a3d89c1a2684aed179bb03e87c1",
-   "git_blob_sha": "d1db6ec85247655d67a6cf48f50ec85098414046",
+   "bytes": 4090549,
+   "sha256": "e975544737e093802dca9457503f68a650cb4f8499728280a0deb2f1342dc5eb",
+   "git_blob_sha": "eeccf52aa8e1b69631610faf3ff04a1a0d4130e7",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 194,
-   "programas_publicados": 44652,
-   "sha256_publicado": "81106d52fdacd45a119ccbcdb4fef79f08358a3d89c1a2684aed179bb03e87c1",
-   "git_blob_sha_publicado": "d1db6ec85247655d67a6cf48f50ec85098414046"
+   "programas_publicados": 44646,
+   "sha256_publicado": "e975544737e093802dca9457503f68a650cb4f8499728280a0deb2f1342dc5eb",
+   "git_blob_sha_publicado": "eeccf52aa8e1b69631610faf3ff04a1a0d4130e7"
   },
   "epg-movistar.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 137,
-   "programas": 23930,
-   "resumos": 23698,
+   "programas": 23331,
+   "resumos": 22977,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2000649,
-   "sha256": "b5763cf4f55b17cd628a1701feb5ebadff167c305daf48a204ed5221c77cce42",
-   "git_blob_sha": "0d0745b4d40c44b1e11aa60c5426352573aaffca",
+   "bytes": 2122038,
+   "sha256": "a430ce17997cc1406a4aab5c3a3c3181babd44302486b7502e50263d55ed9110",
+   "git_blob_sha": "13c21ab3888fbf479b815fd35771f22476251a0f",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 137,
-   "programas_publicados": 23930,
-   "sha256_publicado": "b5763cf4f55b17cd628a1701feb5ebadff167c305daf48a204ed5221c77cce42",
-   "git_blob_sha_publicado": "0d0745b4d40c44b1e11aa60c5426352573aaffca"
+   "programas_publicados": 23331,
+   "sha256_publicado": "a430ce17997cc1406a4aab5c3a3c3181babd44302486b7502e50263d55ed9110",
+   "git_blob_sha_publicado": "13c21ab3888fbf479b815fd35771f22476251a0f"
   },
   "epg-orange-es.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 208,
-   "programas": 39164,
-   "resumos": 38359,
+   "programas": 40489,
+   "resumos": 39688,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2161300,
-   "sha256": "2837d004ed715ace40d4945cfc3a85a39959c2a23f4064638f6851fdd612173e",
-   "git_blob_sha": "7fe29671f4f875afb5946cc48e7836f68bb09c6d",
+   "bytes": 2298319,
+   "sha256": "f5311fdb79a73803f618cfc12d7d9cfd179d1d83469e285a378dc9311a7b1652",
+   "git_blob_sha": "cfa67b2ce242bf3a557d5a5e104929a883c25288",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 208,
-   "programas_publicados": 39164,
-   "sha256_publicado": "2837d004ed715ace40d4945cfc3a85a39959c2a23f4064638f6851fdd612173e",
-   "git_blob_sha_publicado": "7fe29671f4f875afb5946cc48e7836f68bb09c6d"
+   "programas_publicados": 40489,
+   "sha256_publicado": "f5311fdb79a73803f618cfc12d7d9cfd179d1d83469e285a378dc9311a7b1652",
+   "git_blob_sha_publicado": "cfa67b2ce242bf3a557d5a5e104929a883c25288"
   },
   "epg-canal-plus.xml.gz": {
    "estado": "mantido",
    "falhas": [
-    "queda de canais de 96.0% acima do limite de 20%"
+    "queda de canais de 23.3% acima do limite de 20%"
    ],
-   "canais": 6,
-   "programas": 468,
-   "resumos": 422,
+   "canais": 115,
+   "programas": 15649,
+   "resumos": 11368,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 37619,
-   "sha256": "13a5fee43623a97690898ccf5e7572eb295536a710c6f580cf830d327840e1c6",
-   "git_blob_sha": "89df06a2b044b686c695bf0ce53bdb889661e618",
-   "queda_canais_pct": 96.0,
+   "bytes": 1451214,
+   "sha256": "7bb96788c5a266639d6058015f621b7e907714fdec92b8f363ed1571515fe3fd",
+   "git_blob_sha": "cce7a18f17a310aa957258ae6a3f050219e496e4",
+   "queda_canais_pct": 23.33,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 150,
@@ -260,139 +261,153 @@
    "git_blob_sha_publicado": "8f8162a078d34501d6528262adf971539b88baf9"
   },
   "epg-orange-fr.xml.gz": {
-   "estado": "mantido",
-   "falhas": [
-    "queda de canais de 99.5% acima do limite de 20%"
-   ],
-   "canais": 1,
-   "programas": 113,
-   "resumos": 113,
+   "estado": "publicado",
+   "falhas": [],
+   "canais": 217,
+   "programas": 26311,
+   "resumos": 18517,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 3570,
-   "sha256": "fc6981591c05340516169e5fb164788b53f36886b2a985a87cb6349411b0bc87",
-   "git_blob_sha": "362df9d392bad3b2f5f9c6648fdc066d45bdc180",
-   "queda_canais_pct": 99.53,
+   "bytes": 2069491,
+   "sha256": "d5c5e1348ea329f3568591205af15358e7a0d32410c8b3e82842e40d5e66d39d",
+   "git_blob_sha": "501b9832241a70a8fdb81b81285180eb548ff570",
+   "queda_canais_pct": -0.93,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
-   "canais_publicados": 215,
-   "programas_publicados": 29012,
-   "sha256_publicado": "ac293ba1b82d56c2bd31f28b6ff881c6c16a06205b6ffc6295d4d4b3ca7c4114",
-   "git_blob_sha_publicado": "7b960507268bcb6cf37855a40fc8e2986a33237b"
+   "canais_publicados": 217,
+   "programas_publicados": 26311,
+   "sha256_publicado": "d5c5e1348ea329f3568591205af15358e7a0d32410c8b3e82842e40d5e66d39d",
+   "git_blob_sha_publicado": "501b9832241a70a8fdb81b81285180eb548ff570"
   },
   "epg-sky-it.xml.gz": {
-   "estado": "mantido",
-   "falhas": [
-    "queda de canais de 98.4% acima do limite de 20%"
-   ],
-   "canais": 2,
-   "programas": 440,
-   "resumos": 440,
+   "estado": "publicado",
+   "falhas": [],
+   "canais": 131,
+   "programas": 14037,
+   "resumos": 13910,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 24406,
-   "sha256": "5dea964c8b718a6055a2ad9ab7736933f3ee241cc106d3efa0b1872b78ecb9d9",
-   "git_blob_sha": "a14485f75f90c4f010690c752d0cb50ca59361e2",
-   "queda_canais_pct": 98.41,
+   "bytes": 1208649,
+   "sha256": "972f5218010e05a4749f00a95875acf0e97bed02fac816fb7ccf905d209400c0",
+   "git_blob_sha": "32d22536c1c10b94bb48688c87a86ab45b011149",
+   "queda_canais_pct": -3.97,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
-   "canais_publicados": 126,
-   "programas_publicados": 16737,
-   "sha256_publicado": "f23616c9c0834ce29b42f9e82f553da03257ecfbb1ad6b28b63b0032bf0bca72",
-   "git_blob_sha_publicado": "6762028dae77b1c621f8ae76dba13ac71b2801a8"
+   "canais_publicados": 131,
+   "programas_publicados": 14037,
+   "sha256_publicado": "972f5218010e05a4749f00a95875acf0e97bed02fac816fb7ccf905d209400c0",
+   "git_blob_sha_publicado": "32d22536c1c10b94bb48688c87a86ab45b011149"
   },
   "epg-timvision.xml.gz": {
-   "estado": "mantido",
-   "falhas": [
-    "recolha ou resolução de logótipos da operadora falhou"
-   ],
+   "estado": "publicado",
+   "falhas": [],
+   "canais": 27,
+   "programas": 2709,
+   "resumos": 2517,
+   "canais_sem_programas": 0,
+   "sobreposicoes": 0,
+   "bytes": 243037,
+   "sha256": "d60df1458cbbce7e941242f403bd89cf158b8fe163b2b3a2414be4cd0fac2185",
+   "git_blob_sha": "0759603041d3c3979c0bbd26d23c2a27ac0967a9",
+   "queda_canais_pct": 0.0,
+   "icones_em_falta": 0,
+   "exemplos_icones_em_falta": [],
    "canais_publicados": 27,
-   "programas_publicados": 3385,
-   "sha256_publicado": "dee7f3c6e3079e9aa3f2c7b4769f4c56e2493f633050f1e169daa4e522fd4719",
-   "git_blob_sha_publicado": "9b15f719c547986b4d485618f9e11891ae07c109"
+   "programas_publicados": 2709,
+   "sha256_publicado": "d60df1458cbbce7e941242f403bd89cf158b8fe163b2b3a2414be4cd0fac2185",
+   "git_blob_sha_publicado": "0759603041d3c3979c0bbd26d23c2a27ac0967a9"
   },
   "epg-bell.xml.gz": {
-   "estado": "mantido",
-   "falhas": [
-    "recolha ou resolução de logótipos da operadora falhou"
-   ],
+   "estado": "publicado",
+   "falhas": [],
+   "canais": 209,
+   "programas": 28649,
+   "resumos": 27938,
+   "canais_sem_programas": 0,
+   "sobreposicoes": 0,
+   "bytes": 2744027,
+   "sha256": "40eb6e8751694c1855317910173c1bd4ffbf199fd4ad6483540deec44168dc93",
+   "git_blob_sha": "211c3772b5288a0f73b9c72aa2c9ffba5b0b6480",
+   "queda_canais_pct": 0.0,
+   "icones_em_falta": 0,
+   "exemplos_icones_em_falta": [],
    "canais_publicados": 209,
-   "programas_publicados": 35291,
-   "sha256_publicado": "a834603fe3a22a4eed132eb8f613e84ce2c3e0070b07365ad598cbf8ab7f383e",
-   "git_blob_sha_publicado": "9907bec32065c6bc45f4226ede329bd608e6f098"
+   "programas_publicados": 28649,
+   "sha256_publicado": "40eb6e8751694c1855317910173c1bd4ffbf199fd4ad6483540deec44168dc93",
+   "git_blob_sha_publicado": "211c3772b5288a0f73b9c72aa2c9ffba5b0b6480"
   },
   "epg-rogers.xml.gz": {
-   "estado": "mantido",
-   "falhas": [
-    "recolha ou resolução de logótipos da operadora falhou"
-   ],
+   "estado": "publicado",
+   "falhas": [],
+   "canais": 361,
+   "programas": 41382,
+   "resumos": 38703,
+   "canais_sem_programas": 0,
+   "sobreposicoes": 0,
+   "bytes": 3474663,
+   "sha256": "eebf8eb6fb2d337be0be99491bb6a1c9c07c4a8b017fec000ae49ddafad73a98",
+   "git_blob_sha": "756b9a8ff4a831709fd7d87c9a88aa5cd1a16da1",
+   "queda_canais_pct": 0.0,
+   "icones_em_falta": 0,
+   "exemplos_icones_em_falta": [],
    "canais_publicados": 361,
-   "programas_publicados": 50163,
-   "sha256_publicado": "8841c118926585f7319f964bd5e1742c98374bf84c34b339f3d4f4047b601d1d",
-   "git_blob_sha_publicado": "64585d8c1976215dd04ff5c2e28a1cab6de500f1"
+   "programas_publicados": 41382,
+   "sha256_publicado": "eebf8eb6fb2d337be0be99491bb6a1c9c07c4a8b017fec000ae49ddafad73a98",
+   "git_blob_sha_publicado": "756b9a8ff4a831709fd7d87c9a88aa5cd1a16da1"
   },
   "epg-directv.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 326,
-   "programas": 66248,
-   "resumos": 61526,
+   "programas": 65024,
+   "resumos": 60905,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 4585217,
-   "sha256": "3f06c6240a524c243222b0aca17e56a7f5911e9c7c06d93414d549d110431cab",
-   "git_blob_sha": "5457dc81bdb307d6685739186f27a453cd91de90",
+   "bytes": 4571154,
+   "sha256": "a763175cde81cd73180bb41c965dd19288388811a35aa975678ca256f44e65f0",
+   "git_blob_sha": "5f4f345e941893abab848397a4845401dda8cab1",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
    "canais_publicados": 326,
-   "programas_publicados": 66248,
-   "sha256_publicado": "3f06c6240a524c243222b0aca17e56a7f5911e9c7c06d93414d549d110431cab",
-   "git_blob_sha_publicado": "5457dc81bdb307d6685739186f27a453cd91de90"
+   "programas_publicados": 65024,
+   "sha256_publicado": "a763175cde81cd73180bb41c965dd19288388811a35aa975678ca256f44e65f0",
+   "git_blob_sha_publicado": "5f4f345e941893abab848397a4845401dda8cab1"
   },
   "epg-xfinity.xml.gz": {
-   "estado": "mantido",
-   "falhas": [
-    "recolha ou resolução de logótipos da operadora falhou"
-   ],
+   "estado": "publicado",
+   "falhas": [],
+   "canais": 192,
+   "programas": 36755,
+   "resumos": 34888,
+   "canais_sem_programas": 0,
+   "sobreposicoes": 0,
+   "bytes": 3153447,
+   "sha256": "e7f0d6359cca808b800701e437052e5904faa7badc3e26087fe6985e55ccb9b2",
+   "git_blob_sha": "a8ca74f41bd045c0068922b1d2e0e49c34e84664",
+   "queda_canais_pct": 0.0,
+   "icones_em_falta": 0,
+   "exemplos_icones_em_falta": [],
    "canais_publicados": 192,
-   "programas_publicados": 37781,
-   "sha256_publicado": "b2db2d9cb49e81db8303e63d7ae5a83615001aa9ee96064010b7698e091648a5",
-   "git_blob_sha_publicado": "d7b1e6d687c73e967fce9122735c16c606fbcdf0"
+   "programas_publicados": 36755,
+   "sha256_publicado": "e7f0d6359cca808b800701e437052e5904faa7badc3e26087fe6985e55ccb9b2",
+   "git_blob_sha_publicado": "a8ca74f41bd045c0068922b1d2e0e49c34e84664"
   },
   "epg-pluto.xml.gz": {
-   "estado": "publicado",
-   "falhas": [],
-   "canais": 2107,
-   "programas": 80433,
-   "resumos": 0,
-   "canais_sem_programas": 0,
-   "sobreposicoes": 0,
-   "bytes": 661574,
-   "sha256": "fc4c5929709bd0a51015cde269624ce03fb62bd61786010c6056e58f820a1678",
-   "git_blob_sha": "c81e13116699f60e4c7ac21446c9603362f4b5d7",
-   "queda_canais_pct": 0.0,
-   "icones_em_falta": 0,
-   "exemplos_icones_em_falta": [],
+   "estado": "mantido",
+   "falhas": [
+    "construção do EPG único falhou"
+   ],
    "canais_publicados": 2107,
-   "programas_publicados": 80433,
-   "sha256_publicado": "fc4c5929709bd0a51015cde269624ce03fb62bd61786010c6056e58f820a1678",
-   "git_blob_sha_publicado": "c81e13116699f60e4c7ac21446c9603362f4b5d7"
+   "programas_publicados": 83679,
+   "sha256_publicado": "ddbeec7307eecf873f398fbad3e874367fcd84a66b3ea20333fbdefa66d8f4e2",
+   "git_blob_sha_publicado": "8d055d81caa73892fbc6be7ffdb9a885383f18f4"
   },
   "epg-plutotv-cores.xml.gz": {
-   "estado": "publicado",
-   "falhas": [],
-   "canais": 2107,
-   "programas": 80433,
-   "resumos": 0,
-   "canais_sem_programas": 0,
-   "sobreposicoes": 0,
-   "bytes": 661641,
-   "sha256": "ef950ab255ccd74d0856b13c9d78a19722e098cc32c975ff37bf609143bf60d7",
-   "git_blob_sha": "03dc08a854caff7fdd5faa287944441f608ab47e",
-   "queda_canais_pct": 0.0,
-   "icones_em_falta": 0,
-   "exemplos_icones_em_falta": [],
+   "estado": "mantido",
+   "falhas": [
+    "construção do EPG único falhou"
+   ],
    "canais_publicados": 2107,
    "programas_publicados": 80433,
    "sha256_publicado": "ef950ab255ccd74d0856b13c9d78a19722e098cc32c975ff37bf609143bf60d7",
@@ -400,28 +415,26 @@
   }
  },
  "publicados": [
-  "epg.xml.gz",
   "epg-vodafone.xml.gz",
-  "epg-nos.xml.gz",
-  "epg-digi.xml.gz",
   "epg-vivo.xml.gz",
-  "epg-claro.xml.gz",
-  "epg-oi.xml.gz",
-  "epg-sky.xml.gz",
   "epg-sky-uk.xml.gz",
   "epg-virgin-media.xml.gz",
   "epg-movistar.xml.gz",
   "epg-orange-es.xml.gz",
+  "epg-orange-fr.xml.gz",
+  "epg-sky-it.xml.gz",
+  "epg-timvision.xml.gz",
+  "epg-bell.xml.gz",
+  "epg-rogers.xml.gz",
   "epg-directv.xml.gz",
-  "epg-pluto.xml.gz",
-  "epg-plutotv-cores.xml.gz"
+  "epg-xfinity.xml.gz"
  ],
  "recolhas": [
   {
    "guia": "guide.xml",
    "estado": "ok",
    "canais": "107",
-   "programas": "18428",
+   "programas": "18656",
    "mensagem": ""
   },
   {
@@ -435,7 +448,7 @@
    "guia": "guide-br.xml",
    "estado": "ok",
    "canais": "393",
-   "programas": "65185",
+   "programas": "65154",
    "mensagem": ""
   },
   {
@@ -491,7 +504,7 @@
    "guia": "guide-br-sky-oi.xml",
    "estado": "ok",
    "canais": "21",
-   "programas": "1946",
+   "programas": "1945",
    "mensagem": ""
   },
   {
@@ -505,35 +518,35 @@
    "guia": "guide-br-alt-agregadores.xml",
    "estado": "ok",
    "canais": "86",
-   "programas": "4970",
+   "programas": "4972",
    "mensagem": ""
   },
   {
    "guia": "guide-vivo-full.xml",
    "estado": "ok",
    "canais": "397",
-   "programas": "31059",
+   "programas": "31156",
    "mensagem": ""
   },
   {
    "guia": "guide-us-directv-com.xml",
    "estado": "ok",
    "canais": "355",
-   "programas": "68813",
+   "programas": "68782",
    "mensagem": ""
   },
   {
    "guia": "guide-us-zap2it-com.xml",
    "estado": "ok",
    "canais": "59",
-   "programas": "2841",
+   "programas": "2320",
    "mensagem": ""
   },
   {
    "guia": "guide-us-pluto-tv.xml",
    "estado": "ok",
    "canais": "427",
-   "programas": "16336",
+   "programas": "19451",
    "mensagem": ""
   },
   {
@@ -547,15 +560,22 @@
    "guia": "guide-us-xumo-tv.xml",
    "estado": "ok",
    "canais": "165",
-   "programas": "12803",
+   "programas": "14391",
    "mensagem": ""
   },
   {
    "guia": "guide-us-tcm-com.xml",
    "estado": "ok",
    "canais": "1",
-   "programas": "143",
+   "programas": "142",
    "mensagem": ""
+  },
+  {
+   "guia": "guide-us-thesportplus-com.xml",
+   "estado": "falha-zero-sem-anterior",
+   "canais": "0",
+   "programas": "0",
+   "mensagem": "recolha terminou com zero programas"
   },
   {
    "guia": "guide-us-streamingtvguides-com.xml",
@@ -572,38 +592,31 @@
    "mensagem": "recolha terminou com zero programas"
   },
   {
-   "guia": "guide-us-thesportplus-com.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
    "guia": "guide-us.xml",
    "estado": "ok",
    "canais": "1042",
-   "programas": "129292",
+   "programas": "133442",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-ee.xml",
    "estado": "ok",
    "canais": "77",
-   "programas": "16252",
+   "programas": "16249",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-mytelly.xml",
    "estado": "ok",
    "canais": "134",
-   "programas": "4098",
+   "programas": "5160",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-sky.xml",
    "estado": "ok",
    "canais": "308",
-   "programas": "62883",
+   "programas": "62888",
    "mensagem": ""
   },
   {
@@ -624,7 +637,7 @@
    "guia": "guide-uk-freeview.xml",
    "estado": "ok",
    "canais": "265",
-   "programas": "46348",
+   "programas": "46650",
    "mensagem": ""
   },
   {
@@ -645,133 +658,133 @@
    "guia": "guide-uk-mytelly3.xml",
    "estado": "ok",
    "canais": "8",
-   "programas": "307",
+   "programas": "306",
    "mensagem": ""
   },
   {
    "guia": "guide-uk.xml",
    "estado": "ok",
    "canais": "496",
-   "programas": "131504",
+   "programas": "132869",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-au.xml",
    "estado": "ok",
    "canais": "40",
-   "programas": "1446",
+   "programas": "1602",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-br.xml",
    "estado": "ok",
    "canais": "172",
-   "programas": "7701",
+   "programas": "8578",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-de.xml",
    "estado": "ok",
    "canais": "203",
-   "programas": "8358",
+   "programas": "9290",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-ca.xml",
    "estado": "ok",
    "canais": "212",
-   "programas": "10029",
+   "programas": "11173",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-fr.xml",
    "estado": "ok",
    "canais": "138",
-   "programas": "6339",
+   "programas": "7104",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-es.xml",
    "estado": "ok",
    "canais": "149",
-   "programas": "6301",
+   "programas": "7002",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-fi.xml",
    "estado": "ok",
    "canais": "157",
-   "programas": "7397",
+   "programas": "8290",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-dk.xml",
    "estado": "ok",
    "canais": "240",
-   "programas": "11313",
+   "programas": "12693",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-it.xml",
    "estado": "ok",
    "canais": "128",
-   "programas": "5479",
+   "programas": "6201",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-no.xml",
    "estado": "ok",
    "canais": "188",
-   "programas": "9076",
+   "programas": "10321",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-latam.xml",
    "estado": "ok",
    "canais": "203",
-   "programas": "8942",
+   "programas": "10178",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-uk.xml",
    "estado": "ok",
    "canais": "205",
-   "programas": "7881",
+   "programas": "8926",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-se.xml",
    "estado": "ok",
    "canais": "207",
-   "programas": "9904",
+   "programas": "11279",
    "mensagem": ""
   },
   {
    "guia": "guide-op-orange-es.xml",
    "estado": "ok",
    "canais": "227",
-   "programas": "44292",
+   "programas": "45577",
    "mensagem": ""
   },
   {
    "guia": "guide-op-sky-uk.xml",
    "estado": "ok",
    "canais": "507",
-   "programas": "120644",
+   "programas": "120647",
    "mensagem": ""
   },
   {
    "guia": "guide-op-movistar.xml",
    "estado": "ok",
    "canais": "143",
-   "programas": "24940",
+   "programas": "24608",
    "mensagem": ""
   },
   {
    "guia": "guide-op-virgin-media.xml",
    "estado": "ok",
    "canais": "236",
-   "programas": "47527",
+   "programas": "47524",
    "mensagem": ""
   },
   {
@@ -806,7 +819,7 @@
    "guia": "guide-op-canal-plus-batch-02.xml",
    "estado": "ok",
    "canais": "20",
-   "programas": "130",
+   "programas": "196",
    "mensagem": ""
   },
   {
@@ -909,17 +922,10 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-09.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-09.xml",
-   "estado": "ok",
+   "estado": "falha-zero-reposta",
    "canais": "20",
    "programas": "452",
-   "mensagem": ""
+   "mensagem": "recolha terminou com zero programas"
   },
   {
    "guia": "guide-op-canal-plus-batch-10.xml",
@@ -1086,7 +1092,7 @@
    "guia": "guide-op-canal-plus.xml",
    "estado": "ok",
    "canais": "140",
-   "programas": "1450",
+   "programas": "1516",
    "mensagem": ""
   },
   {
@@ -1114,11 +1120,21 @@
    "guia": "guide-op-sky-it.xml",
    "estado": "ok",
    "canais": "135",
-   "programas": "32531",
+   "programas": "32542",
    "mensagem": ""
   }
  ],
  "falhas_fontes": [
+  {
+   "fonte": "recolha guide-us-thesportplus-com.xml",
+   "mensagem": "recolha terminou com zero programas",
+   "sufixos": [
+    ".us",
+    ".us2",
+    ".us_locals1"
+   ],
+   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
+  },
   {
    "fonte": "recolha guide-us-streamingtvguides-com.xml",
    "mensagem": "recolha terminou com zero programas",
@@ -1131,16 +1147,6 @@
   },
   {
    "fonte": "recolha guide-us-distro-tv.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
-   "fonte": "recolha guide-us-thesportplus-com.xml",
    "mensagem": "recolha terminou com zero programas",
    "sufixos": [
     ".us",
@@ -1592,31 +1598,60 @@
    "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
   }
  ],
- "canais_restaurados": 354,
+ "canais_restaurados": 270,
  "falhas_etapas": [
   {
-   "etapa": "operadoras-timvision",
+   "etapa": "pacotes-logos",
    "rc": 1,
-   "mensagem": "timvision: sem canais com programas datados; etapa falha e o ficheiro publicado anterior fica"
+   "mensagem": "    texto(nome).save(destino)   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py\", line 2707, in save     fp = builtins.open(filename, \"w+b\")          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ FileNotFoundError: [Errno 2] No such file or directory: '/tmp/epg-work/logos/original/MCTV/CTV.North.Bay.ca2.png'"
   },
   {
-   "etapa": "operadoras-bell",
-   "rc": 1,
-   "mensagem": "bell: sem canais com programas datados; etapa falha e o ficheiro publicado anterior fica"
+   "etapa": "tamanho-epg-unico",
+   "rc": 0,
+   "mensagem": "EPG único acima de 95 MB: canais italianos aligeirados pela ordem fixada"
   },
   {
-   "etapa": "operadoras-rogers",
-   "rc": 1,
-   "mensagem": "rogers: sem canais com programas datados; etapa falha e o ficheiro publicado anterior fica"
+   "etapa": "tamanho-epg-unico",
+   "rc": 0,
+   "mensagem": "EPG único acima de 95 MB: canais franceses aligeirados pela ordem fixada"
   },
   {
-   "etapa": "operadoras-xfinity",
+   "etapa": "tamanho-epg-unico",
+   "rc": 0,
+   "mensagem": "EPG único acima de 95 MB: canais espanhóis aligeirados pela ordem fixada"
+  },
+  {
+   "etapa": "tamanho-epg-unico",
    "rc": 1,
-   "mensagem": "xfinity: sem canais com programas datados; etapa falha e o ficheiro publicado anterior fica"
+   "mensagem": "EPG único acima de 100 MB mesmo depois do aligeiramento IT, FR e ES: não publica"
   }
  ],
  "logos_restaurados": [],
  "logos_alteracoes_evitadas": [
+  {
+   "pacote": "bell",
+   "ficheiro": "CBC.Halifax.ca2.png",
+   "sha256_guardado": "9c50d9c1fca6d3e9cdd6025997081f98a3a968cf4cc30ad2ae6ddf708d689fdb",
+   "sha256_gerado": "9786733ede5cd3bec640a75f3dbf8935047026a09772dabd1b119602c650caa4"
+  },
+  {
+   "pacote": "bell",
+   "ficheiro": "CTV.Two.-.Ottawa.ca2.png",
+   "sha256_guardado": "0a71ae3492b7e9d42d80444cdc76f2be8edfa3e09d2ae37c21cdcf7234b91b84",
+   "sha256_gerado": "2c155cb451c61aed20c32c426a69c4f696420a3687a2996ad92dd3599ad48d68"
+  },
+  {
+   "pacote": "rogers",
+   "ficheiro": "Cable.Public.Affairs.Channel.HD.ca2.png",
+   "sha256_guardado": "66b9987119dd5c5b8f952a9065ad57b23494eea5fcd98f485ab4e199e3379677",
+   "sha256_gerado": "7ffd2ab6aa37828cb03d316b34a8e5ffe2bcbc8f5e8a88b9ee5eb8f016a03779"
+  },
+  {
+   "pacote": "rogers",
+   "ficheiro": "OMNI.East.HD.ca2.png",
+   "sha256_guardado": "c7fad3b660f5494b2bf271a2229110c7643d8a6143b76684d4d10f5d43d4b98f",
+   "sha256_gerado": "4c7643a33c81a2b59e959cde071ea89e08af0fe16b4f617677089e7ec5318b61"
+  },
   {
    "pacote": "virgin-media",
    "ficheiro": "2258.png",
@@ -1634,73 +1669,2010 @@
    "ficheiro": "TV.SENADO.br.png",
    "sha256_guardado": "21ee758622c03527d62b4fcc5b2cb5920b0fc169c761b3daeb5e809d7e4d332b",
    "sha256_gerado": "15a1081c02893eefefa5cc1fddde53b294417868b7b1320527ddcc27b71d3cf7"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "1-1.International.nos.pt.png",
+   "sha256_guardado": "3da790373af172e27000f32c1e77b5b932712433330deecd5ff0d24cb12c6e69",
+   "sha256_gerado": "f6fd85f1fc66fa890fe7b942b87da2595e7d3d87b41426657dbc606e953111d5"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "1-1.nos.pt.png",
+   "sha256_guardado": "689805301b5e3bc33b12033971b843c359e84bec5d62e67dcf5ecd342f4787fd",
+   "sha256_gerado": "f541452b76b10d063af44e41a92e854769fc0d8545271faebda53a93f80e998e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "24Kitchen.HD.digi.pt.png",
+   "sha256_guardado": "b6480e718b7d9212b2da4346bb421a9d11be3d789c0431b9bdb1691d09a051ba",
+   "sha256_gerado": "f4d3f6637bdb7568051a45f4b98fd4650bda22a280279f2cf6709cb3428cd41e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "24Kitchen.HD.nos.pt.png",
+   "sha256_guardado": "356dc2d078062e7acd81e7d7673e1e6f4bbc206306abadefc20c2048ad5a05f0",
+   "sha256_gerado": "f4d3f6637bdb7568051a45f4b98fd4650bda22a280279f2cf6709cb3428cd41e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "360.TuneBox.digi.pt.png",
+   "sha256_guardado": "bb0bd3101aa577b77b1648abc3c1c2eabeed43c60103de0fe6610470bdd551c9",
+   "sha256_gerado": "326b1687a6b302935a2a57107909182ec78af289cb6db9bf91ef2f1b37748c07"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "A.Bola.TV.digi.pt.png",
+   "sha256_guardado": "2b86233aad8de8c1bb44483f26f6fc14a919b7fc97acab2d7a1c1aa55f5dbddd",
+   "sha256_gerado": "9de45ff17c013ec668fe4b76349ddb62a75206129357a3a5df6015e85659ec17"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "A.Bola.TV.nos.pt.png",
+   "sha256_guardado": "6fe9d663ec045e5c0e015f9a186154a8da6d654e60f89f678c636e609ea06cf6",
+   "sha256_gerado": "9de45ff17c013ec668fe4b76349ddb62a75206129357a3a5df6015e85659ec17"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AMC.Break.HD.digi.pt.png",
+   "sha256_guardado": "f67910892099ba16945a2d70a56c421ebf11c35002453c60727e9e0dedefb1cc",
+   "sha256_gerado": "ac2f227e64d9712f74968730cc5064c9f406e1a496fcaa581a0785657f74cc91"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AMC.Break.HD.nos.pt.png",
+   "sha256_guardado": "7e9aca284ef35fffc6a1f6591051b26b4531f95a3944043f231de72f339db9da",
+   "sha256_gerado": "ac2f227e64d9712f74968730cc5064c9f406e1a496fcaa581a0785657f74cc91"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AMC.Crime.HD.digi.pt.png",
+   "sha256_guardado": "9cde9a21d870d6c436bba87734b578727aadaf1188c3b5c62411ae1853b81b26",
+   "sha256_gerado": "4fd3154f44846f8b68c7a6391ee9f9283e6e739eb6202a7e1eb33b1cf5696fb0"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AMC.Crime.HD.nos.pt.png",
+   "sha256_guardado": "8397f829415bd1ec075b8abcbbd43f549af9dda27531d40bc5bfdd7b70ec1d0e",
+   "sha256_gerado": "4fd3154f44846f8b68c7a6391ee9f9283e6e739eb6202a7e1eb33b1cf5696fb0"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AMC.HD.digi.pt.png",
+   "sha256_guardado": "0e2187a18df199bf8318f9962258d4dca00783013a085c4fbae06985354d3c49",
+   "sha256_gerado": "964372194490650619ec86408fce2c1c51297e6758dc09ee4862a532ca2838d5"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AMC.HD.nos.pt.png",
+   "sha256_guardado": "ad02cb58ef6a46bcb9e581a22a235e5368338b1c27182e2803d4404a926a0dfc",
+   "sha256_gerado": "964372194490650619ec86408fce2c1c51297e6758dc09ee4862a532ca2838d5"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "ARTE.-Deutsch-.nos.pt.png",
+   "sha256_guardado": "39fb6a498799e3852cf46fd4e8c5db8f993b99b5c025ce8bcb8bec69b2b4d85e",
+   "sha256_gerado": "b65452f43b2808bd47bfa6c7bfff567ff4c5dbc73c23b038e87230e57e5d82a9"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "ARTE.-Francais-.nos.pt.png",
+   "sha256_guardado": "fd72a441b3a5c8183a1b7ac3831193d67ce71daa353718d7626060e89c5c5e25",
+   "sha256_gerado": "68fd8ee131cf3fb5d097a92955a95989e3dd2399580c99ef72421201a96e93b1"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "ARTV.digi.pt.png",
+   "sha256_guardado": "576ba31bff7e0d17ae11a13786f9c021a69ee3f8fd69a9d66f34c7f260d38c68",
+   "sha256_gerado": "e091f29ce111d9674de575c69569d9fcfea31027f726ee3fd4769f9de889facd"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "ARTV.nos.pt.png",
+   "sha256_guardado": "685fa057fe6f6ede045d909d006e15a68f11c0837543e6d3de61fb696a947436",
+   "sha256_gerado": "e091f29ce111d9674de575c69569d9fcfea31027f726ee3fd4769f9de889facd"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AXN.HD.digi.pt.png",
+   "sha256_guardado": "29f4eff5342ff5528106d0c775a7e25bb339468584b91ff1d869ce461ecfe316",
+   "sha256_gerado": "035c647496ec7c76b93dba81fc8b670ab18f9cf041c3ef6c4f422729e227bd99"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AXN.HD.nos.pt.png",
+   "sha256_guardado": "d5b5f59669f718ea25eab71f710573c5dfb3dd4fd40f92253375c1f7349a67b0",
+   "sha256_gerado": "035c647496ec7c76b93dba81fc8b670ab18f9cf041c3ef6c4f422729e227bd99"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AXN.Movies.HD.digi.pt.png",
+   "sha256_guardado": "e05eda03685bce7f858dabd43cbfbceaa87146aab12a5afcc429455946b9c91b",
+   "sha256_gerado": "aa0ca7b5e6cd07a4ddfd86f7b83992c2800bd87443262c08c97c2a500cad89bd"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AXN.Movies.HD.nos.pt.png",
+   "sha256_guardado": "af27006afae15f0404645ec7597eca3d3386ccf1d42b40d0aa41e60f4727e1b7",
+   "sha256_gerado": "aa0ca7b5e6cd07a4ddfd86f7b83992c2800bd87443262c08c97c2a500cad89bd"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AXN.White.HD.digi.pt.png",
+   "sha256_guardado": "7ad923f574aae5edc344df9208b8367c7fbc2e98202050d50783a53857bf497a",
+   "sha256_gerado": "a1d90b1f72d43043ef317846ca8819fc6f7103e73a37fcb81a38ee4813eddc04"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "AXN.White.HD.nos.pt.png",
+   "sha256_guardado": "b6bbae40c76dfa12aaff5ed9e62bda219bfbce9d111a55ac0476fd59dbdcb64e",
+   "sha256_gerado": "a1d90b1f72d43043ef317846ca8819fc6f7103e73a37fcb81a38ee4813eddc04"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Afro.Music.Channel.nos.pt.png",
+   "sha256_guardado": "4203498bfc5b29f5b20c0715b8649c27f6a01174b66cfe97fc36ac44766463f2",
+   "sha256_gerado": "907e7010600ae5bf6ac79ef9ff2a8e7d5bf7b03853580b431340e9f303941f1f"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Al.Jazeera.nos.pt.png",
+   "sha256_guardado": "678b8e4ffd43f742b2ab6c5ca7d82be38f1f3600b3a8e720bf2b9a4ed3e90bf5",
+   "sha256_gerado": "5266cb4b9470f2ab8f4a3904a12e0933e02aa1bdf7b02884ecada7a7c98cd331"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Azores.TV.nos.pt.png",
+   "sha256_guardado": "b8dc666ab2dd912c3e3bbe129ca047128ce973f5388894c40465b7273fdafee0",
+   "sha256_gerado": "77316280bda6cf19f9f5808e80426cbb6a26f6c9e06ed0336c41d97e4aa8bdb8"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "BBC.News.digi.pt.png",
+   "sha256_guardado": "b1f89a48cc3c948e629641c20d23fef5af53d78c9fff0d6a89e7cb27f467fcd4",
+   "sha256_gerado": "30d4a7ac5290fb922714a68c31bbe9d336e69b74bb21c772463cd1a48f08ecac"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "BNT.4.nos.pt.png",
+   "sha256_guardado": "549843871ca3480f74ebf411167f3ff4878272b882c1bb4a4abbefcb9209aa04",
+   "sha256_gerado": "173fe7a0401144f15797d00bdcc0e37ce045a65336bae37f625f2456b2484e69"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "BNT.World.pt.png",
+   "sha256_guardado": "8efc38864b0d5dba5e4f29a2bf2356a43f91e6e97bfa0b4640c193e036136086",
+   "sha256_gerado": "57877690465de899da175e7ac64411db6fa9680d474642c45b39c44ae34652fa"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "BTV1.HD.nos.pt.png",
+   "sha256_guardado": "e4052195ec54bbb2feeea2b6690a0c35bd3d3aeeaec4a9a97e964cef29c5a614",
+   "sha256_gerado": "24fdb5305a5b3ecb740dcfee50fc052cfbda1061f005e5d2d52bc8f6237db595"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "BVN.nos.pt.png",
+   "sha256_guardado": "f6eebf55dac2eb754fd3c1d17d98f7e2d301dc66a7b8e49b592e764b21cbe62d",
+   "sha256_gerado": "e1af6cb86abcb528780ee3628f336c06d354d920f98598d91ee062c2634d0f06"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Baby.TV.digi.pt.png",
+   "sha256_guardado": "68eadb8aa8da610031755d94631b4c4a9e4aeecf1f7c6a38d062ce8abbf58566",
+   "sha256_gerado": "09ea1f971030940e989197bf093fd9a857d6d185cd6724f1f49284a269c8b38a"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Baby.TV.nos.pt.png",
+   "sha256_guardado": "7d20834586bd5670109644076f7d351decad460eff9903f46160d6c3b6200327",
+   "sha256_gerado": "09ea1f971030940e989197bf093fd9a857d6d185cd6724f1f49284a269c8b38a"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Bloomberg.nos.pt.png",
+   "sha256_guardado": "bf200fedc94c1ee3ebbda8fe1179954e4afc4b91001927fd53de04061866680e",
+   "sha256_gerado": "9a56c3cfffafc1351c3e9e80e1d5c4a6cf74d0c4be96ea7d2c2a997a66588430"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Bom.Som.TV.pt.png",
+   "sha256_guardado": "6bfc16a15bee9cdebf46b8e8019031720e12ac72fa5533c06b8a78800cf5bf99",
+   "sha256_gerado": "4982b239767e8063391f06ab8fa25a6cca74a76b31e28dd6f9b3a3b9f56ace63"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "CCTV.4.nos.pt.png",
+   "sha256_guardado": "0c56852909fe1bd1a2572581cf571a93dedc6fad3ab58f032ba9a619fbd0afd8",
+   "sha256_gerado": "f12ba7af177dc1d3089a65952a1d8785c221e02f0bee0ae610b5ed7f798a1dca"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "CGTN.nos.pt.png",
+   "sha256_guardado": "2b46d259d6e2490fad0a988988d4616176b66e88e74b931d7c4c666b07224dc3",
+   "sha256_gerado": "43e0d4826412e81ca6936a5f9e5af4b76e64b85a62ca729dc4f1501c9bd9db5c"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "CMTV.HD.digi.pt.png",
+   "sha256_guardado": "636916f006331759dd15eef821ed1d16ceefd592b430bedb474ae8ab796329d5",
+   "sha256_gerado": "435f709c05c30203fcdb4f41af9694c317237ccc32aa0d9932ed82d68e19c67a"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "CMTV.HD.nos.pt.png",
+   "sha256_guardado": "aa9ad1017e1bf0c9c7075e5f39ecb67daa9af61538caf5e2ca9de054414ec62a",
+   "sha256_gerado": "435f709c05c30203fcdb4f41af9694c317237ccc32aa0d9932ed82d68e19c67a"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "CNBC.nos.pt.png",
+   "sha256_guardado": "30c05f086f9da6c2ec17f347704a780f8137d877079fe9fe21be02d689cd9e50",
+   "sha256_gerado": "97b1d24473d144bb056b97c897f43009cbaa1424178f1e5a6d94b22c9403a9e4"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "CNN.International.digi.pt.png",
+   "sha256_guardado": "74ba62ae1470800d1be4995bc5872dc6563b596b65457e5f60123fa3e74a1d81",
+   "sha256_gerado": "3c13eb02e3ffe939ae5051beccdfc44c13c5226db4f41564086a61a51bdc5a3c"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "CNN.Portugal.HD.digi.pt.png",
+   "sha256_guardado": "90ba9a94226e3556408acd00ac9b47454a23cf8b0091d814820e107ea4efc0dd",
+   "sha256_gerado": "9ccf63936ee8411d7dad6f84eb3a8d7befa38083d8d16c95ee81e87e6408128e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "CNN.Portugal.HD.nos.pt.png",
+   "sha256_guardado": "f9f9703a7c6727de92cd8399ed8aab27c07589df37c0f7f9193d3d6ad25e1679",
+   "sha256_gerado": "9ccf63936ee8411d7dad6f84eb3a8d7befa38083d8d16c95ee81e87e6408128e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "CNN.nos.pt.png",
+   "sha256_guardado": "d32e83c0e31f9ecd8c9d51bd5547052d9d45bcd62ac0a85743812cde89d904aa",
+   "sha256_gerado": "f0a0d2ff3c13271f889ce24b88aa9d805c3630e52b18edadbfa5984ccdde96ab"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Caca.e.Pesca.nos.pt.png",
+   "sha256_guardado": "65488f6c12a39a21577b22ef5193f5d6871dc38a66e1089e368065824c804959",
+   "sha256_gerado": "28203bfaf6ef39877777a9ce2b805ce05e8972f19357341e49da5c562496afc0"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.11.HD.nos.pt.png",
+   "sha256_guardado": "2da6ccaa6988b9d6dcf117d504bfb2f5697d8b73b3e766494b851174c5550127",
+   "sha256_gerado": "1be9e7e75abd615cd979bd6f9302da6faadb09e905494df4dc1c43343befb7ac"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.180.digi.pt.png",
+   "sha256_guardado": "a31456209662c0782568e8ab2147f916805a6d9689975f8ef0148adbdccb402d",
+   "sha256_gerado": "90bb3b3e4a61c1078d17fb452c30cc4039febd5a8ffb0681f8fcd6da32ff83bd"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.180.nos.pt.png",
+   "sha256_guardado": "4d8e5c508067619bebd7736e200c03fd6a49982dd476ddec46f136a5a4d92d6b",
+   "sha256_gerado": "90bb3b3e4a61c1078d17fb452c30cc4039febd5a8ffb0681f8fcd6da32ff83bd"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.Convidado.nos.pt.png",
+   "sha256_guardado": "6d9d8ce4633b5e27cabaf27334a4b8b81e432672135bae96c74f2f36feb1cb60",
+   "sha256_gerado": "b93867d8c4319c372318677d4c871233d8cdc6aab4d4ed13888317d8af91d834"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.Galeria.nos.pt.png",
+   "sha256_guardado": "1d7963854ae0d6d6621f26317630ef6f16783ec6be267de8b87751b960a015c8",
+   "sha256_gerado": "86a9f927c2d4cf5bbbcf6f0e24c2bf653ff7add464313dcf7ed1bbabd04b6e09"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.Historia.HD.nos.pt.png",
+   "sha256_guardado": "ea75928c142d10f14a5ce23ce05549fc38b6f024347ee743eb94956f825c4d2e",
+   "sha256_gerado": "06313f29836332ca5c3d17ee86a2450e5d260d1bd5b66fdee7610c172f2ba174"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.Hollywood.HD.digi.pt.png",
+   "sha256_guardado": "2c31e9bb27e40e4d4a3d82914de18efac1027a330b33e98cb82e562a0cdd6385",
+   "sha256_gerado": "685bbfbddbdb1c502489943194523c042583bd5f01b57d4d71d644f474e7acdd"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.Hollywood.HD.nos.pt.png",
+   "sha256_guardado": "06869b8a8a162a1498268e8ab34b01e3cba2f51767f8677a79393cd37f790f5f",
+   "sha256_gerado": "685bbfbddbdb1c502489943194523c042583bd5f01b57d4d71d644f474e7acdd"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.NOS.nos.pt.png",
+   "sha256_guardado": "984234baebd457b3aacdd6f5ea435588c3a7a198bceaf1af1ae67ce64fb784e0",
+   "sha256_gerado": "e33d5c0d719f615ff0b6eaacda66442e4b48e151223c3ac38b934a1ffe8afb02"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.Panda.HD.nos.pt.png",
+   "sha256_guardado": "9ff5dda55cf03f75ff2d1d13320a79011885767e21d17c0cef6c3710dafd02a2",
+   "sha256_gerado": "d68cf6e552cbc269717868808a40826ca2b3adedf01e4b5e178a0e26059b9930"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.Q.digi.pt.png",
+   "sha256_guardado": "f7b63aebff7458cd345cdc52d0d1d324a18bdf1704fbf3e27feaa88d3324b140",
+   "sha256_gerado": "8a69930f85de7400770607e5310a765a7f1870ac8eac4cfe91d8ec7baf101deb"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Canal.Q.nos.pt.png",
+   "sha256_guardado": "e665bc3f8abbabb56a27a4de0b89296be5f81ec1ae91883c16e67f49e64b8d91",
+   "sha256_gerado": "8a69930f85de7400770607e5310a765a7f1870ac8eac4cfe91d8ec7baf101deb"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Cancao.Nova.digi.pt.png",
+   "sha256_guardado": "df481f03977ec78b0ee4fe60b0eaa9d35883e8a272ba1750ee64b755ed8dd5fd",
+   "sha256_gerado": "fa8fa32135116c54d7de93aef782167046dda6ac507d514d3b132d22c3f9fe60"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Cancao.Nova.nos.pt.png",
+   "sha256_guardado": "46ed06bf9ef40732b7c802115772f90025a9c898502a47f27b46b3b41b4bc308",
+   "sha256_gerado": "fa8fa32135116c54d7de93aef782167046dda6ac507d514d3b132d22c3f9fe60"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Cartoon.Network.HD.digi.pt.png",
+   "sha256_guardado": "4e8bede197bb1d0d8b3bf40ab08ce1d755fe3c4c0fe7dd6ac79b5a6f33720321",
+   "sha256_gerado": "e56db0817eeac4093907ea2510f6dbbf2141663d4944746690469c74d91903fe"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Cartoon.Network.HD.nos.pt.png",
+   "sha256_guardado": "3c6ba2897eb919077ec75b7a4956a8c35356193e9339e5a967fbbb60b887c887",
+   "sha256_gerado": "e56db0817eeac4093907ea2510f6dbbf2141663d4944746690469c74d91903fe"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Cartoonito.digi.pt.png",
+   "sha256_guardado": "0c0cb62583ec8458688053e782d9da491857682268b2fc7d9f48b5fb019fea80",
+   "sha256_gerado": "60a0f4f07634432d19488260cff300a6c21c7db2bff4f3043d02c2aa13a0f8fb"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Cartoonito.nos.pt.png",
+   "sha256_guardado": "167b14262ae227fabd536410f755649cc66c56282b7490a397c231ffa1bd2a08",
+   "sha256_gerado": "60a0f4f07634432d19488260cff300a6c21c7db2bff4f3043d02c2aa13a0f8fb"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Casa.e.Cozinha.HD.digi.pt.png",
+   "sha256_guardado": "377db4dababba295152ae2576db6b195348b4ad58e27bcf694c34e208064ced0",
+   "sha256_gerado": "5de6ae1430d8eb4e5fb106741de5cb7348be7135723535f9632a31bfc33d41be"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Casa.e.Cozinha.HD.nos.pt.png",
+   "sha256_guardado": "92aa258fc226dae8e1ff92186ced7dfa6c26b896e49cc9bc6abd27dc3eca8c3f",
+   "sha256_gerado": "5de6ae1430d8eb4e5fb106741de5cb7348be7135723535f9632a31bfc33d41be"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Cinemundo.digi.pt.png",
+   "sha256_guardado": "972e656984860e4718b198ec5d0cef4632b686c93e1549596e576a15e1313f1d",
+   "sha256_gerado": "9315a2e121e843bcb588c2937dcce12dd83ee50022075dc04b6c978eb582f2c5"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Conta.La.nos.pt.png",
+   "sha256_guardado": "1ed2d9ab6d1b420085e25712539fe6fe7c8fa9a8074b8977eff65013ee86c483",
+   "sha256_gerado": "62e6ff0b451285cef1ce1fe74c30523f934f75f3afbb7e104ec583a951b56791"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Cubavision.Internacional.nos.pt.png",
+   "sha256_guardado": "73bd50b777b857621ce896bcd5642fcc9e28ad1ce957b89b96307a2763575308",
+   "sha256_gerado": "aa5f2cbaccd181d4970c42cc95800c4f98903b198d83870639c99fbe31bda7b1"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "DAZN.1.nos.pt.png",
+   "sha256_guardado": "e22171ba1c49364dd97cd5bb4bb18e15d3dce5fead9b698e753b456a215ffad5",
+   "sha256_gerado": "0570f801b6cf4462c191530eaea05e330e078ea4d99209d2183bda30833a0f5a"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "DAZN.2.nos.pt.png",
+   "sha256_guardado": "03147ed278bee1e8f679d8b70985a24d18070827acfd2dfb22a1d29e16188f03",
+   "sha256_gerado": "4c87085537e0e99438667197461e0d1eeb450f4ac5327a17bd09344194055e05"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "DAZN.3.nos.pt.png",
+   "sha256_guardado": "0d9b72a7a1004bfedf70efee6c8299df8d2732738f97104bfcfe128c5ed8b51d",
+   "sha256_gerado": "14e62b754d1a368e001ba84251ed2a2bb7e5d3e7563905814c6d2d312c633126"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "DAZN.4.nos.pt.png",
+   "sha256_guardado": "c65adddbb010c74f5c5381648d5a86e81325457ad29e8ffdad636e1f482f0ef4",
+   "sha256_gerado": "6c2850a4076f7a12cd38233c34a7ae33449e5ceb3bc3f9e0fc82a5d9242abac2"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "DAZN.5.nos.pt.png",
+   "sha256_guardado": "2fe6045baa29931f5c09ccca3f2fe072a35a54bed2e89a60eacab199c7b99247",
+   "sha256_gerado": "e840f47f0bc49d4e7e0cd0901fabab5690be8421ac3d5bda155194260cd099a7"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "DIGI.24.digi.pt.png",
+   "sha256_guardado": "923e0e29bc87bc062bf431bebac30f3e976c611e76a6575a92022755bf4cf299",
+   "sha256_gerado": "44d5be4cadca8c50f0012b87e34411774c4038bc1ffb26d6397ac39d892f52a0"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "DOGTV.nos.pt.png",
+   "sha256_guardado": "d549b91e9f0dff3e6b033abf50542ab02e47644cfafc046e49a722439ab94a8c",
+   "sha256_gerado": "9dee145874d1015ee3468307a82473f6e7d6c8c3311e0f5b49aab8957a3a9215"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "DW.nos.pt.png",
+   "sha256_guardado": "a3d2d1bc4741aeae7f17d0151824edbe3096647a0d2947f72125eb10178749cc",
+   "sha256_gerado": "1c4d84a14e55fb544a751481d513c2c118b9d77fee6853e7ef9d6afaaa65dcaf"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Daystar.Espanol.nos.pt.png",
+   "sha256_guardado": "1a028722222e590f1310ada0293bf526cd28687ce0d19c4b1ff579bfe965c82d",
+   "sha256_gerado": "260b08e22687e8db274c9f630c578a8590284de435010369cc7ce1cb7b3e7050"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Daystar.nos.pt.png",
+   "sha256_guardado": "3db5d8b208a11c635d17d1fe9c91825c4db0e83a3eb8eebc8ca07d2a65381ad2",
+   "sha256_gerado": "6e82a7020ffc104a1aef913d9c4649b9a79ac584999699c6eeb0bacc45299c22"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Discovery.Channel.digi.pt.png",
+   "sha256_guardado": "04b189e1fb751903d37fa632c6f069d1a2b9b8292fff3004c20894167a5017ba",
+   "sha256_gerado": "161b56e191bca6a361b389b52e0009b7828a7d0bb92e939c90e747294816ee39"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Disney.Channel.HD.digi.pt.png",
+   "sha256_guardado": "7ea9985356080d43bc58c956676406bfb44dca5b21f8473668cadb6c28907d5f",
+   "sha256_gerado": "67f74df4d2dd06c6890928845f7cd56a51582974ab05828364806a4438cf0da3"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Disney.Channel.HD.nos.pt.png",
+   "sha256_guardado": "30e4ffafc848ddfd36474b256547d221fef45583dd74942d90332e8475368e5b",
+   "sha256_gerado": "67f74df4d2dd06c6890928845f7cd56a51582974ab05828364806a4438cf0da3"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Dizi.digi.pt.png",
+   "sha256_guardado": "ffdff1a44f497c7d9795149b24161f1385a9bc4a0ec0d8af20ae13d78b4b97e4",
+   "sha256_gerado": "0522582a9a4a0897b4af18fee81e547eb7a8aef0dd20f84343f06547fc8c7ecc"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Dizi.nos.pt.png",
+   "sha256_guardado": "6e92ad105b765320b9e9110367b02e95f14e959bf1471a3c616d0519fcc7d37b",
+   "sha256_gerado": "0522582a9a4a0897b4af18fee81e547eb7a8aef0dd20f84343f06547fc8c7ecc"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Djazz.TV.pt.png",
+   "sha256_guardado": "c9005fbada5af6a8bb902928842d5a8e76efa6acf7808e8bd6447bd9ba397302",
+   "sha256_gerado": "0625e58daedc8a4df2619f84e40a5db557d7558df540cecbdc64b3ec616fe10d"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "DocuBox.digi.pt.png",
+   "sha256_guardado": "d802300d4002c97e1bccd800b5f51507da123d5f3159881776a148bce83f1ac9",
+   "sha256_gerado": "6445358ac1551a60ccaddb3a76b844158ef29d5dc5bee1907bac75a25941174d"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "E-.Entertainment.HD.nos.pt.png",
+   "sha256_guardado": "a15cb96e00ccdd4dba99b9a40b48fd4dc1958d218cce4f80b0474db68868d0f7",
+   "sha256_gerado": "9217d6d9c2e0760e1933fc58fcada4da26fd1ed145586f16def2035d4ae12ab5"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Euronews.Ingles.digi.pt.png",
+   "sha256_guardado": "882d1fd6ecc4a06f81587fcaaf7c450e4e72c79676f219a1c26931c76fcde400",
+   "sha256_gerado": "738776522c3e0dc74a58419a04c165400cf34655a5c10dccd2a2491620b3ece5"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Euronews.Portugues.digi.pt.png",
+   "sha256_guardado": "3b0ebd1bda7ce6b40c2f92297e3a24958257e816ba4913c4ea98446bc3d74e0e",
+   "sha256_gerado": "2f56b8e5f2349a22e18b1492d2f5260047269a810e407c0ab71aafb53b844399"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Euronews.nos.pt.png",
+   "sha256_guardado": "e8e1a625b50607341636ddf049b92d1400e1ef484d08c4c9b835743771aead1b",
+   "sha256_gerado": "65fc746a653eec081c9575175ca294c6242cd80aa1a39598bd512142ba1875d6"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Eurosport.1.HD.digi.pt.png",
+   "sha256_guardado": "192f205a760ff139a3fd85a987cb8ed8003848f776e81f4ee0d0f0a95bded284",
+   "sha256_gerado": "7979418654857a677726b785741aa50427923441200d397a231d06bc58c95355"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Eurosport.1.nos.pt.png",
+   "sha256_guardado": "dafd0420e77769d4ffa4cc99d1f02798d393f7bbe59cae852abb43d86fbef823",
+   "sha256_gerado": "7979418654857a677726b785741aa50427923441200d397a231d06bc58c95355"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Eurosport.2.HD.digi.pt.png",
+   "sha256_guardado": "a2dff6301545bbbae9bf8fe0336a5d63decf09cdd5d2bb4e894808c9d40fd4ca",
+   "sha256_gerado": "86dd689fa31cf72842c46172faa9ad8d9e07111e9009c4cee398a75d3e461b7b"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Eurosport.2.nos.pt.png",
+   "sha256_guardado": "7bcbbf2a304392d88854ebe1391785514eae5d9a5e81bcfe07cb091d34e85661",
+   "sha256_gerado": "86dd689fa31cf72842c46172faa9ad8d9e07111e9009c4cee398a75d3e461b7b"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "FTV.HD.nos.pt.png",
+   "sha256_guardado": "ebdb0fa1718a821f06b68afb26e86b82a386b3d9a4c1150e0360aa08cea101ca",
+   "sha256_gerado": "afeb38b88eb96acd58c19c34ffd93bdb5ef7961173afdf5eb4efce2154a39fa0"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "FashionBox.HD.digi.pt.png",
+   "sha256_guardado": "3729d20c299f19f1d004ea4766fdf74378623eb824000552fdc12a4c8009ff62",
+   "sha256_gerado": "e8fce93a71f86966e101529e14a6c61fade530dedd356d0f7de5c8998eb13cd7"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Fast.FunBox.digi.pt.png",
+   "sha256_guardado": "2859827f892dd0cda21a76677286ce2d533f89a4153e4d129b99532cd38c04f3",
+   "sha256_gerado": "9c05d9a66cae8c0d8f632789c561bb54d03290c38dc5334f0a0f9dc91a4969f9"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "FightBox.digi.pt.png",
+   "sha256_guardado": "248650cc841f18c115eb79c50f83ce193773460690397cf441dabc8f84dc222a",
+   "sha256_gerado": "e609e956eb0cdde2fc265cc89464a94549a52fee7698ff123cf9ba5e6baa5968"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "FilmBox.Festival.digi.pt.png",
+   "sha256_guardado": "578a0990f0e960009248fa2fd42a2b3d325cd8c2b406bbb810c4af19107d6a03",
+   "sha256_gerado": "26e37d6e025047d59285e8cc3a79ac89a46199c58f9e61655ce52a1703b29fbf"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Food.Network.HD.nos.pt.png",
+   "sha256_guardado": "f5c61e18ae4aee676d1fa075bad34d36edb3678c2484527d943c809357bb0fa4",
+   "sha256_gerado": "0640def540950b4e7ba676d0b8961965794297f618939bffd2a7eed7ebd60306"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "France.24.-F-.nos.pt.png",
+   "sha256_guardado": "0be5d435e675d57234fd3727821ba23441b77b5ec287e295e422d62999dcf545",
+   "sha256_gerado": "d969330f66843910aa9c14839a044b576a4842291e8c153297a26364ed290bbb"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "France.24.-I-.nos.pt.png",
+   "sha256_guardado": "3c8bf1b48efa7a520e1bc4dd47f3c9dca7ead69ddfab11f82ae9bb67f79f6942",
+   "sha256_gerado": "9f61241f522004fec0462b385c032a3beaf4cd6367c35c5836c55b367190a37a"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "France.24.Frances.digi.pt.png",
+   "sha256_guardado": "38c85cc8485a4b0df52425ce3169ae39fae80df8bdd4f432cf09c1219b3ef60d",
+   "sha256_gerado": "1d616e78242195db8deb212bc3ae1b0e7c50534d77d5aa4a19e689ad5b238899"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "France.24.Ingles.digi.pt.png",
+   "sha256_guardado": "1ee028bf715fa51d45295db9ba58f0d132c6e24cd26fd75bf25c3611248bbea1",
+   "sha256_gerado": "bc1e01078f04c94b914aea9bed625c9b721a879e2f55d2919f1918b1ef3ba790"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Fuel.TV.HD.nos.pt.png",
+   "sha256_guardado": "413087d2360deb64d482c74e09926ec38a8c39ef2e2b9115af70b0f6a36b0dfc",
+   "sha256_gerado": "4a12c7c3e253c2f574f7f821386c38f02715455e7ca708c374ba45e305ccaca0"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "FunBox.digi.pt.png",
+   "sha256_guardado": "5e490ad6357676f723cac93c77c96dcc6ae28b4da12c2832a6f574050d8db978",
+   "sha256_gerado": "8015b4455c1b3ea472d3e96bc3edd65bc8de8ea3407687425b9c2753b5f5d547"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Gametoon.digi.pt.png",
+   "sha256_guardado": "fa9268ded304a07b58f9273497b254015975c5c50b27bfb09c465e0eeb2eb3f5",
+   "sha256_gerado": "13906ede145d9faf5eb9e2eadf809466f5942abbf1d3bd5ccea910b588ad2a92"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Globo.HD.digi.pt.png",
+   "sha256_guardado": "01b1bfe4cc58f88b91d05ab4d8f7368939fa7ba5e1da5f20ce206c53a4addb61",
+   "sha256_gerado": "33187aa355b75c340bdd8561c790083e9861903c08ae5f1ef9146395c9eb25a6"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Globo.HD.nos.pt.png",
+   "sha256_guardado": "e108604408bfd812041475b9ff7dcddf41f506b917292803ac596ee4f3fbc4bf",
+   "sha256_gerado": "33187aa355b75c340bdd8561c790083e9861903c08ae5f1ef9146395c9eb25a6"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "HGTV.digi.pt.png",
+   "sha256_guardado": "346060af8f65cb57cbdfaae0b9988b66f7df146ab074f885dde09b81717435b7",
+   "sha256_gerado": "5a960a8bd62e42ccc1d680959781d639528328c5c829518f68d0d4076f1cb682"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "HGTV.nos.pt.png",
+   "sha256_guardado": "adc6fde0ce2599d97db5c3d6406b40c214751450f54e2e067201a09346e82a2d",
+   "sha256_gerado": "5a960a8bd62e42ccc1d680959781d639528328c5c829518f68d0d4076f1cb682"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Historia.digi.pt.png",
+   "sha256_guardado": "c490759893f7066e7a5cfae91b8867e3a465f3eef02980e1023383432e465b79",
+   "sha256_gerado": "d553c648de1391a42ceaae4683e94fb6342eb0b3c4fd0fc82345db8f5b89bb9e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Horse.TV.nos.pt.png",
+   "sha256_guardado": "b0f3f781027784eb2fa64eaa9cf500f70d6b4f72b2046cf3795d72012cf8a0b6",
+   "sha256_gerado": "3af51b2333476daa045229eac79d6e999a228abb0d71a3efa79ad9697097f526"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "ID.Investigation.Discovery.digi.pt.png",
+   "sha256_guardado": "daddd37a354d23249f1ea6cd12cf9820202572d162f3baf71b513d04f9223541",
+   "sha256_gerado": "332188c3b92115b058121e173e50cc035398797758da6301e8696bbf9753f98f"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "ID.Investigation.Discovery.nos.pt.png",
+   "sha256_guardado": "eb45f6496c0d5ef7eec58e6bc54c7d4d833d8695c68413788705bef55950dfcb",
+   "sha256_gerado": "332188c3b92115b058121e173e50cc035398797758da6301e8696bbf9753f98f"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Jazz.Premium.pt.png",
+   "sha256_guardado": "3295dd2f8165e040285750adba2e66ea6d386c4a1649c02891054cc740b8c54d",
+   "sha256_gerado": "dfa433cb25bb1a90268810ee8d30b6c03cea7193bb654843027b5b606953208f"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "KBS.World.HD.nos.pt.png",
+   "sha256_guardado": "da8f8df2824aa85e0cc53ba09e95f1cb38586fe8d712ae643de6dd2b085fc653",
+   "sha256_gerado": "59da173ff7f11ab91ee9b0d27104c769e07833ae23e415965138e797495e6841"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Kanuca.TV.digi.pt.png",
+   "sha256_guardado": "e4ba68cb1479a9db4972ccc25dd4ffc76da68c981203b81353de5d65b668f704",
+   "sha256_gerado": "c6261eb3a3f51a6ab39dc0fb3f9d49558cbf74e5f4f3172da5c2890a7f897481"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Kombat.Sport.nos.pt.png",
+   "sha256_guardado": "e2f013a8eca9048ca6ba5fe1706a41a926610a81df2386366d22ee2721996b96",
+   "sha256_gerado": "079c84b6866a6f1bd7f8cfa86896b63058baeeac32a4abbb1b9bbaa63a2f5619"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Kuriakos.TV.digi.pt.png",
+   "sha256_guardado": "0ac7e5957a0d1c8e363a27872ccf3b55bf5755c37679ac21722bff7c9e37da91",
+   "sha256_gerado": "18161db8cb998c8d881d836ee378ca4176c1762acd4781f4104dba5b5b22029c"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Kuriakos.TV.nos.pt.png",
+   "sha256_guardado": "3fcad59e05606381be6689c2d271e91ebb3c128effc0542ad27f7113934e0e9c",
+   "sha256_gerado": "18161db8cb998c8d881d836ee378ca4176c1762acd4781f4104dba5b5b22029c"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Localvisao.TV.HD.nos.pt.png",
+   "sha256_guardado": "43fff30b28c4e4e75174830f4f5ccc83470d923c31f37c636121c856d3616e55",
+   "sha256_gerado": "c9ea90bdcfad0f5d98ec8b6225b482ecc3f7230e0cf14be6ac567028c533ad84"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Luxe.TV.digi.pt.png",
+   "sha256_guardado": "18b0a6f8b03d140144b5c5e68cf4059f60e409f9c6e1b75f4c72b6e8b9758d03",
+   "sha256_gerado": "78f4239e8f3ca57a3a1f7ac5144d19de88e47d4a9977cf2301dc51874d007961"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "M6.nos.pt.png",
+   "sha256_guardado": "6d6c03d547ab03088eff3bbff5e610ac02bf54dbd71fa3029076726f8e8638c6",
+   "sha256_gerado": "c9d67c2d1de23b4114e2a78d046f5f4002ebed188a257977779a1f1d2ff5415f"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "MAX.nos.pt.png",
+   "sha256_guardado": "165461d9e002e2c2d2745ffb1dca5e6c1a1a8ef85a51c380599f5f4ccf7940be",
+   "sha256_gerado": "35c50cfc1259382568d2b2ccca8b2010048075582ceaf23c8094025f097163f3"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "MCM.Pop.nos.pt.png",
+   "sha256_guardado": "c3616fba2a844a0fa9fd1515f27a0bf5a0eb0b1dd0c6a321145fc47c37e17fee",
+   "sha256_gerado": "88c9da4101257e43f16091cc14fc8eee8526c36fbdfecf09d99e30a6b0d1de2d"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "MCM.Top.nos.pt.png",
+   "sha256_guardado": "0cdee5904b5c66fec6d3f4598bd8c2b00e5426d4dd140f2a715901385c31fd97",
+   "sha256_gerado": "b448a21114f835b805f635181303f5911d4d960ee1b57a5655d7215ec568b4eb"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "MTV.Portugal.HD.nos.pt.png",
+   "sha256_guardado": "53df1039ef8d719579c3e5f03d90fa0493b6db12df616f12b962351c7e97462a",
+   "sha256_gerado": "c17d0931e6e5cb772eaf3bd6bff010cb52f72dadaa165723f754e4d01057ad1a"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Mezzo.Live.nos.pt.png",
+   "sha256_guardado": "31edeb837e643f548a7aab83ddc0364e0842820707065a9b315b6932a09f59e2",
+   "sha256_gerado": "46165ede18f14010ff3e7bea72ffd8dc2947ab656340b5168923ad6e3e8b7644"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Mezzo.digi.pt.png",
+   "sha256_guardado": "d933665fb0f903f60cd67e68ee56cc602f7d28e1973e9009ba1b4dd416d236d0",
+   "sha256_gerado": "8154f3871717a44d5214120d199e170e9c7ca013f73616561d9d93798c55a060"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Mezzo.nos.pt.png",
+   "sha256_guardado": "f61db09f65e526273f2a7fcb17c8257e0ef853ecf0728c0342269a427c29d1bf",
+   "sha256_gerado": "8154f3871717a44d5214120d199e170e9c7ca013f73616561d9d93798c55a060"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Motorvision.HD.nos.pt.png",
+   "sha256_guardado": "868a43d7f275740c261320c81038aa32e94233fe5492dd9a4cac249182068552",
+   "sha256_gerado": "e9fa1c117c903de34fc926fde9329a5b294769f14694642b7eae76da70d3ab93"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Music.Channel.digi.pt.png",
+   "sha256_guardado": "f4a65ef0f0da6494689236068f7b34fd6757ca12a413bd2d83020392b9e23a2c",
+   "sha256_gerado": "0706675481b0cdc3feafab5c760eb15d4380ce830154fdf45056f1821e554046"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "MyZen.TV.digi.pt.png",
+   "sha256_guardado": "d5360647cb22d39c233b3166f5ca2b6225131b2a6ae932991fc01d0b88f9bfd1",
+   "sha256_gerado": "bc8d6b95e53cd6b377737f39cf619e1c752d222c3016aa267d0404ed6c359f7f"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "MyZen.TV.nos.pt.png",
+   "sha256_guardado": "b52da54aa40f64a68e2d15fba7c8a5bc0efd36ba964d4deab24d5cafc7afed19",
+   "sha256_gerado": "bc8d6b95e53cd6b377737f39cf619e1c752d222c3016aa267d0404ed6c359f7f"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "NHK.World.TV.nos.pt.png",
+   "sha256_guardado": "a8d8a1af2701efacae7245bf59d250e37837fca3b9ba23f8b453bf82cda965dd",
+   "sha256_gerado": "29fcd7e920f1c8797aa6951aca190c7ecb7ee95279e8bae178d29735bb8c2a62"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "NOS.Studios.HD.nos.pt.png",
+   "sha256_guardado": "b87559b047d8de7b0be7d0604cd3cd4c1f47391494fd5ea3fbbedf934b8a22ff",
+   "sha256_gerado": "4d5e49cf4859b27d7ccecf59a69f4e89ec06fd408f0224a8af290151069a3082"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "NOW.News.digi.pt.png",
+   "sha256_guardado": "ffd61760cace60996e262682a244f1cb70b91c130c6a1218e4f5fb324e07ee0b",
+   "sha256_gerado": "a042063e62908875fdf62b4bba04fb93fb565c55c9654e581d04a1f0176cb9da"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "National.Geographic.HD.digi.pt.png",
+   "sha256_guardado": "2e11300bef93619c6bad6a9d52e41a909fa9eef109fda00c909005283e05225f",
+   "sha256_gerado": "c06a261888738e67d2ce3dcbdaef74965549655e9085f85319ce4652ced915d6"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "National.Geographic.HD.nos.pt.png",
+   "sha256_guardado": "218a257eeaa1c15df057391d6d4aa1e701117265c6a57f16abdb89f4a0cd7a8e",
+   "sha256_gerado": "c06a261888738e67d2ce3dcbdaef74965549655e9085f85319ce4652ced915d6"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "National.Geographic.WILD.HD.digi.pt.png",
+   "sha256_guardado": "e54d5491daca5d67bf898764b9832bd80210317c0ee24c03fb22f80c4e14734d",
+   "sha256_gerado": "c1bfb1f2b98d24f8cc2235489699867d12ca4e984d98ec2b509f39fcc4210598"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "National.Geographic.WILD.HD.nos.pt.png",
+   "sha256_guardado": "ece940c3f7fa67b86573d1a7e9bb91918a9bfea7f56957e056046302a3e552e6",
+   "sha256_gerado": "c1bfb1f2b98d24f8cc2235489699867d12ca4e984d98ec2b509f39fcc4210598"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Nautical.Channel.nos.pt.png",
+   "sha256_guardado": "10acca23590674cb49dec7fbf9dd2305bc5363096007285b625930c80554073f",
+   "sha256_gerado": "e1a7283bec9482bf451c47d546407332b2bb3c76cb764e16bd0219cfb4e8c390"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "New.Brasil.nos.pt.png",
+   "sha256_guardado": "82b9bab8923e3546b67d4a52954620dbd37881920ee73ad51eda9a6f98162b9a",
+   "sha256_gerado": "ce57e90c088f06683852e8b30328a0f6a78cff4cd073624bff1b3b7ea7321934"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "NewsNOW.nos.pt.png",
+   "sha256_guardado": "6c0f6ce51e33652270cb4f77ff65749e6ef309d6b146771e245bcb36c11a5701",
+   "sha256_gerado": "54c74ac607611d5dccb74e94f1db81cef9fa75ffc74444df780551091d047e65"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Nick.Jr..pt.png",
+   "sha256_guardado": "e3b3ad31a0ee9dc9059fd5c6d57ac5c082d083b1752beecd3c63750f2f552081",
+   "sha256_gerado": "f236388916096fd64e4d238ab85e8d4e65addd4b4ed4d9ce35b6dac8161c69bc"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Nickelodeon.nos.pt.png",
+   "sha256_guardado": "fa12eed7176f3ec3f66b52d91dbe35df374daa45c771be6e03d15d7e77f6cdb9",
+   "sha256_gerado": "6e8c8b65c23235b9426c3806161713a2b55ec53f2925e5a5b813c48d32b1257a"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "ODISSEIA.HD.digi.pt.png",
+   "sha256_guardado": "8eb5793117f331cac35728af36b2961861e5252d2deb42c604f6bc088b84ab12",
+   "sha256_gerado": "052bc134b33d94e2693191dd348e192198d30e0720ff96d0e7b9818624c670a3"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "ODISSEIA.HD.nos.pt.png",
+   "sha256_guardado": "34dfa6f81cf675a26ab85be8e2181ddee961aa60d4aa7ac0a5e1c509249b3fdb",
+   "sha256_gerado": "052bc134b33d94e2693191dd348e192198d30e0720ff96d0e7b9818624c670a3"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "OTV.nos.pt.png",
+   "sha256_guardado": "fef7857af95b0e110b82f5827678b541dfde83ce87c410f6bfaa205908033c4e",
+   "sha256_gerado": "317b2eb3f18164ae4271da3b8f63f9e3fbe2b1143b57c0f3f3fbc78332ff2954"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "OneToro.TV.nos.pt.png",
+   "sha256_guardado": "74ba3fbf7825e844d963f1b738cd557b3ccec2328954b65179b14dedc975e792",
+   "sha256_gerado": "032fa3f8bdf58e7573687272c77b0970aab0369941a118ad9567cedf1c857d1e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Panda.KIDS.digi.pt.png",
+   "sha256_guardado": "47fcee196a7bf8e0db49e38fa1763c8b5a12080d9c5d890f9c7fa6858a0c43fe",
+   "sha256_gerado": "325d6f173fc9f92f1708c88715c3f7c8d57877eb606ab3bc907cb2ac62655419"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Panda.KIDS.nos.pt.png",
+   "sha256_guardado": "06719cbcc7b09a80b3301e512ebb779f2ef2565c246b0b1ad46f535c31225b34",
+   "sha256_gerado": "325d6f173fc9f92f1708c88715c3f7c8d57877eb606ab3bc907cb2ac62655419"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Panda.digi.pt.png",
+   "sha256_guardado": "60210d7274c6bbabe7c8e732ab9f6e4aa75860a831d909208e4b1d2fbf3553a7",
+   "sha256_gerado": "eb1be28514b806fd14ee7ac9010c887be17e14799b4752c8954f0a199658334e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Porto.Canal.HD.nos.pt.png",
+   "sha256_guardado": "92143555735d08b30f256388cd43485717163efa5f15693e912b98c1c577fe4f",
+   "sha256_gerado": "018c441ca4c723833083952af1b257a05d44ff2daa526c4767e323885fa6144e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTL.nos.pt.png",
+   "sha256_guardado": "3945c4e714614d12137fcb6ebbf9c189c6d4c759ae99f880beee0801997c5fea",
+   "sha256_gerado": "d65a57847c810e836d927f7c473c37770ba7cc569a09b71e72fa5c938de4f106"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP.Acores.digi.pt.png",
+   "sha256_guardado": "c1de5881393d3a69251787563fa8544c5da0d87aa1bf00602c68381597489999",
+   "sha256_gerado": "121350e29f1acfe2fe77244a4663cf35afc333c5a350dfe1e1ae69d20cf9ee43"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP.Acores.nos.pt.png",
+   "sha256_guardado": "82279584c0ea1591c442b68c00abab1cb8230d9282c5781c238a26fe9ddb6518",
+   "sha256_gerado": "121350e29f1acfe2fe77244a4663cf35afc333c5a350dfe1e1ae69d20cf9ee43"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP.Africa.digi.pt.png",
+   "sha256_guardado": "57a0f4455c94c4609cdf3485b549390dfe7116a6f2853870fddd6c4f46a97870",
+   "sha256_gerado": "fcd2ad23173d03fd542df49e28ed3db89d5e13a93db387c11e10a3e28ef7e2b6"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP.Africa.nos.pt.png",
+   "sha256_guardado": "8a19dfeadd761ab4c5afa821df2a7bab55012fe8a295dd541844971aa6ef5bb5",
+   "sha256_gerado": "fcd2ad23173d03fd542df49e28ed3db89d5e13a93db387c11e10a3e28ef7e2b6"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP.Madeira.digi.pt.png",
+   "sha256_guardado": "4daa48e6c141063fa609083ef5b1c5f46063d0a2634d626af83407b6377e94ed",
+   "sha256_gerado": "0f499aa4b033a3af42091ac00f8799d11015ad8185a927437b1e569bad887dfb"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP.Madeira.nos.pt.png",
+   "sha256_guardado": "549c9a76701e00005ca8b10cb5d062c025b173cba92d2cb4fbd8da6a1a97c01b",
+   "sha256_gerado": "0f499aa4b033a3af42091ac00f8799d11015ad8185a927437b1e569bad887dfb"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP.Memoria.digi.pt.png",
+   "sha256_guardado": "5818d35645b2b0a28811806fa147bca6c3f0ae7e4c411e276d75d0a6cc7c0493",
+   "sha256_gerado": "c7730cb11c11003fa19d7a1fdab49db4e7caf89af1394f6019dec0c314a8cda8"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP.Memoria.nos.pt.png",
+   "sha256_guardado": "826df0431688937921a694b8149de8804691d24853ef850f9463cd602df58493",
+   "sha256_gerado": "c7730cb11c11003fa19d7a1fdab49db4e7caf89af1394f6019dec0c314a8cda8"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP.Noticias.HD.digi.pt.png",
+   "sha256_guardado": "963b87063ee8ea27bdcbe8a5eaeffa86106c700385d933f2292850a4b9f65278",
+   "sha256_gerado": "6dfae7c930caa5f240f25f792ed74b09465a19a6ca825ee4293b67f3e9225623"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP.Noticias.HD.nos.pt.png",
+   "sha256_guardado": "10dadbe3d5c2cec904e7b81d16257ae9eeef6d65054208d13245ec87cfa86d92",
+   "sha256_gerado": "6dfae7c930caa5f240f25f792ed74b09465a19a6ca825ee4293b67f3e9225623"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP1.digi.pt.png",
+   "sha256_guardado": "433449f1bb3b71d6b56a411cf98513ff1417a256f80439071b93130828d6d4d2",
+   "sha256_gerado": "c2ef17fdb4837cb67fe8517733f81bfbb0f39348068a1f5a14cb7ab58d840edc"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP1.nos.pt.png",
+   "sha256_guardado": "ffb228c76240483d7c8b81b28aad5e3299282d11ebfe1aa5624e68cc88f2b91e",
+   "sha256_gerado": "c2ef17fdb4837cb67fe8517733f81bfbb0f39348068a1f5a14cb7ab58d840edc"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP2.digi.pt.png",
+   "sha256_guardado": "3bb7b08e956e9cb09744051d6b09e8698c6763517648e066d4fd59bc3da67867",
+   "sha256_gerado": "b0842c1ea6cde5a1442c211dba022d3b7e48f06c87d58ba0d68aa2ab404a1ec8"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTP2.nos.pt.png",
+   "sha256_guardado": "ef1893ebc2d656069021e989d6e61128f727820c15cd724d8a0b8812cb85b3b3",
+   "sha256_gerado": "b0842c1ea6cde5a1442c211dba022d3b7e48f06c87d58ba0d68aa2ab404a1ec8"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "RTR.Planeta.nos.pt.png",
+   "sha256_guardado": "42828f4fd9d96b70302ff5729057bb5b5912bfac029c428ff355b5022b148959",
+   "sha256_gerado": "c400dd16efafc58bb9e4287f92f0c2997db128432e8fc34ec76f149faf1346db"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Rai.Italia.nos.pt.png",
+   "sha256_guardado": "ecabe80ccb471baeae5e411ad011e915f207842b9c1045506883aca998142cca",
+   "sha256_gerado": "306881e932b872fcf859e6c9fe761a4bee00ab5459171f89f918bf4a8483a602"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Record.News.digi.pt.png",
+   "sha256_guardado": "9f7c341061aaa0e9156e533011763b28a47527cb8b1f71df11cab147fccb68a2",
+   "sha256_gerado": "027d06c4fd2754aca8ae452d248be12f9e46c1f80b8a9eeb50a286a4407d82d7"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Record.News.nos.pt.png",
+   "sha256_guardado": "9a6db9b1a9b6b92589a902a7fc339e1c8dc8ac0abfe436694ab2b5ccf96aee60",
+   "sha256_gerado": "027d06c4fd2754aca8ae452d248be12f9e46c1f80b8a9eeb50a286a4407d82d7"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Record.TV.digi.pt.png",
+   "sha256_guardado": "5dc052083116b8252b82b82490d80cf290f6e17c97b8bc0f126b651e3d35a88d",
+   "sha256_gerado": "efd2964218c189f0f7531b451b37b4f0ad95bf9b825d01efd078cab71975c8d6"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Record.nos.pt.png",
+   "sha256_guardado": "8c5c7548164edfd730e6cbd94392f471f077a199889e945e77ea0f3a94c29dda",
+   "sha256_gerado": "557ad2394aac429f0530ea9a7762cab2b930ce18008de1673d5ac0e3ffaf0a99"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Russia.Today.nos.pt.png",
+   "sha256_guardado": "811cf56b4f606af8a90e6746c5df8876d8dbfa9bcec84e6f398960222dcd1022",
+   "sha256_gerado": "bacc15f690ddef1dd87feaa73b6981547e0148a04dc888928e72133bf85fc8c9"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "S-.HD.nos.pt.png",
+   "sha256_guardado": "d53dcc16e72f417fa81a19171a1e729004676008eb1f3a0cc3a083cea20e63b1",
+   "sha256_gerado": "d32eed31dea2f830cd0ea946ffea87e3763ff0dd2063fe81ced668ca73827314"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SET.Asia.nos.pt.png",
+   "sha256_guardado": "16eeeb1f3980469c46f7c13cbdd78239a4d5dbc91f3279f077a7f05d6c96b9ec",
+   "sha256_gerado": "e89433376939c3b0879863030e8f474644b4a5461c80b3564c2bad55ad010ab5"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.Caras.HD.digi.pt.png",
+   "sha256_guardado": "3f2e8cbca684577a4170d0e95a6774cd6908e4ae8b332d3b3217c291156b0654",
+   "sha256_gerado": "9de3aa92d5cad4c3413305395d68fcac58e0e543591e5ed05b8c2321cc985436"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.Caras.HD.nos.pt.png",
+   "sha256_guardado": "6944bdbe2d255f536937b4da441304ed33b15b1cec613d872a051aa10b35cbbc",
+   "sha256_gerado": "9de3aa92d5cad4c3413305395d68fcac58e0e543591e5ed05b8c2321cc985436"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.HD.digi.pt.png",
+   "sha256_guardado": "1a30e2687c8caa288c0e3baa2701a857e2c633e7f343397b1019a254f9ea412f",
+   "sha256_gerado": "e9695ae1ff535b4301aa271e474cc3c7a70162d0c42a9fbb042b2d993b7d95de"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.K.HD.digi.pt.png",
+   "sha256_guardado": "8b0606c435c4662f9a120419b06f3f497bc77344fb1e755041fa9bf594692ffe",
+   "sha256_gerado": "79154e426ea4a76f65bb3a4d43182d7efdfc8dabd80a523b1c526ae6415ed694"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.K.HD.nos.pt.png",
+   "sha256_guardado": "61be64cf5b981945f083f53ecf6f229444b4607af0a72e51cb8db2ab88623474",
+   "sha256_gerado": "79154e426ea4a76f65bb3a4d43182d7efdfc8dabd80a523b1c526ae6415ed694"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.Mulher.HD.digi.pt.png",
+   "sha256_guardado": "79a45f4606b604704d0dba2a5a7e96fcf42e2096fbc593e993d1e6ef4c45e809",
+   "sha256_gerado": "3dd740cb1a3d1175ed3d1278401da0e350323f219d730b33846cba0a496b255b"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.Mulher.HD.nos.pt.png",
+   "sha256_guardado": "896344d2029865f96366e78b9a00b89f0528af4ed838c2e5bd47ac5331ed8403",
+   "sha256_gerado": "3dd740cb1a3d1175ed3d1278401da0e350323f219d730b33846cba0a496b255b"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.Noticias.HD.digi.pt.png",
+   "sha256_guardado": "addc6085c6951f833be57bad49dc44fddfccf2fff7ea8de97682418f141ef8e3",
+   "sha256_gerado": "454330a832ec9194854a480243ba5e520bb7b2cadadff20bea0ed79b1f37cf7d"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.Noticias.nos.pt.png",
+   "sha256_guardado": "7a7ca3a3409685f768d44edba09014a90f8119b2e3235d65afd1b67e258e38a5",
+   "sha256_gerado": "454330a832ec9194854a480243ba5e520bb7b2cadadff20bea0ed79b1f37cf7d"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.Novelas.nos.pt.png",
+   "sha256_guardado": "df7b40e67a42644ae14646c4dadccf0fe4dc772934cbd42a459f12ceb225de58",
+   "sha256_gerado": "58998ba2d887bed565fd62ba3af08ac5281222334489a490fa2345c8aa555527"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.Radical.HD.digi.pt.png",
+   "sha256_guardado": "8f7c0e660b036bca736c427a1f3dcdce0687484e2800e98bed748398c58a47bf",
+   "sha256_gerado": "e0f00f88234a228ecf988b749e7c3cc59fb4e2fab09b67e07bcd373caf14b508"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.Radical.HD.nos.pt.png",
+   "sha256_guardado": "021719f01d4e41496876617a1b80003a5f4eca470af3f0218e0bf850d0a5ef2a",
+   "sha256_gerado": "e0f00f88234a228ecf988b749e7c3cc59fb4e2fab09b67e07bcd373caf14b508"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SIC.nos.pt.png",
+   "sha256_guardado": "9b25f0da7043d6200ba41f7ceb45b076e75ee8b64bc59444633d1695082a73b7",
+   "sha256_gerado": "e9695ae1ff535b4301aa271e474cc3c7a70162d0c42a9fbb042b2d993b7d95de"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SPORT.TV-.HD.nos.pt.png",
+   "sha256_guardado": "0f6e7ebeb364be24c6b99776776f00cfb7b20974cfaff08fb4a768cb5b90f3ca",
+   "sha256_gerado": "f7a80c78e82575294f8bc5f5167039520ad645dbcac4617903700bb8d4eb2a58"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SPORT.TV2.HD.nos.pt.png",
+   "sha256_guardado": "dd6a9dbd6190d22e4c016f7b14cab79a80008d4b503fc1a55ef357f859af7dab",
+   "sha256_gerado": "7b7edae46762d3c4928649db3f7115d634e6e0eb0d33d3e3f867c633081ffd5f"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SPORT.TV3.HD.nos.pt.png",
+   "sha256_guardado": "1b38d6d3d43e39a343561820032f91af8ad055d04fe47b6330dc6122375a4dec",
+   "sha256_gerado": "085d0cbbb97c435b541afcd0ab4881721ae082225ec0e150eb80ea1d38342818"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SPORT.TV4.HD.nos.pt.png",
+   "sha256_guardado": "59d37269a67d08f163eb75ab0ca7f53da11f0cd1e2b518b49df714001476fa61",
+   "sha256_gerado": "16596574786ea8700d5bc3e093ff08378919676e5b2459acbca27ea6ea021c71"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SPORT.TV5.HD.nos.pt.png",
+   "sha256_guardado": "236f77c083a7f011a9227cd8a23427a20255154ab45a3d421618d01a8b49f1cd",
+   "sha256_gerado": "d294f234ed1bc1309569586a522f77993b4c090c087ad0f16b66aafe58838d15"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SPORTTV.pt.png",
+   "sha256_guardado": "f7a80c78e82575294f8bc5f5167039520ad645dbcac4617903700bb8d4eb2a58",
+   "sha256_gerado": "1a46ef00e520a0ba43a45686726387f3c33977aa2434dea86a72e66518958933"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "STV.Noticias.nos.pt.png",
+   "sha256_guardado": "83b0c9964961394786433c864e48a8cd66203672aadff31f81db47a6a3656921",
+   "sha256_gerado": "b79e39cd0664313b6cb9be50ff895417b3ce1e1d6c77d2572dfb35d6fd46186a"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "SciFi.nos.pt.png",
+   "sha256_guardado": "5a35ea72a9256a6b43babf171207af25894135db2dfe4fa3c8a59624b7b567eb",
+   "sha256_gerado": "10d40589b0d4b82ac4353b553a4f8ffb764e0f5ae0dbd1e864bc9810ff2bfe93"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Sky.News.nos.pt.png",
+   "sha256_guardado": "3d89428fa0a2f6ad6c17c0197f94d2e5f27eb256e7059072931baaa6f283b4c4",
+   "sha256_gerado": "06dff388c50cfb643cf6b36cf9efa70a1a2c64338b4c05a6c14e95198d84818f"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Sport.TV.6.HD.nos.pt.png",
+   "sha256_guardado": "ea51a6770959cbc80e2ae519641c1b7f049f69d0e98ef5b44a37549833e9a85a",
+   "sha256_gerado": "6740f9a59cc9dc660d7c93ef21a099e5028dfec1b5b57d18e8a96af6c6b94760"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Sport.TV.7.HD.nos.pt.png",
+   "sha256_guardado": "677d726b088b0dec402b60536d1fd954b421875c52e463b9b395918029b7a3d4",
+   "sha256_gerado": "3b048c166e80255c666e3ea830bbf868f71d9dbd6097307c582dbfc80e3232f0"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Sporting.TV.HD.nos.pt.png",
+   "sha256_guardado": "e0901b092207c91cfb3a9b47816eace62bdfd825d482c366177fd8c3ddb7ef36",
+   "sha256_gerado": "d61c25bac3309b4689a3b06b658f1bcb3042ae62baffb657710c65376cdaf6c1"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Star.Channel.HD.digi.pt.png",
+   "sha256_guardado": "89bfcf548e02c9610000bfa2ab51a95ccd72a8a9469e1df1ffe5adb9fb396f97",
+   "sha256_gerado": "56d8b6be8c701d370b5b25ecdfff8d2188a40252034a7c8a54837a473024c125"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Star.Channel.HD.nos.pt.png",
+   "sha256_guardado": "d5a3fa3013d21ac925fcaa79bd9f55cb3d33aaf307cf19dee1a76dee3e60bb56",
+   "sha256_gerado": "56d8b6be8c701d370b5b25ecdfff8d2188a40252034a7c8a54837a473024c125"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Star.Comedy.HD.digi.pt.png",
+   "sha256_guardado": "aecd8512421054580f120a8e2994ced5d6eba994e6c033b3a40ed27a836b4b76",
+   "sha256_gerado": "98364dee6b0aa8b05fddf6cbc6d797f48e93a5fd3c3a753ca9abf49d41ff9056"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Star.Comedy.HD.nos.pt.png",
+   "sha256_guardado": "adf0e716e78350aafd757b9b8e78f26adc0a24ad805d66f610a119d0041c0e58",
+   "sha256_gerado": "98364dee6b0aa8b05fddf6cbc6d797f48e93a5fd3c3a753ca9abf49d41ff9056"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Star.Crime.HD.digi.pt.png",
+   "sha256_guardado": "b9f90a35f6d4f71ab67684db431aba0a5ccc7c4901f7e78dad8c5eb18a1d4631",
+   "sha256_gerado": "a98b5d6e9d2e5eb9ecf540493871d944e97128a5499f40e2a12d5ceeb5d3c9ac"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Star.Crime.HD.nos.pt.png",
+   "sha256_guardado": "e847765f478f3b793d27b680ddb148831c3ff30486b53fbeb7c10771520609d6",
+   "sha256_gerado": "a98b5d6e9d2e5eb9ecf540493871d944e97128a5499f40e2a12d5ceeb5d3c9ac"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Star.Life.HD.digi.pt.png",
+   "sha256_guardado": "6ef20a46f822fad40f0f443dcc787576f8779e61f3962d15991426730d8e49ba",
+   "sha256_gerado": "2960c781644e175a78bc4e2242abe93c2aea829ae6de4443d7457fd876fa74f7"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Star.Life.HD.nos.pt.png",
+   "sha256_guardado": "ec2700c1be86e5042e1c4d1251cf148a679fcca3ae6a212e1df3d83abb07bcb0",
+   "sha256_gerado": "2960c781644e175a78bc4e2242abe93c2aea829ae6de4443d7457fd876fa74f7"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Star.Movies.HD.digi.pt.png",
+   "sha256_guardado": "7c6b28d5b262c03dc8b904e2127a0e9b0dfd1d9ff82a635eb9f35aa2c969f941",
+   "sha256_gerado": "75ecf819e1708ff2a25faf860af306027eaaf99d6286748b5f2daf0c710bc85a"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Star.Movies.HD.nos.pt.png",
+   "sha256_guardado": "5c44a2f55043bdaad9874a53c16bca126242375428b3e754832e48eb7332aa01",
+   "sha256_gerado": "75ecf819e1708ff2a25faf860af306027eaaf99d6286748b5f2daf0c710bc85a"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Stingray.iConcerts.nos.pt.png",
+   "sha256_guardado": "25b24f1f3d50df1591d0693761cf593718f49aafabc1f93cde1e6d81be279818",
+   "sha256_gerado": "68165c416f9e2687963b7cc82090ccd51e82c5bfe536b7513cc330a64bb65813"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TCV.Internacional.nos.pt.png",
+   "sha256_guardado": "b337d38e1f24f95f1ec7dd5bd330ad3a4b2c0b7b647d3b7a78d8abd16d53061b",
+   "sha256_gerado": "f63ce166949ff375a89efc683b3a4ce5b8b2b4759a49954f22110602e08b27bd"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TDM.nos.pt.png",
+   "sha256_guardado": "4f15c17be9b35b17a8da1d7368c6bf2696b9b00adef372f3c8d822e921c000cb",
+   "sha256_gerado": "6f29fa0aa06fea877e2f26ce830b8b5253fe74b729cfad01d76e1fba56dc1e8b"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TLC.digi.pt.png",
+   "sha256_guardado": "c9fc625a26e372c4ae5d607d87b81cd2fe570ed9f9c4e7856dde018f9334711f",
+   "sha256_gerado": "75705156546061d79bc399553208cd826c2bae784150c3c91791cf2e91406095"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TLC.nos.pt.png",
+   "sha256_guardado": "c104fa5f8cfbfb24b781776a74eb33af710252417c31e89c018cb58816ba359b",
+   "sha256_gerado": "75705156546061d79bc399553208cd826c2bae784150c3c91791cf2e91406095"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TPA.Noticias.nos.pt.png",
+   "sha256_guardado": "4f4c6ae011ad7953822ef69a1ac0984fe10596ef31e246e3c3e509f732119cf3",
+   "sha256_gerado": "d4b79194c377f9bbb49ba147c8503426cd147fea26dc804b5a8eb8a38e0140c3"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TV.Brasil.Internacional.nos.pt.png",
+   "sha256_guardado": "909760155884b780d7416ac891c7685b4ceaf41bd092cd712b945f38ebdcc449",
+   "sha256_gerado": "bb9afe8300d5c7ac1c8b35dadbd15400677239de754f52f2efa04cae85c19809"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TV.Galicia.nos.pt.png",
+   "sha256_guardado": "25949c438e7e0b78f074dec930168d8dda2648f0b34f9aa8b180f99d35b116b8",
+   "sha256_gerado": "d1e826eb825336ca1b0c937b1cb0320e5c9a2f77386da5d7854e75cded146e19"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TV.Zimbo.nos.pt.png",
+   "sha256_guardado": "b4260eadbb343524cdab052053fc54fc6efdce2c777a8bd0720ecc5b1453ca89",
+   "sha256_gerado": "9ca39982bb8e693674dc966478b041d8272a614f7780a7103f4364fc5eeca2d0"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TV5.Monde.digi.pt.png",
+   "sha256_guardado": "cb6eabbf4e4f01984e751d2badab58f34bd643fb5c23b8b6123a4540d9fbaedd",
+   "sha256_gerado": "1ec97ff77388e5be325291684c86750ac40a7f6fd9081c30718a0e6aa20c9d4d"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TV5.Monde.nos.pt.png",
+   "sha256_guardado": "b87bc644c7b167f8b5b7c2ccda6c497fbe99490ae8304ef2bf898f48b62c14d3",
+   "sha256_gerado": "1ec97ff77388e5be325291684c86750ac40a7f6fd9081c30718a0e6aa20c9d4d"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TVCine.ACTION.HD.nos.pt.png",
+   "sha256_guardado": "a34a448a9d9d55894014a0f8fc0d48c0df5dd083bb6bcc4a9f4cbe35c41d0835",
+   "sha256_gerado": "e82f9118982af2d10fd5a14f1b1901874dd18a21da6576f5191b226558adc8c8"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TVCine.EDITION.HD.nos.pt.png",
+   "sha256_guardado": "6bcfdd5787c0b1d6fa1ecfe3f30394353129577537354dd74d0620c2739052be",
+   "sha256_gerado": "34affc5493d27294d721d02160750ee7d26426572efd078c7412d1bbe756f84e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TVCine.EMOTION.HD.nos.pt.png",
+   "sha256_guardado": "4c40dda908b85269a63cc414d068acfc91c6a60b8630b32319079c21ba021995",
+   "sha256_gerado": "188820711bf4ae8be82915eb6d745d2d49044e1d6226e2accb1d06fd0533bdb9"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TVCine.TOP.HD.nos.pt.png",
+   "sha256_guardado": "0d3c360a507e80b3e89824971169d49b35b003d1a56cce54a16207208362e7b9",
+   "sha256_gerado": "ef9a3e2d9e44bb8a6fc11f3a60efad8f1f096240d46908971f2c68203a27a2e0"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TVE.24h.nos.pt.png",
+   "sha256_guardado": "0219279c8f6fda435807c8e6735bc26bb75d83abc82f1137e7b6c6cb6aa4964b",
+   "sha256_gerado": "755124f319b096c16bb3f7ba7c80e8dc180a19a77f0afb47ef86089ab2c8d57e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TVEi.nos.pt.png",
+   "sha256_guardado": "5b34236369cdb9b23c7a510584b584bafb822412ceb5e13e8eef88a734e9f84e",
+   "sha256_gerado": "d38f10dc685684cddaf3c948a6be9addf16c5106ab943c545c3088c001b71b02"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TVI.HD.digi.pt.png",
+   "sha256_guardado": "653afcc37597049cf09f68bc69d2c102b90913bcda57adde47926678b56a03e2",
+   "sha256_gerado": "7cdb9cef9e5f5b0c64248b60ac455dd1c0d288f724024da4013fcf5237f7c1fb"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TVI.Reality.HD.digi.pt.png",
+   "sha256_guardado": "e412034f42749b9b3b592f92ae2ea8a8137d83e960fc2342dec2ac727ac186b6",
+   "sha256_gerado": "0e04c37cda9c6728bcb5d60f291a2a62fcb453edadf1367c75e370c7bcbd5b7d"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TVI.nos.pt.png",
+   "sha256_guardado": "878d5cee9de833dbc09f567e2c437d39d03cf049c26dd8575aced75105369f40",
+   "sha256_gerado": "7cdb9cef9e5f5b0c64248b60ac455dd1c0d288f724024da4013fcf5237f7c1fb"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TVR.Internacional.nos.pt.png",
+   "sha256_guardado": "5ddd6c7dd286ce9f24e520c89d5d9c11b1454f48dccbd03e41b81077b9a74e6e",
+   "sha256_gerado": "c697ca0b84e787087484b28aac37f283cfb44a5ad4813dae0c1d17d00ba9852e"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "TeleSUR.nos.pt.png",
+   "sha256_guardado": "8e57a05833cfad0b4b4f909fe9bdf377e2a14dc2ad2016ef0cdd120d84dcca8e",
+   "sha256_gerado": "387f50be9e41426a20c97364ff041927015e3a3edb13b0f7aaf54069277aa15d"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Trace.Brasil.nos.pt.png",
+   "sha256_guardado": "7a5435fbe39a57e362014266937a4d94cc5e2a2cc96c4db9ba6f5d8d2adf4c38",
+   "sha256_gerado": "f0d816089b03bd8921e219c46400ef2fda9bc345c241ee7a6d52f549411f6d44"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Trace.Toca.nos.pt.png",
+   "sha256_guardado": "007945e707f72e2f85bb71fc6ba9e774b09329406f56ad3692049aead35c4dc3",
+   "sha256_gerado": "d724327c26d4e1fd386e3d2f6d79530e9e688f1c90bc66e50239d6a1b94e2be3"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Trace.Urban.HD.nos.pt.png",
+   "sha256_guardado": "a5b7566202acc79ca9d14cd402e4b9a557aca801b7fcda1d48c6cb36b0295ea9",
+   "sha256_gerado": "6400c6a227f22e30fc0ce8e371c71870139efbf6254bb7a4d8ab7d7d6008e328"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Travel.Channel.HD.nos.pt.png",
+   "sha256_guardado": "bc856d12e7e4f76358e8e876670678d23c060202bca868fbd374e89f7206f9fe",
+   "sha256_gerado": "1e1c7b75f1058492e12355d9569fba798b283fbbfc07521fe662380999c63f89"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "UTV.digi.pt.png",
+   "sha256_guardado": "231f4fb22151d425bd0b69d4f5df8370b41979fb71aefa2774991ed2fe3e74a2",
+   "sha256_gerado": "41c0813528cb2c26e404a063ea5de4838c56fd39f965c3dbcce091028a938aa2"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Unife.TV.nos.pt.png",
+   "sha256_guardado": "bd8104ed93d3001c1c53c48294833a1a409f824ebc38180533ff90eed78ae95c",
+   "sha256_gerado": "64fae348adfbc24d02c3fcbaffbe162b99f30fefa3bc542ffb9cd853ee5a91d4"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "V-.digi.pt.png",
+   "sha256_guardado": "09cac9bee2d30f9f5d7f4a659e6fa4f696f16418f2bf825d5a069f69f246a148",
+   "sha256_gerado": "4242738e40034513b7b861fe2f010778fa25720eeac4ebb17759fa4bea1cb185"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "V-.nos.pt.png",
+   "sha256_guardado": "d48d998068cb1b26c1731473ca1e19a01ffdc0697e913b7322457801a3538e40",
+   "sha256_gerado": "4242738e40034513b7b861fe2f010778fa25720eeac4ebb17759fa4bea1cb185"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "VinTV.digi.pt.png",
+   "sha256_guardado": "88778a926f6f51562fd199c283698eab4a1f9b2b0300ad42833c0348abbae838",
+   "sha256_gerado": "fa71b4b1aee572d521699a43766e781a1a0f61c44209703583fa55f7079fc1e4"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "VinTV.nos.pt.png",
+   "sha256_guardado": "87cc7100f527378c9ea9885ecd3a710b9ea7d490756ccde4b274c315210799fe",
+   "sha256_gerado": "fa71b4b1aee572d521699a43766e781a1a0f61c44209703583fa55f7079fc1e4"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "W-Sport.digi.pt.png",
+   "sha256_guardado": "de5fd3128494e9fed2b027bab12278317e42fba6b11545202f8d041a6f27239e",
+   "sha256_gerado": "340a3fad58cac2ec4515745cd69c787c1079a7835e0d31393022535541b0e415"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "W-Sport.nos.pt.png",
+   "sha256_guardado": "02c2069d71b78a03e874dd5d3d6575082cd95ffff632f6498b6d6943114408d0",
+   "sha256_gerado": "340a3fad58cac2ec4515745cd69c787c1079a7835e0d31393022535541b0e415"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "ZAP.Viva.nos.pt.png",
+   "sha256_guardado": "ed7c9b907802748c4f88223abf88aa335a6d7aa9ff9c195b65cd1641d8449e78",
+   "sha256_gerado": "c4d46224d06ab5d1df351fa646a319f6c2b8fbc93959fbaffc5a677ed60bf5ac"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "Zee.TV.nos.pt.png",
+   "sha256_guardado": "4355d1328763f5242987115c49812200d36b4c089cd84bb451c6ca2ac8cfaead",
+   "sha256_gerado": "69a22c73ecd3be659d33849cf3e1aafec1f2cade38b193584ba24bd8502a2469"
+  },
+  {
+   "pacote": "vodafone",
+   "ficheiro": "tvi.reality.nos.pt.png",
+   "sha256_guardado": "842f65573ee6ee2fbb5c844e1713ac4441599e6b95f08c13cd7d1ede516f0ac7",
+   "sha256_gerado": "0e04c37cda9c6728bcb5d60f291a2a62fcb453edadf1367c75e370c7bcbd5b7d"
   }
  ],
  "logos_novos": [
-  "white-logos/Belo.Horizonte-MG..Hbo.Mundi.br.png",
-  "white-logos/Belo.Horizonte-MG..Polishop.br.png",
-  "white-logos/Belo.Horizonte-MG..Premiere.6.br.png",
-  "white-logos/Belo.Horizonte-MG..Premiere.7.br.png",
-  "white-logos/Belo.Horizonte-MG..Shoptime.br.png",
-  "white-logos/Belo.Horizonte-MG..TV.Pai.Eterno.br.png",
-  "white-logos/Sao.Paulo-SP...TV.Brasil.2.br.png",
-  "white-logos/Sao.Paulo-SP..Agro.Mais.HD..br.png",
-  "white-logos/Sao.Paulo-SP..Agro.Mais.br.png",
-  "white-logos/Sao.Paulo-SP..CGTN.br.png",
-  "white-logos/Sao.Paulo-SP..CNN.Brasil.HD.br.png",
-  "white-logos/Sao.Paulo-SP..CNN.Brasil.br.png",
-  "white-logos/Sao.Paulo-SP..CONMEBOL.TV.4.HD.br.png",
-  "white-logos/Sao.Paulo-SP..Canal.2.br.png",
-  "white-logos/Sao.Paulo-SP..Canal.Comunitario.br.png",
-  "white-logos/Sao.Paulo-SP..Canal.Legislativo.br.png",
-  "white-logos/Sao.Paulo-SP..Canal.Universitario.br.png",
-  "white-logos/Sao.Paulo-SP..Canal.de.Vendas.NET.br.png",
-  "white-logos/Sao.Paulo-SP..Cartoonito.HD.br.png",
-  "white-logos/Sao.Paulo-SP..Curta-.HD.br.png",
-  "white-logos/Sao.Paulo-SP..Curta-.br.png",
-  "white-logos/Sao.Paulo-SP..DogTV.HD.br.png",
-  "white-logos/Sao.Paulo-SP..FISH.TV.HD.br.png",
-  "white-logos/Sao.Paulo-SP..FISH.TV.br.png",
-  "white-logos/Sao.Paulo-SP..FOOD.NETWORK.HD.br.png",
-  "white-logos/Sao.Paulo-SP..Fashion.TV.HD.br.png",
-  "white-logos/Sao.Paulo-SP..Food.Network.br.png",
-  "white-logos/Sao.Paulo-SP..Gloobinho.HD.br.png",
-  "white-logos/Sao.Paulo-SP..Gloobinho.br.png",
-  "white-logos/Sao.Paulo-SP..HBO.MUNDI.HD.br.png",
-  "white-logos/Sao.Paulo-SP..ID.HD.3.br.png",
-  "white-logos/Sao.Paulo-SP..ID.br.png",
-  "white-logos/Sao.Paulo-SP..Mega.TV.HD.br.png",
-  "white-logos/Sao.Paulo-SP..Mega.TV.br.png",
-  "white-logos/Sao.Paulo-SP..Modo.viagem.HD.br.png",
-  "white-logos/Sao.Paulo-SP..Mosaico.Multijogos.br.png",
-  "white-logos/Sao.Paulo-SP..Music.Box.Brazil.HD.3.br.png",
-  "white-logos/Sao.Paulo-SP..Music.Box.Brazil.br.png",
-  "white-logos/Sao.Paulo-SP..NHK.World.Premium.br.png",
-  "white-logos/Sao.Paulo-SP..PREMIERE.HD.4.3.br.png",
-  "white-logos/Sao.Paulo-SP..PREMIERE.HD.5.3.br.png",
-  "white-logos/Sao.Paulo-SP..Play.TV.br.png",
-  "white-logos/Sao.Paulo-SP..Premiere.2.br.png",
-  "white-logos/Sao.Paulo-SP..Premiere.3.br.png",
-  "white-logos/Sao.Paulo-SP..Premiere.4.br.png",
-  "white-logos/Sao.Paulo-SP..Premiere.5.br.png",
-  "white-logos/Sao.Paulo-SP..Premiere.6.br.png",
-  "white-logos/Sao.Paulo-SP..Premiere.7.br.png",
-  "white-logos/Sao.Paulo-SP..Premiere.HD.2.br.png",
-  "white-logos/Sao.Paulo-SP..Prime.Box.Brazil.HD.3.br.png",
-  "white-logos/Sao.Paulo-SP..Prime.Box.Brazil.br.png",
-  "white-logos/Sao.Paulo-SP..Rede.Gospel.HD.br.png",
-  "white-logos/Sao.Paulo-SP..Rede.Gospel.br.png",
-  "white-logos/Sao.Paulo-SP..TV.Camara.br.png",
-  "white-logos/Sao.Paulo-SP..TV.Climatempo.br.png",
-  "white-logos/Sao.Paulo-SP..TV.Korea.br.png",
-  "white-logos/Sao.Paulo-SP..TV.Ra.Tim.Bum.HD.3.br.png",
-  "white-logos/Sao.Paulo-SP..TV.Ra.Tim.Bum.br.png",
-  "white-logos/Sao.Paulo-SP..Terra.Viva.br.png",
-  "white-logos/Sao.Paulo-SP..Tnt.novelas.HD.br.png",
-  "white-logos/Sao.Paulo-SP..Tnt.novelas.br.png",
-  "white-logos/Sao.Paulo-SP..ZooMoo.HD.br.png",
-  "white-logos/Sao.Paulo-SP..ZooMoo.br.png",
-  "white-logos/Sao.Paulo-SP..cartoonito.br.png"
+  "orange-fr/RTPInternacional.pt-SD.png",
+  "orange-fr/TeleGrenoble.fr-SD.png",
+  "original/1+1.International.nos.pt.png",
+  "original/13emeRue.fr@SD.png",
+  "original/20.it.png",
+  "original/20.it@HD.png",
+  "original/20MinutesTV.fr@SD.png",
+  "original/24Kitchen.HD.digi.pt.png",
+  "original/27.Twentyseven.it.png",
+  "original/2STV.sn@SD.png",
+  "original/360.TuneBox.digi.pt.png",
+  "original/AB1.fr@SD.png",
+  "original/ABC.us.png",
+  "original/ABolaTV.pt@SD.png",
+  "original/ACISportTV.it@SD.png",
+  "original/AMC.Break.HD.digi.pt.png",
+  "original/AMC.Crime.HD.digi.pt.png",
+  "original/AMC.HD.digi.pt.png",
+  "original/AMI-télé.ca2.png",
+  "original/APlus.fr@SD.png",
+  "original/ARTV.digi.pt.png",
+  "original/ASSEMBLÉE.NATIONALE.(CF.Cable.TV).ca2.png",
+  "original/AXN.HD.digi.pt.png",
+  "original/AXN.Movies.HD.digi.pt.png",
+  "original/AXN.White.HD.digi.pt.png",
+  "original/Aboriginal.Peoples.Television.Network.HD.ca2.png",
+  "original/Accessible.Media.Inc..ca2.png",
+  "original/Action.fr@SD.png",
+  "original/Africa24.fr@SD.png",
+  "original/AgroMais.br.png",
+  "original/AlAoula.ma@SD.png",
+  "original/AlJazeera.qa@EnglishHD.png",
+  "original/AlMaghribia.ma@SD.png",
+  "original/Alarabiya.ae@SD.png",
+  "original/AllFlamenco.es@SD.png",
+  "original/AngersTele.fr@SD.png",
+  "original/Animaux.fr@SD.png",
+  "original/ArirangTV.kr@SD.png",
+  "original/Armenia1.am@SD.png",
+  "original/Arryadia.ma@HD.png",
+  "original/AsharqNews.sa@SD.png",
+  "original/AstrocenterTV.fr@SD.png",
+  "original/Automotolachaine.fr@SD.png",
+  "original/BBC.News.digi.pt.png",
+  "original/BET.fr@SD.png",
+  "original/BFMLyon.fr@SD.png",
+  "original/BFMMarseille.fr@SD.png",
+  "original/BFMTV.fr@SD.png",
+  "original/BeijingSatelliteTV.cn@SD.png",
+  "original/BeurTV.fr@SD.png",
+  "original/Boing.it@SD.png",
+  "original/Bom.Som.TV.pt.png",
+  "original/Boomerang.fr@Plus1.png",
+  "original/Boomerang.fr@SD.png",
+  "original/Boomerang.it@SD.png",
+  "original/CBAFT.ca2.png",
+  "original/CBMT.-.CBC.Montreal.ca2.png",
+  "original/CBOFT-DT.ca2.png",
+  "original/CBS.us.png",
+  "original/CBUFT.ca2.png",
+  "original/CBVT.ca2.png",
+  "original/CCTV4Europe.cn@SD.png",
+  "original/CFCF.ca2.png",
+  "original/CFTM.Montréal.ca2.png",
+  "original/CGTNFrench.cn@SD.png",
+  "original/CH.Vancouver.Island.ca2.png",
+  "original/CHCH-DT.ca2.png",
+  "original/CMTV.HD.digi.pt.png",
+  "original/CNN.International.digi.pt.png",
+  "original/CNN.Portugal.HD.digi.pt.png",
+  "original/CNews.fr@SD.png",
+  "original/CRTV.cm@SD.png",
+  "original/CStar.fr@SD.png",
+  "original/CTV.Two.-.Ottawa.ca2.png",
+  "original/Cable.Public.Affairs.Channel.HD.ca2.png",
+  "original/CacciaePesca.it@SD.png",
+  "original/Canal.180.digi.pt.png",
+  "original/Canal.26.br.png",
+  "original/Canal.Hollywood.HD.digi.pt.png",
+  "original/Canal.NOS.HD.nos.pt.png",
+  "original/Canal.Q.digi.pt.png",
+  "original/CanalJ.fr@SD.png",
+  "original/CanalPlus.fr@SD.png",
+  "original/CanalPlusBoxOffice.fr@French.png",
+  "original/CanalPlusCinemas.fr@SD.png",
+  "original/CanalPlusDocs.fr@SD.png",
+  "original/CanalPlusFoot.fr@SD.png",
+  "original/CanalPlusGrandEcran.fr@SD.png",
+  "original/CanalPlusKids.fr@SD.png",
+  "original/CanalPlusSport.fr@SD.png",
+  "original/CanalPlusSport360.fr@SD.png",
+  "original/Canale.5.it.png",
+  "original/Canale5.it@HD.png",
+  "original/Canção.Nova.digi.pt.png",
+  "original/Cartoon.Network.HD.digi.pt.png",
+  "original/CartoonNetwork.it@HD.png",
+  "original/Cartoonito.digi.pt.png",
+  "original/Cartoonito.it@SD.png",
+  "original/CartoonitoWesternEurope.uk@Sweden.png",
+  "original/Casa.e.Cozinha.HD.digi.pt.png",
+  "original/ChassePeche.fr@SD.png",
+  "original/Cielo.it@SD.png",
+  "original/Cine34.it.png",
+  "original/Cine34.it@HD.png",
+  "original/CinePlusOCS.fr@SD.png",
+  "original/CinePlusPremier.fr@SD.png",
+  "original/Cinemundo.digi.pt.png",
+  "original/Citytv.Toronto.HD.ca2.png",
+  "original/ClassCNBC.it@SD.png",
+  "original/Classica.it@HD.png",
+  "original/Comedy.Central.HD.br.png",
+  "original/Comedy.Central.br.png",
+  "original/ComedyCentral.fr@SD.png",
+  "original/ComedyCentral.it@SD.png",
+  "original/CrimeDistrict.fr@SD.png",
+  "original/DAZN.1.nos.pt.png",
+  "original/DAZN.2.nos.pt.png",
+  "original/DAZN.3.nos.pt.png",
+  "original/DAZN.4.nos.pt.png",
+  "original/DAZN.5.nos.pt.png",
+  "original/DIGI.24.digi.pt.png",
+  "original/DMAX.it.png",
+  "original/DMAX.it@HD.png",
+  "original/DW.de@English.png",
+  "original/DeAJunior.it@SD.png",
+  "original/DeAKids.it@SD.png",
+  "original/DeejayTV.it@SD.png",
+  "original/Discovery.Channel.digi.pt.png",
+  "original/DiscoveryChannel.fr@SD.png",
+  "original/DiscoveryChannel.it@SD.png",
+  "original/DiscoveryTurbo.it@SD.png",
+  "original/Disney.Channel.HD.digi.pt.png",
+  "original/Disney.Junior.HD.digi.pt.png",
+  "original/Disney.Junior.br.png",
+  "original/DisneyChannel.fr@SD.png",
+  "original/Dizi.digi.pt.png",
+  "original/DocuBox.digi.pt.png",
+  "original/DogTV.br.png",
+  "original/DorcelTV.nl@SD.png",
+  "original/DubaiTV.ae@SD.png",
+  "original/E.fr@SD.png",
+  "original/EQUtv.it@SD.png",
+  "original/EchoroukNews.dz@SD.png",
+  "original/ElBiladTV.dz@SD.png",
+  "original/EnnaharTV.dz@SD.png",
+  "original/Equidia.fr@SD.png",
+  "original/Eurochannel.uk@SD.png",
+  "original/Euronews.Ingles.digi.pt.png",
+  "original/Euronews.Portugues.digi.pt.png",
+  "original/Euronews.it.png",
+  "original/EuronewsFrench.fr@SD.png",
+  "original/Eurosport.1.HD.digi.pt.png",
+  "original/Eurosport.2.HD.digi.pt.png",
+  "original/Eurosport.2.Italia.it.png",
+  "original/Eurosport.Italia.it.png",
+  "original/FOX.Sports.HD.br.png",
+  "original/Fashion.TV.br.png",
+  "original/FashionBox.HD.digi.pt.png",
+  "original/Fast.FunBox.digi.pt.png",
+  "original/FightBox.digi.pt.png",
+  "original/FilmBox.Festival.digi.pt.png",
+  "original/Focus.it.png",
+  "original/Focus.it@HD.png",
+  "original/Food.Network.it.png",
+  "original/FoodNetwork.it@HD.png",
+  "original/Fox.Sports.2.br.png",
+  "original/France.24.Frances.digi.pt.png",
+  "original/France.24.Ingles.digi.pt.png",
+  "original/France24.fr@FrenchHD.png",
+  "original/France3.fr@Alpes.png",
+  "original/France3.fr@Alsace.png",
+  "original/France3.fr@Aquitaine.png",
+  "original/France3.fr@Auvergne.png",
+  "original/France3.fr@BasseNormandie.png",
+  "original/France3.fr@Bourgogne.png",
+  "original/France3.fr@Bretagne.png",
+  "original/France3.fr@CentreValdeLoire.png",
+  "original/France3.fr@ChampagneArdenne.png",
+  "original/France3.fr@CorseViaStella.png",
+  "original/France3.fr@CotedAzur.png",
+  "original/France3.fr@FrancheComte.png",
+  "original/France3.fr@HauteNormandie.png",
+  "original/France3.fr@LanguedocRoussillon.png",
+  "original/France3.fr@Limousin.png",
+  "original/France3.fr@Lorraine.png",
+  "original/France3.fr@MidiPyrenees.png",
+  "original/France3.fr@NoA.png",
+  "original/France3.fr@NormandieCaen.png",
+  "original/France3.fr@NormandieRouen.png",
+  "original/France3.fr@NouvelleAquitaine.png",
+  "original/France3.fr@ParisIledeFrance.png",
+  "original/France3.fr@PaysdelaLoire.png",
+  "original/France3.fr@Picardie.png",
+  "original/France3.fr@PoitouCharentes.png",
+  "original/France3.fr@ProvenceAlpes.png",
+  "original/France3.fr@RhoneAlpes.png",
+  "original/France3.fr@SD.png",
+  "original/France4.fr@SD.png",
+  "original/Franceinfo.fr@SD.png",
+  "original/GamberoRossoChannel.it@HD.png",
+  "original/Gametoon.digi.pt.png",
+  "original/Giallo.TV.it.png",
+  "original/Giallo.it@SD.png",
+  "original/Global.Toronto.ca2.png",
+  "original/Globo.HD.digi.pt.png",
+  "original/GreatWallElite.cn@SD.png",
+  "original/HGTV.digi.pt.png",
+  "original/HGTV.it.png",
+  "original/HGTV.it@HD.png",
+  "original/Historia.digi.pt.png",
+  "original/History.it@HD.png",
+  "original/HorseTV.it@SD.png",
+  "original/ICI.RDI.HD.ca2.png",
+  "original/ICI.Tele.ca2.png",
+  "original/ID.Investigation.Discovery.digi.pt.png",
+  "original/InterTV.it@SD.png",
+  "original/IqraaAfricaEurope.sa@SD.png",
+  "original/Iris.it.png",
+  "original/Iris.it@HD.png",
+  "original/Italia.1.it.png",
+  "original/Italia.2.it.png",
+  "original/Italia1.it@HD.png",
+  "original/Italia2.it@HD.png",
+  "original/Jazz.Premium.digi.pt.png",
+  "original/JournalDuGolf.fr@SD.png",
+  "original/KBSWorld.kr@SD.png",
+  "original/KTO.fr@SD.png",
+  "original/Kanaldude.fr@SD.png",
+  "original/Kanuca.TV.digi.pt.png",
+  "original/Kuriakos.TV.digi.pt.png",
+  "original/LA7.CINEMA.it.png",
+  "original/LA7.HD.it.png",
+  "original/LA7d.it@HD.png",
+  "original/LA7d.it@SD.png",
+  "original/LEquipe.fr@SD.png",
+  "original/La.5.it.png",
+  "original/La5.it@HD.png",
+  "original/La7Cinema.it@HD.png",
+  "original/LuckyJacktv.lu@SD.png",
+  "original/Luxe.TV.digi.pt.png",
+  "original/LuxeTV.lu@SD.png",
+  "original/M6.fr@HD.png",
+  "original/MEZZO.HD.br.png",
+  "original/MGGTV.fr@SD.png",
+  "original/MTV.HD.br.png",
+  "original/MTV.LIVE.br.png",
+  "original/MTV.fr@SD.png",
+  "original/MTV.it@HD.png",
+  "original/MabokeTV.cg@SD.png",
+  "original/Mangas.fr@SD.png",
+  "original/MarmitonTV.fr@SD.png",
+  "original/Max.HD.br.png",
+  "original/Medi1TVAfrique.ma@SD.png",
+  "original/Mediaset.Extra.it.png",
+  "original/MediasetExtra.it@HD.png",
+  "original/MediasetItalia.it@SD.png",
+  "original/Melody.fr@SD.png",
+  "original/MelodydAfrique.fr@SD.png",
+  "original/MensUPTV.fr@SD.png",
+  "original/Mezzo.digi.pt.png",
+  "original/MilanTV.it@SD.png",
+  "original/MuseumTVFrench.fr@SD.png",
+  "original/Music.Channel.digi.pt.png",
+  "original/MyZenTV.fr@SD.png",
+  "original/NBC.us.png",
+  "original/NCI.ci@SD.png",
+  "original/NICK.JR.br.png",
+  "original/NICKELODEON.HD.br.png",
+  "original/NOW.News.digi.pt.png",
+  "original/NRJHits.fr@SD.png",
+  "original/NTV.ca2.png",
+  "original/National.Geographic.HD.digi.pt.png",
+  "original/National.Geographic.WILD.HD.digi.pt.png",
+  "original/National.Geographic.Wild.HD.br.png",
+  "original/NationalGeographic.fr@SD.png",
+  "original/Nick.Jr.HD.br.png",
+  "original/Nick.Jr.br.png",
+  "original/NickJr.it@SD.png",
+  "original/Nickelodeon.fr@Plus1.png",
+  "original/Nickelodeon.fr@SD.png",
+  "original/Nickelodeon.it@SD.png",
+  "original/NickelodeonJunior.fr@SD.png",
+  "original/NickelodeonTeen.fr@SD.png",
+  "original/NollywoodTV.fr@SD.png",
+  "original/Noovo.ca2.png",
+  "original/Nove.it.png",
+  "original/Nove.it@HD.png",
+  "original/NovelasTV.fr@SD.png",
+  "original/ODISSEIA.HD.digi.pt.png",
+  "original/OMNI1.ca2.png",
+  "original/OMNI2.ca2.png",
+  "original/ORTM1.ml@SD.png",
+  "original/OTV.nos.pt.png",
+  "original/PBS.us.png",
+  "original/PULAAGU.sn@SD.png",
+  "original/PalmarèsADISQ.par.Stingray.ca2.png",
+  "original/Panda.KIDS.digi.pt.png",
+  "original/Panda.digi.pt.png",
+  "original/ParamountChannel.fr@SD.png",
+  "original/ParisPremiere.fr@SD.png",
+  "original/PescaeCaccia.it@SD.png",
+  "original/PhoenixCNEChannel.hk@SD.png",
+  "original/PhoenixInfoNewsChannel.hk@SD.png",
+  "original/RAI.Italia.br.png",
+  "original/RMCSport1.fr@SD.png",
+  "original/RMCStory.fr@SD.png",
+  "original/RTG.mx@SD.png",
+  "original/RTI1.ci@SD.png",
+  "original/RTL1025TV.it@HD.png",
+  "original/RTL9.lu@SD.png",
+  "original/RTP.Açores.digi.pt.png",
+  "original/RTP.Madeira.digi.pt.png",
+  "original/RTP.Memória.digi.pt.png",
+  "original/RTP.Notícias.HD.digi.pt.png",
+  "original/RTP.África.digi.pt.png",
+  "original/RTP1.digi.pt.png",
+  "original/RTP2.digi.pt.png",
+  "original/RTPInternacional.pt@SD.png",
+  "original/RadioItaliaTV.it@HD.png",
+  "original/RadioItaliaTrendTV.it@SD.png",
+  "original/RadioNorbaTV.it@SD.png",
+  "original/Radiofreccia.it@HD.png",
+  "original/Rai1.it@HD.png",
+  "original/Rai1.it@SD.png",
+  "original/Rai2.it@HD.png",
+  "original/Rai2.it@SD.png",
+  "original/Rai3.it@HD.png",
+  "original/Rai4.it@SD.png",
+  "original/Rai5.it@SD.png",
+  "original/RaiGulp.it@SD.png",
+  "original/RaiItalia.it@EuropeAfrica.png",
+  "original/RaiMovie.it@SD.png",
+  "original/RaiNews24.it@SD.png",
+  "original/RaiPremium.it@SD.png",
+  "original/RaiSport.it@SD.png",
+  "original/RaiStoria.it@SD.png",
+  "original/RaiYoyo.it@SD.png",
+  "original/Real.Time.it.png",
+  "original/RealTime.it@HD.png",
+  "original/Record.News.digi.pt.png",
+  "original/Record.TV.digi.pt.png",
+  "original/RecordNews.br@SD.png",
+  "original/Rete.4.it.png",
+  "original/Rete4.it@HD.png",
+  "original/RotanaCinemaEgypt.eg@SD.png",
+  "original/RotanaClassic.sa@SD.png",
+  "original/RotanaComedy.sa@SD.png",
+  "original/SIC.Caras.HD.digi.pt.png",
+  "original/SIC.HD.digi.pt.png",
+  "original/SIC.K.HD.digi.pt.png",
+  "original/SIC.Mulher.HD.digi.pt.png",
+  "original/SIC.Notícias.HD.digi.pt.png",
+  "original/SIC.Radical.HD.digi.pt.png",
+  "original/SICInternacional.pt@SD.png",
+  "original/SICNoticias.pt@SD.png",
+  "original/STAR.CHANNEL.HD.br.png",
+  "original/SanMarinoRTV.sm@SD.png",
+  "original/SerieClub.fr@SD.png",
+  "original/Sky.News.br.png",
+  "original/SkyAdventure.it@SD.png",
+  "original/SkyArte.it@HD.png",
+  "original/SkyAtlantic.it@SD.png",
+  "original/SkyCinemaAction.it@SD.png",
+  "original/SkyCinemaCollection.it@SD.png",
+  "original/SkyCinemaComedy.it@SD.png",
+  "original/SkyCinemaDrama.it@SD.png",
+  "original/SkyCinemaDue.it@SD.png",
+  "original/SkyCinemaFamily.it@SD.png",
+  "original/SkyCinemaRomance.it@SD.png",
+  "original/SkyCinemaSuspense.it@SD.png",
+  "original/SkyCinemaUno.it@Plus24.png",
+  "original/SkyCinemaUno.it@SD.png",
+  "original/SkyCrime.it@HD.png",
+  "original/SkyDocumentaries.it@Plus1.png",
+  "original/SkyDocumentaries.it@SD.png",
+  "original/SkyInvestigation.it@SD.png",
+  "original/SkyNature.it@SD.png",
+  "original/SkySerie.it@SD.png",
+  "original/SkySport24.it@SD.png",
+  "original/SkySport251.it@SD.png",
+  "original/SkySport252.it@SD.png",
+  "original/SkySport253.it@SD.png",
+  "original/SkySport254.it@SD.png",
+  "original/SkySport255.it@SD.png",
+  "original/SkySport256.it@SD.png",
+  "original/SkySport257.it@SD.png",
+  "original/SkySport258.it@SD.png",
+  "original/SkySport259.it@SD.png",
+  "original/SkySport4K.it@UHD.png",
+  "original/SkySportArena.it@SD.png",
+  "original/SkySportCalcio.it@SD.png",
+  "original/SkySportF1.it@SD.png",
+  "original/SkySportGolf.it@SD.png",
+  "original/SkySportLegend.it@SD.png",
+  "original/SkySportMax.it@SD.png",
+  "original/SkySportMix.it@SD.png",
+  "original/SkySportMotoGP.it@SD.png",
+  "original/SkySportTennis.it@SD.png",
+  "original/SkySportUno.it@SD.png",
+  "original/SkyTG24.it@SD.png",
+  "original/SkyUno.it@SD.png",
+  "original/SkyVoices.it@SD.png",
+  "original/SportenFrance.fr@SD.png",
+  "original/Star.Channel.HD.digi.pt.png",
+  "original/Star.Channel.br.png",
+  "original/Star.Comedy.HD.digi.pt.png",
+  "original/Star.Crime.HD.digi.pt.png",
+  "original/Star.Life.HD.digi.pt.png",
+  "original/Star.Life.br.png",
+  "original/Star.Movies.HD.digi.pt.png",
+  "original/Stingray.Hits!.ca2.png",
+  "original/Stingray.iConcerts.HD.digi.pt.png",
+  "original/StingrayClassica.ca@SD.png",
+  "original/SunuYeuf.sn@SD.png",
+  "original/Super.it@SD.png",
+  "original/SuperTennis.it@HD.png",
+  "original/Syfy.fr@SD.png",
+  "original/T18.fr@HD.png",
+  "original/TCMCinema.fr@SD.png",
+  "original/TF1.fr@SD.png",
+  "original/TF1SeriesFilms.fr@SD.png",
+  "original/TFM.sn@SD.png",
+  "original/TFO.ca2.png",
+  "original/TFX.fr@SD.png",
+  "original/TGCOM24.fr.png",
+  "original/TGCom24.it@HD.png",
+  "original/TGCom24.it@SD.png",
+  "original/TLC.digi.pt.png",
+  "original/TLC.fr@SD.png",
+  "original/TMC.fr@SD.png",
+  "original/TRMh24.it@SD.png",
+  "original/TV.5.Québec.Canada.HD.ca2.png",
+  "original/TV.Brasil.Internacional.nos.pt.png",
+  "original/TV.Centro.America.br.png",
+  "original/TV.Roraima.br.png",
+  "original/TV2.dz@SD.png",
+  "original/TV5.Monde.digi.pt.png",
+  "original/TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD.png",
+  "original/TV7Bordeaux.fr@SD.png",
+  "original/TV8.it@HD.png",
+  "original/TV8MontBlanc.fr@SD.png",
+  "original/TVA.(Pacific).ca2.png",
+  "original/TVBreizh.fr@SD.png",
+  "original/TVCorreio.br@SD.png",
+  "original/TVI.HD.digi.pt.png",
+  "original/TVI.Reality.HD.digi.pt.png",
+  "original/TVIFiccao.pt@SD.png",
+  "original/TVIInternacional.pt@SD.png",
+  "original/TVMonaco.mc@SD.png",
+  "original/TVO.ca2.png",
+  "original/TVT.mx@SD.png",
+  "original/TVTours.fr@SD.png",
+  "original/TebeoTV.fr@SD.png",
+  "original/TeleGrenoble.fr@SD.png",
+  "original/Telenantes.fr@SD.png",
+  "original/Teva.fr@SD.png",
+  "original/TiJi.fr@SD.png",
+  "original/Top.Crime.it.png",
+  "original/TopCrime.it@HD.png",
+  "original/TopSanteTV.fr@SD.png",
+  "original/ToutelHistoire.fr@SD.png",
+  "original/TraceAfrica.fr@SD.png",
+  "original/TraceCaribbean.fr@SD.png",
+  "original/TraceGospel.fr@SD.png",
+  "original/Twentyseven.it@HD.png",
+  "original/UTV.digi.pt.png",
+  "original/Unis.TV.ca2.png",
+  "original/UshuaiaTV.fr@SD.png",
+  "original/Value24TV.it@SD.png",
+  "original/VinTV.digi.pt.png",
+  "original/VirginRadioTV.it@SD.png",
+  "original/Vision.TV.ca2.png",
+  "original/VosgesTV.fr@SD.png",
+  "original/VoxAfrica.uk@SD.png",
+  "original/W-Sport.digi.pt.png",
+  "original/W9.fr@SD.png",
+  "original/WNYW51.us.png",
+  "original/WarnerTV.fr@SD.png",
+  "original/WarnerTVNext.fr@SD.png",
+  "original/Zee.TV.nos.pt.png",
+  "original/ZonaDAZN.it@SD.png",
+  "original/ZonaDAZN2.it@SD.png",
+  "original/ZonaDAZN3.it@SD.png",
+  "original/ZonaDAZN4.it@SD.png",
+  "original/arte.fr@SD.png",
+  "original/beINSports1.qa@France.png",
+  "original/beINSports2.qa@France.png",
+  "original/beINSports3.qa@France.png",
+  "original/beINSportsMax10.qa@France.png",
+  "original/beINSportsMax4.qa@France.png",
+  "original/beINSportsMax5.qa@France.png",
+  "original/beINSportsMax6.qa@France.png",
+  "original/beINSportsMax7.qa@France.png",
+  "original/beINSportsMax8.qa@France.png",
+  "original/beINSportsMax9.qa@France.png",
+  "original/i24NEWSFrench.il@SD.png",
+  "sky-it/LA7d.it-SD.png",
+  "sky-it/PescaeCaccia.it-SD.png",
+  "sky-it/SkySportBasket.it-SD.png",
+  "sky-it/SkyVoices.it-SD.png",
+  "sky-it/TV2000.it-HD.png"
  ],
- "resultado": "ok"
+ "resultado": "parcial"
 }

@@ -6,9 +6,9 @@
  },
  "canais_grelha": 227,
  "canais_com_programas": 208,
- "programas": 39164,
- "com_resumo": 38359,
- "com_categoria": 39164,
+ "programas": 40489,
+ "com_resumo": 39676,
+ "com_categoria": 40489,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-op-orange-es.xml"
@@ -325,9 +325,9 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 4,
-  "removidos_duplicados": 4713,
-  "removidos_invalidos": 133,
+  "removidos_sobreposicao": 0,
+  "removidos_duplicados": 4782,
+  "removidos_invalidos": 27,
   "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [

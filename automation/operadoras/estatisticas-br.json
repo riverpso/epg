@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 31933,
+  "programas": 32012,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31216,
-  "programas_com_categoria": 194,
+  "programas_com_resumo": 31394,
+  "programas_com_categoria": 206,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,66 +1019,31 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "09:55",
-    "titulo": "Clientes em Guerra : Viajante Mal Educado"
+    "hora": "10:43",
+    "titulo": "Quem Dá Mais? : Peças e Pizzas"
    },
    {
     "canal": "AMC",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Making the Movies"
    },
    {
     "canal": "AXN HD",
-    "hora": "09:20",
-    "titulo": "CSI : Gumdrops"
+    "hora": "11:00",
+    "titulo": "CSI : A Bullet Runs Through It"
    }
   ]
  },
  "claro": {
   "grelha": 270,
-  "canais": 234,
-  "programas": 47538,
+  "canais": 249,
+  "programas": 51026,
   "sobreposicoes": 0,
-  "programas_com_resumo": 39620,
-  "programas_com_categoria": 2504,
+  "programas_com_resumo": 43032,
+  "programas_com_categoria": 5579,
   "em_falta": [
    {
-    "nome": "NICKELODEON HD",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "PARAMOUNT NETWORK",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "NICK JR",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "COMEDY CENTRAL",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "MTV HD",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "BLOOMBERG TV",
-    "erros": 0,
-    "fonte": null
-   },
-   {
     "nome": "Like + | Claro tv+",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "TCM BR",
     "erros": 0,
     "fonte": null
    },
@@ -1093,22 +1058,7 @@
     "fonte": null
    },
    {
-    "nome": "DW-TV",
-    "erros": 0,
-    "fonte": null
-   },
-   {
     "nome": "TRAVEL BOX",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "FASHION TV",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "AGROMAIS",
     "erros": 0,
     "fonte": null
    },
@@ -1119,21 +1069,6 @@
    },
    {
     "nome": "TVE INTERNATIONAL",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "MTV LIVE",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "MEZZO HD",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "CGTN",
     "erros": 0,
     "fonte": null
    },
@@ -1158,11 +1093,6 @@
     "fonte": null
    },
    {
-    "nome": "Star Channel",
-    "erros": 0,
-    "fonte": null
-   },
-   {
     "nome": "Jogos Interativos Cartoon",
     "erros": 0,
     "fonte": null
@@ -1174,11 +1104,6 @@
    },
    {
     "nome": "Trace Brazuca HD",
-    "erros": 0,
-    "fonte": null
-   },
-   {
-    "nome": "STAR CHANNEL HD",
     "erros": 0,
     "fonte": null
    },
@@ -1221,6 +1146,7 @@
   "fontes": {
    "DISCOVERY KIDS HD": "Vivo recolha completa",
    "CARTOON HD": "Vivo recolha completa",
+   "NICKELODEON HD": "combinado BR v4",
    "BAND SPORTS HD": "epgshare BR2",
    "BAND NEWS": "epgshare BR2",
    "DISCOVERY HD": "Vivo recolha completa",
@@ -1231,9 +1157,13 @@
    "TLC HD": "Vivo recolha completa",
    "ID HD": "Vivo recolha completa",
    "ANIMAL PLANET HD": "Vivo recolha completa",
+   "PARAMOUNT NETWORK": "combinado BR v4",
+   "NICK JR": "combinado BR v4",
    "DISCOVERY TURBO HD": "Vivo recolha completa",
    "CURTA": "Vivo recolha completa",
    "TNT SERIES HD": "Vivo recolha completa",
+   "COMEDY CENTRAL": "combinado BR v4",
+   "MTV HD": "combinado BR v4",
    "ESPN 4": "Vivo recolha completa",
    "ESPN 5": "Vivo recolha completa",
    "ESPN 2": "Vivo recolha completa",
@@ -1243,8 +1173,10 @@
    "SPORTV 3": "Vivo recolha completa",
    "AMC HD": "Vivo recolha completa",
    "ARTE 1 HD": "Vivo recolha completa",
+   "BLOOMBERG TV": "combinado BR v4",
    "ESPN 3": "Vivo recolha completa",
    "FISH TV": "Vivo recolha completa",
+   "TCM BR": "combinado BR v4",
    "WOOHOO HD": "Vivo recolha completa",
    "DumDum": "Vivo recolha completa",
    "ESPN 6": "Vivo recolha completa",
@@ -1260,6 +1192,7 @@
    "TV BRASIL": "Vivo recolha completa",
    "TV RA TIM BUM": "Vivo recolha completa",
    "TV5 MONDE": "epgshare BR2",
+   "DW-TV": "combinado BR v4",
    "BBC WORLD NEWS": "epgshare BR2",
    "TELECINE PREMIUM": "recolha iptv-org BR",
    "TELECINE ACTION": "Vivo recolha completa",
@@ -1267,9 +1200,11 @@
    "TELECINE FUN": "Vivo recolha completa",
    "TELECINE PIPOCA": "Vivo recolha completa",
    "TELECINE CULT": "Vivo recolha completa",
+   "FASHION TV": "combinado BR v4",
    "CNN BRASIL": "Vivo recolha completa",
    "GLOBONEWS": "recolha iptv-org BR",
    "AXN": "Vivo recolha completa",
+   "AGROMAIS": "combinado BR v4",
    "TRACE BRASIL HD": "Vivo recolha completa",
    "SONY CHANNEL": "recolha iptv-org BR",
    "WARNER CHANNEL": "recolha iptv-org BR",
@@ -1314,11 +1249,13 @@
    "BAND HD": "Vivo recolha completa",
    "CNN INTERNATIONAL": "epgshare BR2",
    "CINEMAX HD": "Vivo recolha completa",
+   "MTV LIVE": "combinado BR v4",
    "RECORD NEWS": "Vivo recolha completa",
    "LIKE": "recolha iptv-org BR",
    "SBT": "Vivo recolha completa",
    "REDE TV! HD": "epgshare BR2",
    "JOVEM PAN NEWS": "Vivo recolha completa",
+   "MEZZO HD": "combinado BR v4",
    "HBO+": "Vivo recolha completa",
    "HBO2": "Vivo recolha completa",
    "HBO Family": "Vivo recolha completa",
@@ -1335,6 +1272,7 @@
    "CANÇÃO NOVA HD": "Vivo recolha completa",
    "C3-TV": "Vivo recolha completa",
    "SportyNet HD": "Vivo recolha completa",
+   "CGTN": "combinado BR v4",
    "RECORD HD": "Vivo recolha completa",
    "LMC+HD": "Vivo recolha completa",
    "TV APARECIDA HD": "Vivo recolha completa",
@@ -1411,6 +1349,7 @@
    "Cinemax HD ³": "Claro gatekeeper",
    "HBO Family HD ³": "Claro gatekeeper",
    "Telecine Cult HD ³": "Claro gatekeeper",
+   "Star Channel": "combinado BR v4",
    "FX HD ³": "Claro gatekeeper",
    "Viva HD": "Claro gatekeeper",
    "Canal Brasil HD ³": "Claro gatekeeper",
@@ -1452,44 +1391,37 @@
    "Agro Mais HD": "Claro gatekeeper",
    "TV Aparecida (espelho)": "Claro gatekeeper",
    "CONMEBOL TV 4 HD": "Claro gatekeeper",
+   "STAR CHANNEL HD": "combinado BR v4",
    "Cartoon Network HD": "Claro gatekeeper"
   },
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "09:55",
-    "titulo": "Clientes em Guerra : Viajante Mal Educado"
+    "hora": "10:43",
+    "titulo": "Quem Dá Mais? : Peças e Pizzas"
+   },
+   {
+    "canal": "AGROMAIS",
+    "hora": "07:00",
+    "titulo": "Brasil Verde"
    },
    {
     "canal": "AMC HD",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Making the Movies"
-   },
-   {
-    "canal": "ANIMAL PLANET HD",
-    "hora": "09:06",
-    "titulo": "O Tigre Siberiano"
    }
   ]
  },
  "oi": {
   "grelha": 180,
-  "canais": 120,
-  "programas": 22325,
+  "canais": 150,
+  "programas": 28856,
   "sobreposicoes": 0,
-  "programas_com_resumo": 21489,
-  "programas_com_categoria": 1041,
+  "programas_com_resumo": 27072,
+  "programas_com_categoria": 5708,
   "em_falta": [
    {
-    "nome": "+ Globosat HD",
-    "fonte": null
-   },
-   {
     "nome": "Agro Mais",
-    "fonte": null
-   },
-   {
-    "nome": "Boomerang",
     "fonte": null
    },
    {
@@ -1497,23 +1429,7 @@
     "fonte": null
    },
    {
-    "nome": "CNN Internacional",
-    "fonte": null
-   },
-   {
-    "nome": "CNN en Español",
-    "fonte": null
-   },
-   {
     "nome": "COM Brasil",
-    "fonte": null
-   },
-   {
-    "nome": "Climatempo",
-    "fonte": null
-   },
-   {
-    "nome": "Comedy Central HD",
     "fonte": null
    },
    {
@@ -1521,47 +1437,7 @@
     "fonte": null
    },
    {
-    "nome": "Disney Channel",
-    "fonte": null
-   },
-   {
-    "nome": "Disney Junior",
-    "fonte": null
-   },
-   {
-    "nome": "Disney XD",
-    "fonte": null
-   },
-   {
-    "nome": "ESPN Extra",
-    "fonte": null
-   },
-   {
-    "nome": "FOX HD",
-    "fonte": null
-   },
-   {
-    "nome": "FOX Sports 2 H",
-    "fonte": null
-   },
-   {
-    "nome": "FOX Sports HD",
-    "fonte": null
-   },
-   {
-    "nome": "Fashion TV",
-    "fonte": null
-   },
-   {
     "nome": "Fox Life HD",
-    "fonte": null
-   },
-   {
-    "nome": "Fox Sports2",
-    "fonte": null
-   },
-   {
-    "nome": "Fx HD",
     "fonte": null
    },
    {
@@ -1573,19 +1449,7 @@
     "fonte": null
    },
    {
-    "nome": "Ideal TV",
-    "fonte": null
-   },
-   {
     "nome": "Investigação Discovery - ID",
-    "fonte": null
-   },
-   {
-    "nome": "MTV HD",
-    "fonte": null
-   },
-   {
-    "nome": "Max HD",
     "fonte": null
    },
    {
@@ -1597,27 +1461,11 @@
     "fonte": null
    },
    {
-    "nome": "Music Box Brasil",
-    "fonte": null
-   },
-   {
     "nome": "NBR",
     "fonte": null
    },
    {
     "nome": "NatGeo Kids",
-    "fonte": null
-   },
-   {
-    "nome": "National Geographic HD",
-    "fonte": null
-   },
-   {
-    "nome": "National Geographic Wild HD",
-    "fonte": null
-   },
-   {
-    "nome": "Nick Jr HD",
     "fonte": null
    },
    {
@@ -1630,14 +1478,6 @@
    },
    {
     "nome": "Paramount HDTNT",
-    "fonte": null
-   },
-   {
-    "nome": "Playboy TV",
-    "fonte": null
-   },
-   {
-    "nome": "Polishop",
     "fonte": null
    },
    {
@@ -1657,10 +1497,6 @@
     "fonte": null
    },
    {
-    "nome": "Sexy Hot",
-    "fonte": null
-   },
-   {
     "nome": "Shoptime",
     "fonte": null
    },
@@ -1673,15 +1509,7 @@
     "fonte": null
    },
    {
-    "nome": "Syfy",
-    "fonte": null
-   },
-   {
     "nome": "TCMParamount HD",
-    "fonte": null
-   },
-   {
-    "nome": "TV Câmara",
     "fonte": null
    },
    {
@@ -1705,14 +1533,6 @@
     "fonte": null
    },
    {
-    "nome": "TruTV",
-    "fonte": null
-   },
-   {
-    "nome": "USA Network",
-    "fonte": null
-   },
-   {
     "nome": "Universal",
     "fonte": null
    },
@@ -1722,6 +1542,7 @@
    }
   ],
   "fontes": {
+   "+ Globosat HD": "combinado BR v4",
    "A&E HD": "Vivo recolha completa",
    "AXN": "Vivo recolha completa",
    "Adult Swim": "Vivo recolha completa",
@@ -1736,9 +1557,12 @@
    "BandSports": "Vivo recolha completa",
    "Bis": "Vivo recolha completa",
    "Bloomberg": "Vivo recolha completa",
+   "Boomerang": "combinado BR v4",
    "C3 TV": "Vivo recolha completa",
    "CNN Brasil": "Vivo recolha completa",
    "CNN Brasil Money": "recolha iptv-org BR",
+   "CNN Internacional": "combinado BR v4",
+   "CNN en Español": "combinado BR v4",
    "CNT": "mi.tv",
    "Canal Brasil": "Vivo recolha completa",
    "Canal Rural": "Vivo recolha completa",
@@ -1750,7 +1574,9 @@
    "Cartoonito": "Vivo recolha completa",
    "Chef TV": "Vivo recolha completa",
    "Cinemax": "Vivo recolha completa",
+   "Climatempo": "combinado BR v4",
    "Combate": "Vivo recolha completa",
+   "Comedy Central HD": "combinado BR v4",
    "Curta!": "Vivo recolha completa",
    "Discovery Channel": "recolha iptv-org BR",
    "Discovery Kids HD": "Vivo recolha completa",
@@ -1758,16 +1584,26 @@
    "Discovery Theater": "Vivo recolha completa",
    "Discovery Turbo": "Vivo recolha completa",
    "Discovery World": "Vivo recolha completa",
+   "Disney Channel": "combinado BR v4",
+   "Disney Junior": "combinado BR v4",
+   "Disney XD": "combinado BR v4",
    "E!": "Vivo recolha completa",
    "ESPN": "Vivo recolha completa",
    "ESPN 2 HD": "Vivo recolha completa",
    "ESPN 3": "Vivo recolha completa",
    "ESPN 4": "Vivo recolha completa",
    "ESPN Brasil HD": "Vivo recolha completa",
+   "ESPN Extra": "combinado BR v4",
+   "FOX HD": "combinado BR v4",
+   "FOX Sports 2 H": "combinado BR v4",
+   "FOX Sports HD": "combinado BR v4",
+   "Fashion TV": "combinado BR v4",
    "Fish TV": "Vivo recolha completa",
    "Food Network": "Vivo recolha completa",
    "Fox News": "Vivo recolha completa",
+   "Fox Sports2": "combinado BR v4",
    "Futura": "Vivo recolha completa",
+   "Fx HD": "combinado BR v4",
    "GNT": "Vivo recolha completa",
    "Ge TV": "recolha iptv-org BR",
    "Globo": "epgshare BR2",
@@ -1790,15 +1626,24 @@
    "History Channel HD": "epgshare BR2",
    "Home & Health": "Vivo recolha completa",
    "ID HD": "Vivo recolha completa",
+   "Ideal TV": "combinado BR v4",
    "Jovem Pan News": "Vivo recolha completa",
    "Lifetime": "Vivo recolha completa",
+   "MTV HD": "combinado BR v4",
+   "Max HD": "combinado BR v4",
    "Max Up HD": "mi.tv",
    "Megapix": "Vivo recolha completa",
    "Modo Viagem": "Vivo recolha completa",
    "Multishow": "Vivo recolha completa",
+   "Music Box Brasil": "combinado BR v4",
    "Music Box Brazil": "Vivo recolha completa",
+   "National Geographic HD": "combinado BR v4",
+   "National Geographic Wild HD": "combinado BR v4",
+   "Nick Jr HD": "combinado BR v4",
    "Off": "Vivo recolha completa",
    "Play TV": "Vivo recolha completa",
+   "Playboy TV": "combinado BR v4",
+   "Polishop": "combinado BR v4",
    "Prime Box Brazil": "Vivo recolha completa",
    "RIT": "Vivo recolha completa",
    "Record": "Vivo recolha completa",
@@ -1809,6 +1654,7 @@
    "SBT": "Vivo recolha completa",
    "SBT News": "Vivo recolha completa",
    "Sabor & Arte": "Vivo recolha completa",
+   "Sexy Hot": "combinado BR v4",
    "Sony Channel": "recolha iptv-org BR",
    "Space": "Vivo recolha completa",
    "SporTV": "Vivo recolha completa",
@@ -1816,6 +1662,7 @@
    "SporTV 3": "Vivo recolha completa",
    "SportyNet": "Vivo recolha completa",
    "Studio Universal": "Vivo recolha completa",
+   "Syfy": "combinado BR v4",
    "TBS HD": "epgshare BR2",
    "TCM": "Vivo recolha completa",
    "TLC": "Vivo recolha completa",
@@ -1824,6 +1671,7 @@
    "TNT Séries": "Vivo recolha completa",
    "TV Brasil": "Vivo recolha completa",
    "TV Cultura": "recolha iptv-org BR",
+   "TV Câmara": "combinado BR v4",
    "TV Escola": "recolha iptv-org BR",
    "TV Justiça": "recolha iptv-org BR",
    "TV Pai Eterno": "recolha iptv-org BR",
@@ -1837,6 +1685,8 @@
    "Telecine Touch": "Vivo recolha completa",
    "Tooncast": "Vivo recolha completa",
    "Travel Box Brazil": "Vivo recolha completa",
+   "TruTV": "combinado BR v4",
+   "USA Network": "combinado BR v4",
    "Universal TV HD": "Vivo recolha completa",
    "Warner Channel": "recolha iptv-org BR",
    "Warner HD": "Vivo recolha completa",
@@ -1846,39 +1696,31 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "09:55",
-    "titulo": "Clientes em Guerra : Viajante Mal Educado"
+    "hora": "10:43",
+    "titulo": "Quem Dá Mais? : Peças e Pizzas"
    },
    {
     "canal": "AXN",
-    "hora": "09:20",
-    "titulo": "CSI : Gumdrops"
+    "hora": "11:00",
+    "titulo": "CSI : A Bullet Runs Through It"
    },
    {
     "canal": "Adult Swim",
-    "hora": "07:57",
-    "titulo": "Blue Lock : To Be Reborn"
+    "hora": "10:14",
+    "titulo": "Frieren e a Jornada para o Além : Como um Conto de Fadas"
    }
   ]
  },
  "sky": {
   "grelha": 198,
-  "canais": 136,
-  "programas": 25240,
+  "canais": 175,
+  "programas": 32395,
   "sobreposicoes": 0,
-  "programas_com_resumo": 24324,
-  "programas_com_categoria": 1073,
+  "programas_com_resumo": 30761,
+  "programas_com_categoria": 7319,
   "em_falta": [
    {
     "nome": "Agro Canal",
-    "fonte": null
-   },
-   {
-    "nome": "AgroMais",
-    "fonte": null
-   },
-   {
-    "nome": "Canal 26",
     "fonte": null
    },
    {
@@ -1886,27 +1728,7 @@
     "fonte": null
    },
    {
-    "nome": "CGTN",
-    "fonte": null
-   },
-   {
     "nome": "Cinecanal",
-    "fonte": null
-   },
-   {
-    "nome": "Climatempo",
-    "fonte": null
-   },
-   {
-    "nome": "Comedy Central",
-    "fonte": null
-   },
-   {
-    "nome": "Disney Channel",
-    "fonte": null
-   },
-   {
-    "nome": "DogTV",
     "fonte": null
    },
    {
@@ -1918,39 +1740,7 @@
     "fonte": null
    },
    {
-    "nome": "ESPN Extra",
-    "fonte": null
-   },
-   {
     "nome": "ESR",
-    "fonte": null
-   },
-   {
-    "nome": "Fox Sports",
-    "fonte": null
-   },
-   {
-    "nome": "Fox Sports 2",
-    "fonte": null
-   },
-   {
-    "nome": "FX",
-    "fonte": null
-   },
-   {
-    "nome": "GloboSat",
-    "fonte": null
-   },
-   {
-    "nome": "Golf Channel",
-    "fonte": null
-   },
-   {
-    "nome": "Ideal TV",
-    "fonte": null
-   },
-   {
-    "nome": "Max",
     "fonte": null
    },
    {
@@ -1966,30 +1756,6 @@
     "fonte": null
    },
    {
-    "nome": "MTV",
-    "fonte": null
-   },
-   {
-    "nome": "Nat Geo Wild",
-    "fonte": null
-   },
-   {
-    "nome": "National Geographic",
-    "fonte": null
-   },
-   {
-    "nome": "NHK World Premium",
-    "fonte": null
-   },
-   {
-    "nome": "Nick Jr",
-    "fonte": null
-   },
-   {
-    "nome": "Nickelodeon",
-    "fonte": null
-   },
-   {
     "nome": "Novo Tempo",
     "fonte": null
    },
@@ -1998,31 +1764,7 @@
     "fonte": null
    },
    {
-    "nome": "Playboy",
-    "fonte": null
-   },
-   {
-    "nome": "Polishop",
-    "fonte": null
-   },
-   {
-    "nome": "RAI Italia",
-    "fonte": null
-   },
-   {
-    "nome": "RBI TV",
-    "fonte": null
-   },
-   {
-    "nome": "Rede 21",
-    "fonte": null
-   },
-   {
     "nome": "Rede Mundial",
-    "fonte": null
-   },
-   {
-    "nome": "Sesc TV",
     "fonte": null
    },
    {
@@ -2030,15 +1772,7 @@
     "fonte": null
    },
    {
-    "nome": "Sexy Hot",
-    "fonte": null
-   },
-   {
     "nome": "Shoptime",
-    "fonte": null
-   },
-   {
-    "nome": "Sky News",
     "fonte": null
    },
    {
@@ -2050,27 +1784,7 @@
     "fonte": null
    },
    {
-    "nome": "Star Channel",
-    "fonte": null
-   },
-   {
-    "nome": "Star Life",
-    "fonte": null
-   },
-   {
-    "nome": "Sundance TV",
-    "fonte": null
-   },
-   {
-    "nome": "Syfy",
-    "fonte": null
-   },
-   {
     "nome": "Times Brasil",
-    "fonte": null
-   },
-   {
-    "nome": "TruTV",
     "fonte": null
    },
    {
@@ -2078,27 +1792,11 @@
     "fonte": null
    },
    {
-    "nome": "TV Cabo Branco",
-    "fonte": null
-   },
-   {
-    "nome": "TV Câmara",
-    "fonte": null
-   },
-   {
     "nome": "TV Câmara Distrital",
     "fonte": null
    },
    {
-    "nome": "TV Centro América",
-    "fonte": null
-   },
-   {
     "nome": "TV Maranata",
-    "fonte": null
-   },
-   {
-    "nome": "TV Roraima",
     "fonte": null
    },
    {
@@ -2112,14 +1810,11 @@
    {
     "nome": "Universal",
     "fonte": null
-   },
-   {
-    "nome": "Univesp TV",
-    "fonte": null
    }
   ],
   "fontes": {
    "A&E": "Vivo recolha completa",
+   "AgroMais": "combinado BR v4",
    "AMC": "Vivo recolha completa",
    "AMC Séries": "Vivo recolha completa",
    "Animal Planet": "Vivo recolha completa",
@@ -2133,21 +1828,25 @@
    "Bloomberg": "Vivo recolha completa",
    "Box Kids": "Vivo recolha completa",
    "C3 TV": "Vivo recolha completa",
+   "Canal 26": "combinado BR v4",
    "Canal Brasil": "Vivo recolha completa",
    "Canal do Boi": "recolha iptv-org BR",
    "Canal do Criador": "Vivo recolha completa",
-   "Canal Gov": "Vivo recolha completa",
+   "Canal Gov": "combinado BR v4",
    "Canal Rural": "Vivo recolha completa",
    "Canal UOL": "recolha iptv-org BR",
    "Canção Nova": "Vivo recolha completa",
    "Cartoon Network": "recolha iptv-org BR",
    "Cartoonito": "Vivo recolha completa",
+   "CGTN": "combinado BR v4",
    "Cinemax": "Vivo recolha completa",
+   "Climatempo": "combinado BR v4",
    "CNN Brasil": "Vivo recolha completa",
    "CNN Brasil Money": "recolha iptv-org BR",
    "CNN International": "epgshare BR2",
    "CNT": "mi.tv",
    "Combate": "Vivo recolha completa",
+   "Comedy Central": "combinado BR v4",
    "Discovery": "Vivo recolha completa",
    "Discovery Home & Health": "Vivo recolha completa",
    "Discovery Kids": "Vivo recolha completa",
@@ -2155,6 +1854,8 @@
    "Discovery Theater": "Vivo recolha completa",
    "Discovery Turbo": "Vivo recolha completa",
    "Discovery World": "Vivo recolha completa",
+   "Disney Channel": "combinado BR v4",
+   "DogTV": "combinado BR v4",
    "DumDum": "Vivo recolha completa",
    "DW": "Vivo recolha completa",
    "E!": "Vivo recolha completa",
@@ -2164,18 +1865,24 @@
    "ESPN 4": "Vivo recolha completa",
    "ESPN 5": "Vivo recolha completa",
    "ESPN 6": "Vivo recolha completa",
+   "ESPN Extra": "combinado BR v4",
    "Fashion TV Brasil": "recolha iptv-org BR",
    "Film & Arts": "Vivo recolha completa",
    "Fish TV": "Vivo recolha completa",
    "Food Network": "Vivo recolha completa",
+   "Fox Sports": "combinado BR v4",
+   "Fox Sports 2": "combinado BR v4",
    "Futura": "Vivo recolha completa",
+   "FX": "combinado BR v4",
    "Ge TV": "recolha iptv-org BR",
    "Globo": "epgshare BR2",
    "GloboNews": "recolha iptv-org BR",
    "Globoplay Novelas": "Vivo recolha completa",
+   "GloboSat": "combinado BR v4",
    "Gloob": "Vivo recolha completa",
    "Gloobinho": "Vivo recolha completa",
    "GNT": "Vivo recolha completa",
+   "Golf Channel": "combinado BR v4",
    "HBO": "Vivo recolha completa",
    "HBO 2": "recolha iptv-org BR",
    "HBO Family": "Vivo recolha completa",
@@ -2187,16 +1894,26 @@
    "HGTV": "Vivo recolha completa",
    "History": "Vivo recolha completa",
    "History 2": "Vivo recolha completa",
-   "ID (Investigação Discovery)": "Vivo recolha completa",
+   "ID (Investigação Discovery)": "combinado BR v4",
+   "Ideal TV": "combinado BR v4",
    "Jovem Pan News": "Vivo recolha completa",
    "Lifetime": "Vivo recolha completa",
+   "Max": "combinado BR v4",
    "Max Up": "mi.tv",
    "Megapix": "Vivo recolha completa",
    "Modo Viagem": "Vivo recolha completa",
+   "MTV": "combinado BR v4",
    "Multishow": "Vivo recolha completa",
+   "Nat Geo Wild": "combinado BR v4",
+   "National Geographic": "combinado BR v4",
+   "NHK World Premium": "combinado BR v4",
+   "Nick Jr": "combinado BR v4",
+   "Nickelodeon": "combinado BR v4",
    "NSports": "Vivo recolha completa",
    "OFF": "Vivo recolha completa",
+   "Playboy": "combinado BR v4",
    "PlayTV": "recolha iptv-org BR",
+   "Polishop": "combinado BR v4",
    "Premiere": "Vivo recolha completa",
    "Premiere 2": "Vivo recolha completa",
    "Premiere 3": "Vivo recolha completa",
@@ -2206,8 +1923,11 @@
    "Premiere 7": "Vivo recolha completa",
    "Premiere 8": "Vivo recolha completa",
    "Premiere Clubes": "recolha iptv-org BR",
+   "RAI Italia": "combinado BR v4",
+   "RBI TV": "combinado BR v4",
    "Record": "Vivo recolha completa",
    "Record News": "Vivo recolha completa",
+   "Rede 21": "combinado BR v4",
    "Rede Brasil": "Vivo recolha completa",
    "Rede Gospel": "recolha iptv-org BR",
    "Rede Vida": "Vivo recolha completa",
@@ -2216,7 +1936,10 @@
    "Sabor & Arte": "Vivo recolha completa",
    "SBT": "Vivo recolha completa",
    "SBT News": "Vivo recolha completa",
+   "Sesc TV": "combinado BR v4",
+   "Sexy Hot": "combinado BR v4",
    "SIC Internacional": "Vivo recolha completa",
+   "Sky News": "combinado BR v4",
    "Sony": "Vivo recolha completa",
    "Sony Movies": "Vivo recolha completa",
    "Space": "Vivo recolha completa",
@@ -2224,7 +1947,11 @@
    "SporTV 2": "Vivo recolha completa",
    "SporTV 3": "Vivo recolha completa",
    "SportyNet": "Vivo recolha completa",
+   "Star Channel": "combinado BR v4",
+   "Star Life": "combinado BR v4",
    "Studio Universal": "Vivo recolha completa",
+   "Sundance TV": "combinado BR v4",
+   "Syfy": "combinado BR v4",
    "TBS": "epgshare BR2",
    "TCM": "Vivo recolha completa",
    "Telecine Action": "Vivo recolha completa",
@@ -2240,8 +1967,12 @@
    "TNT Séries": "Vivo recolha completa",
    "Tooncast": "Vivo recolha completa",
    "Trace Brasil": "Vivo recolha completa",
+   "TruTV": "combinado BR v4",
    "TV Aparecida": "Vivo recolha completa",
    "TV Brasil": "Vivo recolha completa",
+   "TV Cabo Branco": "combinado BR v4",
+   "TV Câmara": "combinado BR v4",
+   "TV Centro América": "combinado BR v4",
    "TV Cultura": "recolha iptv-org BR",
    "TV Escola": "recolha iptv-org BR",
    "TV Evangelizar": "Vivo recolha completa",
@@ -2249,8 +1980,10 @@
    "TV Justiça": "recolha iptv-org BR",
    "TV Pai Eterno": "recolha iptv-org BR",
    "TV Rá Tim Bum": "Vivo recolha completa",
+   "TV Roraima": "combinado BR v4",
    "TV Senado": "recolha iptv-org BR",
    "TV5Monde": "Vivo recolha completa",
+   "Univesp TV": "combinado BR v4",
    "USA": "Vivo recolha completa",
    "Warner": "Vivo recolha completa",
    "Woohoo": "Vivo recolha completa",
@@ -2259,17 +1992,17 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "09:55",
-    "titulo": "Clientes em Guerra : Viajante Mal Educado"
+    "hora": "10:43",
+    "titulo": "Quem Dá Mais? : Peças e Pizzas"
    },
    {
     "canal": "AMC Séries",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Making the Movies"
    },
    {
     "canal": "AMC",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Making the Movies"
    }
   ]

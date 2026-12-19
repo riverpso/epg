@@ -5,91 +5,156 @@
   "dias": 8
  },
  "canais_grelha": 143,
- "canais_com_programas": 2,
- "programas": 440,
- "com_resumo": 440,
- "com_categoria": 440,
- "com_creditos": 0,
+ "canais_com_programas": 131,
+ "programas": 14037,
+ "com_resumo": 13829,
+ "com_categoria": 11632,
+ "com_creditos": 3745,
  "guias_frescas_usadas": [
   "guide-op-sky-it.xml"
  ],
  "fonte_por_canal": {
+  "ClassCNBC.it@SD": "pool",
+  "CNNInternational.us@MENA": "pool",
+  "ComedyCentral.it@SD": "pool",
+  "LA7d.it@HD": "pool",
+  "Nickelodeon.it@SD": "pool",
+  "BloombergTV.us@Europe": "pool",
+  "SkyNews.uk@SD": "pool",
+  "FoxNewsChannel.us@SD": "pool",
+  "DeAKids.it@SD": "pool",
+  "NickJr.it@SD": "pool",
+  "DeejayTV.it@SD": "pool",
+  "Boomerang.it@SD": "pool",
+  "CacciaePesca.it@SD": "pool",
+  "EuronewsEnglish.fr@SD": "pool",
+  "RaiSport.it@SD": "pool",
+  "RaiNews24.it@SD": "pool",
+  "Rai3.it@HD": "pool",
+  "Rai2.it@HD": "pool",
+  "Rai1.it@HD": "pool",
+  "AlJazeera.qa@EnglishHD": "pool",
+  "France24.fr@FrenchHD": "pool",
+  "SuperTennis.it@HD": "pool",
+  "PescaeCaccia.it@SD": "pool",
+  "Super.it@SD": "pool",
+  "Rai5.it@SD": "pool",
+  "RaiMovie.it@SD": "pool",
+  "RaiYoyo.it@SD": "pool",
+  "HorseTV.it@SD": "pool",
+  "Rai4.it@SD": "pool",
+  "RaiPremium.it@SD": "pool",
+  "LA7d.it@SD": "pool",
+  "Boing.it@SD": "pool",
+  "RaiGulp.it@SD": "pool",
+  "RaiStoria.it@SD": "pool",
+  "FoxBusinessNetwork.us@SD": "pool",
+  "SanMarinoRTV.sm@SD": "pool",
+  "NHKWorldJapan.jp@SD": "pool",
+  "RTL1025TV.it@HD": "pool",
+  "DeAJunior.it@SD": "pool",
+  "ACISportTV.it@SD": "pool",
   "TV2000.it@HD": "recolha-fresca",
-  "SkySportBasket.it@SD": "recolha-fresca"
+  "SkyArte.it@HD": "pool",
+  "France24.fr@EnglishHD": "pool",
+  "Cartoonito.it@SD": "pool",
+  "Cielo.it@SD": "pool",
+  "TV8.it@HD": "pool",
+  "RadioNorbaTV.it@SD": "pool",
+  "EQUtv.it@SD": "pool",
+  "SkyCrime.it@HD": "pool",
+  "SkySport259.it@SD": "pool",
+  "TRMh24.it@SD": "pool",
+  "SkyCinemaDue.it@SD": "pool",
+  "SkyCinemaUno.it@Plus24": "pool",
+  "SkyCinemaComedy.it@SD": "pool",
+  "SkyCinemaFamily.it@SD": "pool",
+  "SkyCinemaUno.it@SD": "pool",
+  "SkySport258.it@SD": "pool",
+  "SkyCinemaCollection.it@SD": "pool",
+  "SkyCinemaAction.it@SD": "pool",
+  "SkyCinemaRomance.it@SD": "pool",
+  "SkySportArena.it@SD": "pool",
+  "SkySport24.it@SD": "pool",
+  "SkyAtlantic.it@SD": "pool",
+  "SkySportF1.it@SD": "pool",
+  "GamberoRossoChannel.it@HD": "pool",
+  "History.it@HD": "pool",
+  "SkySportMotoGP.it@SD": "pool",
+  "SkySportMax.it@SD": "pool",
+  "SkySportCalcio.it@SD": "pool",
+  "SkyUno.it@SD": "pool",
+  "SkySportBasket.it@SD": "recolha-fresca",
+  "SkyTG24.it@SD": "pool",
+  "MTV.it@HD": "pool",
+  "MilanTV.it@SD": "pool",
+  "CartoonNetwork.it@HD": "pool",
+  "RadioItaliaTV.it@HD": "pool",
+  "InterTV.it@SD": "pool",
+  "SkySport4K.it@UHD": "pool",
+  "RadioItaliaTrendTV.it@SD": "pool",
+  "SkySportGolf.it@SD": "pool",
+  "Canale5.it@HD": "pool",
+  "Italia1.it@HD": "pool",
+  "20.it@HD": "pool",
+  "Rete4.it@HD": "pool",
+  "MediasetExtra.it@HD": "pool",
+  "La5.it@HD": "pool",
+  "Iris.it@HD": "pool",
+  "TopCrime.it@HD": "pool",
+  "Italia2.it@HD": "pool",
+  "Focus.it@HD": "pool",
+  "TGCom24.it@HD": "pool",
+  "SkyCinemaSuspense.it@SD": "pool",
+  "SkyCinemaDrama.it@SD": "pool",
+  "Radiofreccia.it@HD": "pool",
+  "CNBCEurope.uk@SD": "pool",
+  "Cine34.it@HD": "pool",
+  "SkySportTennis.it@SD": "pool",
+  "SkyDocumentaries.it@SD": "pool",
+  "SkyDocumentaries.it@Plus1": "pool",
+  "SkyNature.it@SD": "pool",
+  "SkySerie.it@SD": "pool",
+  "SkyInvestigation.it@SD": "pool",
+  "Twentyseven.it@HD": "pool",
+  "VirginRadioTV.it@SD": "pool",
+  "SkySport257.it@SD": "pool",
+  "ZonaDAZN2.it@SD": "pool",
+  "ZonaDAZN.it@SD": "pool",
+  "Classica.it@HD": "pool",
+  "SkySport254.it@SD": "pool",
+  "SkySport255.it@SD": "pool",
+  "SkySport256.it@SD": "pool",
+  "SkySport253.it@SD": "pool",
+  "SkySport252.it@SD": "pool",
+  "SkySport251.it@SD": "pool",
+  "Value24TV.it@SD": "pool",
+  "ZonaDAZN3.it@SD": "pool",
+  "ZonaDAZN4.it@SD": "pool",
+  "SkyAdventure.it@SD": "pool",
+  "SkySportMix.it@SD": "pool",
+  "SkySportLegend.it@SD": "pool",
+  "SkyVoices.it@SD": "pool",
+  "Nove.it@HD": "pool",
+  "RealTime.it@HD": "pool",
+  "La7Cinema.it@HD": "pool",
+  "Giallo.it@SD": "pool",
+  "DMAX.it@HD": "pool",
+  "DiscoveryTurbo.it@SD": "pool",
+  "FoodNetwork.it@HD": "pool",
+  "HGTV.it@HD": "pool",
+  "SkySportUno.it@SD": "pool",
+  "DiscoveryChannel.it@SD": "pool"
  },
  "fontes_contadas": {
+  "pool": 129,
   "recolha-fresca": 2
  },
  "canais_fora": [
   {
-   "canal": "Class CNBC",
-   "id": "ClassCNBC.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CNN Intl.",
-   "id": "CNNInternational.us@MENA",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Comedy Central",
-   "id": "ComedyCentral.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "LA7 HD",
-   "id": "LA7d.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Nickelodeon",
-   "id": "Nickelodeon.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Sky Meteo24",
    "id": "SkyMeteo24.it@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Bloomberg",
-   "id": "BloombergTV.us@Europe",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky News",
-   "id": "SkyNews.uk@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Fox News",
-   "id": "FoxNewsChannel.us@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "DeAKids",
-   "id": "DeAKids.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Nick Jr",
-   "id": "NickJr.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Deejay TV",
-   "id": "DeejayTV.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Boomerang",
-   "id": "Boomerang.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CACCIA e Pesca",
-   "id": "CacciaePesca.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "MTV Music",
@@ -97,419 +162,14 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "Euronews",
-   "id": "EuronewsEnglish.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "RAI Sport",
-   "id": "RaiSport.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai News 24",
-   "id": "RaiNews24.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai 3 HD",
-   "id": "Rai3.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai 2 HD",
-   "id": "Rai2.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai 1 HD",
-   "id": "Rai1.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Al Jazeera Intl. HD",
-   "id": "AlJazeera.qa@EnglishHD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "France 24 Francais HD",
-   "id": "France24.fr@FrenchHD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "SuperTennis HD",
-   "id": "SuperTennis.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Caccia e PESCA",
-   "id": "PescaeCaccia.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Super!",
-   "id": "Super.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "TG24PrimoPiano",
    "id": "SkyTG24PrimoPiano.it@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "Rai 5",
-   "id": "Rai5.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai Movie",
-   "id": "RaiMovie.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai Yoyo",
-   "id": "RaiYoyo.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Horse TV HD",
-   "id": "HorseTV.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai 4",
-   "id": "Rai4.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai Premium",
-   "id": "RaiPremium.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "LA7D",
-   "id": "LA7d.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Boing",
-   "id": "Boing.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai Gulp",
-   "id": "RaiGulp.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai Storia",
-   "id": "RaiStoria.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Fox Business",
-   "id": "FoxBusinessNetwork.us@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "San Marino RTV",
-   "id": "SanMarinoRTV.sm@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NHK World TV HD",
-   "id": "NHKWorldJapan.jp@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "RTL 102.5 HD",
-   "id": "RTL1025TV.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "DeAJunior",
-   "id": "DeAJunior.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ACI Sport TV",
-   "id": "ACISportTV.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Arte",
-   "id": "SkyArte.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "France 24 English HD",
-   "id": "France24.fr@EnglishHD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CARTOONITO DTT",
-   "id": "Cartoonito.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "cielo",
-   "id": "Cielo.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TV8 HD",
-   "id": "TV8.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "RADIONORBA TV",
-   "id": "RadioNorbaTV.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "EQUtv",
-   "id": "EQUtv.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Crime",
-   "id": "SkyCrime.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Sky Arte",
    "id": "SkyArte.it@HD",
    "razao": "xmltv_id duplicado na grelha (mesmo canal listado duas vezes)"
-  },
-  {
-   "canal": "Sky Sport",
-   "id": "SkySport259.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TRM h24",
-   "id": "TRMh24.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Cinema Due",
-   "id": "SkyCinemaDue.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Cinema Uno +24",
-   "id": "SkyCinemaUno.it@Plus24",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Cinema Comedy",
-   "id": "SkyCinemaComedy.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Cinema Family",
-   "id": "SkyCinemaFamily.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Cinema Uno",
-   "id": "SkyCinemaUno.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport",
-   "id": "SkySport258.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Cinema Collection",
-   "id": "SkyCinemaCollection.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Cinema Action",
-   "id": "SkyCinemaAction.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Cinema Romance",
-   "id": "SkyCinemaRomance.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport Arena",
-   "id": "SkySportArena.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport24",
-   "id": "SkySport24.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Atlantic",
-   "id": "SkyAtlantic.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport F1",
-   "id": "SkySportF1.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Gambero Rosso HD",
-   "id": "GamberoRossoChannel.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "History",
-   "id": "History.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport MotoGP",
-   "id": "SkySportMotoGP.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport Max",
-   "id": "SkySportMax.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport Calcio",
-   "id": "SkySportCalcio.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Uno",
-   "id": "SkyUno.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky TG24",
-   "id": "SkyTG24.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "MTV HD",
-   "id": "MTV.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Milan TV",
-   "id": "MilanTV.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Cartoon Network",
-   "id": "CartoonNetwork.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Radio Italia TV HD",
-   "id": "RadioItaliaTV.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Inter TV",
-   "id": "InterTV.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport 4K",
-   "id": "SkySport4K.it@UHD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Radio Italia Trend Tv HD",
-   "id": "RadioItaliaTrendTV.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport Golf",
-   "id": "SkySportGolf.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Canale 5 HD",
-   "id": "Canale5.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Italia 1 HD",
-   "id": "Italia1.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "20Mediaset HD",
-   "id": "20.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rete 4 HD",
-   "id": "Rete4.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Mediaset Extra HD",
-   "id": "MediasetExtra.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "La 5 HD",
-   "id": "La5.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Iris HD",
-   "id": "Iris.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TOPcrime HD",
-   "id": "TopCrime.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Mediaset Italia2 HD",
-   "id": "Italia2.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Focus HD",
-   "id": "Focus.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TgCom24 HD",
-   "id": "TGCom24.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Cinema Suspense",
-   "id": "SkyCinemaSuspense.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Cinema Drama",
-   "id": "SkyCinemaDrama.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "RADIOFRECCIA HD",
-   "id": "Radiofreccia.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CNBC HD",
-   "id": "CNBCEurope.uk@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Cine34 HD",
-   "id": "Cine34.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Radio Monte Carlo",
@@ -532,29 +192,9 @@
    "razao": "xmltv_id duplicado na grelha (mesmo canal listado duas vezes)"
   },
   {
-   "canal": "Sky Sport Tennis",
-   "id": "SkySportTennis.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Documentaries",
-   "id": "SkyDocumentaries.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Documentaries +1 HD",
-   "id": "SkyDocumentaries.it@Plus1",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Sky Documentaries",
    "id": "SkyDocumentaries.it@SD",
    "razao": "xmltv_id duplicado na grelha (mesmo canal listado duas vezes)"
-  },
-  {
-   "canal": "Sky Nature",
-   "id": "SkyNature.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Sky Documentaries +1 HD",
@@ -562,179 +202,85 @@
    "razao": "xmltv_id duplicado na grelha (mesmo canal listado duas vezes)"
   },
   {
-   "canal": "Sky Serie",
-   "id": "SkySerie.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Sky Nature",
    "id": "SkyNature.it@SD",
    "razao": "xmltv_id duplicado na grelha (mesmo canal listado duas vezes)"
   },
   {
-   "canal": "Sky Investigation",
-   "id": "SkyInvestigation.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "27Twentyseven HD",
-   "id": "Twentyseven.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Virgin Radio",
-   "id": "VirginRadioTV.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport",
-   "id": "SkySport257.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "DAZN 2",
-   "id": "ZonaDAZN2.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "DAZN 1",
-   "id": "ZonaDAZN.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Classica",
-   "id": "Classica.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport",
-   "id": "SkySport254.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport",
-   "id": "SkySport255.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport",
-   "id": "SkySport256.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport",
-   "id": "SkySport253.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport",
-   "id": "SkySport252.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport",
-   "id": "SkySport251.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "VALUE 24 TV",
-   "id": "Value24TV.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "DAZN3",
-   "id": "ZonaDAZN3.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "DAZN4",
-   "id": "ZonaDAZN4.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Adventure",
-   "id": "SkyAdventure.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Sky Adventure",
    "id": "SkyAdventure.it@SD",
    "razao": "xmltv_id duplicado na grelha (mesmo canal listado duas vezes)"
-  },
-  {
-   "canal": "Sky Sport Mix",
-   "id": "SkySportMix.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport Legend",
-   "id": "SkySportLegend.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Voices",
-   "id": "SkyVoices.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NOVE HD",
-   "id": "Nove.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Real Time HD",
-   "id": "RealTime.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "LA7CINEMA",
-   "id": "La7Cinema.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "GIALLO",
-   "id": "Giallo.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "DMAX HD",
-   "id": "DMAX.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Discovery Turbo",
-   "id": "DiscoveryTurbo.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Food Network HD",
-   "id": "FoodNetwork.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "HGTV HD",
-   "id": "HGTV.it@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky Sport Uno",
-   "id": "SkySportUno.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Discovery",
-   "id": "DiscoveryChannel.it@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   }
  ],
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
-  "removidos_invalidos": 13567,
-  "cortados_48h": 0
+  "removidos_invalidos": 0,
+  "cortados_48h": 2
  },
- "nomes_duplicados_resolvidos": [],
+ "nomes_duplicados_resolvidos": [
+  {
+   "id": "CacciaePesca.it@SD",
+   "de": "CACCIA e Pesca",
+   "para": "CACCIA e Pesca CacciaePesca it SD"
+  },
+  {
+   "id": "PescaeCaccia.it@SD",
+   "de": "CACCIA e Pesca",
+   "para": "CACCIA e Pesca PescaeCaccia it SD"
+  },
+  {
+   "id": "SkySport259.it@SD",
+   "de": "Sky Sport",
+   "para": "Sky Sport SkySport259 it SD"
+  },
+  {
+   "id": "SkySport258.it@SD",
+   "de": "Sky Sport",
+   "para": "Sky Sport SkySport258 it SD"
+  },
+  {
+   "id": "SkySport4K.it@UHD",
+   "de": "Sky Sport",
+   "para": "Sky Sport SkySport4K it UHD"
+  },
+  {
+   "id": "SkySport257.it@SD",
+   "de": "Sky Sport",
+   "para": "Sky Sport SkySport257 it SD"
+  },
+  {
+   "id": "SkySport254.it@SD",
+   "de": "Sky Sport",
+   "para": "Sky Sport SkySport254 it SD"
+  },
+  {
+   "id": "SkySport255.it@SD",
+   "de": "Sky Sport",
+   "para": "Sky Sport SkySport255 it SD"
+  },
+  {
+   "id": "SkySport256.it@SD",
+   "de": "Sky Sport",
+   "para": "Sky Sport SkySport256 it SD"
+  },
+  {
+   "id": "SkySport253.it@SD",
+   "de": "Sky Sport",
+   "para": "Sky Sport SkySport253 it SD"
+  },
+  {
+   "id": "SkySport252.it@SD",
+   "de": "Sky Sport",
+   "para": "Sky Sport SkySport252 it SD"
+  },
+  {
+   "id": "SkySport251.it@SD",
+   "de": "Sky Sport",
+   "para": "Sky Sport SkySport251 it SD"
+  }
+ ],
  "recusa_registada": "guidatv.sky.it: recolha recusada; mensagem lida: \"ERR: Failed to establish tunnel to apid.sky.it:443 via http://hatch-egress-proxy:3128/: HTTP/1.1 403 Forbidden\"; por curl directo, \"curl: (56) CONNECT tunnel failed, response 403\". Programas datados dos mesmos canais a partir do pool. Canais +1 sem programas próprios no pool recebem os programas do canal base deslocados +1h, registado por canal.",
  "recusas_da_execucao": []
 }

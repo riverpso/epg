@@ -5,11 +5,11 @@
   "dias": 8
  },
  "canais_grelha": 368,
- "canais_com_programas": 6,
- "programas": 468,
- "com_resumo": 422,
- "com_categoria": 192,
- "com_creditos": 102,
+ "canais_com_programas": 115,
+ "programas": 15649,
+ "com_resumo": 11362,
+ "com_categoria": 14877,
+ "com_creditos": 880,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
   "guide-op-canal-plus-batch-02.xml",
@@ -22,28 +22,127 @@
  ],
  "fonte_por_canal": {
   "AlJazeera.qa@English": "pool+recolha-fresca",
+  "BBCNews.uk@Europe": "pool",
+  "NHKWorldJapan.jp@SD": "pool",
+  "6ter.fr@SD": "pool",
+  "AB1.fr@SD": "pool",
+  "Action.fr@SD": "pool",
+  "Animaux.fr@SD": "pool",
+  "ArirangWorld.kr@SD": "pool",
+  "arte.fr@SD": "pool",
+  "AstrocenterTV.fr@SD": "pool",
+  "Automotolachaine.fr@SD": "pool",
+  "beINSports1.qa@France": "pool",
+  "beINSports2.qa@France": "pool",
+  "beINSports3.qa@France": "pool",
+  "beINSportsMax4.qa@France": "pool",
+  "beINSportsMax5.qa@France": "pool",
+  "beINSportsMax6.qa@France": "pool",
+  "beINSportsMax7.qa@France": "pool",
+  "beINSportsMax8.qa@France": "pool",
+  "beINSportsMax9.qa@France": "pool",
+  "beINSportsMax10.qa@France": "pool",
+  "BET.fr@SD": "pool",
+  "BFMBusiness.fr@SD": "pool",
+  "BFMTV.fr@SD": "pool",
+  "BloombergTV.us@Europe": "pool",
+  "CanalJ.fr@SD": "pool",
+  "CanalPlus.fr@SD": "pool",
+  "CanalPlusDocs.fr@SD": "pool",
+  "CanalPlusFoot.fr@SD": "pool",
+  "CanalPlusGrandEcran.fr@SD": "pool",
+  "CanalPlusKids.fr@SD": "pool",
+  "CanalPlusSport360.fr@SD": "pool",
+  "CanalPlusSport.fr@SD": "pool",
+  "ChassePeche.fr@SD": "pool",
+  "CinePlusPremier.fr@SD": "pool",
+  "CNBCEurope.uk@SD": "pool",
+  "CNews.fr@SD": "pool",
+  "ComedyCentral.fr@SD": "pool",
+  "CStar.fr@SD": "pool",
   "DasErste.de@SD": "pool",
+  "DorcelTV.nl@SD": "pool",
+  "Equidia.fr@SD": "pool",
+  "EuronewsFrench.fr@SD": "pool",
+  "Eurosport1.fr@France": "pool",
+  "Eurosport2.fr@France": "pool",
   "Eurosport360HD7.fr@SD": "recolha-fresca",
   "Eurosport360HD8.fr@SD": "recolha-fresca",
+  "France2.fr@SD": "pool+recolha-fresca",
+  "France3.fr@Alpes": "pool",
+  "France3.fr@Alsace": "pool",
+  "France3.fr@Aquitaine": "pool",
+  "France3.fr@Auvergne": "pool",
+  "France3.fr@BasseNormandie": "pool",
+  "France3.fr@Bourgogne": "pool",
+  "France3.fr@Bretagne": "pool",
+  "France3.fr@CentreValdeLoire": "pool",
+  "France3.fr@ChampagneArdenne": "pool",
+  "France3.fr@CorseViaStella": "pool",
+  "France3.fr@CotedAzur": "pool",
+  "France3.fr@FrancheComte": "pool",
+  "France3.fr@HauteNormandie": "pool",
+  "France3.fr@LanguedocRoussillon": "pool",
+  "France3.fr@Limousin": "pool",
+  "France3.fr@Lorraine": "pool",
+  "France3.fr@MidiPyrenees": "pool",
+  "France3.fr@NordPasdeCalais": "pool",
+  "France3.fr@NouvelleAquitaine": "pool",
+  "France3.fr@ParisIledeFrance": "pool",
+  "France3.fr@PaysdelaLoire": "pool",
+  "France3.fr@Picardie": "pool",
+  "France3.fr@PoitouCharentes": "pool",
+  "France3.fr@ProvenceAlpes": "pool",
+  "France3.fr@RhoneAlpes": "pool",
+  "France3.fr@SD": "pool",
+  "France4.fr@SD": "pool",
+  "France5.fr@SD": "pool",
+  "France24.fr@English": "pool",
+  "France24.fr@French": "pool",
+  "Franceinfo.fr@SD": "pool",
+  "Gulli.fr@SD": "pool",
+  "i24NEWSFrench.il@SD": "pool",
+  "LEquipe.fr@SD": "pool",
+  "M6.fr@HD": "pool",
+  "Mangas.fr@SD": "pool",
+  "Melody.fr@SD": "pool",
+  "Mezzo.fr@SD": "pool",
+  "MezzoLive.fr@SD": "pool",
+  "MGGTV.fr@SD": "pool",
+  "MTV.fr@SD": "pool",
+  "Nickelodeon.fr@SD": "pool",
+  "NickelodeonJunior.fr@SD": "pool",
+  "NickelodeonTeen.fr@SD": "pool",
+  "NovelasTV.fr@SD": "pool",
+  "NRJHits.fr@SD": "pool",
+  "ParamountChannel.fr@SD": "pool",
+  "ParisPremiere.fr@SD": "pool",
   "RFMTV.fr@SD": "pool+recolha-fresca",
-  "RMCDecouverte.fr@SD": "pool+recolha-fresca"
+  "RMCDecouverte.fr@SD": "pool+recolha-fresca",
+  "RMCSport1.fr@SD": "pool",
+  "RMCStory.fr@SD": "pool",
+  "RTL9.lu@SD": "pool",
+  "SerieClub.fr@SD": "pool",
+  "Teva.fr@SD": "pool",
+  "TF1.fr@SD": "pool",
+  "TF1SeriesFilms.fr@SD": "pool",
+  "TFX.fr@SD": "pool",
+  "TiJi.fr@SD": "pool",
+  "TMC.fr@SD": "pool",
+  "ToutelHistoire.fr@SD": "pool",
+  "TraceLatina.fr@SD": "pool",
+  "TraceUrban.fr@SD": "pool",
+  "TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD": "pool",
+  "TVBreizh.fr@SD": "pool",
+  "UshuaiaTV.fr@SD": "pool",
+  "W9.fr@SD": "pool"
  },
  "fontes_contadas": {
-  "pool+recolha-fresca": 3,
-  "pool": 1,
+  "pool+recolha-fresca": 4,
+  "pool": 109,
   "recolha-fresca": 2
  },
  "canais_fora": [
-  {
-   "canal": "BBC NEWS",
-   "id": "BBCNews.uk@Europe",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NHK WORLD-JAPAN",
-   "id": "NHKWorldJapan.jp@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
   {
    "canal": "CNN",
    "id": "",
@@ -1035,116 +1134,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "6TER",
-   "id": "6ter.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "AB1",
-   "id": "AB1.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ACTION",
-   "id": "Action.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ANIMAUX",
-   "id": "Animaux.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ARIRANG TV",
-   "id": "ArirangWorld.kr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ARTE",
-   "id": "arte.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ASTROCENTER TV",
-   "id": "AstrocenterTV.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "AUTOMOTO LA CHAINE",
-   "id": "Automotolachaine.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BEIN SPORTS 1",
-   "id": "beINSports1.qa@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BEIN SPORTS 2",
-   "id": "beINSports2.qa@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BEIN SPORTS 3",
-   "id": "beINSports3.qa@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BEIN SPORTS MAX 4",
-   "id": "beINSportsMax4.qa@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BEIN SPORTS MAX 5",
-   "id": "beINSportsMax5.qa@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BEIN SPORTS MAX 6",
-   "id": "beINSportsMax6.qa@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BEIN SPORTS MAX 7",
-   "id": "beINSportsMax7.qa@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BEIN SPORTS MAX 8",
-   "id": "beINSportsMax8.qa@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BEIN SPORTS MAX 9",
-   "id": "beINSportsMax9.qa@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BEIN SPORTS MAX 10",
-   "id": "beINSportsMax10.qa@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BET",
-   "id": "BET.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BFM BUSINESS",
-   "id": "BFMBusiness.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BFM TV",
-   "id": "BFMTV.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BLOOMBERG TV",
-   "id": "BloombergTV.us@Europe",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "BLUE ZOOM",
    "id": "BlueZoomD.ch@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1155,36 +1144,6 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "CANAL J",
-   "id": "CanalJ.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CANAL+",
-   "id": "CanalPlus.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CANAL+DOCS",
-   "id": "CanalPlusDocs.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CANAL+FOOT",
-   "id": "CanalPlusFoot.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CANAL+GRAND ECRAN",
-   "id": "CanalPlusGrandEcran.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CANAL+KIDS",
-   "id": "CanalPlusKids.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "CANAL+PREMIER LEAGUE",
    "id": "CanalPlusPremierLeague.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1193,21 +1152,6 @@
    "canal": "CANAL+SERIES",
    "id": "CanalPlusSeries.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CANAL+SPORT360",
-   "id": "CanalPlusSport360.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CANAL+SPORT",
-   "id": "CanalPlusSport.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CHASSE ET PECHE",
-   "id": "ChassePeche.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "CINE+ CLASSIC",
@@ -1230,34 +1174,9 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "OCS",
-   "id": "CinePlusPremier.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CNBC",
-   "id": "CNBCEurope.uk@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CNEWS",
-   "id": "CNews.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "COMEDIE+",
    "id": "ComediePlus.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "COMEDY CENTRAL",
-   "id": "ComedyCentral.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CSTAR",
-   "id": "CStar.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "EUROPE 2 POP TV",
@@ -1265,34 +1184,9 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "DORCEL TV",
-   "id": "DorcelTV.nl@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "DORCEL XXX",
    "id": "DorcelXXX.nl@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "EQUIDIA",
-   "id": "Equidia.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "EURONEWS",
-   "id": "EuronewsFrench.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "EUROSPORT 1",
-   "id": "Eurosport1.fr@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "EUROSPORT 2",
-   "id": "Eurosport2.fr@France",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "EUROSPORT 360 1",
@@ -1325,166 +1219,6 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "FRANCE 2",
-   "id": "France2.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 ALPES",
-   "id": "France3.fr@Alpes",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 ALSACE",
-   "id": "France3.fr@Alsace",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 AQUITAINE",
-   "id": "France3.fr@Aquitaine",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 AUVERGNE",
-   "id": "France3.fr@Auvergne",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 NORMANDIE B",
-   "id": "France3.fr@BasseNormandie",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 BOURGOGNE",
-   "id": "France3.fr@Bourgogne",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 BRETAGNE",
-   "id": "France3.fr@Bretagne",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 CENTRE",
-   "id": "France3.fr@CentreValdeLoire",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 CHAMP ARDENNE",
-   "id": "France3.fr@ChampagneArdenne",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 CORSEVIASTELLA",
-   "id": "France3.fr@CorseViaStella",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 COTE D'AZUR",
-   "id": "France3.fr@CotedAzur",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 FRANCHE COMTE",
-   "id": "France3.fr@FrancheComte",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 NORMANDIE H",
-   "id": "France3.fr@HauteNormandie",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 LANGUEDOCROUS",
-   "id": "France3.fr@LanguedocRoussillon",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 LIMOUSIN",
-   "id": "France3.fr@Limousin",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 LORRAINE",
-   "id": "France3.fr@Lorraine",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 MIDI PYRENEES",
-   "id": "France3.fr@MidiPyrenees",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 NORD",
-   "id": "France3.fr@NordPasdeCalais",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 NOA",
-   "id": "France3.fr@NouvelleAquitaine",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 PARIS IDF",
-   "id": "France3.fr@ParisIledeFrance",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 PAYS DE LA LOIRE",
-   "id": "France3.fr@PaysdelaLoire",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 PICARDIE",
-   "id": "France3.fr@Picardie",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 POITOU CHARENT",
-   "id": "France3.fr@PoitouCharentes",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 PROVENCE ALPES",
-   "id": "France3.fr@ProvenceAlpes",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "F3 RHONE ALPES",
-   "id": "France3.fr@RhoneAlpes",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "FRANCE 3",
-   "id": "France3.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "FRANCE 4",
-   "id": "France4.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "FRANCE 5",
-   "id": "France5.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "FRANCE 24 ENG",
-   "id": "France24.fr@English",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "FRANCE 24",
-   "id": "France24.fr@French",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "FRANCEINFO:",
-   "id": "Franceinfo.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "GAME ONE",
    "id": "GameOne.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1495,19 +1229,9 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "GULLI",
-   "id": "Gulli.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "HISTOIRE TV",
    "id": "HistoireTV.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "I24 NEWS",
-   "id": "i24NEWSFrench.il@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "INFOSPORT+",
@@ -1545,29 +1269,14 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "L'EQUIPE",
-   "id": "LEquipe.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "CARAC3",
    "id": "LFMTV.ch@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "M6",
-   "id": "M6.fr@HD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "M6 MUSIC",
    "id": "M6Music.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "MANGAS",
-   "id": "Mangas.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "MAN X",
@@ -1578,31 +1287,6 @@
    "canal": "MCM",
    "id": "MCM.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "MELODY",
-   "id": "Melody.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "MEZZO",
-   "id": "Mezzo.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "MEZZO LIVE",
-   "id": "MezzoLive.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "MGG TV",
-   "id": "MGGTV.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "MTV",
-   "id": "MTV.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "MULTISPORTS 1",
@@ -1635,31 +1319,6 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "NICKELODEON",
-   "id": "Nickelodeon.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NICKELODEON JUNIOR",
-   "id": "NickelodeonJunior.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NICKTOONS",
-   "id": "NickelodeonTeen.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NOVELAS TV",
-   "id": "NovelasTV.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NRJ HITS",
-   "id": "NRJHits.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "OLYMPIA TV",
    "id": "OlympiaTV.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1673,16 +1332,6 @@
    "canal": "ORF 1",
    "id": "ORF1.at@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "PARAMOUNT NETWORK",
-   "id": "ParamountChannel.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "PARIS PREMIERE",
-   "id": "ParisPremiere.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "PINK X",
@@ -1715,19 +1364,9 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "RMC SPORT 1",
-   "id": "RMCSport1.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "RMC SPORT 2",
    "id": "RMCSport2.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "RMC STORY",
-   "id": "RMCStory.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "CARAC1",
@@ -1735,19 +1374,9 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "RTL9",
-   "id": "RTL9.lu@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "SEASONS",
    "id": "Seasons.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "SERIE CLUB",
-   "id": "SerieClub.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "SRF 1",
@@ -1770,74 +1399,9 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "TEVA",
-   "id": "Teva.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TF1",
-   "id": "TF1.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TF1 SERIES FILMS",
-   "id": "TF1SeriesFilms.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TFX",
-   "id": "TFX.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TIJI",
-   "id": "TiJi.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TMC",
-   "id": "TMC.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TOUTE L'HISTOIRE",
-   "id": "ToutelHistoire.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TRACE LATINA",
-   "id": "TraceLatina.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TRACE URBAN",
-   "id": "TraceUrban.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TV5 MONDE",
-   "id": "TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TV BREIZH",
-   "id": "TVBreizh.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "USHUAIA TV",
-   "id": "UshuaiaTV.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "VIXEN",
    "id": "VixenTV.ca@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "W9",
-   "id": "W9.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "XXL",
@@ -1847,10 +1411,10 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 1,
-  "removidos_duplicados": 270,
-  "removidos_invalidos": 10795,
-  "cortados_48h": 0
+  "removidos_sobreposicao": 2,
+  "removidos_duplicados": 238,
+  "removidos_invalidos": 0,
+  "cortados_48h": 1
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "canalplus.com: autenticação intermitente nesta rede; mensagens lidas: \"Request failed with status code 401\", \"timeout of 45000ms exceeded\" e HTTP 403 com corpo \"Unexpected Request\" (Akamai). Máximo 3 tentativas por lote; canais e dias sem recolha levam programas do pool.",
@@ -1942,7 +1506,7 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-09.xml",
-   "estado": "falha-zero-sem-anterior",
+   "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
   {

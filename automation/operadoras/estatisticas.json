@@ -25,36 +25,17 @@
  },
  "digi": {
   "grelha": 89,
-  "canais": 81,
-  "programas": 22737,
+  "canais": 88,
+  "programas": 23604,
   "sobreposicoes": 0,
   "em_falta": [
    {
-    "nome": "RTP1"
-   },
-   {
-    "nome": "RTP2"
-   },
-   {
     "nome": "France 24 (Espanhol)"
-   },
-   {
-    "nome": "FilmBox+ Festival"
-   },
-   {
-    "nome": "Kanuca TV"
-   },
-   {
-    "nome": "Jazz Premium"
-   },
-   {
-    "nome": "Bom Som TV"
-   },
-   {
-    "nome": "360 TuneBox"
    }
   ],
   "fontes": {
+   "RTP1": "EPG v3",
+   "RTP2": "EPG v3",
    "SIC": "Vodafone directa",
    "TVI": "Vodafone directa",
    "RTP África": "Vodafone directa",
@@ -95,6 +76,7 @@
    "STAR Life": "Vodafone directa",
    "STAR Crime": "Vodafone directa",
    "Dizi": "Vodafone directa",
+   "FilmBox+ Festival": "EPG v3",
    "Disney Channel": "Vodafone directa",
    "Disney Junior": "Vodafone directa",
    "Baby TV": "Vodafone directa",
@@ -103,6 +85,7 @@
    "Panda": "Vodafone directa",
    "Panda Kids": "Vodafone directa",
    "SIC K": "Vodafone directa",
+   "Kanuca TV": "EPG v3",
    "Globo": "Vodafone directa",
    "V+": "Vodafone directa",
    "SIC Mulher": "Vodafone directa",
@@ -134,8 +117,11 @@
    "My Zen TV": "Vodafone directa",
    "Mezzo": "Vodafone directa",
    "Stingray iConcerts": "NOS directa",
+   "Jazz Premium": "EPG v3",
+   "Bom Som TV": "EPG v3",
    "UTV": "epgshare RO1",
-   "Music Channel": "epgshare RO1"
+   "Music Channel": "epgshare RO1",
+   "360 TuneBox": "EPG v3"
   },
   "exemplos": [
    {
@@ -144,14 +130,14 @@
     "titulo": "Nigella: Cozinhar Com Paixão, Especial de Natal"
    },
    {
+    "canal": "360 TuneBox",
+    "hora": "12:00",
+    "titulo": "Ultra Mix"
+   },
+   {
     "canal": "A Bola TV",
     "hora": "09:40",
     "titulo": "Magazine FMP"
-   },
-   {
-    "canal": "AMC Break",
-    "hora": "12:19",
-    "titulo": "Guerra de Vizinhos"
    }
   ]
  },

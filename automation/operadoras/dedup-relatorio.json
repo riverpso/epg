@@ -4,11 +4,13 @@
    {
     "hash": "6c03705c36182527d26e9440c289f22594318f02a34f850416dd0d739b32ee1a",
     "ficheiros": [
+     "1+1.International.nos.pt.png",
      "1+1.International.pt.png",
      "1.1.International.pt.png"
     ],
     "bases": [
      "1+1international",
+     "1+1internationalnos",
      "11international"
     ],
     "distintos": true
@@ -16,16 +18,126 @@
    {
     "hash": "bb072900a1ec46f17ede3b9040b923df03c76e64c7ef956792a4ff0572bd352b",
     "ficheiros": [
+     "Canal.NOS.HD.nos.pt.png",
      "Canal.NOS.HD.pt.png",
      "CanalNos.pt.png"
     ],
     "bases": [
-     "canalnos"
-    ]
+     "canalnos",
+     "canalnosnos"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "9b1cace67416aacd30ac3e5960661123e6a8cef2ff8bdb47549ea0f29b28e71f",
+    "ficheiros": [
+     "DAZN.1.nos.pt.png",
+     "DAZN.1.pt.png"
+    ],
+    "bases": [
+     "dazn1",
+     "dazn1nos"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "aaeb9b0a205cbe7027b6ebe54d83081f910f708d4030cf2da6d72d6f79f2d0f4",
+    "ficheiros": [
+     "DAZN.2.nos.pt.png",
+     "DAZN.2.pt.png"
+    ],
+    "bases": [
+     "dazn2",
+     "dazn2nos"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "f5419afa8cef11ad4d105cd0e49eb89d99b4add3adfd71885278582106469ecd",
+    "ficheiros": [
+     "DAZN.3.nos.pt.png",
+     "DAZN.3.pt.png"
+    ],
+    "bases": [
+     "dazn",
+     "daznnos"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "6d2a94cb44d86e5a7cfb3186a0d7d55c51d077cde6e47aa002f29b9f36022b74",
+    "ficheiros": [
+     "DAZN.4.nos.pt.png",
+     "DAZN.4.pt.png"
+    ],
+    "bases": [
+     "dazn4",
+     "dazn4nos"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "0e65a1f7a6b3fdb29dd5df03ab223b72be9e4f058cb88a558d535b58b70291eb",
+    "ficheiros": [
+     "DAZN.5.nos.pt.png",
+     "DAZN.5.pt.png"
+    ],
+    "bases": [
+     "dazn5",
+     "dazn5nos"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "4e3a307f51f087adfbb9c6322b584e6e3a3331bc52d00223c0296ce9b446bcef",
+    "ficheiros": [
+     "OTV.nos.pt.png",
+     "OTV.pt.png"
+    ],
+    "bases": [
+     "otv",
+     "otvnos"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "825f8589af56216dcd5de7beaf5bf12dc8234a87f970ec7ab1b9e88a93ccedf7",
+    "ficheiros": [
+     "TV.Brasil.Internacional.nos.pt.png",
+     "TV.Brasil.Internacional.pt.png"
+    ],
+    "bases": [
+     "tvbrasilinternacional",
+     "tvbrasilinternacionalnos"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "2784707ee818ec9c13d7958491d1489fd0446aff7890f27681ea41a3d5feb401",
+    "ficheiros": [
+     "TV5.Monde.digi.pt.png",
+     "TV5.Monde.pt.png"
+    ],
+    "bases": [
+     "tv5monde",
+     "tv5mondedigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "99154ef45164f0283cb8c775bba8b108dd5aac02203a063468c8ae4894cf7bc2",
+    "ficheiros": [
+     "Zee.TV.nos.pt.png",
+     "Zee.TV.pt.png"
+    ],
+    "bases": [
+     "zeetv",
+     "zeetvnos"
+    ],
+    "distintos": true
    }
   ],
   "partilhas": {
-   "Canal.NOS.HD.pt": "CanalNos.pt",
    "ARTE.Deutsch.pt": "arte.pt"
   },
   "distintos_resolvidos": [
@@ -39,6 +151,30 @@
  "digi": {
   "grupos": [
    {
+    "hash": "35cfd0aa17e28c2fe7233fb941207283e37e3781c75011b46cf6f3de78b67a28",
+    "ficheiros": [
+     "24Kitchen.HD.digi.pt.png",
+     "24Kitchen.HD.pt.png"
+    ],
+    "bases": [
+     "24kitchen",
+     "24kitchendigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "a78131b8f776d591dee285c4fd9471f536614ea3c6e778f97ee693faba700cf0",
+    "ficheiros": [
+     "360.TuneBox.digi.pt.png",
+     "360.TuneBox.pt.png"
+    ],
+    "bases": [
+     "360tunebox",
+     "360tuneboxdigi"
+    ],
+    "distintos": true
+   },
+   {
     "hash": "5627bcbc2788e18006c2477eb94b0f5e71ab1062ddeab279bfde2c5bcdc655d4",
     "ficheiros": [
      "A.Bola.TV.HD.pt.png",
@@ -47,6 +183,102 @@
     "bases": [
      "abolatv"
     ]
+   },
+   {
+    "hash": "db8acb782b158cced8aa50bc3bb6b09ea97a7fdc12d72e9e1a4cc3efdd1df2a8",
+    "ficheiros": [
+     "AMC.Break.HD.digi.pt.png",
+     "AMC.Break.HD.pt.png"
+    ],
+    "bases": [
+     "amcbreak",
+     "amcbreakdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "181ec360a7a9c2ac044bce6a83633c3fe3748575626b4de9172ed608e8a9ceef",
+    "ficheiros": [
+     "AMC.Crime.HD.digi.pt.png",
+     "AMC.Crime.HD.pt.png"
+    ],
+    "bases": [
+     "amccrime",
+     "amccrimedigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "45d107f75f3e35bbbd6d5799d29319ffe2089990b477225b6b19026c38fa35ec",
+    "ficheiros": [
+     "AMC.HD.digi.pt.png",
+     "AMC.HD.pt.png"
+    ],
+    "bases": [
+     "amc",
+     "amcdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "6bb466271b23f37d913296ad3fd66f725f82f6426d6cb7fb25e3c1124a63d2ff",
+    "ficheiros": [
+     "ARTV.digi.pt.png",
+     "ARTV.pt.png"
+    ],
+    "bases": [
+     "artv",
+     "artvdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "4cfd9da07a9ec7ae91b371113fd363e28afeec533f5108e601eeaba9af8fc3b8",
+    "ficheiros": [
+     "AXN.HD.digi.pt.png",
+     "AXN.HD.pt.png"
+    ],
+    "bases": [
+     "axn",
+     "axndigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "aad3a4213621db54d356da315bedbb348c9a201da16e8e5cff267ef875784c0e",
+    "ficheiros": [
+     "AXN.Movies.HD.digi.pt.png",
+     "AXN.Movies.HD.pt.png"
+    ],
+    "bases": [
+     "axnmovies",
+     "axnmoviesdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "4027dfe198d1c71862f0b205c12c4e15b18687dc6a93484f6ff566492d8f8083",
+    "ficheiros": [
+     "AXN.White.HD.digi.pt.png",
+     "AXN.White.HD.pt.png"
+    ],
+    "bases": [
+     "axnwhite",
+     "axnwhitedigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "2825fc90cb5a6ce20d90849b2eb49a7b3a600f796c631fe6ae8c12270fc523b7",
+    "ficheiros": [
+     "BBC.News.digi.pt.png",
+     "BBC.News.pt.png"
+    ],
+    "bases": [
+     "bbcnews",
+     "bbcnewsdigi"
+    ],
+    "distintos": true
    },
    {
     "hash": "f887c524b2dd8a16df891a4e6f6da668024a335c1fecc7db3ded1bd6a85c735d",
@@ -59,6 +291,330 @@
     ]
    },
    {
+    "hash": "5795bf5ecd9c355acd08f0af0b44c911bb7b5cbbeaff5e5269501ecd8bc8ef67",
+    "ficheiros": [
+     "CMTV.HD.digi.pt.png",
+     "CMTV.HD.pt.png"
+    ],
+    "bases": [
+     "cmtv",
+     "cmtvdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "a087c6a7341da46ed075ee32d2f638dee9998a1104a4f8de63b1434da42e56ba",
+    "ficheiros": [
+     "CNN.International.digi.pt.png",
+     "CNN.International.pt.png"
+    ],
+    "bases": [
+     "cnninternational",
+     "cnninternationaldigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "fc969cf421d93b1ccd0a8af98e8d6e96796c9638bc69b3f26ea3ce07814df615",
+    "ficheiros": [
+     "CNN.Portugal.HD.digi.pt.png",
+     "CNN.Portugal.HD.pt.png"
+    ],
+    "bases": [
+     "cnnportugal",
+     "cnnportugaldigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "bcab5416ff91e920083abd13808be28bbbe262a88eeebfbd879f814f9f808eb5",
+    "ficheiros": [
+     "Canal.180.digi.pt.png",
+     "Canal.180.pt.png"
+    ],
+    "bases": [
+     "canal180",
+     "canal180digi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "8319d9c19ecf899472d3fce9194d954dc3397ee09fe6d2a27122b3374387463a",
+    "ficheiros": [
+     "Canal.Hollywood.HD.digi.pt.png",
+     "Canal.Hollywood.HD.pt.png"
+    ],
+    "bases": [
+     "canalhollywood",
+     "canalhollywooddigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "7bfcc2a26f901c0e750eccd8bda0a34a0eb54940e10b5fe7c6472e6af38eeba1",
+    "ficheiros": [
+     "Canal.Q.digi.pt.png",
+     "Canal.Q.pt.png"
+    ],
+    "bases": [
+     "canalq",
+     "canalqdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "2f63f7135ddfeb4414258add78195015b31b61fa8a47ef13d9dcd2fe21c593b4",
+    "ficheiros": [
+     "Canção.Nova.digi.pt.png",
+     "Canção.Nova.pt.png"
+    ],
+    "bases": [
+     "cançãonova",
+     "cançãonovadigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "b8056357da77c1b28c0139461a5d757c59e46e9b33e68879dca49080978f3e44",
+    "ficheiros": [
+     "Cartoon.Network.HD.digi.pt.png",
+     "Cartoon.Network.HD.pt.png"
+    ],
+    "bases": [
+     "cartoonnetwork",
+     "cartoonnetworkdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "de575a75dddad29ea2577af9dfe8a29a67b604d0cdf59b63536f50227f1a930a",
+    "ficheiros": [
+     "Cartoonito.digi.pt.png",
+     "Cartoonito.pt.png"
+    ],
+    "bases": [
+     "cartoonito",
+     "cartoonitodigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "e7ac234ecabe55103693279f63fccc63497cbedb66833856098cdb3df30b3083",
+    "ficheiros": [
+     "Casa.e.Cozinha.HD.digi.pt.png",
+     "Casa.e.Cozinha.HD.pt.png"
+    ],
+    "bases": [
+     "casaecozinha",
+     "casaecozinhadigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "4757ec28e41f83da402374d7cb76a8613a7cc74d92ff5a70c7694c1652972e35",
+    "ficheiros": [
+     "Cinemundo.digi.pt.png",
+     "Cinemundo.pt.png"
+    ],
+    "bases": [
+     "cinemundo",
+     "cinemundodigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "758ba44ada1797de3b63b10605882ebee77e54e6eb6c86c4830c8333c8372995",
+    "ficheiros": [
+     "DIGI.24.digi.pt.png",
+     "DIGI.24.pt.png"
+    ],
+    "bases": [
+     "digi24",
+     "digi24digi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "5bcdeaea0defa19c5f70da556f65774b93ff46bc7a6aa27387b55683aedf7272",
+    "ficheiros": [
+     "Discovery.Channel.digi.pt.png",
+     "Discovery.Channel.pt.png"
+    ],
+    "bases": [
+     "discoverychannel",
+     "discoverychanneldigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "bf53556bdde969f45ba8d078870907d775b7a6029826b626ea894d2325ad9d6c",
+    "ficheiros": [
+     "Disney.Channel.HD.digi.pt.png",
+     "Disney.Channel.HD.pt.png"
+    ],
+    "bases": [
+     "disneychannel",
+     "disneychanneldigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "b845d00f6b57d457b56b58d7ba19621b9c1fa331c84da31ccfe10009360d61b7",
+    "ficheiros": [
+     "Disney.Junior.HD.digi.pt.png",
+     "Disney.Junior.HD.pt.png"
+    ],
+    "bases": [
+     "disneyjunior",
+     "disneyjuniordigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "651a930a29bbbc48757a7b35561770ca069b669163075cc7492922ed757af492",
+    "ficheiros": [
+     "Dizi.digi.pt.png",
+     "Dizi.pt.png"
+    ],
+    "bases": [
+     "dizi",
+     "dizidigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "4c3a00c43f678b2e9b980e564f5927833301910a630b35a962148bcbaf42e3d8",
+    "ficheiros": [
+     "DocuBox.digi.pt.png",
+     "DocuBox.pt.png"
+    ],
+    "bases": [
+     "docubox",
+     "docuboxdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "f32d50d0c4c28ea415d3a6c43314878596816e29a98a98523ac929e6a7aebfcd",
+    "ficheiros": [
+     "Euronews.Ingles.digi.pt.png",
+     "Euronews.Ingles.pt.png"
+    ],
+    "bases": [
+     "euronewsingles",
+     "euronewsinglesdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "168151b4ec569957532e73ee24573486ed8263e909055862caed4e07b7615291",
+    "ficheiros": [
+     "Euronews.Portugues.digi.pt.png",
+     "Euronews.Portugues.pt.png"
+    ],
+    "bases": [
+     "euronewsportugues",
+     "euronewsportuguesdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "e97b35dda6bbd8c8b2af6944a9a744e29ba715980ab8f47a4529da22e66b2242",
+    "ficheiros": [
+     "Eurosport.1.HD.digi.pt.png",
+     "Eurosport.1.HD.pt.png"
+    ],
+    "bases": [
+     "eurosport1",
+     "eurosport1digi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "894f2abc2db747db7d473d2694c082fe6dd19182ab636c6891365e2ff37d4481",
+    "ficheiros": [
+     "Eurosport.2.HD.digi.pt.png",
+     "Eurosport.2.HD.pt.png"
+    ],
+    "bases": [
+     "eurosport2",
+     "eurosport2digi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "e1b1687e171755beb4eab88173d0717885a0b6cefc28fe4ff768f9d407d359eb",
+    "ficheiros": [
+     "FashionBox.HD.digi.pt.png",
+     "FashionBox.HD.pt.png"
+    ],
+    "bases": [
+     "fashionbox",
+     "fashionboxdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "67be180c90b1152cae6eed71d476ff0b7f31e97339bd33b7913060a51f21679f",
+    "ficheiros": [
+     "Fast.FunBox.digi.pt.png",
+     "Fast.FunBox.pt.png"
+    ],
+    "bases": [
+     "fastfunbox",
+     "fastfunboxdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "668e9476553eb9dde4d65d913c6fb79261a141d1f72708e778161f1d25996ef4",
+    "ficheiros": [
+     "FightBox.digi.pt.png",
+     "FightBox.pt.png"
+    ],
+    "bases": [
+     "fightbox",
+     "fightboxdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "e9a797ec3b2b9c6346c708ad629651bf1cd04b475f2a30447474eb8c79b1d27a",
+    "ficheiros": [
+     "FilmBox.Festival.digi.pt.png",
+     "FilmBox.Festival.pt.png"
+    ],
+    "bases": [
+     "filmboxfestival",
+     "filmboxfestivaldigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "217397c7bc0ce6eb58b4bdd13b37c9265917a74f5b5feaf05c7ed057d5538c60",
+    "ficheiros": [
+     "France.24.Frances.digi.pt.png",
+     "France.24.Frances.pt.png"
+    ],
+    "bases": [
+     "france24frances",
+     "france24francesdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "4106ce522efea05b1391f306eb5db43c17488b1fc2b9684c96d2220ab30161b1",
+    "ficheiros": [
+     "France.24.Ingles.digi.pt.png",
+     "France.24.Ingles.pt.png"
+    ],
+    "bases": [
+     "france24ingles",
+     "france24inglesdigi"
+    ],
+    "distintos": true
+   },
+   {
     "hash": "3eaad9b146323ee6238fd71a3ace393a0715027b710072315ad6675f7f3dfabb",
     "ficheiros": [
      "FunBox.4K.pt.png",
@@ -69,6 +625,522 @@
     ]
    },
    {
+    "hash": "2ac45217299ee41cf675c8bb63b95651f39041f472f53c66e9a1f8167a3ed8e1",
+    "ficheiros": [
+     "Gametoon.digi.pt.png",
+     "Gametoon.pt.png"
+    ],
+    "bases": [
+     "gametoon",
+     "gametoondigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "85e6d061de9cb9b2b69b7690df062e9970e2b98100e95ae72b09e3aa30167f51",
+    "ficheiros": [
+     "Globo.HD.digi.pt.png",
+     "Globo.HD.pt.png"
+    ],
+    "bases": [
+     "globo",
+     "globodigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "63ea876d511e5a6c13641d8eb499f066ef739689e1a8204f3a2e3dfcfcb7afad",
+    "ficheiros": [
+     "HGTV.digi.pt.png",
+     "HGTV.pt.png"
+    ],
+    "bases": [
+     "hgtv",
+     "hgtvdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "d6881b5f034f2e03354fa4f7715ccb2ddf43698787f351a986f2e09b00bbcce2",
+    "ficheiros": [
+     "Historia.digi.pt.png",
+     "Historia.pt.png"
+    ],
+    "bases": [
+     "historia",
+     "historiadigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "4b407b30bc1f6330b26be36e485ffe76a94962b48c517e8858f218b80592c6e3",
+    "ficheiros": [
+     "ID.Investigation.Discovery.digi.pt.png",
+     "ID.Investigation.Discovery.pt.png"
+    ],
+    "bases": [
+     "idinvestigationdiscovery",
+     "idinvestigationdiscoverydigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "d0fbdd8232ebbc715eb1942212216e377681596961209cd3216ad3885e1d412b",
+    "ficheiros": [
+     "Jazz.Premium.digi.pt.png",
+     "Jazz.Premium.pt.png"
+    ],
+    "bases": [
+     "jazzpremium",
+     "jazzpremiumdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "960330f2d4dedfcee6148159e2829a567d7c30d9b90b85e7fda0df0bfc972676",
+    "ficheiros": [
+     "Kanuca.TV.digi.pt.png",
+     "Kanuca.TV.pt.png"
+    ],
+    "bases": [
+     "kanucatv",
+     "kanucatvdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "da35fafac722fd3dbcf9b597c4937d3431ea7e5b707396ada2d9c083b0a2e545",
+    "ficheiros": [
+     "Kuriakos.TV.digi.pt.png",
+     "Kuriakos.TV.pt.png"
+    ],
+    "bases": [
+     "kuriakostv",
+     "kuriakostvdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "a842fd867ba9ed630bb9b3baa4aaf7b1c69b98f59b3a978ebbd33c64fcade5eb",
+    "ficheiros": [
+     "Luxe.TV.digi.pt.png",
+     "Luxe.TV.pt.png"
+    ],
+    "bases": [
+     "luxetv",
+     "luxetvdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "0fa83338e2571516e823a544636bf7d6acc5d2901454392090b6b348715ab51d",
+    "ficheiros": [
+     "Mezzo.digi.pt.png",
+     "Mezzo.pt.png"
+    ],
+    "bases": [
+     "mezzo",
+     "mezzodigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "f19949a3f053898e13276087958a9ec85b89d2475b903bdaf3ff8329100dd965",
+    "ficheiros": [
+     "Music.Channel.digi.pt.png",
+     "Music.Channel.pt.png"
+    ],
+    "bases": [
+     "musicchannel",
+     "musicchanneldigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "671a9a34e0f62c982f52ca5caaa74c0d84930686a550f6c023f10cc5f73bf40b",
+    "ficheiros": [
+     "NOW.News.digi.pt.png",
+     "NOW.News.pt.png"
+    ],
+    "bases": [
+     "nownews",
+     "nownewsdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "9689bef416e1631f65e5d8138746bc6d2fcc4e6a40a72bc577d3055e711c0eba",
+    "ficheiros": [
+     "National.Geographic.HD.digi.pt.png",
+     "National.Geographic.HD.pt.png"
+    ],
+    "bases": [
+     "nationalgeographic",
+     "nationalgeographicdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "444575180eebe1f3d181dd2d02d882f93956872a1bebf7dcddc90aa8f8cdc127",
+    "ficheiros": [
+     "National.Geographic.WILD.HD.digi.pt.png",
+     "National.Geographic.WILD.HD.pt.png"
+    ],
+    "bases": [
+     "nationalgeographicwild",
+     "nationalgeographicwilddigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "74ad8bb943947458807c8c52e2e35339282d60eac6b23facab1c63714acc0f29",
+    "ficheiros": [
+     "ODISSEIA.HD.digi.pt.png",
+     "ODISSEIA.HD.pt.png"
+    ],
+    "bases": [
+     "odisseia",
+     "odisseiadigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "3ad80ea8d7d7f9ea6ebd2a7cfa6eb8bda321848a2c75af06e67b81cd92a1acae",
+    "ficheiros": [
+     "Panda.KIDS.digi.pt.png",
+     "Panda.KIDS.pt.png"
+    ],
+    "bases": [
+     "pandakids",
+     "pandakidsdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "2b6e11e6a5a781266282eb7948a2d9842319243f4ef9b230d6161111247d8612",
+    "ficheiros": [
+     "Panda.digi.pt.png",
+     "Panda.pt.png"
+    ],
+    "bases": [
+     "panda",
+     "pandadigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "f7195f535ed64481476ca248b09c34e5b037f45ddb4b56a5d9debbe225cabb79",
+    "ficheiros": [
+     "RTP.Açores.digi.pt.png",
+     "RTP.Açores.pt.png"
+    ],
+    "bases": [
+     "rtpaçores",
+     "rtpaçoresdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "85c22ccf20b1a1570bf4872b77d372d08eb284c40f0b96946ad58c99933cf6dd",
+    "ficheiros": [
+     "RTP.Madeira.digi.pt.png",
+     "RTP.Madeira.pt.png"
+    ],
+    "bases": [
+     "rtpmadeira",
+     "rtpmadeiradigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "1f1e02f2d3f94860f1395d1e011f881ac8f31afcfd6f5cd3cd61bc2f0a74d29f",
+    "ficheiros": [
+     "RTP.Memória.digi.pt.png",
+     "RTP.Memória.pt.png"
+    ],
+    "bases": [
+     "rtpmemória",
+     "rtpmemóriadigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "ca44bf01d9c1c0c3f5b9ff92c8df10c87675c483d20b075a36003aa84e829339",
+    "ficheiros": [
+     "RTP.Notícias.HD.digi.pt.png",
+     "RTP.Notícias.HD.pt.png"
+    ],
+    "bases": [
+     "rtpnotícias",
+     "rtpnotíciasdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "98a65d94714f1820e9bbc185b16e0f93409ac2c174a54ff75dc2456c14c3843e",
+    "ficheiros": [
+     "RTP.África.digi.pt.png",
+     "RTP.África.pt.png"
+    ],
+    "bases": [
+     "rtpáfrica",
+     "rtpáfricadigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "143dc0567b4ab6e5ee6558e05542dc7200d9f459889edf0d4c17de8ef62f925d",
+    "ficheiros": [
+     "RTP1.digi.pt.png",
+     "RTP1.pt.png"
+    ],
+    "bases": [
+     "rtp1",
+     "rtp1digi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "e8d58a5136f1b64d7ca3351cb86bdc247fa404c20f66272e6041d0a05e911be8",
+    "ficheiros": [
+     "RTP2.digi.pt.png",
+     "RTP2.pt.png"
+    ],
+    "bases": [
+     "rtp2",
+     "rtp2digi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "3ab562feafbd4c664fdd3fe55fa4691289280c3dec4d483131cbda7612e55946",
+    "ficheiros": [
+     "Record.News.digi.pt.png",
+     "Record.News.pt.png"
+    ],
+    "bases": [
+     "recordnews",
+     "recordnewsdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "43b13557a8a1d06bf35de4808b6ca72e5db41c77cd2217b51210084bb85cfbe8",
+    "ficheiros": [
+     "Record.TV.digi.pt.png",
+     "Record.TV.pt.png"
+    ],
+    "bases": [
+     "recordtv",
+     "recordtvdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "a7f4e02986f9a97835616843a4300493030481184328ac397e737e4be34c42f0",
+    "ficheiros": [
+     "SIC.Caras.HD.digi.pt.png",
+     "SIC.Caras.HD.pt.png"
+    ],
+    "bases": [
+     "siccaras",
+     "siccarasdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "54eb0cd162d39e1f0dbeb6bf61ad3c232a1c8e7536fe2210ece44f5a5c36a6f3",
+    "ficheiros": [
+     "SIC.HD.digi.pt.png",
+     "SIC.HD.pt.png"
+    ],
+    "bases": [
+     "sic",
+     "sicdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "bcb0a860fa01a5800699005bb048b3a59641806943e70e3d98eb162932895703",
+    "ficheiros": [
+     "SIC.K.HD.digi.pt.png",
+     "SIC.K.HD.pt.png"
+    ],
+    "bases": [
+     "sick",
+     "sickdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "86d2c3bf63f201c9899bd070557e4035fa8d42d104416ba4e8819bb5f31bea83",
+    "ficheiros": [
+     "SIC.Mulher.HD.digi.pt.png",
+     "SIC.Mulher.HD.pt.png"
+    ],
+    "bases": [
+     "sicmulher",
+     "sicmulherdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "bc5746c7d7764142fa7fb66b2164f34376555f450d5347458e03eb6d95c653df",
+    "ficheiros": [
+     "SIC.Notícias.HD.digi.pt.png",
+     "SIC.Notícias.HD.pt.png"
+    ],
+    "bases": [
+     "sicnotícias",
+     "sicnotíciasdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "f18b1b129f65fce06427c407c55bbb9a9b05761b8649819c308d1e26afe29441",
+    "ficheiros": [
+     "SIC.Radical.HD.digi.pt.png",
+     "SIC.Radical.HD.pt.png"
+    ],
+    "bases": [
+     "sicradical",
+     "sicradicaldigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "ce897dc1f2160e22b2f61f9e4b90b161163ef99b9a8ee1ae0db0f57719c9a2a9",
+    "ficheiros": [
+     "Star.Channel.HD.digi.pt.png",
+     "Star.Channel.HD.pt.png"
+    ],
+    "bases": [
+     "starchannel",
+     "starchanneldigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "0ead349cb569c85372c4149a07a7d839979fb04fd73026244cb9768716c1c7f6",
+    "ficheiros": [
+     "Star.Comedy.HD.digi.pt.png",
+     "Star.Comedy.HD.pt.png"
+    ],
+    "bases": [
+     "starcomedy",
+     "starcomedydigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "6d526b196bdeec3753c1e986279ce3d8ede6c1d6506d92bd81d904dffe5b2e9e",
+    "ficheiros": [
+     "Star.Crime.HD.digi.pt.png",
+     "Star.Crime.HD.pt.png"
+    ],
+    "bases": [
+     "starcrime",
+     "starcrimedigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "03becb0135af53fc1daafee9bfa022e13ef90d5855a4f38db4b4213b4634a952",
+    "ficheiros": [
+     "Star.Life.HD.digi.pt.png",
+     "Star.Life.HD.pt.png"
+    ],
+    "bases": [
+     "starlife",
+     "starlifedigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "d7e572cc90edf4f98e3b8b9014ef33cc9189c55ed6d54c6d61c3e5deb7f2b28f",
+    "ficheiros": [
+     "Star.Movies.HD.digi.pt.png",
+     "Star.Movies.HD.pt.png"
+    ],
+    "bases": [
+     "starmovies",
+     "starmoviesdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "2e28dce1c922c544a3c5c74100f28543d7813d79396774c7b2abe8418c69b39f",
+    "ficheiros": [
+     "Stingray.iConcerts.HD.digi.pt.png",
+     "Stingray.iConcerts.HD.pt.png"
+    ],
+    "bases": [
+     "stingrayiconcerts",
+     "stingrayiconcertsdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "5544dae1167b24e1531852584de644bf82aebdfb014d529a6762dcb1297dfe83",
+    "ficheiros": [
+     "TLC.digi.pt.png",
+     "TLC.pt.png"
+    ],
+    "bases": [
+     "tlc",
+     "tlcdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "191585760679b92495e43b2026f7d4c9953cf21d16fe36bcf90d60c586203b61",
+    "ficheiros": [
+     "TV5.Monde.digi.pt.png",
+     "TV5.Monde.pt.png"
+    ],
+    "bases": [
+     "tv5monde",
+     "tv5mondedigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "23b1050783208ea74d3fed7b48ce010dd6e9190c4dec6b664d2876214cfdfb63",
+    "ficheiros": [
+     "TVI.HD.digi.pt.png",
+     "TVI.HD.pt.png"
+    ],
+    "bases": [
+     "tvi",
+     "tvidigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "c6ac4a6256d7d1ff715b31543406358d9ec60c3e3c162ea63ab3466634fe143f",
+    "ficheiros": [
+     "TVI.Reality.HD.digi.pt.png",
+     "TVI.Reality.HD.pt.png"
+    ],
+    "bases": [
+     "tvireality",
+     "tvirealitydigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "b77fd26b30077d0b32d02fb0b843565d875132665240414982bb21f17a9b02c3",
+    "ficheiros": [
+     "UTV.digi.pt.png",
+     "UTV.pt.png"
+    ],
+    "bases": [
+     "utv",
+     "utvdigi"
+    ],
+    "distintos": true
+   },
+   {
     "hash": "023ab18f36d6191b8b68d39c9c8c5161fdc18069eebad77e5f395d80a54141b5",
     "ficheiros": [
      "V+.pt.png",
@@ -77,6 +1149,30 @@
     "bases": [
      "v",
      "v+"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "70c10ff1a3e75941b7ac6748770ca2f4ee83760c4063026de22ef1024bd38cf8",
+    "ficheiros": [
+     "VinTV.digi.pt.png",
+     "VinTV.pt.png"
+    ],
+    "bases": [
+     "vintv",
+     "vintvdigi"
+    ],
+    "distintos": true
+   },
+   {
+    "hash": "d0f7ad8da4f77c8a67ab616eea45dbb0cf61ad3cabe33bdcd89084fae6120b33",
+    "ficheiros": [
+     "W-Sport.digi.pt.png",
+     "W-Sport.pt.png"
+    ],
+    "bases": [
+     "wsport",
+     "wsportdigi"
     ],
     "distintos": true
    }
@@ -515,6 +1611,16 @@
     ]
    },
    {
+    "hash": "857ffb64ba01539f80a88079462f8c2c52cf3b35211b1c68a222477a012a741c",
+    "ficheiros": [
+     "STAR.CHANNEL.HD.br.png",
+     "Star.Channel.br.png"
+    ],
+    "bases": [
+     "starchannel"
+    ]
+   },
+   {
     "hash": "70635811e26ad82ce21c0078cc5e4e82076cec85dfd585420dbe899f05645eb1",
     "ficheiros": [
      "Syfy.HD.br.png",
@@ -678,6 +1784,7 @@
    "Space.HD.3.br": "SPACE.HD.br",
    "SporTV.2.HD.3.br": "SPORTV.2.br",
    "SporTV.3.HD.3.br": "SPORTV.3.br",
+   "STAR.CHANNEL.HD.br": "Star.Channel.br",
    "Syfy.HD.br": "Syfy.br",
    "Telecine.Action.HD.3.br": "TELECINE.ACTION.br",
    "Telecine.Cult.HD.3.br": "TELECINE.CULT.br",
@@ -1041,6 +2148,7 @@
      "France24.fr-French.png"
     ],
     "bases": [
+     "france",
      "france24"
     ]
    },
@@ -1075,6 +2183,7 @@
      "France3.fr-SD.png"
     ],
     "bases": [
+     "france",
      "france3",
      "france3 bassenormandie",
      "france3 centrevaldeloire",
@@ -1106,32 +2215,32 @@
    }
   ],
   "partilhas": {
-   "France24.fr-English": "France24.fr-French",
-   "France3.fr-Alpes": "France3.fr-SD",
-   "France3.fr-Alsace": "France3.fr-SD",
-   "France3.fr-Aquitaine": "France3.fr-SD",
-   "France3.fr-Auvergne": "France3.fr-SD",
-   "France3.fr-BasseNormandie": "France3.fr-SD",
-   "France3.fr-Bourgogne": "France3.fr-SD",
-   "France3.fr-Bretagne": "France3.fr-SD",
-   "France3.fr-CentreValdeLoire": "France3.fr-SD",
-   "France3.fr-ChampagneArdenne": "France3.fr-SD",
-   "France3.fr-CorseViaStella": "France3.fr-SD",
-   "France3.fr-CotedAzur": "France3.fr-SD",
-   "France3.fr-FrancheComte": "France3.fr-SD",
-   "France3.fr-HauteNormandie": "France3.fr-SD",
-   "France3.fr-LanguedocRoussillon": "France3.fr-SD",
-   "France3.fr-Limousin": "France3.fr-SD",
-   "France3.fr-Lorraine": "France3.fr-SD",
-   "France3.fr-MidiPyrenees": "France3.fr-SD",
-   "France3.fr-NordPasdeCalais": "France3.fr-SD",
-   "France3.fr-NouvelleAquitaine": "France3.fr-SD",
-   "France3.fr-ParisIledeFrance": "France3.fr-SD",
-   "France3.fr-PaysdelaLoire": "France3.fr-SD",
-   "France3.fr-Picardie": "France3.fr-SD",
-   "France3.fr-PoitouCharentes": "France3.fr-SD",
-   "France3.fr-ProvenceAlpes": "France3.fr-SD",
-   "France3.fr-RhoneAlpes": "France3.fr-SD",
+   "France24.fr-English": "France24.fr@French",
+   "France3.fr-Alpes": "France3.fr@SD",
+   "France3.fr-Alsace": "France3.fr@SD",
+   "France3.fr-Aquitaine": "France3.fr@SD",
+   "France3.fr-Auvergne": "France3.fr@SD",
+   "France3.fr-BasseNormandie": "France3.fr@SD",
+   "France3.fr-Bourgogne": "France3.fr@SD",
+   "France3.fr-Bretagne": "France3.fr@SD",
+   "France3.fr-CentreValdeLoire": "France3.fr@SD",
+   "France3.fr-ChampagneArdenne": "France3.fr@SD",
+   "France3.fr-CorseViaStella": "France3.fr@SD",
+   "France3.fr-CotedAzur": "France3.fr@SD",
+   "France3.fr-FrancheComte": "France3.fr@SD",
+   "France3.fr-HauteNormandie": "France3.fr@SD",
+   "France3.fr-LanguedocRoussillon": "France3.fr@SD",
+   "France3.fr-Limousin": "France3.fr@SD",
+   "France3.fr-Lorraine": "France3.fr@SD",
+   "France3.fr-MidiPyrenees": "France3.fr@SD",
+   "France3.fr-NordPasdeCalais": "France3.fr@SD",
+   "France3.fr-NouvelleAquitaine": "France3.fr@SD",
+   "France3.fr-ParisIledeFrance": "France3.fr@SD",
+   "France3.fr-PaysdelaLoire": "France3.fr@SD",
+   "France3.fr-Picardie": "France3.fr@SD",
+   "France3.fr-PoitouCharentes": "France3.fr@SD",
+   "France3.fr-ProvenceAlpes": "France3.fr@SD",
+   "France3.fr-RhoneAlpes": "France3.fr@SD",
    "TeletoonPlus.fr-SD": "TeletoonPlus.fr-1"
   },
   "epg_reescrito": "epg-canal-plus.xml.gz"
@@ -1155,6 +2264,7 @@
      "France24.fr-French.png"
     ],
     "bases": [
+     "france",
      "france24"
     ]
    },
@@ -1183,6 +2293,7 @@
      "France3.fr-SD.png"
     ],
     "bases": [
+     "france",
      "france3",
      "france3 champagneardenne",
      "france3 corseviastella",
@@ -1207,28 +2318,28 @@
    }
   ],
   "partilhas": {
-   "Boomerang.fr-Plus1": "Boomerang.fr-SD",
-   "France24.fr-English": "France24.fr-French",
-   "France3.fr-Alpes": "France3.fr-SD",
-   "France3.fr-Alsace": "France3.fr-SD",
-   "France3.fr-Aquitaine": "France3.fr-SD",
-   "France3.fr-Auvergne": "France3.fr-SD",
-   "France3.fr-Bourgogne": "France3.fr-SD",
-   "France3.fr-Bretagne": "France3.fr-SD",
-   "France3.fr-ChampagneArdenne": "France3.fr-SD",
-   "France3.fr-CorseViaStella": "France3.fr-SD",
-   "France3.fr-FrancheComte": "France3.fr-SD",
-   "France3.fr-Limousin": "France3.fr-SD",
-   "France3.fr-Lorraine": "France3.fr-SD",
-   "France3.fr-MidiPyrenees": "France3.fr-SD",
-   "France3.fr-NoA": "France3.fr-SD",
-   "France3.fr-NormandieCaen": "France3.fr-SD",
-   "France3.fr-NormandieRouen": "France3.fr-SD",
-   "France3.fr-Picardie": "France3.fr-SD",
-   "France3.fr-PoitouCharentes": "France3.fr-SD",
-   "France3.fr-ProvenceAlpes": "France3.fr-SD",
-   "France3.fr-RhoneAlpes": "France3.fr-SD",
-   "Nickelodeon.fr-Plus1": "Nickelodeon.fr-SD"
+   "Boomerang.fr-Plus1": "Boomerang.fr@SD",
+   "France24.fr-English": "France24.fr@French",
+   "France3.fr-Alpes": "France3.fr@SD",
+   "France3.fr-Alsace": "France3.fr@SD",
+   "France3.fr-Aquitaine": "France3.fr@SD",
+   "France3.fr-Auvergne": "France3.fr@SD",
+   "France3.fr-Bourgogne": "France3.fr@SD",
+   "France3.fr-Bretagne": "France3.fr@SD",
+   "France3.fr-ChampagneArdenne": "France3.fr@SD",
+   "France3.fr-CorseViaStella": "France3.fr@SD",
+   "France3.fr-FrancheComte": "France3.fr@SD",
+   "France3.fr-Limousin": "France3.fr@SD",
+   "France3.fr-Lorraine": "France3.fr@SD",
+   "France3.fr-MidiPyrenees": "France3.fr@SD",
+   "France3.fr-NoA": "France3.fr@SD",
+   "France3.fr-NormandieCaen": "France3.fr@SD",
+   "France3.fr-NormandieRouen": "France3.fr@SD",
+   "France3.fr-Picardie": "France3.fr@SD",
+   "France3.fr-PoitouCharentes": "France3.fr@SD",
+   "France3.fr-ProvenceAlpes": "France3.fr@SD",
+   "France3.fr-RhoneAlpes": "France3.fr@SD",
+   "Nickelodeon.fr-Plus1": "Nickelodeon.fr@SD"
   },
   "epg_reescrito": "epg-orange-fr.xml.gz"
  },
@@ -1241,10 +2352,9 @@
      "France24.fr-FrenchHD.png"
     ],
     "bases": [
-     "france24 englishhd",
-     "france24 frenchhd"
-    ],
-    "distintos": true
+     "france",
+     "france24 englishhd"
+    ]
    },
    {
     "hash": "5f43f26a1c397679c314365821f0fc24aeb21e8486b8e9f66df2772984c25bed",
@@ -1253,6 +2363,7 @@
      "SkyCinemaUno.it-SD.png"
     ],
     "bases": [
+     "sky cinema uno",
      "skycinemauno"
     ]
    },
@@ -1263,6 +2374,7 @@
      "SkyDocumentaries.it-SD.png"
     ],
     "bases": [
+     "sky documentaries",
      "skydocumentaries"
     ]
    },
@@ -1280,7 +2392,7 @@
      "SkySport4K.it-UHD.png"
     ],
     "bases": [
-     "skysport252",
+     "sky sport skysport252",
      "skysport253",
      "skysport254",
      "skysport255",
@@ -1289,13 +2401,21 @@
      "skysport258",
      "skysport259",
      "skysport4k"
-    ],
-    "distintos": true
+    ]
    }
   ],
   "partilhas": {
-   "SkyCinemaUno.it-Plus24": "SkyCinemaUno.it-SD",
-   "SkyDocumentaries.it-Plus1": "SkyDocumentaries.it-SD"
+   "France24.fr-EnglishHD": "France24.fr@EnglishHD",
+   "SkyCinemaUno.it-Plus24": "SkyCinemaUno.it@SD",
+   "SkyDocumentaries.it-Plus1": "SkyDocumentaries.it@Plus1",
+   "SkySport253.it-SD": "SkySport252.it@SD",
+   "SkySport254.it-SD": "SkySport252.it@SD",
+   "SkySport255.it-SD": "SkySport252.it@SD",
+   "SkySport256.it-SD": "SkySport252.it@SD",
+   "SkySport257.it-SD": "SkySport252.it@SD",
+   "SkySport258.it-SD": "SkySport252.it@SD",
+   "SkySport259.it-SD": "SkySport252.it@SD",
+   "SkySport4K.it-UHD": "SkySport252.it@SD"
   },
   "epg_reescrito": "epg-sky-it.xml.gz"
  },
@@ -1323,10 +2443,8 @@
      "MCTV-CTV.Sault.Ste..Marie.ca2.png"
     ],
     "bases": [
-     "cfcf",
      "mctv ctv"
-    ],
-    "distintos": true
+    ]
    },
    {
     "hash": "0a71ae3492b7e9d42d80444cdc76f2be8edfa3e09d2ae37c21cdcf7234b91b84",
@@ -1352,13 +2470,15 @@
    }
   ],
   "partilhas": {
-   "CBC.Edmonton.HD.ca2": "CBC.Halifax.ca2",
-   "CTV.Two.-.Atlantic.ca2": "CTV.Two.-.Ottawa.ca2",
-   "CTV.Two.-.Toronto.ca2": "CTV.Two.-.Ottawa.ca2",
-   "CTV.Two.-.Vancouver-Victoria.ca2": "CTV.Two.-.Ottawa.ca2",
-   "Cartoon.Network.Canada.-Pacific-.ca2": "Cartoon.Network.Canada.ca2"
+   "CBC.Edmonton.HD.ca2": "CBC.Edmonton.HD.ca2",
+   "MCTV-CTV.North.Bay.ca2": "MCTV/CTV.Sault.Ste..Marie.ca2",
+   "MCTV-CTV.Sault.Ste..Marie.ca2": "MCTV/CTV.Sault.Ste..Marie.ca2",
+   "CTV.Two.-.Atlantic.ca2": "CTV.Two.-.Toronto.ca2",
+   "CTV.Two.-.Toronto.ca2": "CTV.Two.-.Toronto.ca2",
+   "CTV.Two.-.Vancouver-Victoria.ca2": "CTV.Two.-.Toronto.ca2",
+   "Cartoon.Network.Canada.-Pacific-.ca2": "Cartoon.Network.Canada.(Pacific).ca2"
   },
-  "epg_ausente": "epg-bell.xml.gz"
+  "epg_reescrito": "epg-bell.xml.gz"
  },
  "rogers": {
   "grupos": [
@@ -1379,8 +2499,7 @@
      "CFTM.Montreal.ca2.png"
     ],
     "bases": [
-     "cftm",
-     "cftm dt"
+     "cftm"
     ]
    },
    {
@@ -1427,16 +2546,16 @@
    }
   ],
   "partilhas": {
-   "CBC.St..Johns.ca2": "CBC.Halifax.ca2",
-   "CFTM.Montreal.ca2": "CFTM-DT.ca2",
+   "CBC.St..Johns.ca2": "CBC.St..John’s.ca2",
+   "CFTM.Montreal.ca2": "CFTM.Montréal.ca2",
    "CTV.Two.-.Atlantic.ca2": "CTV.Two.-.Toronto.ca2",
    "CTV.Two.-.Vancouver-Victoria.ca2": "CTV.Two.-.Toronto.ca2",
-   "Cable.Public.Affairs.Channel.HD.ca2": "Cable.Public.Affairs.Channel.-French-.ca2",
+   "Cable.Public.Affairs.Channel.(French).ca2": "Cable.Public.Affairs.Channel.-French-.ca2",
    "HPItv.Canada.ca2": "HPItv.West.ca2",
    "HPItv.International.ca2": "HPItv.West.ca2",
    "OMNI.East.HD.ca2": "OMNI.Pacific.ca2"
   },
-  "epg_ausente": "epg-rogers.xml.gz"
+  "epg_reescrito": "epg-rogers.xml.gz"
  },
  "directv": {
   "grupos": [
@@ -1629,14 +2748,18 @@
  },
  "original": {
   "partilhas": {
+   "1+1.International.nos.pt": "1+1.International.pt",
    "1.1.International.pt": "1+1.International.pt",
    "EWTN.us@SD": "1068",
    "EWTNEspanol.us@SD": "1068",
+   "M6.fr@HD": "1070",
    "M6.pt": "1070",
+   "Gametoon.digi.pt": "1086",
    "Gametoon.pt": "1086",
    "Gol.es@SD": "11031",
    "SKYSHO": "11168",
    "Squirrel.es@SD": "11173",
+   "HorseTV.it@SD": "11175",
    "HorseTV.pt": "11175",
    "NegociosTV.es@SD": "11185",
    "Veo7.es@SD": "11223",
@@ -1648,6 +2771,7 @@
    "BBCEAR": "11276",
    "BBCLifestyle.uk@Singapore": "11278",
    "BBHIS": "11279",
+   "Fast.FunBox.digi.pt": "12006",
    "Fast.FunBox.pt": "12006",
    "FastFunBox.pt": "12006",
    "1600": "1343",
@@ -1681,12 +2805,14 @@
    "UDaveJaVu.uk@SD": "171",
    "2061": "1750",
    "UDrama.uk@Plus1": "1750",
+   "BBC.News.digi.pt": "1756",
    "BBC.News.pt": "1756",
    "BBCNews.uk@NorthAmerica": "1756",
    "BBCNews.uk@UK": "1756",
    "BBCNews.uk@UKHD": "1756",
    "TrueCrime.uk@Plus1": "195",
    "TrueCrime.uk@SD": "195",
+   "20.it@HD": "20.it",
    "BBCAlba.uk@HD": "2150",
    "BBCThree.uk@HD": "2244",
    "HobbyMaker.uk@HD": "2330",
@@ -1698,8 +2824,11 @@
    "CNNInternational.pt": "2352",
    "CNNInternational.us@MENA": "2352",
    "24Horas.pt": "TVE24h.pt",
+   "24Kitchen.HD.digi.pt": "24Kitchen.pt",
    "24Kitchen.HD.pt": "24Kitchen.pt",
+   "360.TuneBox.digi.pt": "360.TuneBox.pt",
    "IdealWorldTV.uk@HD": "414",
+   "Zee.TV.nos.pt": "426",
    "Zee.TV.pt": "426",
    "ZeeCinema.in@SD": "427",
    "4seven.uk@SD": "4seven.uk@HD",
@@ -1707,16 +2836,21 @@
    "5STAR.uk@Plus1": "5STAR.uk@SD",
    "5USA.uk@Plus1": "5USA.uk@SD",
    "A.Bola.TV.HD.pt": "ABolaTV.pt",
+   "ABolaTV.pt@SD": "ABolaTV.pt",
    "A.E.HD.br": "A.E.br",
    "AE.us@East": "A.E.br",
    "Agro.Mais.HD.br": "AGROMAIS.br",
    "Agro.Mais.br": "AGROMAIS.br",
+   "AgroMais.br": "AGROMAIS.br",
+   "AMC.Break.HD.digi.pt": "AMCBREAK.pt",
    "AMC.Break.HD.pt": "AMCBREAK.pt",
    "AMCBreak.es@SD": "AMCBREAK.pt",
    "AMCBreak.pt": "AMCBREAK.pt",
+   "AMC.Crime.HD.digi.pt": "AMCCrime.pt",
    "AMC.Crime.HD.pt": "AMCCrime.pt",
    "AMCCrime.es@SD": "AMCCrime.pt",
    "AMC.HD.br": "AMC.br",
+   "AMC.HD.digi.pt": "AMC.br",
    "AMC.HD.pt": "AMC.br",
    "AMC.pt": "AMC.br",
    "AMC.us@East": "AMC.br",
@@ -1729,17 +2863,23 @@
    "AnimalPlanet.us@East": "Animal.Planet.br",
    "ARTE.1.HD.br": "Arte.1.br",
    "Arte.1.HD.br": "Arte.1.br",
+   "ARTE.Deutsch.pt": "arte.fr@SD",
+   "ARTV.digi.pt": "ARTV.pt",
    "AXN.HD.br": "AXN.br",
+   "AXN.HD.digi.pt": "AXN.br",
    "AXN.HD.pt": "AXN.br",
    "AXN.es@SD": "AXN.br",
    "AXN.pt": "AXN.br",
+   "AXN.Movies.HD.digi.pt": "AXNMovies.pt",
    "AXN.Movies.HD.pt": "AXNMovies.pt",
    "AXNMovies.es@SD": "AXNMovies.pt",
+   "AXN.White.HD.digi.pt": "AXNWhite.pt",
    "AXN.White.HD.pt": "AXNWhite.pt",
    "Adult.Swim.HD.br": "Adult.Swim.br",
    "AlJazeera.qa@Arabic": "AlJazeera.pt",
    "AlJazeera.qa@English": "AlJazeera.pt",
    "AlJazeeraEnglish.pt": "AlJazeera.pt",
+   "ArirangTV.kr@SD": "ArirangTV.pt",
    "ArirangWorld.kr@SD": "ArirangTV.pt",
    "BAND.HD.br": "Band.br",
    "Band.HD.br": "Band.br",
@@ -1763,7 +2903,8 @@
    "BBCOne.uk@YorkshireHD": "BBCOne.uk@EastHD",
    "BBCOne.uk@YorkshireLincolnshireHD": "BBCOne.uk@EastHD",
    "BBCTwo.uk@WalesHD": "BBCTwo.uk@HD",
-   "BET.us@West": "BET.us@East",
+   "BET.us@East": "BET.fr@SD",
+   "BET.us@West": "BET.fr@SD",
    "BIS.HD.br": "BIS.br",
    "Bis.br": "BIS.br",
    "Bloomberg.HD.br": "BL",
@@ -1780,61 +2921,90 @@
    "BabyTV.uk@UK": "BabyTV.pt",
    "Bandnews.br": "BandNews.br",
    "Bandsports.HD.br": "BandSports.br",
+   "Boing.it@SD": "Boing.es@SD",
    "Boomerang.uk@Plus1": "Boomerang.br",
    "Boomerang.uk@SD": "Boomerang.br",
    "Boomerang.us@SD": "Boomerang.br",
+   "Boomerang.it@SD": "Boomerang.fr@SD",
    "CANAL.BRASIL.HD.br": "Canal.Brasil.br",
    "Canal.Brasil.HD.br": "Canal.Brasil.br",
    "Canal.Do.Boi.br": "CANAL.DO.BOI.br",
    "Canal.Rural.br": "CANAL.RURAL.br",
    "CANCAO.NOVA.HD.br": "CancaoNova.pt",
    "Cancao.Nova.br": "CancaoNova.pt",
+   "Canção.Nova.digi.pt": "CancaoNova.pt",
    "Canção.Nova.pt": "CancaoNova.pt",
    "TVCancaoNova.pt": "CancaoNova.pt",
    "Cartoon.HD.br": "CARTOON.HD.br",
    "Cartoonito.br": "CARTOONITO.br",
+   "Cartoonito.digi.pt": "CARTOONITO.br",
+   "Cartoonito.it@SD": "CARTOONITO.br",
    "Cartoonito.pt": "CARTOONITO.br",
    "Cartoonito.uk@SD": "CARTOONITO.br",
+   "CartoonitoWesternEurope.uk@Sweden": "CARTOONITO.br",
+   "CCTV4Europe.cn@SD": "CCTV4Europe.pt",
    "CINEMAX.HD.br": "Cinemax.br",
    "Cinemax.HD.br": "Cinemax.br",
    "Cinemax.us@East": "Cinemax.br",
+   "CMTV.HD.digi.pt": "CMTV.pt",
    "CMTV.HD.pt": "CMTV.pt",
    "CNBCEurope.uk@HD": "CNBC.us@SD",
    "CNBCEurope.uk@SD": "CNBC.us@SD",
    "CNN.Brasil.Money.HD.br": "CNN.Brasil.Money.br",
    "CNN.International.br": "CNN.INTERNATIONAL.br",
+   "CNN.International.digi.pt": "CNN.INTERNATIONAL.br",
    "CNN.International.pt": "CNN.INTERNATIONAL.br",
    "CNNInternational.us@NorthAmerica": "CNN.INTERNATIONAL.br",
+   "CNN.Portugal.HD.digi.pt": "CNNPortugal.pt",
    "CNN.Portugal.HD.pt": "CNNPortugal.pt",
    "COMBATE.HD.br": "Combate.br",
+   "Comedy.Central.HD.br": "COMEDY.CENTRAL.br",
+   "Comedy.Central.br": "COMEDY.CENTRAL.br",
    "ComedyCentral.es@SD": "COMEDY.CENTRAL.br",
+   "ComedyCentral.fr@SD": "COMEDY.CENTRAL.br",
+   "ComedyCentral.it@SD": "COMEDY.CENTRAL.br",
    "ComedyCentral.uk@HD": "COMEDY.CENTRAL.br",
    "ComedyCentral.us@East": "COMEDY.CENTRAL.br",
    "ComedyCentral.us@West": "COMEDY.CENTRAL.br",
    "DAZNLaLiga2.uk@Spain": "COSMO.es@SD",
    "Curta.HD.br": "CURTA.br",
    "Curta.br": "CURTA.br",
+   "Canal.180.digi.pt": "Canal180.pt",
    "Canal.180.pt": "Canal180.pt",
    "Canal.De.Testes.br": "TESTE.10.br",
    "Canal.Teste.2.br": "TESTE.10.br",
+   "Canal.Hollywood.HD.digi.pt": "CanalHollywood.pt",
    "Canal.Hollywood.HD.pt": "CanalHollywood.pt",
+   "Canal.NOS.HD.nos.pt": "CanalNos.pt",
    "Canal.NOS.HD.pt": "CanalNos.pt",
+   "Canal.Q.digi.pt": "CanalQ.pt",
    "Canal.Q.pt": "CanalQ.pt",
    "Canal.Viva.HD.br": "Viva.br",
    "Viva.HD.br": "Viva.br",
+   "Canale5.it@HD": "Canale.5.it",
    "Cartoon.Network.HD.br": "CartoonNetwork.pt",
+   "Cartoon.Network.HD.digi.pt": "CartoonNetwork.pt",
    "Cartoon.Network.HD.pt": "CartoonNetwork.pt",
    "Cartoon.Network.br": "CartoonNetwork.pt",
+   "CartoonNetwork.it@HD": "CartoonNetwork.pt",
    "CartoonNetwork.uk@HD": "CartoonNetwork.pt",
    "CartoonNetwork.us@East": "CartoonNetwork.pt",
    "CartoonNetworkWesternEurope.pt": "CartoonNetwork.pt",
    "CartoonNetwork.uk@Plus1": "CartoonNetwork.us@West",
+   "Casa.e.Cozinha.HD.digi.pt": "CasaeCozinha.pt",
    "Casa.e.Cozinha.HD.pt": "CasaeCozinha.pt",
    "Channel5.uk@Plus1": "Channel5.uk@HD",
+   "Cine34.it@HD": "Cine34.it",
+   "CinePlusPremier.fr@SD": "CinePlusOCS.fr@SD",
    "Cinemax.HD.3.br": "Cinemax.us@West",
+   "Cinemundo.digi.pt": "Cinemundo.pt",
+   "Classica.us@SD": "Classica.it@HD",
    "TV.Climatempo.br": "Climatempo.br",
-   "ComedyCentral.uk@Plus1": "Nickelodeon.us@East",
-   "Nickelodeon.us@West": "Nickelodeon.us@East",
+   "ComedyCentral.uk@Plus1": "Nickelodeon.fr@SD",
+   "Nickelodeon.fr@Plus1": "Nickelodeon.fr@SD",
+   "Nickelodeon.it@SD": "Nickelodeon.fr@SD",
+   "Nickelodeon.us@East": "Nickelodeon.fr@SD",
+   "Nickelodeon.us@West": "Nickelodeon.fr@SD",
    "CrimePlusInvestigation.uk@SD": "ComedyCentralExtra.ie@SD",
    "SkySportsMainEvent.ie@HD": "ComedyCentralExtra.ie@SD",
    "SkySportsMainEvent.ie@SD": "ComedyCentralExtra.ie@SD",
@@ -1843,15 +3013,25 @@
    "SkySportsPremierLeague.ie@SD": "ComedyCentralExtra.ie@SD",
    "SkySportsPremierLeague.uk@SD": "ComedyCentralExtra.ie@SD",
    "SonyEntertainmentTelevisionAsia.in@SD": "ComedyCentralExtra.ie@SD",
+   "DAZN.1.nos.pt": "DAZN1.pt",
    "DAZN.1.pt": "DAZN1.pt",
    "DAZN1.uk@UKHD": "DAZN1.pt",
+   "ZonaDAZN.it@SD": "DAZN1.pt",
+   "DAZN.2.nos.pt": "DAZN2.pt",
    "DAZN.2.pt": "DAZN2.pt",
    "DAZN2.uk@Belgium": "DAZN2.pt",
+   "ZonaDAZN2.it@SD": "DAZN2.pt",
+   "DAZN.3.nos.pt": "DAZN3.pt",
    "DAZN.3.pt": "DAZN3.pt",
    "DAZN3.uk@Belgium": "DAZN3.pt",
+   "ZonaDAZN3.it@SD": "DAZN3.pt",
+   "DAZN.4.nos.pt": "DAZN4.pt",
    "DAZN.4.pt": "DAZN4.pt",
    "DAZN4.uk@Portugal": "DAZN4.pt",
+   "ZonaDAZN4.it@SD": "DAZN4.pt",
+   "DAZN.5.nos.pt": "DAZN5.pt",
    "DAZN.5.pt": "DAZN5.pt",
+   "DIGI.24.digi.pt": "DIGI.24.pt",
    "DISCOVERY.HOME.HEALTH.HD.br": "Discovery.Home.Health.br",
    "Discovery.Home.Health.HD.br": "Discovery.Home.Health.br",
    "DISCOVERY.KIDS.HD.br": "Discovery.Kids.br",
@@ -1862,10 +3042,12 @@
    "DISCOVERY.THEATER.HD.br": "Discovery.Theater.br",
    "DISCOVERY.TURBO.HD.br": "Discovery.Turbo.br",
    "Discovery.Turbo.HD.br": "Discovery.Turbo.br",
+   "DiscoveryTurbo.it@SD": "Discovery.Turbo.br",
    "DiscoveryTurbo.uk@SD": "Discovery.Turbo.br",
    "DISCOVERY.WORLD.HD.br": "Discovery.World.br",
    "DOG.TV.HD.br": "Dog.TV.br",
    "DogTV.HD.br": "DOGTV.pt",
+   "DogTV.br": "DOGTV.pt",
    "DogTV.pt": "DOGTV.pt",
    "DWEnglish.pt": "DW.TV.br",
    "DW.pt": "DW.br",
@@ -1873,22 +3055,32 @@
    "Daystar.us@SD": "DaystarTV.pt",
    "DaystarEspanol.us@SD": "DaystarTV.pt",
    "DaystarTV.us@SD": "DaystarTV.pt",
+   "Discovery.Channel.digi.pt": "Discovery.Channel.br",
    "Discovery.Channel.pt": "Discovery.Channel.br",
+   "DiscoveryChannel.fr@SD": "Discovery.Channel.br",
+   "DiscoveryChannel.it@SD": "Discovery.Channel.br",
    "DiscoveryChannel.us@East": "Discovery.Channel.br",
    "DiscoveryHistory.uk@Plus1": "DiscoveryHistory.uk@SD",
+   "Disney.Channel.HD.digi.pt": "DisneyChannel.pt",
    "Disney.Channel.HD.pt": "DisneyChannel.pt",
    "Disney.Channel.br": "DisneyChannel.pt",
    "DisneyChannel.es@SD": "DisneyChannel.pt",
+   "DisneyChannel.fr@SD": "DisneyChannel.pt",
    "DisneyChannel.us@East": "DisneyChannel.pt",
    "DisneyJunior.es@SD": "DisneyChannel.pt",
+   "Disney.Junior.HD.digi.pt": "DisneyJunior.pt",
    "Disney.Junior.HD.pt": "DisneyJunior.pt",
+   "Disney.Junior.br": "DisneyJunior.pt",
    "DisneyJunior.us@East": "DisneyJunior.pt",
    "DisneyXD.us@East": "Disney.XD.br",
+   "Dizi.digi.pt": "Dizi.pt",
    "TimelessDiziChannel.pt": "Dizi.pt",
+   "DocuBox.digi.pt": "DocuBox.pt",
    "DreamWorks.fr@SD": "Dreamworks.br",
    "DreamWorksChannel.es@SD": "Dreamworks.br",
    "Dumdum.br": "DumDum.br",
    "E.HD.br": "E.br",
+   "E.fr@SD": "E.br",
    "E.us@East": "E.br",
    "ESPN.2.HD.br": "ESPN.2.br",
    "ESPNPlus2.us@SD": "ESPN.2.br",
@@ -1900,18 +3092,29 @@
    "ESPN.us@SD": "ESPN.br",
    "ETBBasque.es@SD": "ETB1On.es@HD",
    "EUROCHANNEL.HD.br": "Eurochannel.br",
+   "Eurochannel.uk@SD": "Eurochannel.br",
    "Enfamilia.es@SD": "VinTV.pt",
+   "VinTV.digi.pt": "VinTV.pt",
+   "Euronews.Ingles.digi.pt": "Euronews.Ingles.pt",
+   "Euronews.Portugues.digi.pt": "Euronews.Portugues.pt",
    "EuronewsSpanish.fr@SD": "EuronewsEnglish.fr@SD",
+   "EuronewsPortuguese.pt": "EuronewsFrench.fr@SD",
+   "Eurosport.1.HD.digi.pt": "Eurosport1.pt",
    "Eurosport.1.HD.pt": "Eurosport1.pt",
+   "Eurosport.Italia.it": "Eurosport1.pt",
+   "Eurosport.2.HD.digi.pt": "Eurosport2.pt",
    "Eurosport.2.HD.pt": "Eurosport2.pt",
+   "Eurosport.2.Italia.it": "Eurosport2.pt",
    "Eurosport2.fr@France": "Eurosport2.pt",
    "Fashion.TV.Brasil.br": "FASHION.TV.br",
+   "Fashion.TV.br": "FASHION.TV.br",
    "Film.Arts.br": "FILM.ARTS.br",
    "Fish.TV.br": "FISH.TV.br",
    "FOOD.NETWORK.HD.br": "FoodNetwork.pt",
    "Food.Network.HD.br": "FoodNetwork.pt",
    "Food.Network.br": "FoodNetwork.pt",
    "FoodNetworkEMEA.pt": "FoodNetwork.pt",
+   "FOX.Sports.HD.br": "Fox.Sports.br",
    "FRANCE.24.HD.br": "France24.fr@English",
    "FuelTV.pt": "FUELTV.pt",
    "FUTURA.HD.br": "Futura.br",
@@ -1919,21 +3122,32 @@
    "FX.HD.3.br": "FX.br",
    "FX.us@East": "FX.br",
    "Fx.HD.br": "FX.br",
+   "FashionBox.HD.digi.pt": "FashionBox.HD.pt",
    "FashionTV.HD.br": "FashionTV.pt",
+   "FightBox.digi.pt": "FightBox.pt",
    "Fightbox.pt": "FightBox.pt",
    "Film4.uk@Plus1": "Film4.uk@HD",
-   "FoodNetwork.us@East": "FoodNetwork.uk@SD",
+   "FilmBox.Festival.digi.pt": "FilmBox.Festival.pt",
+   "FoodNetwork.it@HD": "Food.Network.it",
+   "FoodNetwork.uk@SD": "Food.Network.it",
+   "FoodNetwork.us@East": "Food.Network.it",
    "FoxNewsChannel.us@SD": "Fox.News.br",
+   "Fox.Sports.2.br": "Fox.Sports2.br",
    "FoxSports2.us@HD": "Fox.Sports2.br",
    "France.24.F.pt": "France24.pt",
    "France24.fr@EnglishHD": "France24.pt",
    "France24.fr@French": "France24.pt",
+   "France24.fr@FrenchHD": "France24.pt",
    "France24English.pt": "France24.pt",
+   "France.24.Frances.digi.pt": "France.24.Frances.pt",
+   "France.24.Ingles.digi.pt": "France.24.Ingles.pt",
    "FunBox.4K.pt": "FunBox.pt",
    "Really.uk@SD": "GB#1015",
+   "VirginRadioTV.it@SD": "GB#1148",
    "SonLife.us@SD": "GB#3392",
    "GE.TV.HD.br": "Ge.TV.br",
    "Globo.HD.br": "GLOBO.pt",
+   "Globo.HD.digi.pt": "GLOBO.pt",
    "Globo.HD.pt": "GLOBO.pt",
    "Globo.br": "GLOBO.pt",
    "Globo.pt": "GLOBO.pt",
@@ -1965,66 +3179,106 @@
    "HBOSignature.us@East": "HBO.Signature.br",
    "HBO.Xtreme.HD.br": "HBO.Xtreme.br",
    "HGTV.HD.br": "HGTV.br",
+   "HGTV.digi.pt": "HGTV.br",
+   "HGTV.it": "HGTV.br",
+   "HGTV.it@HD": "HGTV.br",
    "HGTV.pt": "HGTV.br",
    "HGTV.us@East": "HGTV.br",
    "History.2.HD.br": "HISTORY.2.br",
    "History.2.br": "HISTORY.2.br",
    "History.HD.br": "HISTORY.br",
    "History.br": "HISTORY.br",
+   "History.it@HD": "HISTORY.br",
    "History.us@East": "HISTORY.br",
    "HighStreetTV2.uk@SD": "HighStreetTV1.uk@SD",
+   "Historia.digi.pt": "Historia.pt",
    "ID.HD.br": "ID.br",
+   "ID.Investigation.Discovery.digi.pt": "IDInvestigationDiscovery.pt",
    "ID.Investigation.Discovery.pt": "IDInvestigationDiscovery.pt",
    "InvestigationDiscoveryEurope.pt": "IDInvestigationDiscovery.pt",
    "ITV2.uk@Plus1": "ITV2.uk@HD",
    "ITV3.uk@Plus1": "ITV3.uk@HD",
    "ITV4.uk@Plus1": "ITV4.uk@HD",
+   "Iris.it@HD": "Iris.it",
+   "Italia1.it@HD": "Italia.1.it",
+   "Italia2.it@HD": "Italia.2.it",
    "Jovem.Pan.News.br": "JOVEM.PAN.NEWS.br",
+   "Jazz.Premium.digi.pt": "Jazz.Premium.pt",
+   "KBSWorld.kr@SD": "KBSWorld.pt",
+   "Kanuca.TV.digi.pt": "Kanuca.TV.pt",
+   "Kuriakos.TV.digi.pt": "KuriakosTV.pt",
    "Kuriakos.TV.pt": "KuriakosTV.pt",
+   "La7Cinema.it@HD": "LA7.CINEMA.it",
+   "LA7.HD.it": "LA7d.it@HD",
    "Lifetime.HD.br": "LIFETIME.br",
    "Lifetime.br": "LIFETIME.br",
    "Lifetime.us@East": "LIFETIME.br",
    "LMC.HD.br": "LMC.br",
+   "La5.it@HD": "La.5.it",
    "LocalvisaoTV.pt": "LocalVisaoTV.pt",
+   "Luxe.TV.digi.pt": "LuxeTV.pt",
    "Luxe.TV.pt": "LuxeTV.pt",
+   "LuxeTV.lu@SD": "LuxeTV.pt",
    "MARKKET.HD.br": "Markket.br",
    "MEGAPIX.HD.br": "Megapix.br",
    "Megapix.HD.br": "Megapix.br",
+   "MEZZO.HD.br": "MEZZO.pt",
+   "Mezzo.digi.pt": "MEZZO.pt",
    "Mezzo.fr@SD": "MEZZO.pt",
    "Mezzo.pt": "MEZZO.pt",
+   "MTV.HD.br": "MTV.br",
+   "MTV.fr@SD": "MTV.br",
+   "MTV.it@HD": "MTV.br",
    "MTVPortugal.pt": "MTV.pt",
    "MTV.us@East": "MTV.uk@HD",
    "MULTISHOW.HD.br": "Multishow.br",
    "Music.Box.Brazil.br": "MUSIC.BOX.BRAZIL.br",
+   "Max.HD.br": "Max.br",
    "SonyMax.pt": "Max.br",
+   "MediasetExtra.it@HD": "Mediaset.Extra.it",
    "Mega.TV.HD.br": "Mega.TV.br",
    "MezzoLive.fr@SD": "MezzoLive.pt",
    "More4.uk@Plus1": "More4.uk@HD",
    "Motorvision.de@SD": "Motorvision.pt",
+   "Music.Channel.digi.pt": "Music.Channel.pt",
+   "MyZenTV.fr@SD": "My.Zen.TV.pt",
    "Nat.Geo.Wild.br": "NATGW",
    "NationalGeographicWild.es@SD": "NATGW",
    "NationalGeographicWild.uk@HD": "NATGW",
    "NationalGeographicWild.uk@SD": "NATGW",
    "NewsNow.pt": "NEWSNOW.pt",
-   "Nsports.HD.br": "NSports.br",
-   "National.Geographic.HD.br": "NationalGeographic.pt",
-   "National.Geographic.HD.pt": "NationalGeographic.pt",
-   "National.Geographic.br": "NationalGeographic.pt",
-   "NationalGeographic.us@East": "NationalGeographic.pt",
-   "National.Geographic.WILD.HD.pt": "NationalGeographicWild.pt",
-   "NationalGeographicWild.us@East": "NationalGeographicWild.pt",
-   "NauticalChannel.it@SD": "NauticalChannel.pt",
+   "NICK.JR.br": "NickJr.pt",
+   "Nick.Jr.HD.br": "NickJr.pt",
+   "Nick.Jr.br": "NickJr.pt",
    "NickJr.es@SD": "NickJr.pt",
+   "NickJr.it@SD": "NickJr.pt",
    "NickJr.uk@Plus1": "NickJr.pt",
    "NickJr.uk@SD": "NickJr.pt",
    "NickJr.us@East": "NickJr.pt",
+   "NICKELODEON.HD.br": "Nickelodeon.br",
    "Nickelodeon.es@SD": "Nickelodeon.br",
    "Nickelodeon.uk@HD": "Nickelodeon.br",
    "Nickelodeon.uk@Plus1": "Nickelodeon.br",
+   "NOW.News.digi.pt": "NOW.News.pt",
+   "Nsports.HD.br": "NSports.br",
+   "National.Geographic.HD.br": "NationalGeographic.pt",
+   "National.Geographic.HD.digi.pt": "NationalGeographic.pt",
+   "National.Geographic.HD.pt": "NationalGeographic.pt",
+   "National.Geographic.br": "NationalGeographic.pt",
+   "NationalGeographic.fr@SD": "NationalGeographic.pt",
+   "NationalGeographic.us@East": "NationalGeographic.pt",
+   "National.Geographic.WILD.HD.digi.pt": "NationalGeographicWild.pt",
+   "National.Geographic.WILD.HD.pt": "NationalGeographicWild.pt",
+   "National.Geographic.Wild.HD.br": "NationalGeographicWild.pt",
+   "NationalGeographicWild.us@East": "NationalGeographicWild.pt",
+   "NauticalChannel.it@SD": "NauticalChannel.pt",
    "Nicktoons.us@East": "Nicktoons.uk@SD",
+   "Nove.it@HD": "Nove.it",
+   "ODISSEIA.HD.digi.pt": "Odisseia.pt",
    "ODISSEIA.HD.pt": "Odisseia.pt",
    "OFF.HD.br": "OFF.br",
    "Off.br": "OFF.br",
+   "OTV.nos.pt": "OTV.pt",
    "OWN.us@West": "OWN.us@East",
    "Play.TV.br": "PLAY.TV.br",
    "PREMIERE.2.HD.br": "Premiere.br",
@@ -2045,18 +3299,25 @@
    "PREMIERE.CLUBES.HD.br": "Premiere.Clubes.br",
    "Prime.Box.Brazil.HD.br": "PRIME.BOX.BRAZIL.br",
    "Prime.Box.Brazil.br": "PRIME.BOX.BRAZIL.br",
+   "Panda.KIDS.digi.pt": "PandaKids.pt",
    "Panda.KIDS.pt": "PandaKids.pt",
+   "Panda.digi.pt": "Panda.pt",
+   "ParamountNetwork.us@East": "ParamountChannel.fr@SD",
    "QVC.uk@SD": "QVC.uk@HD",
    "QVC.us@SD": "QVC.uk@HD",
    "QVCBeauty.uk@SD": "QVC2.us@SD",
    "QVCStyle.uk@SD": "QVCStyle.uk@HD",
    "Quest.uk@Plus1": "Quest.uk@HD",
+   "RAI.Italia.br": "RaiItalia.pt",
+   "RaiItalia.it@EuropeAfrica": "RaiItalia.pt",
    "RECORD.HD.br": "Record.br",
    "Record.HD.br": "Record.br",
    "RecordTVEuropa.pt": "Record.br",
    "RECORD.NEWS.br": "RecordNews.pt",
    "Record.News.br": "RecordNews.pt",
+   "Record.News.digi.pt": "RecordNews.pt",
    "Record.News.pt": "RecordNews.pt",
+   "RecordNews.br@SD": "RecordNews.pt",
    "Rede.21.br": "REDE.21.br",
    "Rede.Gospel.br": "REDE.GOSPEL.br",
    "REDE.TV.HD.br": "RedeTV.br",
@@ -2067,23 +3328,44 @@
    "Rede.Vida.br": "REDE.VIDA.br",
    "RTE2.ie@Plus1": "RTE2.ie@HD",
    "RTEOne.ie@Plus1": "RTEOne.ie@HD",
+   "RTP.Açores.digi.pt": "RTPAcores.pt",
    "RTP.Açores.pt": "RTPAcores.pt",
+   "RTP.Madeira.digi.pt": "RTPMadeira.pt",
    "RTP.Madeira.pt": "RTPMadeira.pt",
+   "RTP.Memória.digi.pt": "RTPMemoria.pt",
    "RTP.Memória.pt": "RTPMemoria.pt",
+   "RTP.Notícias.HD.digi.pt": "RTPNoticias.pt",
    "RTP.Notícias.HD.pt": "RTPNoticias.pt",
+   "RTP.África.digi.pt": "RTPAfrica.pt",
    "RTP.África.pt": "RTPAfrica.pt",
+   "RTP1.digi.pt": "RTP1.pt",
+   "RTP2.digi.pt": "RTP2.pt",
    "RacingTV.uk@SD": "RacingTV.uk@HD",
+   "Rai1.it@HD": "Rai1.pt",
+   "Rai1.it@SD": "Rai1.pt",
+   "Rai2.it@SD": "Rai2.it@HD",
+   "RaiNews24.it@SD": "RaiNews24.pt",
+   "RealTime.it@HD": "Real.Time.it",
+   "Record.TV.digi.pt": "Record.TV.pt",
    "Rede.Brasil.HD.br": "Rede.Brasil.br",
+   "Rete4.it@HD": "Rete.4.it",
    "SPlus.pt": "S.pt",
    "SBT.HD.br": "SBT.br",
    "SonyEntertainmentTelevisionAsia.pt": "SETAsia.pt",
    "SonyMax.uk@HD": "SETMax.pt",
+   "SIC.Caras.HD.digi.pt": "SICCaras.pt",
    "SIC.Caras.HD.pt": "SICCaras.pt",
    "SIC.HD.pt": "SIC.pt",
    "SIC.Internacional.br": "SIC.INTERNACIONAL.br",
+   "SICInternacional.pt@SD": "SIC.INTERNACIONAL.br",
+   "SIC.K.HD.digi.pt": "SICK.pt",
    "SIC.K.HD.pt": "SICK.pt",
+   "SIC.Mulher.HD.digi.pt": "SICMulher.pt",
    "SIC.Mulher.HD.pt": "SICMulher.pt",
+   "SIC.Notícias.HD.digi.pt": "SICNoticias.pt",
    "SIC.Notícias.HD.pt": "SICNoticias.pt",
+   "SICNoticias.pt@SD": "SICNoticias.pt",
+   "SIC.Radical.HD.digi.pt": "SICRadical.pt",
    "SIC.Radical.HD.pt": "SICRadical.pt",
    "Sony.Channel.br": "SONY.CHANNEL.br",
    "Sony.Movies.br": "SONY.Movies.br",
@@ -2103,26 +3385,40 @@
    "SporTV.br": "SPORTV.br",
    "Sportv.4K.br": "SPORTV.br",
    "Sportv.br": "SPORTV.br",
+   "STAR.CHANNEL.HD.br": "STARChannel.pt",
+   "Star.Channel.HD.digi.pt": "STARChannel.pt",
    "Star.Channel.HD.pt": "STARChannel.pt",
+   "Star.Channel.br": "STARChannel.pt",
    "StarChannel.es@SD": "STARChannel.pt",
    "StarChannel.pt": "STARChannel.pt",
    "StarChannelSpain.es@SD": "STARChannel.pt",
+   "Star.Comedy.HD.digi.pt": "STARComedy.pt",
    "Star.Comedy.HD.pt": "STARComedy.pt",
    "StarComedy.pt": "STARComedy.pt",
+   "Star.Crime.HD.digi.pt": "STARCrime.pt",
    "Star.Crime.HD.pt": "STARCrime.pt",
    "StarCrime.pt": "STARCrime.pt",
+   "Star.Life.HD.digi.pt": "STARLife.pt",
    "Star.Life.HD.pt": "STARLife.pt",
+   "Star.Life.br": "STARLife.pt",
    "StarLife.pt": "STARLife.pt",
+   "Star.Movies.HD.digi.pt": "STARMovies.pt",
    "Star.Movies.HD.pt": "STARMovies.pt",
    "StarMovies.pt": "STARMovies.pt",
    "STUDIO.UNIVERSAL.HD.br": "Studio.Universal.br",
-   "SkyHistory.uk@SD": "SkyHistory.uk@HD",
-   "SkyHistory2.uk@SD": "SkyHistory2.uk@HD",
+   "Sky.News.br": "SkyNews.pt",
    "SkyNews.uk@HD": "SkyNews.pt",
    "SkyNewsAustralia.pt": "SkyNews.pt",
+   "SkyCrime.uk@HD": "SkyCrime.it@HD",
+   "SkyDocumentaries.it@Plus1": "SkyDocumentaries.it@SD",
+   "SkyDocumentaries.uk@HD": "SkyDocumentaries.it@SD",
+   "SkyHistory.uk@SD": "SkyHistory.uk@HD",
+   "SkyHistory2.uk@SD": "SkyHistory2.uk@HD",
+   "SkyNature.uk@HD": "SkyNature.it@SD",
    "SkySciFi.uk@HD": "Syfy.br",
    "Syfy.HD.br": "Syfy.br",
    "Syfy.es@SD": "Syfy.br",
+   "Syfy.fr@SD": "Syfy.br",
    "Syfy.us@East": "Syfy.br",
    "SkySportsArena.uk@HD": "SkySportsPlus.uk@HD",
    "Sony.HD.br": "Sony.br",
@@ -2130,6 +3426,7 @@
    "Starz.us@West": "Starz.us@East",
    "StarzEncore.us@West": "StarzEncore.us@East",
    "StarzEncoreEspanol.us@East": "StarzEncore.us@East",
+   "Stingray.iConcerts.HD.digi.pt": "StingrayiConcerts.pt",
    "Stingray.iConcerts.HD.pt": "StingrayiConcerts.pt",
    "SundanceTV.us@East": "SundanceTV.es@SD",
    "TBS.HD.br": "TBS.br",
@@ -2148,9 +3445,13 @@
    "Telecine.Premium.br": "TELECINE.PREMIUM.br",
    "Telecine.Touch.HD.br": "TELECINE.TOUCH.br",
    "Telecine.Touch.br": "TELECINE.TOUCH.br",
+   "TGCom24.it@HD": "TGCOM24.fr",
+   "TGCom24.it@SD": "TGCOM24.fr",
    "TIMES.Exclusivo.CNBC.br": "TIMES.EXCLUSIVO.CNBC.br",
    "TLC.HD.3.br": "TLC.uk@Plus1",
    "TLC.HD.br": "TLC.br",
+   "TLC.digi.pt": "TLC.br",
+   "TLC.fr@SD": "TLC.br",
    "TLC.pt": "TLC.br",
    "TLC.us@East": "TLC.br",
    "TNT.HD.br": "TNT.br",
@@ -2164,19 +3465,27 @@
    "TV.Aparecida.HD.br": "TV.Aparecida.br",
    "TV.Brasil.HD.br": "TV.BRASIL.br",
    "TV.Brasil.br": "TV.BRASIL.br",
+   "TV.Brasil.Internacional.nos.pt": "TV.Brasil.Internacional.pt",
    "TV.Justica.br": "TV.JUSTICA.br",
    "TV.Pai.Eterno.HD.br": "TV.Pai.Eterno.br",
    "TV.RA.Tim.Bum.br": "TV.RA.TIM.BUM.br",
    "TV.Ra.Tim.Bum.br": "TV.RA.TIM.BUM.br",
    "TV.Senado.br": "TV.SENADO.br",
    "TV5.MONDE.br": "TV5Monde.pt",
+   "TV5.Monde.digi.pt": "TV5Monde.pt",
    "TV5.Monde.pt": "TV5Monde.pt",
+   "TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD": "TV5Monde.pt",
    "TV5MondeEurope.fr@SD": "TV5Monde.br",
    "TVCNews.ng@SD": "TVCNews.pt",
+   "TVI.HD.digi.pt": "TVI.pt",
    "TVI.HD.pt": "TVI.pt",
+   "TVI.Reality.HD.digi.pt": "TVIReality.pt",
    "TVI.Reality.HD.pt": "TVIReality.pt",
+   "TVIFiccao.pt@SD": "VTVI.pt",
+   "VPlusTVI.pt": "VTVI.pt",
    "TVOne.us@SD": "TVOne.uk@SD",
    "TheMovieChannel.us@West": "TheMovieChannel.us@East",
+   "TopCrime.it@HD": "Top.Crime.it",
    "TraceUrban.fr@SD": "TraceUrban.pt",
    "Travel.Box.Brazil.HD.br": "Travel.Box.Brazil.br",
    "TravelChannel.us@East": "TravelChannel.pt",
@@ -2187,29 +3496,34 @@
    "Universal.TV.HD.br": "UNIVERSAL.TV.HD.br",
    "USA.HD.br": "USA.br",
    "USANetwork.us@East": "USA.Network.br",
+   "UTV.digi.pt": "UTV.pt",
    "UTV.uk@HD": "UTV.pt",
    "Univision.us@West": "Univision.us@East",
    "UtsavGold.in@HD": "UtsavGold.pt",
    "UtsavPlus.uk@HD": "UtsavPlus.pt",
    "V+.pt": "V.pt",
-   "VPlusTVI.pt": "VTVI.pt",
    "VirginMediaOne.ie@Plus1": "VirginMediaOne.ie@HD",
+   "W-Sport.digi.pt": "WSport.pt",
    "W-Sport.pt": "WSport.pt",
    "Warner.Channel.br": "WARNER.CHANNEL.br",
+   "WNYW51.us@HD": "WNYW51.us",
    "WOOHOO.HD.br": "Woohoo.br",
    "Warner.HD.br": "Warner.br",
+   "WarnerTV.fr@SD": "WarnerTV.es@SD",
    "Xsports.HD.br": "XSports.br",
    "Xsports.br": "XSports.br",
    "ZooMoo.HD.br": "ZooMoo.br"
   },
-  "grupos": 339
+  "grupos": 398
  },
  "apagar_repo": [
-  "logos/bell/CBC.Edmonton.HD.ca2.png",
+  "logos/bell/CBC.Halifax.ca2.png",
   "logos/bell/CTV.Two.-.Atlantic.ca2.png",
-  "logos/bell/CTV.Two.-.Toronto.ca2.png",
+  "logos/bell/CTV.Two.-.Ottawa.ca2.png",
   "logos/bell/CTV.Two.-.Vancouver-Victoria.ca2.png",
   "logos/bell/Cartoon.Network.Canada.-Pacific-.ca2.png",
+  "logos/bell/MCTV-CTV.North.Bay.ca2.png",
+  "logos/bell/MCTV-CTV.Sault.Ste..Marie.ca2.png",
   "logos/canal-plus/France24.fr-English.png",
   "logos/canal-plus/France3.fr-Alpes.png",
   "logos/canal-plus/France3.fr-Alsace.png",
@@ -2264,6 +3578,7 @@
   "logos/claro/Multishow.HD.3.br.png",
   "logos/claro/Music.Box.Brazil.HD.3.br.png",
   "logos/claro/Prime.Box.Brazil.HD.3.br.png",
+  "logos/claro/STAR.CHANNEL.HD.br.png",
   "logos/claro/Space.HD.3.br.png",
   "logos/claro/SporTV.2.HD.3.br.png",
   "logos/claro/SporTV.3.HD.3.br.png",
@@ -2321,26 +3636,34 @@
   "logos/orange-fr/France3.fr-ProvenceAlpes.png",
   "logos/orange-fr/France3.fr-RhoneAlpes.png",
   "logos/orange-fr/Nickelodeon.fr-Plus1.png",
+  "logos/original/1+1.International.nos.pt.png",
   "logos/original/1.1.International.pt.png",
   "logos/original/1452.png",
   "logos/original/1570.png",
   "logos/original/1573.png",
   "logos/original/1600.png",
   "logos/original/169.png",
+  "logos/original/20.it@HD.png",
   "logos/original/2061.png",
   "logos/original/2122.png",
   "logos/original/24Horas.pt.png",
+  "logos/original/24Kitchen.HD.digi.pt.png",
   "logos/original/24Kitchen.HD.pt.png",
+  "logos/original/360.TuneBox.digi.pt.png",
   "logos/original/4seven.uk@SD.png",
   "logos/original/5Action.uk@SD.png",
   "logos/original/5STAR.uk@Plus1.png",
   "logos/original/5USA.uk@Plus1.png",
   "logos/original/A.Bola.TV.HD.pt.png",
   "logos/original/A.E.HD.br.png",
+  "logos/original/ABolaTV.pt@SD.png",
   "logos/original/AE.us@East.png",
+  "logos/original/AMC.Break.HD.digi.pt.png",
   "logos/original/AMC.Break.HD.pt.png",
+  "logos/original/AMC.Crime.HD.digi.pt.png",
   "logos/original/AMC.Crime.HD.pt.png",
   "logos/original/AMC.HD.br.png",
+  "logos/original/AMC.HD.digi.pt.png",
   "logos/original/AMC.HD.pt.png",
   "logos/original/AMC.pt.png",
   "logos/original/AMC.us@East.png",
@@ -2352,9 +3675,14 @@
   "logos/original/AMCPlus.us@SD.png",
   "logos/original/ANIMAL.PLANET.HD.br.png",
   "logos/original/ARTE.1.HD.br.png",
+  "logos/original/ARTE.Deutsch.pt.png",
+  "logos/original/ARTV.digi.pt.png",
   "logos/original/AXN.HD.br.png",
+  "logos/original/AXN.HD.digi.pt.png",
   "logos/original/AXN.HD.pt.png",
+  "logos/original/AXN.Movies.HD.digi.pt.png",
   "logos/original/AXN.Movies.HD.pt.png",
+  "logos/original/AXN.White.HD.digi.pt.png",
   "logos/original/AXN.White.HD.pt.png",
   "logos/original/AXN.es@SD.png",
   "logos/original/AXN.pt.png",
@@ -2362,15 +3690,18 @@
   "logos/original/Adult.Swim.HD.br.png",
   "logos/original/Agro.Mais.HD.br.png",
   "logos/original/Agro.Mais.br.png",
+  "logos/original/AgroMais.br.png",
   "logos/original/AlJazeera.qa@Arabic.png",
   "logos/original/AlJazeera.qa@English.png",
   "logos/original/AlJazeeraEnglish.pt.png",
   "logos/original/AnimalPlanet.uk@HD.png",
   "logos/original/AnimalPlanet.uk@SD.png",
   "logos/original/AnimalPlanet.us@East.png",
+  "logos/original/ArirangTV.kr@SD.png",
   "logos/original/ArirangWorld.kr@SD.png",
   "logos/original/Arte.1.HD.br.png",
   "logos/original/BAND.HD.br.png",
+  "logos/original/BBC.News.digi.pt.png",
   "logos/original/BBC.News.pt.png",
   "logos/original/BBC.World.News.br.png",
   "logos/original/BBC.World.br.png",
@@ -2399,6 +3730,7 @@
   "logos/original/BBCTwo.uk@WalesHD.png",
   "logos/original/BBDRA.png",
   "logos/original/BBHIS.png",
+  "logos/original/BET.us@East.png",
   "logos/original/BET.us@West.png",
   "logos/original/BIS.HD.br.png",
   "logos/original/BM.C.HD.br.png",
@@ -2419,12 +3751,16 @@
   "logos/original/BloombergTV.us@Europe.png",
   "logos/original/BloombergTV.us@EuropeHD.png",
   "logos/original/BloombergTV.us@US.png",
+  "logos/original/Boing.it@SD.png",
+  "logos/original/Boomerang.it@SD.png",
   "logos/original/Boomerang.uk@Plus1.png",
   "logos/original/Boomerang.uk@SD.png",
   "logos/original/Boomerang.us@SD.png",
   "logos/original/CANAL.BRASIL.HD.br.png",
   "logos/original/CANCAO.NOVA.HD.br.png",
+  "logos/original/CCTV4Europe.cn@SD.png",
   "logos/original/CINEMAX.HD.br.png",
+  "logos/original/CMTV.HD.digi.pt.png",
   "logos/original/CMTV.HD.pt.png",
   "logos/original/CNBCEurope.uk@HD.png",
   "logos/original/CNBCEurope.uk@SD.png",
@@ -2433,42 +3769,64 @@
   "logos/original/CNN.Brasil.Money.HD.br.png",
   "logos/original/CNN.Brasil.br.png",
   "logos/original/CNN.International.br.png",
+  "logos/original/CNN.International.digi.pt.png",
   "logos/original/CNN.International.pt.png",
+  "logos/original/CNN.Portugal.HD.digi.pt.png",
   "logos/original/CNN.Portugal.HD.pt.png",
   "logos/original/CNN.us@SD.png",
   "logos/original/CNNInternational.pt.png",
   "logos/original/CNNInternational.us@MENA.png",
   "logos/original/CNNInternational.us@NorthAmerica.png",
   "logos/original/COMBATE.HD.br.png",
+  "logos/original/Canal.180.digi.pt.png",
   "logos/original/Canal.180.pt.png",
   "logos/original/Canal.Brasil.HD.br.png",
   "logos/original/Canal.De.Testes.br.png",
   "logos/original/Canal.Do.Boi.br.png",
+  "logos/original/Canal.Hollywood.HD.digi.pt.png",
   "logos/original/Canal.Hollywood.HD.pt.png",
+  "logos/original/Canal.NOS.HD.nos.pt.png",
   "logos/original/Canal.NOS.HD.pt.png",
+  "logos/original/Canal.Q.digi.pt.png",
   "logos/original/Canal.Q.pt.png",
   "logos/original/Canal.Rural.br.png",
   "logos/original/Canal.Teste.2.br.png",
   "logos/original/Canal.Viva.HD.br.png",
+  "logos/original/Canale5.it@HD.png",
   "logos/original/Cancao.Nova.br.png",
+  "logos/original/Canção.Nova.digi.pt.png",
   "logos/original/Canção.Nova.pt.png",
   "logos/original/Cartoon.HD.br.png",
   "logos/original/Cartoon.Network.HD.br.png",
+  "logos/original/Cartoon.Network.HD.digi.pt.png",
   "logos/original/Cartoon.Network.HD.pt.png",
   "logos/original/Cartoon.Network.br.png",
+  "logos/original/CartoonNetwork.it@HD.png",
   "logos/original/CartoonNetwork.uk@HD.png",
   "logos/original/CartoonNetwork.uk@Plus1.png",
   "logos/original/CartoonNetwork.us@East.png",
   "logos/original/CartoonNetworkWesternEurope.pt.png",
   "logos/original/Cartoonito.br.png",
+  "logos/original/Cartoonito.digi.pt.png",
+  "logos/original/Cartoonito.it@SD.png",
   "logos/original/Cartoonito.pt.png",
   "logos/original/Cartoonito.uk@SD.png",
+  "logos/original/CartoonitoWesternEurope.uk@Sweden.png",
+  "logos/original/Casa.e.Cozinha.HD.digi.pt.png",
   "logos/original/Casa.e.Cozinha.HD.pt.png",
   "logos/original/Channel5.uk@Plus1.png",
+  "logos/original/Cine34.it@HD.png",
+  "logos/original/CinePlusPremier.fr@SD.png",
   "logos/original/Cinemax.HD.3.br.png",
   "logos/original/Cinemax.HD.br.png",
   "logos/original/Cinemax.us@East.png",
+  "logos/original/Cinemundo.digi.pt.png",
+  "logos/original/Classica.us@SD.png",
+  "logos/original/Comedy.Central.HD.br.png",
+  "logos/original/Comedy.Central.br.png",
   "logos/original/ComedyCentral.es@SD.png",
+  "logos/original/ComedyCentral.fr@SD.png",
+  "logos/original/ComedyCentral.it@SD.png",
   "logos/original/ComedyCentral.uk@HD.png",
   "logos/original/ComedyCentral.uk@Plus1.png",
   "logos/original/ComedyCentral.us@East.png",
@@ -2479,16 +3837,22 @@
   "logos/original/DAZB2.png",
   "logos/original/DAZB3.png",
   "logos/original/DAZBA.png",
+  "logos/original/DAZN.1.nos.pt.png",
   "logos/original/DAZN.1.pt.png",
+  "logos/original/DAZN.2.nos.pt.png",
   "logos/original/DAZN.2.pt.png",
+  "logos/original/DAZN.3.nos.pt.png",
   "logos/original/DAZN.3.pt.png",
+  "logos/original/DAZN.4.nos.pt.png",
   "logos/original/DAZN.4.pt.png",
+  "logos/original/DAZN.5.nos.pt.png",
   "logos/original/DAZN.5.pt.png",
   "logos/original/DAZN1.uk@UKHD.png",
   "logos/original/DAZN2.uk@Belgium.png",
   "logos/original/DAZN3.uk@Belgium.png",
   "logos/original/DAZN4.uk@Portugal.png",
   "logos/original/DAZNLaLiga2.uk@Spain.png",
+  "logos/original/DIGI.24.digi.pt.png",
   "logos/original/DISCOVERY.HD.br.png",
   "logos/original/DISCOVERY.HOME.HEALTH.HD.br.png",
   "logos/original/DISCOVERY.KIDS.HD.br.png",
@@ -2506,6 +3870,7 @@
   "logos/original/DaystarEspanol.us@SD.png",
   "logos/original/DaystarTV.us@SD.png",
   "logos/original/DaystarTVEspanol.pt.png",
+  "logos/original/Discovery.Channel.digi.pt.png",
   "logos/original/Discovery.Channel.pt.png",
   "logos/original/Discovery.HD.br.png",
   "logos/original/Discovery.Home.Health.HD.br.png",
@@ -2515,26 +3880,37 @@
   "logos/original/Discovery.Turbo.HD.br.png",
   "logos/original/Discovery.br.png",
   "logos/original/DiscoveryChannel.es@SD.png",
+  "logos/original/DiscoveryChannel.fr@SD.png",
+  "logos/original/DiscoveryChannel.it@SD.png",
   "logos/original/DiscoveryChannel.nz@SD.png",
   "logos/original/DiscoveryChannel.pt.png",
   "logos/original/DiscoveryChannel.us@East.png",
   "logos/original/DiscoveryHistory.uk@Plus1.png",
   "logos/original/DiscoveryScienceEurope.uk@UKHD.png",
+  "logos/original/DiscoveryTurbo.it@SD.png",
   "logos/original/DiscoveryTurbo.uk@SD.png",
+  "logos/original/Disney.Channel.HD.digi.pt.png",
   "logos/original/Disney.Channel.HD.pt.png",
   "logos/original/Disney.Channel.br.png",
+  "logos/original/Disney.Junior.HD.digi.pt.png",
   "logos/original/Disney.Junior.HD.pt.png",
+  "logos/original/Disney.Junior.br.png",
   "logos/original/DisneyChannel.es@SD.png",
+  "logos/original/DisneyChannel.fr@SD.png",
   "logos/original/DisneyChannel.us@East.png",
   "logos/original/DisneyJunior.es@SD.png",
   "logos/original/DisneyJunior.us@East.png",
   "logos/original/DisneyXD.us@East.png",
+  "logos/original/Dizi.digi.pt.png",
+  "logos/original/DocuBox.digi.pt.png",
   "logos/original/DogTV.HD.br.png",
+  "logos/original/DogTV.br.png",
   "logos/original/DogTV.pt.png",
   "logos/original/DreamWorks.fr@SD.png",
   "logos/original/DreamWorksChannel.es@SD.png",
   "logos/original/Dumdum.br.png",
   "logos/original/E.HD.br.png",
+  "logos/original/E.fr@SD.png",
   "logos/original/E.us@East.png",
   "logos/original/ESPN.2.HD.br.png",
   "logos/original/ESPN.3.br.png",
@@ -2549,32 +3925,52 @@
   "logos/original/EWTN.us@SD.png",
   "logos/original/EWTNEspanol.us@SD.png",
   "logos/original/Enfamilia.es@SD.png",
+  "logos/original/Eurochannel.uk@SD.png",
+  "logos/original/Euronews.Ingles.digi.pt.png",
+  "logos/original/Euronews.Portugues.digi.pt.png",
+  "logos/original/EuronewsPortuguese.pt.png",
   "logos/original/EuronewsSpanish.fr@SD.png",
+  "logos/original/Eurosport.1.HD.digi.pt.png",
   "logos/original/Eurosport.1.HD.pt.png",
+  "logos/original/Eurosport.2.HD.digi.pt.png",
   "logos/original/Eurosport.2.HD.pt.png",
+  "logos/original/Eurosport.2.Italia.it.png",
+  "logos/original/Eurosport.Italia.it.png",
   "logos/original/Eurosport2.fr@France.png",
   "logos/original/FOOD.NETWORK.HD.br.png",
+  "logos/original/FOX.Sports.HD.br.png",
   "logos/original/FRANCE.24.HD.br.png",
   "logos/original/FUTURA.HD.br.png",
   "logos/original/FX.HD.3.br.png",
   "logos/original/FX.us@East.png",
   "logos/original/Fashion.TV.Brasil.br.png",
+  "logos/original/Fashion.TV.br.png",
+  "logos/original/FashionBox.HD.digi.pt.png",
   "logos/original/FashionTV.HD.br.png",
+  "logos/original/Fast.FunBox.digi.pt.png",
   "logos/original/Fast.FunBox.pt.png",
   "logos/original/FastFunBox.pt.png",
+  "logos/original/FightBox.digi.pt.png",
   "logos/original/Fightbox.pt.png",
   "logos/original/Film.Arts.br.png",
   "logos/original/Film4.uk@Plus1.png",
+  "logos/original/FilmBox.Festival.digi.pt.png",
   "logos/original/Fish.TV.br.png",
   "logos/original/Food.Network.HD.br.png",
   "logos/original/Food.Network.br.png",
+  "logos/original/FoodNetwork.it@HD.png",
+  "logos/original/FoodNetwork.uk@SD.png",
   "logos/original/FoodNetwork.us@East.png",
   "logos/original/FoodNetworkEMEA.pt.png",
+  "logos/original/Fox.Sports.2.br.png",
   "logos/original/FoxNewsChannel.us@SD.png",
   "logos/original/FoxSports2.us@HD.png",
   "logos/original/France.24.F.pt.png",
+  "logos/original/France.24.Frances.digi.pt.png",
+  "logos/original/France.24.Ingles.digi.pt.png",
   "logos/original/France24.fr@EnglishHD.png",
   "logos/original/France24.fr@French.png",
+  "logos/original/France24.fr@FrenchHD.png",
   "logos/original/France24English.pt.png",
   "logos/original/FuelTV.pt.png",
   "logos/original/FunBox.4K.pt.png",
@@ -2587,8 +3983,10 @@
   "logos/original/GREATaction.uk@Plus1.png",
   "logos/original/GREATtv.uk@Plus1.png",
   "logos/original/GaliciaTVEuropa.pt.png",
+  "logos/original/Gametoon.digi.pt.png",
   "logos/original/Gametoon.pt.png",
   "logos/original/Globo.HD.br.png",
+  "logos/original/Globo.HD.digi.pt.png",
   "logos/original/Globo.HD.pt.png",
   "logos/original/Globo.News.HD.br.png",
   "logos/original/Globo.br.png",
@@ -2615,19 +4013,26 @@
   "logos/original/HBO2.us@East.png",
   "logos/original/HBOSignature.us@East.png",
   "logos/original/HGTV.HD.br.png",
+  "logos/original/HGTV.digi.pt.png",
+  "logos/original/HGTV.it.png",
+  "logos/original/HGTV.it@HD.png",
   "logos/original/HGTV.pt.png",
   "logos/original/HGTV.us@East.png",
   "logos/original/HighStreetTV2.uk@SD.png",
+  "logos/original/Historia.digi.pt.png",
   "logos/original/History.2.HD.br.png",
   "logos/original/History.2.br.png",
   "logos/original/History.HD.br.png",
   "logos/original/History.br.png",
+  "logos/original/History.it@HD.png",
   "logos/original/History.us@East.png",
   "logos/original/HobbyMaker.uk@HD.png",
+  "logos/original/HorseTV.it@SD.png",
   "logos/original/HorseTV.pt.png",
   "logos/original/ID.HD.3.br.png",
   "logos/original/ID.HD.br.png",
   "logos/original/ID.Investigacao.Discovery.br.png",
+  "logos/original/ID.Investigation.Discovery.digi.pt.png",
   "logos/original/ID.Investigation.Discovery.pt.png",
   "logos/original/ITV1.uk@LondonPlus1.png",
   "logos/original/ITV2.uk@Plus1.png",
@@ -2637,34 +4042,63 @@
   "logos/original/InvestigationDiscovery.uk@Plus1.png",
   "logos/original/InvestigationDiscovery.uk@SD.png",
   "logos/original/InvestigationDiscoveryEurope.pt.png",
+  "logos/original/Iris.it@HD.png",
+  "logos/original/Italia1.it@HD.png",
+  "logos/original/Italia2.it@HD.png",
+  "logos/original/Jazz.Premium.digi.pt.png",
   "logos/original/Jovem.Pan.News.br.png",
+  "logos/original/KBSWorld.kr@SD.png",
+  "logos/original/Kanuca.TV.digi.pt.png",
+  "logos/original/Kuriakos.TV.digi.pt.png",
   "logos/original/Kuriakos.TV.pt.png",
+  "logos/original/LA7.HD.it.png",
   "logos/original/LMC.HD.br.png",
+  "logos/original/La5.it@HD.png",
+  "logos/original/La7Cinema.it@HD.png",
   "logos/original/Lifetime.HD.br.png",
   "logos/original/Lifetime.br.png",
   "logos/original/Lifetime.us@East.png",
   "logos/original/LocalvisaoTV.pt.png",
+  "logos/original/Luxe.TV.digi.pt.png",
   "logos/original/Luxe.TV.pt.png",
+  "logos/original/LuxeTV.lu@SD.png",
+  "logos/original/M6.fr@HD.png",
   "logos/original/M6.pt.png",
   "logos/original/MARKKET.HD.br.png",
   "logos/original/MCOPA.png",
   "logos/original/MEGAPIX.HD.br.png",
+  "logos/original/MEZZO.HD.br.png",
+  "logos/original/MTV.HD.br.png",
+  "logos/original/MTV.fr@SD.png",
+  "logos/original/MTV.it@HD.png",
   "logos/original/MTV.us@East.png",
   "logos/original/MTVPortugal.pt.png",
   "logos/original/MULTISHOW.HD.br.png",
+  "logos/original/Max.HD.br.png",
+  "logos/original/MediasetExtra.it@HD.png",
   "logos/original/Mega.TV.HD.br.png",
   "logos/original/Megapix.HD.br.png",
+  "logos/original/Mezzo.digi.pt.png",
   "logos/original/Mezzo.fr@SD.png",
   "logos/original/Mezzo.pt.png",
   "logos/original/MezzoLive.fr@SD.png",
   "logos/original/More4.uk@Plus1.png",
   "logos/original/Motorvision.de@SD.png",
   "logos/original/Music.Box.Brazil.br.png",
+  "logos/original/Music.Channel.digi.pt.png",
+  "logos/original/MyZenTV.fr@SD.png",
+  "logos/original/NICK.JR.br.png",
+  "logos/original/NICKELODEON.HD.br.png",
+  "logos/original/NOW.News.digi.pt.png",
   "logos/original/Nat.Geo.Wild.br.png",
   "logos/original/National.Geographic.HD.br.png",
+  "logos/original/National.Geographic.HD.digi.pt.png",
   "logos/original/National.Geographic.HD.pt.png",
+  "logos/original/National.Geographic.WILD.HD.digi.pt.png",
   "logos/original/National.Geographic.WILD.HD.pt.png",
+  "logos/original/National.Geographic.Wild.HD.br.png",
   "logos/original/National.Geographic.br.png",
+  "logos/original/NationalGeographic.fr@SD.png",
   "logos/original/NationalGeographic.us@East.png",
   "logos/original/NationalGeographicWild.es@SD.png",
   "logos/original/NationalGeographicWild.uk@HD.png",
@@ -2673,18 +4107,27 @@
   "logos/original/NauticalChannel.it@SD.png",
   "logos/original/NegociosTV.es@SD.png",
   "logos/original/NewsNow.pt.png",
+  "logos/original/Nick.Jr.HD.br.png",
+  "logos/original/Nick.Jr.br.png",
   "logos/original/NickJr.es@SD.png",
+  "logos/original/NickJr.it@SD.png",
   "logos/original/NickJr.uk@Plus1.png",
   "logos/original/NickJr.uk@SD.png",
   "logos/original/NickJr.us@East.png",
   "logos/original/Nickelodeon.es@SD.png",
+  "logos/original/Nickelodeon.fr@Plus1.png",
+  "logos/original/Nickelodeon.it@SD.png",
   "logos/original/Nickelodeon.uk@HD.png",
   "logos/original/Nickelodeon.uk@Plus1.png",
+  "logos/original/Nickelodeon.us@East.png",
   "logos/original/Nickelodeon.us@West.png",
   "logos/original/Nicktoons.us@East.png",
+  "logos/original/Nove.it@HD.png",
   "logos/original/Nsports.HD.br.png",
+  "logos/original/ODISSEIA.HD.digi.pt.png",
   "logos/original/ODISSEIA.HD.pt.png",
   "logos/original/OFF.HD.br.png",
+  "logos/original/OTV.nos.pt.png",
   "logos/original/OWN.us@West.png",
   "logos/original/Off.br.png",
   "logos/original/PREMIERE.2.HD.br.png",
@@ -2695,7 +4138,10 @@
   "logos/original/PREMIERE.7.HD.br.png",
   "logos/original/PREMIERE.8.HD.br.png",
   "logos/original/PREMIERE.CLUBES.HD.br.png",
+  "logos/original/Panda.KIDS.digi.pt.png",
   "logos/original/Panda.KIDS.pt.png",
+  "logos/original/Panda.digi.pt.png",
+  "logos/original/ParamountNetwork.us@East.png",
   "logos/original/Play.TV.br.png",
   "logos/original/Premiere.2.br.png",
   "logos/original/Premiere.3.br.png",
@@ -2712,22 +4158,39 @@
   "logos/original/QVCBeauty.uk@SD.png",
   "logos/original/QVCStyle.uk@SD.png",
   "logos/original/Quest.uk@Plus1.png",
+  "logos/original/RAI.Italia.br.png",
   "logos/original/RECORD.HD.br.png",
   "logos/original/RECORD.NEWS.br.png",
   "logos/original/REDE.TV.HD.br.png",
   "logos/original/REDETV.HD.br.png",
   "logos/original/RTE2.ie@Plus1.png",
   "logos/original/RTEOne.ie@Plus1.png",
+  "logos/original/RTP.Açores.digi.pt.png",
   "logos/original/RTP.Açores.pt.png",
+  "logos/original/RTP.Madeira.digi.pt.png",
   "logos/original/RTP.Madeira.pt.png",
+  "logos/original/RTP.Memória.digi.pt.png",
   "logos/original/RTP.Memória.pt.png",
+  "logos/original/RTP.Notícias.HD.digi.pt.png",
   "logos/original/RTP.Notícias.HD.pt.png",
+  "logos/original/RTP.África.digi.pt.png",
   "logos/original/RTP.África.pt.png",
+  "logos/original/RTP1.digi.pt.png",
+  "logos/original/RTP2.digi.pt.png",
   "logos/original/RacingTV.uk@SD.png",
+  "logos/original/Rai1.it@HD.png",
+  "logos/original/Rai1.it@SD.png",
+  "logos/original/Rai2.it@SD.png",
+  "logos/original/RaiItalia.it@EuropeAfrica.png",
+  "logos/original/RaiNews24.it@SD.png",
+  "logos/original/RealTime.it@HD.png",
   "logos/original/Really.uk@SD.png",
   "logos/original/Record.HD.br.png",
   "logos/original/Record.News.br.png",
+  "logos/original/Record.News.digi.pt.png",
   "logos/original/Record.News.pt.png",
+  "logos/original/Record.TV.digi.pt.png",
+  "logos/original/RecordNews.br@SD.png",
   "logos/original/RecordTVEuropa.pt.png",
   "logos/original/Rede.21.br.png",
   "logos/original/Rede.Brasil.HD.br.png",
@@ -2736,20 +4199,34 @@
   "logos/original/Rede.Vida.HD.br.png",
   "logos/original/Rede.Vida.br.png",
   "logos/original/RedeTV.HD.br.png",
+  "logos/original/Rete4.it@HD.png",
   "logos/original/SBT.HD.br.png",
+  "logos/original/SIC.Caras.HD.digi.pt.png",
   "logos/original/SIC.Caras.HD.pt.png",
   "logos/original/SIC.HD.pt.png",
   "logos/original/SIC.Internacional.br.png",
+  "logos/original/SIC.K.HD.digi.pt.png",
   "logos/original/SIC.K.HD.pt.png",
+  "logos/original/SIC.Mulher.HD.digi.pt.png",
   "logos/original/SIC.Mulher.HD.pt.png",
+  "logos/original/SIC.Notícias.HD.digi.pt.png",
   "logos/original/SIC.Notícias.HD.pt.png",
+  "logos/original/SIC.Radical.HD.digi.pt.png",
   "logos/original/SIC.Radical.HD.pt.png",
+  "logos/original/SICInternacional.pt@SD.png",
+  "logos/original/SICNoticias.pt@SD.png",
   "logos/original/SKYSHO.png",
   "logos/original/SPACE.HD.br.png",
   "logos/original/SPlus.pt.png",
+  "logos/original/STAR.CHANNEL.HD.br.png",
   "logos/original/STUDIO.UNIVERSAL.HD.br.png",
+  "logos/original/Sky.News.br.png",
+  "logos/original/SkyCrime.uk@HD.png",
+  "logos/original/SkyDocumentaries.it@Plus1.png",
+  "logos/original/SkyDocumentaries.uk@HD.png",
   "logos/original/SkyHistory.uk@SD.png",
   "logos/original/SkyHistory2.uk@SD.png",
+  "logos/original/SkyNature.uk@HD.png",
   "logos/original/SkyNews.uk@HD.png",
   "logos/original/SkyNewsAustralia.pt.png",
   "logos/original/SkySciFi.uk@HD.png",
@@ -2785,10 +4262,17 @@
   "logos/original/Sportv.br.png",
   "logos/original/SportyNet.HD.br.png",
   "logos/original/Squirrel.es@SD.png",
+  "logos/original/Star.Channel.HD.digi.pt.png",
   "logos/original/Star.Channel.HD.pt.png",
+  "logos/original/Star.Channel.br.png",
+  "logos/original/Star.Comedy.HD.digi.pt.png",
   "logos/original/Star.Comedy.HD.pt.png",
+  "logos/original/Star.Crime.HD.digi.pt.png",
   "logos/original/Star.Crime.HD.pt.png",
+  "logos/original/Star.Life.HD.digi.pt.png",
   "logos/original/Star.Life.HD.pt.png",
+  "logos/original/Star.Life.br.png",
+  "logos/original/Star.Movies.HD.digi.pt.png",
   "logos/original/Star.Movies.HD.pt.png",
   "logos/original/StarChannel.es@SD.png",
   "logos/original/StarChannel.pt.png",
@@ -2800,18 +4284,24 @@
   "logos/original/Starz.us@West.png",
   "logos/original/StarzEncore.us@West.png",
   "logos/original/StarzEncoreEspanol.us@East.png",
+  "logos/original/Stingray.iConcerts.HD.digi.pt.png",
   "logos/original/Stingray.iConcerts.HD.pt.png",
   "logos/original/SundanceTV.us@East.png",
   "logos/original/Syfy.HD.br.png",
   "logos/original/Syfy.es@SD.png",
+  "logos/original/Syfy.fr@SD.png",
   "logos/original/Syfy.us@East.png",
   "logos/original/TBS.HD.br.png",
   "logos/original/TBS.us@East.png",
   "logos/original/TBS.us@West.png",
   "logos/original/TCM.es@SD.png",
+  "logos/original/TGCom24.it@HD.png",
+  "logos/original/TGCom24.it@SD.png",
   "logos/original/TIMES.Exclusivo.CNBC.br.png",
   "logos/original/TLC.HD.3.br.png",
   "logos/original/TLC.HD.br.png",
+  "logos/original/TLC.digi.pt.png",
+  "logos/original/TLC.fr@SD.png",
   "logos/original/TLC.pt.png",
   "logos/original/TLC.us@East.png",
   "logos/original/TNT.HD.br.png",
@@ -2823,6 +4313,7 @@
   "logos/original/TV.APARECIDA.HD.br.png",
   "logos/original/TV.Aparecida.HD.br.png",
   "logos/original/TV.Brasil.HD.br.png",
+  "logos/original/TV.Brasil.Internacional.nos.pt.png",
   "logos/original/TV.Brasil.br.png",
   "logos/original/TV.Climatempo.br.png",
   "logos/original/TV.Justica.br.png",
@@ -2831,12 +4322,17 @@
   "logos/original/TV.Ra.Tim.Bum.br.png",
   "logos/original/TV.Senado.br.png",
   "logos/original/TV5.MONDE.br.png",
+  "logos/original/TV5.Monde.digi.pt.png",
   "logos/original/TV5.Monde.pt.png",
   "logos/original/TV5MondeEurope.fr@SD.png",
+  "logos/original/TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD.png",
   "logos/original/TVCNews.ng@SD.png",
   "logos/original/TVCancaoNova.pt.png",
+  "logos/original/TVI.HD.digi.pt.png",
   "logos/original/TVI.HD.pt.png",
+  "logos/original/TVI.Reality.HD.digi.pt.png",
   "logos/original/TVI.Reality.HD.pt.png",
+  "logos/original/TVIFiccao.pt@SD.png",
   "logos/original/TVOne.us@SD.png",
   "logos/original/Telecine.Action.HD.br.png",
   "logos/original/Telecine.Action.br.png",
@@ -2852,6 +4348,7 @@
   "logos/original/Telecine.Touch.br.png",
   "logos/original/TheMovieChannel.us@West.png",
   "logos/original/TimelessDiziChannel.pt.png",
+  "logos/original/TopCrime.it@HD.png",
   "logos/original/TraceBrazuca.pt.png",
   "logos/original/TraceUrban.fr@SD.png",
   "logos/original/Travel.Box.Brazil.HD.br.png",
@@ -2868,6 +4365,7 @@
   "logos/original/UNIVERSAL.PREMIERE.HD.br.png",
   "logos/original/USA.HD.br.png",
   "logos/original/USANetwork.us@East.png",
+  "logos/original/UTV.digi.pt.png",
   "logos/original/UTV.uk@HD.png",
   "logos/original/UW.uk@Plus1.png",
   "logos/original/UYesterday.uk@Plus1.png",
@@ -2881,17 +4379,27 @@
   "logos/original/V+.pt.png",
   "logos/original/VPlusTVI.pt.png",
   "logos/original/Veo7.es@SD.png",
+  "logos/original/VinTV.digi.pt.png",
   "logos/original/VirginMediaOne.ie@Plus1.png",
+  "logos/original/VirginRadioTV.it@SD.png",
   "logos/original/Viva.HD.br.png",
+  "logos/original/W-Sport.digi.pt.png",
   "logos/original/W-Sport.pt.png",
+  "logos/original/WNYW51.us@HD.png",
   "logos/original/WOOHOO.HD.br.png",
   "logos/original/Warner.Channel.br.png",
   "logos/original/Warner.HD.br.png",
+  "logos/original/WarnerTV.fr@SD.png",
   "logos/original/Xsports.HD.br.png",
   "logos/original/Xsports.br.png",
+  "logos/original/Zee.TV.nos.pt.png",
   "logos/original/Zee.TV.pt.png",
   "logos/original/ZeeCinema.in@SD.png",
   "logos/original/ZeePunjabi.in@SD.png",
+  "logos/original/ZonaDAZN.it@SD.png",
+  "logos/original/ZonaDAZN2.it@SD.png",
+  "logos/original/ZonaDAZN3.it@SD.png",
+  "logos/original/ZonaDAZN4.it@SD.png",
   "logos/original/ZooMoo.HD.br.png",
   "logos/rogers/CBC.St..Johns.ca2.png",
   "logos/rogers/CFTM.Montreal.ca2.png",
@@ -2901,8 +4409,17 @@
   "logos/rogers/HPItv.Canada.ca2.png",
   "logos/rogers/HPItv.International.ca2.png",
   "logos/rogers/OMNI.East.HD.ca2.png",
+  "logos/sky-it/France24.fr-EnglishHD.png",
   "logos/sky-it/SkyCinemaUno.it-Plus24.png",
   "logos/sky-it/SkyDocumentaries.it-Plus1.png",
+  "logos/sky-it/SkySport253.it-SD.png",
+  "logos/sky-it/SkySport254.it-SD.png",
+  "logos/sky-it/SkySport255.it-SD.png",
+  "logos/sky-it/SkySport256.it-SD.png",
+  "logos/sky-it/SkySport257.it-SD.png",
+  "logos/sky-it/SkySport258.it-SD.png",
+  "logos/sky-it/SkySport259.it-SD.png",
+  "logos/sky-it/SkySport4K.it-UHD.png",
   "logos/sky-uk/Nickelodeon.uk-Plus1.png",
   "logos/virgin-media/2258.png",
   "logos/vivo/Band.HD.br.png",

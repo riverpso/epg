@@ -5,35 +5,379 @@
   "dias": 8
  },
  "canais_grelha": 645,
- "canais_com_programas": 0,
- "programas": 0,
- "com_resumo": 0,
- "com_categoria": 0,
- "com_creditos": 0,
+ "canais_com_programas": 361,
+ "programas": 41382,
+ "com_resumo": 38677,
+ "com_categoria": 37817,
+ "com_creditos": 19070,
  "guias_frescas_usadas": [],
- "fonte_por_canal": {},
- "fontes_contadas": {},
+ "fonte_por_canal": {
+  "A.and.E.Canada.HD.ca2": "pool",
+  "AAJ.TAK.uk": "pool",
+  "Aapka.Colors.us": "pool",
+  "KOMO.us": "pool",
+  "ACC.Digital.Network.us": "pool",
+  "ADDIK.ca2": "pool",
+  "Adult.Swim.ca2": "pool",
+  "AL.ARABIYA.fr": "pool",
+  "Al.Jazeera.English.ca2": "pool",
+  "AMC.Canada.HD.ca2": "pool",
+  "Americas.Test.Kitchen.us": "pool",
+  "American.Heroes.Channel.-.Canada.ca2": "pool",
+  "6408ae8f9b39550008caf94f.ca": "pool",
+  "AMI-télé.ca2": "pool",
+  "Accessible.Media.Inc..ca2": "pool",
+  "Antiques.Road.Trip.us": "pool",
+  "Aboriginal.Peoples.Television.Network.HD.ca2": "pool",
+  "APTN.Languages.ca2": "pool",
+  "ART.AFLAM.1.fr": "pool",
+  "ART.AFLAM.2.fr": "pool",
+  "ARY.Digital.uk": "pool",
+  "Asharq.News.fr": "pool",
+  "and.TV.us": "pool",
+  "Aastha.uk": "pool",
+  "B4U.Music.uk": "pool",
+  "ATN.Jaya.TV.ca2": "pool",
+  "ATN.Movies.us": "pool",
+  "ATN.Punjabi.ca2": "pool",
+  "ATN.Star.Plus.ca2": "pool",
+  "AXS.TV.us": "pool",
+  "Azteca.Internacional.us": "pool",
+  "B4U.Canada.ca2": "pool",
+  "BBC.Earth.ca2": "pool",
+  "BBC.First.ca2": "pool",
+  "BBC.News.(North.America).ca2": "pool",
+  "Beijing.TV.fr": "pool",
+  "beIN.Sports.HD.(Canada).ca2": "pool",
+  "beIN.Sports.en.Espanol.us": "pool",
+  "Benfica.TV.fr": "pool",
+  "Big.12.Studios.us": "pool",
+  "Big.Ten.Network.us": "pool",
+  "Billiard.TV.us": "pool",
+  "Bizaar.us": "pool",
+  "BNN.Bloomberg.ca2": "pool",
+  "Boomerang.Network.Canada.ca2": "pool",
+  "Bravo.Canada.ca2": "pool",
+  "Cable.Pulse.24.(CP24).HD.ca2": "pool",
+  "Canal.D.ca2": "pool",
+  "Le.Canal.Vie.ca2": "pool",
+  "CARACOL.INTERNATIONAL.us": "pool",
+  "Cartoon.Network.Canada.ca2": "pool",
+  "CASA.HD.ca2": "pool",
+  "CBC.Calgary.ca2": "pool",
+  "CBC.Halifax.ca2": "pool",
+  "CBC.News.Network.ca2": "pool",
+  "CBC.St..John’s.ca2": "pool",
+  "CBC.Toronto.HD.ca2": "pool",
+  "CBC.Vancouver.ca2": "pool",
+  "CBC.Winnipeg.ca2": "pool",
+  "KIRO.us": "pool",
+  "CCTV4-China.Central.TV.us": "pool",
+  "CCTV.YuLe.fr": "pool",
+  "CFJP.ca": "pool",
+  "CFTM-DT.ca2": "pool",
+  "CGTN.pt": "pool",
+  "CHCH-DT.ca2": "pool",
+  "CHNB.ca": "pool",
+  "Cine.Latino.us": "pool",
+  "Cinema.One.us": "pool",
+  "Circle.Country.us": "pool",
+  "Citytv.Calgary.ca2": "pool",
+  "Citytv.Montreal.ca2": "pool",
+  "Citytv.Toronto.HD.ca2": "pool",
+  "Citytv.Vancouver.ca2": "pool",
+  "Citytv.Winnipeg.ca2": "pool",
+  "CIVM.ca2": "pool",
+  "CKCO.ca": "pool",
+  "CMC.fr": "pool",
+  "Country.Music.Television.(CMT).ca2": "pool",
+  "CNBC.Canadian.Feed.ca2": "pool",
+  "Cable.News.Network.ca2": "pool",
+  "CNN.International.ca2": "pool",
+  "CBN.Commonwealth.Broadcasting.Network.ca2": "pool",
+  "Cottage.Life.ca2": "pool",
+  "Cowboy.Channel.us": "pool",
+  "Cable.Public.Affairs.Channel.HD.ca2": "pool",
+  "Crave1.ca2": "pool",
+  "Crave2.ca2": "pool",
+  "Crave3.ca2": "pool",
+  "Crave4.ca2": "pool",
+  "ATN.Cricket.Plus.us": "pool",
+  "Crime.Plus.Investigation.SD.ca2": "pool",
+  "CTV.Two.-.Atlantic.ca2": "pool",
+  "CTV.Two.-.Vancouver/Victoria.ca2": "pool",
+  "CTV.Vancouver.HD.ca2": "pool",
+  "CTV.Calgary.ca2": "pool",
+  "CTV.COMEDY.CHANNEL.ca2": "pool",
+  "CTV.DRAMA.CHANNEL.ca2": "pool",
+  "CTV.Halifax.ca2": "pool",
+  "CTV.LIFE.CHANNEL.ca2": "pool",
+  "CTV.Nature.ca2": "pool",
+  "CTV.News.Channel.ca2": "pool",
+  "CTV.SCI-FI.CHANNEL.HD.ca2": "pool",
+  "CTV.Speed.HD.ca2": "pool",
+  "CTV.Toronto.HD.ca2": "pool",
+  "CTV.Two.-.Toronto.ca2": "pool",
+  "CTV.Wild.ca2": "pool",
+  "CTV.Winnipeg.ca2": "pool",
+  "Daystar.Canada.ca2": "pool",
+  "Deja.View.ca2": "pool",
+  "Discovery.Channel.ca2": "pool",
+  "Discovery.Turbo.uk": "pool",
+  "Disney.Channel.us": "pool",
+  "DMC.fr": "pool",
+  "DMC.Drama.fr": "pool",
+  "66289716039f940008cf20a2.ca": "pool",
+  "Dragon.TV.fr": "pool",
+  "DTOUR.ca2": "pool",
+  "DW.HD.ca2": "pool",
+  "E!.Entertainment.Television.Canada.ca2": "pool",
+  "ELLE.FICTIONS.HD.ca2": "pool",
+  "ERT.World.ca2": "pool",
+  "Euronews.uk": "pool",
+  "Évasion.HD.ca2": "pool",
+  "EWTNC.(EWTN.-.Canadian.Feed).ca2": "pool",
+  "FailArmy.us": "pool",
+  "Fairchild.(Toronto).ca2": "pool",
+  "Fairchild.2.SD.ca2": "pool",
+  "CIIT.ca2": "pool",
+  "The.Fight.Network.ca2": "pool",
+  "Filipino.TV.ca2": "pool",
+  "FilmRise.us": "pool",
+  "Flavour.Network.HD.ca2": "pool",
+  "Food.Network.ca2": "pool",
+  "62e92392a3e6270007f562e8.ca": "pool",
+  "Fox.Business.us": "pool",
+  "Fox.News.Channel.ca2": "pool",
+  "Fox.Sports.Racing.ca2": "pool",
+  "SIC.Internacional.pt": "pool",
+  "France.24.us": "pool",
+  "France.24.(F).pt": "pool",
+  "Frissons.TV.ca2": "pool",
+  "FX.HD.ca2": "pool",
+  "FXX.Canada.ca2": "pool",
+  "GameTV.Canada.ca2": "pool",
+  "Game.Show.Network.ca2": "pool",
+  "GEO.TV.uk": "pool",
+  "Global.Calgary.ca2": "pool",
+  "Global.Durham.ca2": "pool",
+  "Global.Toronto.ca2": "pool",
+  "Global.BC.ca2": "pool",
+  "Rede.Globo.TV.Internacional.us": "pool",
+  "GMA.Life.TV.us": "pool",
+  "GMA.Pinoy.TV.ca2": "pool",
+  "Golf.Channel.ca2": "pool",
+  "HBO.Canada.1.HD.ca2": "pool",
+  "HBO.2.br": "pool",
+  "Home.and.Garden.Television.ca2": "pool",
+  "Historia.HD.ca2": "pool",
+  "History.ca2": "pool",
+  "HISTORY.2.ca2": "pool",
+  "HLN.ca2": "pool",
+  "Hollywood.Suite.70s+.ca2": "pool",
+  "Hollywood.Suite.80s.and.90s.ca2": "pool",
+  "Hollywood.Suite.2000s.ca2": "pool",
+  "Hollywood.Suite.2010s+.ca2": "pool",
+  "Home.Network.HD.ca2": "pool",
+  "HPItv.Canada.ca2": "pool",
+  "HPItv.International.ca2": "pool",
+  "HPItv.West.ca2": "pool",
+  "HUM.EUROPE.uk": "pool",
+  "Hunan.TV.fr": "pool",
+  "i24.news.fr": "pool",
+  "i24NEWS.us": "pool",
+  "ICI.ARTV.Canada.ca2": "pool",
+  "ICI.Explora.HD.ca2": "pool",
+  "ICI.RDI.HD.ca2": "pool",
+  "CBLFT.ca2": "pool",
+  "Investigation.Discovery.ca2": "pool",
+  "CHNU.ca2": "pool",
+  "Kapatid.us": "pool",
+  "KCPQ131.us": "pool",
+  "KTLA.ca2": "pool",
+  "LBC.uk": "pool",
+  "LBC.Sat.fr": "pool",
+  "Le.Canal.Nouvelles.TVA.ca2": "pool",
+  "Lifetime.(Canada).ca2": "pool",
+  "Love.Nature.ca2": "pool",
+  "LS.Times.TV.ca2": "pool",
+  "M6.fr": "pool",
+  "Magnolia.Network.ca2": "pool",
+  "Makeful.TV.SD.ca2": "pool",
+  "Max.ca2": "pool",
+  "Mediaset.Italia.Canada.ca2": "pool",
+  "Merit.TV.Canada.ca2": "pool",
+  "MétéoMédia.(MM).HD.ca2": "pool",
+  "Mexicanal.us": "pool",
+  "Mezzo.Live.HD.fr": "pool",
+  "The.Miracle.Channel.-.CJIL.ca2": "pool",
+  "MLB.Network.Canada.ca2": "pool",
+  "MovieTime.ca2": "pool",
+  "MSNBC.Canada,.Caribbean.and.International.HD.ca2": "pool",
+  "Much.Music.HD.ca2": "pool",
+  "MUSEUM.TV.fr": "pool",
+  "WSBK-DT.ca2": "pool",
+  "My.Zen.TV.fr": "pool",
+  "National.Geographic.Wild.Canada.HD.ca2": "pool",
+  "National.Geographic.(Canada).ca2": "pool",
+  "Naturescape.us": "pool",
+  "NBA.TV.Canada.HD.ca2": "pool",
+  "KING.us": "pool",
+  "NDTV.24X7.Canada.ca2": "pool",
+  "NTD.fr": "pool",
+  "NFL.Network.ALT.-.Canadian.Feed.ca2": "pool",
+  "NHK.World.TV.us": "pool",
+  "Nippon.TV.Channel.us": "pool",
+  "Odyssey.Greek.TV.ca2": "pool",
+  "OMNI1.ca2": "pool",
+  "OMNI2.ca2": "pool",
+  "OMNI.Pacific.ca2": "pool",
+  "OMNI.East.HD.ca2": "pool",
+  "ONETV.ca2": "pool",
+  "Ontario.Legislature.HD.ca2": "pool",
+  "ON.TV.fr": "pool",
+  "OTV.pt": "pool",
+  "OUTtv.ca2": "pool",
+  "Oxygen.True.Crime.HD.ca2": "pool",
+  "PlutoTVParanormal.ca": "pool",
+  "PBS.Antiques.Roadshow.us": "pool",
+  "WNED.us": "pool",
+  "WTVS.us": "pool",
+  "KCTSTV91.us": "pool",
+  "62e92b5fca869f00078f0162.ca": "pool",
+  "Phoenix.Satellite.TV.ca2": "pool",
+  "Pitaara..uk": "pool",
+  "WPIX.ca2": "pool",
+  "PowerNation.us": "pool",
+  "Prime.Asia.TV.SD.ca2": "pool",
+  "Prise.2.ca2": "pool",
+  "Property.Brothers.us": "pool",
+  "PTC.Punjabi.TV.ca2": "pool",
+  "64240d3d466225000827412b.ca": "pool",
+  "Rai.Italia.ca2": "pool",
+  "Rai.News.24.us": "pool",
+  "Rai.Premium.us": "pool",
+  "Real.Madrid.us": "pool",
+  "Record.TV.br": "pool",
+  "REV.TV.Canada.ca2": "pool",
+  "Rewind.HD.ca2": "pool",
+  "RFD.TV.us": "pool",
+  "Rotana.Cinema.fr": "pool",
+  "Rotana.Classic.fr": "pool",
+  "Rotana.Comedy.fr": "pool",
+  "Rotana.Kids.fr": "pool",
+  "RTP.Internacional.pt": "pool",
+  "RTV.International.ca2": "pool",
+  "Réseau.des.Sports.Info.ca2": "pool",
+  "Savoir.média.ca2": "pool",
+  "Canal.Séries.Plus.HD.ca2": "pool",
+  "SET.-.Asia.International.Canada.ca2": "pool",
+  "Showcase.Canada.HD.ca2": "pool",
+  "SIC.Notícias.HD.pt": "pool",
+  "Silver.Screen.Classics.ca2": "pool",
+  "Sky.News.Arabia.uk": "pool",
+  "SLICE.ca2": "pool",
+  "Smithsonian.Channel.ca2": "pool",
+  "Sporting.TV.HD.pt": "pool",
+  "Sportsman.Channel.ca2": "pool",
+  "Sportsnet.Ontario.HD.ca2": "pool",
+  "Sportsnet.360.HD.ca2": "pool",
+  "Sportsnet.East.ca2": "pool",
+  "Sportsnet.One.ca2": "pool",
+  "Sportsnet.(Pacific).ca2": "pool",
+  "Sportsnet.West.HD.ca2": "pool",
+  "Sportsnet.World.ca2": "pool",
+  "STARZ.1.HD.ca2": "pool",
+  "STARZ.2.ca2": "pool",
+  "Stingray.Country.ca2": "pool",
+  "Stingray.Hits!.ca2": "pool",
+  "Stingray.LOUD.ca2": "pool",
+  "PalmarèsADISQ.par.Stingray.ca2": "pool",
+  "Stingray.RETRO.ca2": "pool",
+  "Stingray.VIBE.ca2": "pool",
+  "Super.Channel.Fuse.ca2": "pool",
+  "Super.Channel.Heart.and.Home.HD.ca2": "pool",
+  "6729d651c7626f0008b5dacf.ca": "pool",
+  "Super.Channel.Quest.HD.ca2": "pool",
+  "Super.Channel.Vault.ca2": "pool",
+  "Super.Écran.ca2": "pool",
+  "Super.Écran.2.ca2": "pool",
+  "Super.Écran.3.ca2": "pool",
+  "Super.Écran.4.ca2": "pool",
+  "T+E.ca2": "pool",
+  "Talentvision.-.Vancouver.ca2": "pool",
+  "Tamil.Vision.(Canada).ca2": "pool",
+  "Tastemade.us": "pool",
+  "Telecentro.TV.us": "pool",
+  "Telelatino.Network.ca2": "pool",
+  "Télétoon.Français.ca2": "pool",
+  "TÉMOIN.ca2": "pool",
+  "TFO.ca2": "pool",
+  "TGCOM24.fr": "pool",
+  "The.Africa.Channel.us": "pool",
+  "The.Bob.Ross.Channel.us": "pool",
+  "[TFC].Filipino.Channel.Canada.East.HD.ca2": "pool",
+  "The.News.Forum.ca2": "pool",
+  "The.Weather.Network.Canada.HD.ca2": "pool",
+  "The.Learning.Channel.Canada.ca2": "pool",
+  "tlnovelas.us": "pool",
+  "Travelxp.uk": "pool",
+  "Treehouse.ca2": "pool",
+  "True.Crime.uk": "pool",
+  "TSC.ca2": "pool",
+  "TSN.1.ca2": "pool",
+  "TSN.2.ca2": "pool",
+  "TSN.3.ca2": "pool",
+  "TSN.4.ca2": "pool",
+  "TSN.5.ca2": "pool",
+  "Turner.Classic.Movies.Canada.HD.ca2": "pool",
+  "TV.5.Québec.Canada.HD.ca2": "pool",
+  "TVA.Sports.HD.ca2": "pool",
+  "TVA.Sports.2.HD.ca2": "pool",
+  "TV.Chile.us": "pool",
+  "TVE.Internacional.br": "pool",
+  "TVI.Internacional.pt": "pool",
+  "TVO.ca2": "pool",
+  "Unis.TV.ca2": "pool",
+  "Univision.Canada.ca2": "pool",
+  "62e924f2be69bc0007b7d53d.ca": "pool",
+  "678533155e0e6a000828cd48.mx": "pool",
+  "USA.Network.ca2": "pool",
+  "Uvagut.TV.ca2": "pool",
+  "VGN.TV.us": "pool",
+  "Vision.TV.ca2": "pool",
+  "Weather.Network.(CWEA).ca2": "pool",
+  "WGN.(Chicago).ca2": "pool",
+  "WGRZ.us": "pool",
+  "WILD.TV.ca2": "pool",
+  "WIVB.us": "pool",
+  "WKBW.us": "pool",
+  "W.Network.ca2": "pool",
+  "WNLO.DT.us": "pool",
+  "WNYO.us": "pool",
+  "62ea4b755e8e770007387b79.ca": "pool",
+  "WUTV.us": "pool",
+  "Xumo.Free.Horror.and.Thriller.Movies.us": "pool",
+  "Xumo.Free.Movies.us": "pool",
+  "Xumo.Free.Westerns.us": "pool",
+  "YesTV.ca2": "pool",
+  "YTV.ca2": "pool",
+  "Z.HD.ca2": "pool",
+  "Zee.Cinema.uk": "pool",
+  "Zee.TV.Canada.ca2": "pool",
+  "ZenLIFE.by.Stingray.us": "pool",
+  "Zeste.ca2": "pool",
+  "Action.fr": "pool",
+  "Nickelodeon.us": "pool",
+  "ICI.Tele.ca2": "pool",
+  "CFTM.Montréal.ca2": "pool",
+  "OWN.us": "pool",
+  "Cable.Public.Affairs.Channel.(French).ca2": "pool"
+ },
+ "fontes_contadas": {
+  "pool": 361
+ },
  "canais_fora": [
-  {
-   "canal": "A&E",
-   "id": "A.and.E.Canada.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "AAJ TAK",
-   "id": "AAJ.TAK.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Aapka Colors",
-   "id": "Aapka.Colors.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ABC Seattle (KOMO)",
-   "id": "KOMO.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
   {
    "canal": "ABP News",
    "id": "",
@@ -50,24 +394,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "ACC Digital Network",
-   "id": "ACC.Digital.Network.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "ACL Cornhole TV",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "ADDIK",
-   "id": "ADDIK.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Adult Swim",
-   "id": "Adult.Swim.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "AFROGLOBAL Television",
@@ -83,11 +412,6 @@
    "canal": "Al Arabi 2",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Al Arabiya",
-   "id": "AL.ARABIYA.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Al Hadath News",
@@ -110,11 +434,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Al Jazeera English",
-   "id": "Al.Jazeera.English.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "All TV",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -135,39 +454,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "AMC",
-   "id": "AMC.Canada.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "America's Test Kitchen",
-   "id": "Americas.Test.Kitchen.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "American Heroes Channel",
-   "id": "American.Heroes.Channel.-.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "American Pickers",
-   "id": "6408ae8f9b39550008caf94f.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "AMI-audio (East)",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "AMI-Tele",
-   "id": "AMI-télé.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "AMI-tv (East)",
-   "id": "Accessible.Media.Inc..ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "ANC (Filipino)",
@@ -175,34 +464,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Antiques Road Trip",
-   "id": "Antiques.Road.Trip.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "APTN",
-   "id": "Aboriginal.Peoples.Television.Network.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "APTN Languages",
-   "id": "APTN.Languages.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Aquarium Channel",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "ART Aflam 1",
-   "id": "ART.AFLAM.1.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ART Aflam 2",
-   "id": "ART.AFLAM.2.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "ART Cable (Arabic)",
@@ -218,11 +482,6 @@
    "canal": "ART Hekayat 2",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "ARY Digital USA",
-   "id": "ARY.Digital.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "ARY Musik",
@@ -245,29 +504,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Asharq News",
-   "id": "Asharq.News.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ATN &TV",
-   "id": "and.TV.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ATN Aastha TV",
-   "id": "Aastha.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "ATN Alpha Punjabi",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "ATN B4U Music",
-   "id": "B4U.Music.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "ATN B4U Plus",
@@ -325,11 +564,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "ATN Jaya TV",
-   "id": "ATN.Jaya.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "ATN Life",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -338,11 +572,6 @@
    "canal": "ATN Max2",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "ATN Movies",
-   "id": "ATN.Movies.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "ATN Music Channel",
@@ -363,11 +592,6 @@
    "canal": "ATN PM One",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "ATN Punjabi",
-   "id": "ATN.Punjabi.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "ATN Punjabi 5",
@@ -405,11 +629,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "ATN Star Plus",
-   "id": "ATN.Star.Plus.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "ATN SVBC",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -445,21 +664,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "AXS TV Canada",
-   "id": "AXS.TV.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Azteca Internacional",
-   "id": "Azteca.Internacional.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "B4U Movies",
-   "id": "B4U.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Banijay channel (Deal or No Deal)",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -475,36 +679,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "BBC Earth",
-   "id": "BBC.Earth.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BBC First",
-   "id": "BBC.First.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BBC News",
-   "id": "BBC.News.(North.America).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Beijing TV",
-   "id": "Beijing.TV.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "beIN Sports",
-   "id": "beIN.Sports.HD.(Canada).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "beIN Sports En Español",
-   "id": "beIN.Sports.en.Espanol.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Bein Sports Extra",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -515,144 +689,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Benfica TV",
-   "id": "Benfica.TV.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Big 12 Studios",
-   "id": "Big.12.Studios.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Big Ten Network (BTN)",
-   "id": "Big.Ten.Network.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Billiard TV",
-   "id": "Billiard.TV.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Bizaar",
-   "id": "Bizaar.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "BNN Bloomberg",
-   "id": "BNN.Bloomberg.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Boomerang Network",
-   "id": "Boomerang.Network.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Bravo",
-   "id": "Bravo.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Cable Pulse 24 (CP24)",
-   "id": "Cable.Pulse.24.(CP24).HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Canal D",
-   "id": "Canal.D.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Canal de las Estrellas",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Canal Vie",
-   "id": "Le.Canal.Vie.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CARACOL INTERNATIONAL",
-   "id": "CARACOL.INTERNATIONAL.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Cartoon Network HD - (EAST)",
-   "id": "Cartoon.Network.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CASA",
-   "id": "CASA.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CBC Calgary (CBRT)",
-   "id": "CBC.Calgary.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CBC Halifax (CBHT)",
-   "id": "CBC.Halifax.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CBC News Network",
-   "id": "CBC.News.Network.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CBC St. John's",
-   "id": "CBC.St..John’s.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CBC Toronto (CBLT)",
-   "id": "CBC.Toronto.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CBC Vancouver (CBUT)",
-   "id": "CBC.Vancouver.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CBC Winnipeg (CBWT)",
-   "id": "CBC.Winnipeg.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CBS Seattle (KIRO)",
-   "id": "KIRO.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CCTV",
-   "id": "CCTV4-China.Central.TV.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CCTV Entertainment",
-   "id": "CCTV.YuLe.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CFJP-DT",
-   "id": "CFJP.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CFTM-DT",
-   "id": "CFTM-DT.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CGTN-News",
-   "id": "CGTN.pt",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Channel 299",
@@ -680,99 +719,14 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "CHCH Hamilton",
-   "id": "CHCH-DT.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CHNB-DT",
-   "id": "CHNB.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Cima",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Cinelatino Rogers",
-   "id": "Cine.Latino.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Cinema One",
-   "id": "Cinema.One.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Circle Country",
-   "id": "Circle.Country.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "CityNews 24/7 East",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Citytv Calgary (CKAL)",
-   "id": "Citytv.Calgary.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Citytv Montreal (CJNT)",
-   "id": "Citytv.Montreal.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Citytv Toronto (CITY)",
-   "id": "Citytv.Toronto.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Citytv Vancouver (CKVU)",
-   "id": "Citytv.Vancouver.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Citytv Winnipeg (CHMI)",
-   "id": "Citytv.Winnipeg.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CIVM-DT",
-   "id": "CIVM.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CKCO-DT",
-   "id": "CKCO.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CMC TV",
-   "id": "CMC.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CMT",
-   "id": "Country.Music.Television.(CMT).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CNBC",
-   "id": "CNBC.Canadian.Feed.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CNN Canada",
-   "id": "Cable.News.Network.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CNN International",
-   "id": "CNN.International.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "CNTV",
@@ -790,139 +744,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Commonwealth Broadcasting Network (CBN)",
-   "id": "CBN.Commonwealth.Broadcasting.Network.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Cook's Country Channel",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Cottage Life",
-   "id": "Cottage.Life.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Cowboy Channel",
-   "id": "Cowboy.Channel.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CPAC",
-   "id": "Cable.Public.Affairs.Channel.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Crave 1E",
-   "id": "Crave1.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Crave 2E",
-   "id": "Crave2.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Crave 3E",
-   "id": "Crave3.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Crave 4E",
-   "id": "Crave4.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Cricket Plus",
-   "id": "ATN.Cricket.Plus.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Crime + Investigation",
-   "id": "Crime.Plus.Investigation.SD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV2 Atlantic (ASN)",
-   "id": "CTV.Two.-.Atlantic.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV2 Vancouver Island (CIVI)",
-   "id": "CTV.Two.-.Vancouver/Victoria.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV BC",
-   "id": "CTV.Vancouver.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Calgary (CFCN)",
-   "id": "CTV.Calgary.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Comedy Channel (East)",
-   "id": "CTV.COMEDY.CHANNEL.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Drama Channel",
-   "id": "CTV.DRAMA.CHANNEL.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Halifax (CJCH)",
-   "id": "CTV.Halifax.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Life Channel",
-   "id": "CTV.LIFE.CHANNEL.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Nature",
-   "id": "CTV.Nature.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV News Channel",
-   "id": "CTV.News.Channel.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Sci-Fi Channel",
-   "id": "CTV.SCI-FI.CHANNEL.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Speed",
-   "id": "CTV.Speed.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Toronto (CFTO)",
-   "id": "CTV.Toronto.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Two - Toronto",
-   "id": "CTV.Two.-.Toronto.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Wild",
-   "id": "CTV.Wild.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "CTV Winnipeg (CKY)",
-   "id": "CTV.Winnipeg.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Current Time (Russian)",
@@ -930,19 +754,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Daystar",
-   "id": "Daystar.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Death Valley Days",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "DejaView",
-   "id": "Deja.View.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Desi Channel",
@@ -950,59 +764,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Discovery",
-   "id": "Discovery.Channel.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Discovery Turbo",
-   "id": "Discovery.Turbo.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Disney Channel (East)",
-   "id": "Disney.Channel.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "DMC",
-   "id": "DMC.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "DMC Drama",
-   "id": "DMC.Drama.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Dog Whisperer",
-   "id": "66289716039f940008cf20a2.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Dragon TV",
-   "id": "Dragon.TV.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "DTOUR",
-   "id": "DTOUR.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Duplicate Rogers Super Sports Pack HD 20",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "DW",
-   "id": "DW.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "E!",
-   "id": "E!.Entertainment.Television.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Earth Day 365",
@@ -1010,69 +774,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Elle Fictions",
-   "id": "ELLE.FICTIONS.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ERT World",
-   "id": "ERT.World.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "ET Now",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "euronews",
-   "id": "Euronews.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Evasion",
-   "id": "Évasion.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "EWTN",
-   "id": "EWTNC.(EWTN.-.Canadian.Feed).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Fail Army",
-   "id": "FailArmy.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Fairchild (West)",
-   "id": "Fairchild.(Toronto).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Fairchild TV 2",
-   "id": "Fairchild.2.SD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Faith TV",
-   "id": "CIIT.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Fight Network",
-   "id": "The.Fight.Network.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Filipino TV",
-   "id": "Filipino.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "FilmRise Classic TV Canada",
-   "id": "FilmRise.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Fireplace Channel",
@@ -1085,56 +789,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Flavour Network",
-   "id": "Flavour.Network.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Food Network",
-   "id": "Food.Network.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Forensic Files",
-   "id": "62e92392a3e6270007f562e8.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Fox Business Network",
-   "id": "Fox.Business.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "FOX News",
-   "id": "Fox.News.Channel.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Fox Sports Racing",
-   "id": "Fox.Sports.Racing.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "FPTV-SICi",
-   "id": "SIC.Internacional.pt",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "France 24",
-   "id": "France.24.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "France 24 - FR",
-   "id": "France.24.(F).pt",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Frissons TV",
-   "id": "Frissons.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Fujian Straits TV",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -1145,64 +799,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "FX",
-   "id": "FX.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "FXX",
-   "id": "FXX.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Game+",
-   "id": "GameTV.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Game Show Network (GSN)",
-   "id": "Game.Show.Network.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "GEO TV",
-   "id": "GEO.TV.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "German Kino Plus",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Global Calgary (CICT)",
-   "id": "Global.Calgary.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "GLOBAL DURHAM",
-   "id": "Global.Durham.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Global Toronto (CIII)",
-   "id": "Global.Toronto.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Global Vancouver (CHAN)",
-   "id": "Global.BC.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Globo TV Internacional",
-   "id": "Rede.Globo.TV.Internacional.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "GMA Life TV",
-   "id": "GMA.Life.TV.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "GMA News TV",
@@ -1210,19 +809,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "GMA Pinoy TV",
-   "id": "GMA.Pinoy.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "GOAL",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Golf Channel",
-   "id": "Golf.Channel.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Greek Cinema",
@@ -1250,89 +839,14 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "HBO 1 (East)",
-   "id": "HBO.Canada.1.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "HBO 2 (West)",
-   "id": "HBO.2.br",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "HGTV",
-   "id": "Home.and.Garden.Television.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Historia",
-   "id": "Historia.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "History (East)",
-   "id": "History.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "History 2",
-   "id": "HISTORY.2.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "HLN",
-   "id": "HLN.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Holiday HQ",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Hollywood Suite 70s+",
-   "id": "Hollywood.Suite.70s+.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Hollywood Suite 80s & 90s",
-   "id": "Hollywood.Suite.80s.and.90s.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Hollywood Suite 2000s",
-   "id": "Hollywood.Suite.2000s.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Hollywood Suite 2010s+",
-   "id": "Hollywood.Suite.2010s+.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Home Network",
-   "id": "Home.Network.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "House Design TV",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "HPItv",
-   "id": "HPItv.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "HPItv International",
-   "id": "HPItv.International.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "HPItv West",
-   "id": "HPItv.West.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "HRT International",
@@ -1343,51 +857,6 @@
    "canal": "Hum News",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Hum TV",
-   "id": "HUM.EUROPE.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Hunan TV",
-   "id": "Hunan.TV.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "i24 News",
-   "id": "i24.news.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "i24 News English",
-   "id": "i24NEWS.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ici ARTV",
-   "id": "ICI.ARTV.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ICI Explora",
-   "id": "ICI.Explora.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ICI RDI",
-   "id": "ICI.RDI.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ICI Tele Ontario (CBLFT)",
-   "id": "CBLFT.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ID",
-   "id": "Investigation.Discovery.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "India Today",
@@ -1405,79 +874,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Joytv",
-   "id": "CHNU.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Kapatid TV5",
-   "id": "Kapatid.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "KCPQ-DT",
-   "id": "KCPQ131.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Kiss Marry Kill",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "KTLA 5 CW Los Angeles",
-   "id": "KTLA.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "LBC",
-   "id": "LBC.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "LBC International",
-   "id": "LBC.Sat.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Le Canal Nouvelles (LCN)",
-   "id": "Le.Canal.Nouvelles.TVA.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Lifetime",
-   "id": "Lifetime.(Canada).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Love Nature",
-   "id": "Love.Nature.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "LS Times TV",
-   "id": "LS.Times.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "M6 International",
-   "id": "M6.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Magnolia Network",
-   "id": "Magnolia.Network.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Makeful",
-   "id": "Makeful.TV.SD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Max",
-   "id": "Max.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "MBC 1",
@@ -1505,11 +904,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Mediaset Italia",
-   "id": "Mediaset.Italia.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Mega Cosmos (US)",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -1530,49 +924,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Merit TV Canada",
-   "id": "Merit.TV.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "MeteoMedia",
-   "id": "MétéoMédia.(MM).HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Mexicanal",
-   "id": "Mexicanal.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Mezzo Live",
-   "id": "Mezzo.Live.HD.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Miracle Channel",
-   "id": "The.Miracle.Channel.-.CJIL.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "MLB Network",
-   "id": "MLB.Network.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "MOMO KIDS",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "MovieTime",
-   "id": "MovieTime.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "MS NOW Canada, Caribbean and International",
-   "id": "MSNBC.Canada,.Caribbean.and.International.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "MTV India",
@@ -1583,56 +937,6 @@
    "canal": "MTV Lebanon",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Much",
-   "id": "Much.Music.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Museum TV",
-   "id": "MUSEUM.TV.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "myTV38 (WSBK Boston)",
-   "id": "WSBK-DT.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "MyZen",
-   "id": "My.Zen.TV.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Nat Geo WILD",
-   "id": "National.Geographic.Wild.Canada.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "National Geographic",
-   "id": "National.Geographic.(Canada).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NatureScape by Stringray",
-   "id": "Naturescape.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NBA TV Canada",
-   "id": "NBA.TV.Canada.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NBC Seattle (KING)",
-   "id": "KING.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NDTV 24X7 Canada",
-   "id": "NDTV.24X7.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "NDTV Good Times",
@@ -1650,16 +954,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "New Tang Dynasty Canada",
-   "id": "NTD.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "NFL Network",
-   "id": "NFL.Network.ALT.-.Canadian.Feed.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "NFL Sunday Ticket 11",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -1675,99 +969,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "NHK World TV",
-   "id": "NHK.World.TV.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Nippon TV",
-   "id": "Nippon.TV.Channel.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Odyssey",
-   "id": "Odyssey.Greek.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "OMNI.1 Toronto",
-   "id": "OMNI1.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "OMNI2",
-   "id": "OMNI2.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "OMNI BC",
-   "id": "OMNI.Pacific.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "OMNI East",
-   "id": "OMNI.East.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "One",
-   "id": "ONETV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Only Music",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Ontario Legislative Assembly",
-   "id": "Ontario.Legislature.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ON TV",
-   "id": "ON.TV.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "OTV",
-   "id": "OTV.pt",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Out TV",
-   "id": "OUTtv.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Oxygen True Crime",
-   "id": "Oxygen.True.Crime.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Paranormal",
-   "id": "PlutoTVParanormal.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "PBS Antique Roadshow",
-   "id": "PBS.Antiques.Roadshow.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "PBS Buffalo",
-   "id": "WNED.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "PBS Detroit (WTVS)",
-   "id": "WTVS.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "PBS Seattle",
-   "id": "KCTSTV91.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "PeopleTV",
@@ -1775,54 +979,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Pet Collective",
-   "id": "62e92b5fca869f00078f0162.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Phoenix Television",
-   "id": "Phoenix.Satellite.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Pitaara TV",
-   "id": "Pitaara..uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Pix 11 (WPIX New York)",
-   "id": "WPIX.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Planete",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Power Nation",
-   "id": "PowerNation.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Prime Asia TV",
-   "id": "Prime.Asia.TV.SD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Prise 2",
-   "id": "Prise.2.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Property Brothers",
-   "id": "Property.Brothers.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "PTC Punjabi",
-   "id": "PTC.Punjabi.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Punjjabi TV",
@@ -1830,54 +989,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Qello Concerts by Stingray",
-   "id": "64240d3d466225000827412b.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai Italia",
-   "id": "Rai.Italia.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "RAI News 24",
-   "id": "Rai.News.24.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rai Premium",
-   "id": "Rai.Premium.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "RDS Blackout",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Real Madrid TV",
-   "id": "Real.Madrid.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Record TV",
-   "id": "Record.TV.br",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "REV TV Canada",
-   "id": "REV.TV.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Rewind",
-   "id": "Rewind.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "RFD",
-   "id": "RFD.TV.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Rogers NFL Sunday Ticket 1",
@@ -1990,29 +1104,14 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Rotana Cinema",
-   "id": "Rotana.Cinema.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Rotana Cinema+ US",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Rotana Classic",
-   "id": "Rotana.Classic.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Rotana Clip",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Rotana Comedy",
-   "id": "Rotana.Comedy.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Rotana Drama",
@@ -2025,29 +1124,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Rotana Kids",
-   "id": "Rotana.Kids.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Rotana Mousica",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "RTP MUNDO",
-   "id": "RTP.Internacional.pt",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "RTVi",
-   "id": "RTV.International.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Réseau des Sports Info",
-   "id": "Réseau.des.Sports.Info.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "SABTV",
@@ -2070,59 +1149,14 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Savoir Media",
-   "id": "Savoir.média.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Schlager TV",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Series+",
-   "id": "Canal.Séries.Plus.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "SET Asia",
-   "id": "SET.-.Asia.International.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "SET MAX",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Showcase",
-   "id": "Showcase.Canada.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "SIC Noticias",
-   "id": "SIC.Notícias.HD.pt",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Silver Screen Classics",
-   "id": "Silver.Screen.Classics.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sky News Arabia",
-   "id": "Sky.News.Arabia.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Slice",
-   "id": "SLICE.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Smithsonian Channel",
-   "id": "Smithsonian.Channel.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "SNP1",
@@ -2133,41 +1167,6 @@
    "canal": "SNP2",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Sporting TV",
-   "id": "Sporting.TV.HD.pt",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sportsman",
-   "id": "Sportsman.Channel.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sportsnet",
-   "id": "Sportsnet.Ontario.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sportsnet 360",
-   "id": "Sportsnet.360.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sportsnet East (Blackout)",
-   "id": "Sportsnet.East.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sportsnet One",
-   "id": "Sportsnet.One.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sportsnet Pacific",
-   "id": "Sportsnet.(Pacific).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Sportsnet Pay Per View 2",
@@ -2205,16 +1204,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Sportsnet West",
-   "id": "Sportsnet.West.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Sportsnet World",
-   "id": "Sportsnet.World.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Sportsnet World Plus HD 1",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -2243,16 +1232,6 @@
    "canal": "SSTV",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "STARZ 1 (East)",
-   "id": "STARZ.1.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "STARZ 2 (East)",
-   "id": "STARZ.2.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Stingray - Adult Alternative",
@@ -2425,19 +1404,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Stingray Country",
-   "id": "Stingray.Country.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Stingray Festival",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Stingray Hits",
-   "id": "Stingray.Hits!.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Stingray Holidayscapes",
@@ -2460,11 +1429,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Stingray Loud",
-   "id": "Stingray.LOUD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Stingray No Fences",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -2475,19 +1439,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Stingray Palmares ADISQ",
-   "id": "PalmarèsADISQ.par.Stingray.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Stingray Reggaeton",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Stingray Retro",
-   "id": "Stingray.RETRO.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Stingray Silk (Love Songs)",
@@ -2500,11 +1454,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Stingray Vibe",
-   "id": "Stingray.VIBE.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Strange But True",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -2515,54 +1464,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Super Channel Fuse",
-   "id": "Super.Channel.Fuse.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Super Channel Heart & Home",
-   "id": "Super.Channel.Heart.and.Home.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Super Channel Hearties",
-   "id": "6729d651c7626f0008b5dacf.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Super Channel Quest",
-   "id": "Super.Channel.Quest.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Super Channel Uncovered",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Super Channel Vault",
-   "id": "Super.Channel.Vault.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Super Ecran 1",
-   "id": "Super.Écran.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Super Ecran 2",
-   "id": "Super.Écran.2.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Super Ecran 3",
-   "id": "Super.Écran.3.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Super Ecran 4",
-   "id": "Super.Écran.4.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Super Sports Pak 1",
@@ -2700,29 +1604,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "T+E",
-   "id": "T+E.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Talentvision",
-   "id": "Talentvision.-.Vancouver.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Tamil Entertainment Television (TET)",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Tamil Vision",
-   "id": "Tamil.Vision.(Canada).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Tastemade",
-   "id": "Tastemade.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Tastemade en Espanol",
@@ -2735,19 +1619,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Telecentro",
-   "id": "Telecentro.TV.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Telehit Musica",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Telelatino",
-   "id": "Telelatino.Network.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Teleninos",
@@ -2760,54 +1634,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Teletoon French",
-   "id": "Télétoon.Français.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Temoin",
-   "id": "TÉMOIN.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TFO",
-   "id": "TFO.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TGCOM 24",
-   "id": "TGCOM24.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "The Africa Channel",
-   "id": "The.Africa.Channel.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "The Bob Ross Channel",
-   "id": "The.Bob.Ross.Channel.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "The Filipino Channel",
-   "id": "[TFC].Filipino.Channel.Canada.East.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "The News Forum",
-   "id": "The.News.Forum.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "The Rural Channel",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "The Weather Network Oakville",
-   "id": "The.Weather.Network.Canada.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Times Navbharat",
@@ -2815,84 +1644,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "TLC",
-   "id": "The.Learning.Channel.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TLNovelas",
-   "id": "tlnovelas.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Travel XP",
-   "id": "Travelxp.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Treehouse",
-   "id": "Treehouse.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "True Crime",
-   "id": "True.Crime.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TSC",
-   "id": "TSC.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TSN 1",
-   "id": "TSN.1.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TSN 2 (Montreal Blackout)",
-   "id": "TSN.2.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TSN 3 (Prairies Blackout)",
-   "id": "TSN.3.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TSN 4",
-   "id": "TSN.4.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TSN 5 (Ottawa Blackout)",
-   "id": "TSN.5.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Turner Classic Movies (TCM)",
-   "id": "Turner.Classic.Movies.Canada.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TV5",
-   "id": "TV.5.Québec.Canada.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "TV Asia",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "TVA Sports",
-   "id": "TVA.Sports.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TVA Sports 2",
-   "id": "TVA.Sports.2.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "TVB Viet Nam",
@@ -2900,44 +1654,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "TV Chile",
-   "id": "TV.Chile.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TVE Internacional",
-   "id": "TVE.Internacional.br",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TVI Portugal",
-   "id": "TVI.Internacional.pt",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "TVN International",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "TVO",
-   "id": "TVO.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "UNIS (East)",
-   "id": "Unis.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Univision Canada",
-   "id": "Univision.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Unsolved Mysteries",
-   "id": "62e924f2be69bc0007b7d53d.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Unspeakable",
@@ -2945,34 +1664,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Untold Stories of the ER",
-   "id": "678533155e0e6a000828cd48.mx",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "USA Network",
-   "id": "USA.Network.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "UVAGUT TV",
-   "id": "Uvagut.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "VGN TV",
-   "id": "VGN.TV.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Vijay TV",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Vision TV",
-   "id": "Vision.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Water",
@@ -2980,39 +1674,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Weather Network (National)",
-   "id": "Weather.Network.(CWEA).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "WGN",
-   "id": "WGN.(Chicago).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "WGRZ-DT",
-   "id": "WGRZ.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Wild TV",
-   "id": "WILD.TV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "WIN TV Caribbean",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "WIVB-DT",
-   "id": "WIVB.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "WKBW-DT",
-   "id": "WKBW.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "WMNB",
@@ -3020,34 +1684,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "W Network (East)",
-   "id": "W.Network.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "WNLO-DT",
-   "id": "WNLO.DT.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "WNYO-DT",
-   "id": "WNYO.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "World Poker tour",
-   "id": "62ea4b755e8e770007387b79.ca",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "WOWtv",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "WUTV-DT",
-   "id": "WUTV.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Xumo Free Action Movies",
@@ -3055,39 +1694,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "XUMO Free Horror & Thriller Movies",
-   "id": "Xumo.Free.Horror.and.Thriller.Movies.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Xumo Free Movies",
-   "id": "Xumo.Free.Movies.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Xumo Free Nature & Wildlife TV",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Xumo Free Westerns",
-   "id": "Xumo.Free.Westerns.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "yes TV",
-   "id": "YesTV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "YTV (East)",
-   "id": "YTV.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Z",
-   "id": "Z.HD.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Zee Bangla",
@@ -3098,11 +1707,6 @@
    "canal": "Zee Bollywood",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Zee Cinema Canada",
-   "id": "Zee.Cinema.uk",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Zee Marathi",
@@ -3120,21 +1724,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "ZEE TV Canada",
-   "id": "Zee.TV.Canada.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ZenLIFE by Stingray",
-   "id": "ZenLIFE.by.Stingray.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "Zeste",
-   "id": "Zeste.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Zing",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -3148,11 +1737,6 @@
    "canal": "98.1 CHFI Christmas Music & Fireplace",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Action",
-   "id": "Action.fr",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "BBC Canada",
@@ -3180,34 +1764,9 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "Nickelodeon",
-   "id": "Nickelodeon.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "ICI Radio-Canada Télé (TOR)",
-   "id": "ICI.Tele.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "TVA Montreal",
-   "id": "CFTM.Montréal.ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "OWN",
-   "id": "OWN.us",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "Free Preview Channel",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "CPAC French",
-   "id": "Cable.Public.Affairs.Channel.(French).ca2",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Aquarium Channel",
@@ -3244,8 +1803,8 @@
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
-  "removidos_invalidos": 35152,
-  "cortados_48h": 0
+  "removidos_invalidos": 0,
+  "cortados_48h": 20
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "",
