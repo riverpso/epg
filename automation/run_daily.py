@@ -831,9 +831,10 @@ def main():
     # entradas das operadoras dos países novos. Limite de
     # 100 MB por ficheiro do GitHub pela via git. Só perante
     # excesso da guarda de 95 MB, aligeiramento por esta ordem:
-    # primeiro canais italianos,
-    # depois franceses, depois espanhóis, só até caber abaixo de
-    # 100 MB. Aligeirar um país: remover categorias e créditos
+    # italianos, franceses, espanhóis, norte-americanos,
+    # canadianos, britânicos e brasileiros, só até caber abaixo
+    # de 100 MB, com paragem assim que o ficheiro ficar na guarda
+    # de 95 MB. Portugal fica sempre completo. Aligeirar um país: remover categorias e créditos
     # nos programas desse país, com resumos integrais da fonte,
     # sem corte de resumos.
     # Se depois de italianos, franceses e espanhóis o ficheiro
@@ -925,19 +926,25 @@ def main():
 
         _ordem = [("italianos", ["it"]),
                   ("franceses", ["fr"]),
-                  ("espanhóis", ["es"])]
+                  ("espanhóis", ["es"]),
+                  ("norte-americanos", ["us", "us2", "us_locals1"]),
+                  ("canadianos", ["ca", "ca2"]),
+                  ("britânicos", ["uk"]),
+                  ("brasileiros", ["br"])]
         # restantes países por ordem decrescente de programas,
-        # com portugueses e brasileiros sempre completos
+        # com portugueses sempre completos
         with _gz.open(final_candidato, "rt", encoding="utf-8",
                       errors="ignore") as _fi:
             _txt0 = _fi.read()
         from collections import Counter as _Counter
         _cont = _Counter(_re.findall(
-            r'<programme[^>]*channel="[^"]*\.([a-z]{2})"',
+            r'<programme[^>]*channel="[^"]*\.([a-z0-9_]+)"',
             _txt0))
         del _txt0
+        _cobertos = {"pt", "it", "fr", "es", "us", "us2",
+                     "us_locals1", "ca", "ca2", "uk", "br"}
         for _suf0, _n0 in _cont.most_common():
-            if _suf0 not in ("pt", "br", "it", "fr", "es"):
+            if _suf0 not in _cobertos:
                 _ordem.append((f"canais .{_suf0}", [_suf0]))
         for _pais, _suf in _ordem:
             if os.path.getsize(final_candidato) <= LIMITE:
@@ -954,7 +961,7 @@ def main():
             # Passagem funda de recurso antes de qualquer corte
             # de resumos: sem sub-título nem número de episódio
             # e sem espaços de formatação, pela mesma ordem,
-            # com portugueses e brasileiros sempre completos.
+            # com portugueses sempre completos.
             for _pais, _suf in _ordem:
                 if os.path.getsize(final_candidato) <= \
                         100 * 1024 * 1024:
@@ -973,7 +980,7 @@ def main():
             # fronteira de palavra, só perante excesso real do
             # limite de 100 MB depois do aligeiramento de todos
             # os países da ordem, pela mesma ordem alargada,
-            # com portugueses e brasileiros sempre completos.
+            # com portugueses sempre completos.
             for _pais, _suf in _ordem:
                 if os.path.getsize(final_candidato) <= \
                         100 * 1024 * 1024:
