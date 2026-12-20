@@ -1,16 +1,25 @@
 {
  "operadora": "timvision",
+ "ficheiro_saida": "epg-timvision.it.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
  "canais_grelha": 32,
- "canais_com_programas": 27,
- "programas": 2709,
- "com_resumo": 2517,
- "com_categoria": 1535,
- "com_creditos": 181,
+ "canais_com_programas": 26,
+ "programas": 2325,
+ "com_resumo": 2321,
+ "com_categoria": 1419,
+ "com_creditos": 160,
  "guias_frescas_usadas": [],
+ "ausencias_fonte_pais": [
+  {
+   "canal": "Discovery Turbo",
+   "id": "",
+   "fonte_removida": "Discovery.Turbo.br"
+  }
+ ],
+ "avisos_locale": [],
  "fonte_por_canal": {
   "Rete.4.it": "pool",
   "Canale.5.it": "pool",
@@ -26,22 +35,21 @@
   "Food.Network.it": "pool",
   "Cine34.it": "pool",
   "Focus.it": "pool",
-  "Discovery.br": "pool",
+  "Discovery.Channel.it": "pool",
   "Giallo.TV.it": "pool",
   "Top.Crime.it": "pool",
   "Italia.2.it": "pool",
-  "TGCOM24.fr": "pool",
+  "TGCom.it": "pool",
   "DMAX.it": "pool",
   "Mediaset.Extra.it": "pool",
   "HGTV.it": "pool",
-  "Discovery.Turbo.br": "pool",
-  "CNN.International.br": "pool",
+  "CNN.Intl..it": "pool",
   "Eurosport.Italia.it": "pool",
   "Eurosport.2.Italia.it": "pool",
   "Euronews.it": "pool"
  },
  "fontes_contadas": {
-  "pool": 27
+  "pool": 26
  },
  "canais_fora": [
   {
@@ -58,6 +66,11 @@
    "canal": "Frisbee",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Discovery Turbo",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Discovery.Turbo.br)"
   },
   {
    "canal": "Eurosport 360",

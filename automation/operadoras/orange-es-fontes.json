@@ -1,17 +1,156 @@
 {
  "operadora": "orange-es",
+ "ficheiro_saida": "epg-orange.es.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
  "canais_grelha": 227,
  "canais_com_programas": 208,
- "programas": 40489,
- "com_resumo": 39676,
- "com_categoria": 40489,
+ "programas": 40344,
+ "com_resumo": 39520,
+ "com_categoria": 40344,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-op-orange-es.xml"
+ ],
+ "ausencias_fonte_pais": [],
+ "avisos_locale": [
+  {
+   "canal": "Al Jazeera",
+   "id": "AlJazeera.qa@English",
+   "pool_id": "AlJazeera.qa@English"
+  },
+  {
+   "canal": "AMC",
+   "id": "AMCEurope.uk@Spain",
+   "pool_id": "AMCEurope.uk@Spain"
+  },
+  {
+   "canal": "BBC WorldHD",
+   "id": "BBCNews.uk@Europe",
+   "pool_id": "BBCNews.uk@Europe"
+  },
+  {
+   "canal": "Caracol TV",
+   "id": "CaracolTV.co@SD",
+   "pool_id": "CaracolTV.co@SD"
+  },
+  {
+   "canal": "CNN",
+   "id": "CNNInternational.us@MENA",
+   "pool_id": "CNNInternational.us@MENA"
+  },
+  {
+   "canal": "DAZN LALIGA 2",
+   "id": "DAZNLaLiga2.uk@Spain",
+   "pool_id": "DAZNLaLiga2.uk@Spain"
+  },
+  {
+   "canal": "DAZN LALIGA",
+   "id": "DAZNLaLiga.uk@Spain",
+   "pool_id": "DAZNLaLiga.uk@Spain"
+  },
+  {
+   "canal": "Deutsche W",
+   "id": "DW.de@Espanol",
+   "pool_id": "DW.de@Espanol"
+  },
+  {
+   "canal": "Euronews",
+   "id": "EuronewsSpanish.fr@SD",
+   "pool_id": "EuronewsSpanish.fr@SD"
+  },
+  {
+   "canal": "Eurosport 1",
+   "id": "Eurosport1.fr@France",
+   "pool_id": "Eurosport1.fr@France"
+  },
+  {
+   "canal": "Eurosport 2",
+   "id": "Eurosport2.fr@France",
+   "pool_id": "Eurosport2.fr@France"
+  },
+  {
+   "canal": "Fight Box HD",
+   "id": "FightBox.nl@HD",
+   "pool_id": "FightBox.nl@HD"
+  },
+  {
+   "canal": "FightSports",
+   "id": "FightSports.us@SD",
+   "pool_id": "FightSports.us@SD"
+  },
+  {
+   "canal": "France 2",
+   "id": "France2.fr@SD",
+   "pool_id": "France2.fr@SD"
+  },
+  {
+   "canal": "France 5",
+   "id": "France5.fr@SD",
+   "pool_id": "France5.fr@SD"
+  },
+  {
+   "canal": "Gulli",
+   "id": "Gulli.fr@SD",
+   "pool_id": "Gulli.fr@SD"
+  },
+  {
+   "canal": "Mezzo HD",
+   "id": "Mezzo.fr@SD",
+   "pool_id": "Mezzo.fr@SD"
+  },
+  {
+   "canal": "Motorvision",
+   "id": "Motorvision.de@SD",
+   "pool_id": "Motorvision.de@SD"
+  },
+  {
+   "canal": "Nautical Channel",
+   "id": "NauticalChannel.it@SD",
+   "pool_id": "NauticalChannel.it@SD"
+  },
+  {
+   "canal": "Pro TV",
+   "id": "PROTV.ba@SD",
+   "pool_id": "PROTV.ba@SD"
+  },
+  {
+   "canal": "Qwest TV",
+   "id": "QwestTV.fr@SD",
+   "pool_id": "QwestTV.fr@SD"
+  },
+  {
+   "canal": "Tennis Channel",
+   "id": "TennisChannel.us@SD",
+   "pool_id": "TennisChannel.us@SD"
+  },
+  {
+   "canal": "Toon Goggles",
+   "id": "ToonGogglesenEspanol.us@SD",
+   "pool_id": "ToonGogglesenEspanol.us@SD"
+  },
+  {
+   "canal": "TRACE Latina",
+   "id": "TraceLatina.fr@SD",
+   "pool_id": "TraceLatina.fr@SD"
+  },
+  {
+   "canal": "Trace Sport Stars",
+   "id": "TraceSportStars.fr@HD",
+   "pool_id": "TraceSportStars.fr@HD"
+  },
+  {
+   "canal": "TRACE Urban",
+   "id": "TraceUrban.fr@SD",
+   "pool_id": "TraceUrban.fr@SD"
+  },
+  {
+   "canal": "TV5MONDE",
+   "id": "TV5MondeEurope.fr@SD",
+   "pool_id": "TV5MondeEurope.fr@SD"
+  }
  ],
  "fonte_por_canal": {
   "1033": "recolha-fresca",
@@ -325,9 +464,9 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 0,
-  "removidos_duplicados": 4782,
-  "removidos_invalidos": 27,
+  "removidos_sobreposicao": 1,
+  "removidos_duplicados": 4778,
+  "removidos_invalidos": 31,
   "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [

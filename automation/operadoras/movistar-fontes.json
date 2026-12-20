@@ -1,17 +1,151 @@
 {
  "operadora": "movistar",
+ "ficheiro_saida": "epg-movistar.es.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
  "canais_grelha": 143,
  "canais_com_programas": 137,
- "programas": 23331,
- "com_resumo": 22931,
+ "programas": 23614,
+ "com_resumo": 23437,
  "com_categoria": 0,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-op-movistar.xml"
+ ],
+ "ausencias_fonte_pais": [],
+ "avisos_locale": [
+  {
+   "canal": "Al Jazeera English",
+   "id": "AlJazeera.qa@Arabic",
+   "pool_id": "AlJazeera.qa@Arabic"
+  },
+  {
+   "canal": "Baby TV",
+   "id": "BabyTV.uk@UK",
+   "pool_id": "BabyTV.uk@UK"
+  },
+  {
+   "canal": "BBC News",
+   "id": "BBCNews.uk@UK",
+   "pool_id": "BBCNews.uk@UK"
+  },
+  {
+   "canal": "BBC Lifestyle",
+   "id": "BBCLifestyle.uk@Singapore",
+   "pool_id": "BBCLifestyle.uk@Singapore"
+  },
+  {
+   "canal": "CGTN Español",
+   "id": "CGTNSpanish.cn@SD",
+   "pool_id": "CGTNSpanish.cn@SD"
+  },
+  {
+   "canal": "Classica",
+   "id": "Classica.us@SD",
+   "pool_id": "Classica.us@SD"
+  },
+  {
+   "canal": "CNN Int",
+   "id": "CNNInternational.us@MENA",
+   "pool_id": "CNNInternational.us@MENA"
+  },
+  {
+   "canal": "DAZN 3",
+   "id": "DAZN3.uk@Belgium",
+   "pool_id": "DAZN3.uk@Belgium"
+  },
+  {
+   "canal": "DAZN 4",
+   "id": "DAZN4.uk@Portugal",
+   "pool_id": "DAZN4.uk@Portugal"
+  },
+  {
+   "canal": "DAZN LALIGA 2",
+   "id": "DAZNLaLiga2.uk@Spain",
+   "pool_id": "DAZNLaLiga2.uk@Spain"
+  },
+  {
+   "canal": "DAZN LALIGA",
+   "id": "DAZNLaLiga.uk@Spain",
+   "pool_id": "DAZNLaLiga.uk@Spain"
+  },
+  {
+   "canal": "Discovery",
+   "id": "DiscoveryChannel.nz@SD",
+   "pool_id": "DiscoveryChannel.nz@SD"
+  },
+  {
+   "canal": "Dreamworks",
+   "id": "DreamWorks.fr@SD",
+   "pool_id": "DreamWorks.fr@SD"
+  },
+  {
+   "canal": "Euronews",
+   "id": "EuronewsSpanish.fr@SD",
+   "pool_id": "EuronewsSpanish.fr@SD"
+  },
+  {
+   "canal": "Eurosport 1",
+   "id": "Eurosport1.fr@France",
+   "pool_id": "Eurosport1.fr@France"
+  },
+  {
+   "canal": "Eurosport 2",
+   "id": "Eurosport2.fr@France",
+   "pool_id": "Eurosport2.fr@France"
+  },
+  {
+   "canal": "FRANCE24 (FR)",
+   "id": "France24.fr@French",
+   "pool_id": "France24.fr@French"
+  },
+  {
+   "canal": "1+1 Internacional",
+   "id": "1Plus1International.ua@SD",
+   "pool_id": "1Plus1International.ua@SD"
+  },
+  {
+   "canal": "DAZN 1",
+   "id": "DAZN1.uk@UKHD",
+   "pool_id": "DAZN1.uk@UKHD"
+  },
+  {
+   "canal": "DAZN 2",
+   "id": "DAZN2.uk@Belgium",
+   "pool_id": "DAZN2.uk@Belgium"
+  },
+  {
+   "canal": "Mezzo Live",
+   "id": "MezzoLive.fr@SD",
+   "pool_id": "MezzoLive.fr@SD"
+  },
+  {
+   "canal": "Mezzo",
+   "id": "Mezzo.fr@SD",
+   "pool_id": "Mezzo.fr@SD"
+  },
+  {
+   "canal": "DAZN F1",
+   "id": "DAZNF1.uk@Spain",
+   "pool_id": "DAZNF1.uk@Spain"
+  },
+  {
+   "canal": "CNBC",
+   "id": "CNBCEurope.uk@SD",
+   "pool_id": "CNBCEurope.uk@SD"
+  },
+  {
+   "canal": "TV5MONDE",
+   "id": "TV5MondeEurope.fr@SD",
+   "pool_id": "TV5MondeEurope.fr@SD"
+  },
+  {
+   "canal": "UCL",
+   "id": "UCL.uy@SD",
+   "pool_id": "UCL.uy@SD"
+  }
  ],
  "fonte_por_canal": {
   "Trece.es@SD": "recolha-fresca",
@@ -190,7 +324,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 946,
+  "removidos_duplicados": 959,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },

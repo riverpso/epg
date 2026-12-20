@@ -1,17 +1,121 @@
 {
  "operadora": "virgin-media",
+ "ficheiro_saida": "epg-virgin-media.uk.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
  "canais_grelha": 236,
  "canais_com_programas": 194,
- "programas": 44646,
- "com_resumo": 44537,
- "com_categoria": 44646,
- "com_creditos": 28873,
+ "programas": 44526,
+ "com_resumo": 44406,
+ "com_categoria": 44526,
+ "com_creditos": 28759,
  "guias_frescas_usadas": [
   "guide-op-virgin-media.xml"
+ ],
+ "ausencias_fonte_pais": [],
+ "avisos_locale": [
+  {
+   "canal": "Bloomberg HD",
+   "id": "BloombergTV.us@EuropeHD",
+   "pool_id": "BloombergTV.us@EuropeHD"
+  },
+  {
+   "canal": "euronews",
+   "id": "EuronewsEnglish.fr@SD",
+   "pool_id": "EuronewsEnglish.fr@SD"
+  },
+  {
+   "canal": "SONY TV HD",
+   "id": "SonyEntertainmentTelevisionAsia.in@HD",
+   "pool_id": "SonyEntertainmentTelevisionAsia.in@HD"
+  },
+  {
+   "canal": "B4U Movies",
+   "id": "B4UMovies.in@UK",
+   "pool_id": "B4UMovies.in@UK"
+  },
+  {
+   "canal": "B4U Music",
+   "id": "B4UMusic.in@UK",
+   "pool_id": "B4UMusic.in@UK"
+  },
+  {
+   "canal": "NDTV World",
+   "id": "NDTV24x7.in@SD",
+   "pool_id": "NDTV24x7.in@SD"
+  },
+  {
+   "canal": "Al Jazeera English",
+   "id": "AlJazeera.qa@English",
+   "pool_id": "AlJazeera.qa@English"
+  },
+  {
+   "canal": "Al Jazeera Arabic",
+   "id": "AlJazeera.qa@Arabic",
+   "pool_id": "AlJazeera.qa@Arabic"
+  },
+  {
+   "canal": "Colors Rishtey",
+   "id": "ColorsRishteyEurope.in@SD",
+   "pool_id": "ColorsRishteyEurope.in@SD"
+  },
+  {
+   "canal": "Utsav Gold HD",
+   "id": "UtsavGold.in@HD",
+   "pool_id": "UtsavGold.in@HD"
+  },
+  {
+   "canal": "SONY SAB",
+   "id": "SonySABAsia.in@SD",
+   "pool_id": "SonySABAsia.in@SD"
+  },
+  {
+   "canal": "France 24 English HD",
+   "id": "France24.fr@EnglishHD",
+   "pool_id": "France24.fr@EnglishHD"
+  },
+  {
+   "canal": "NHK World-Japan",
+   "id": "NHKWorldJapan.jp@SD",
+   "pool_id": "NHKWorldJapan.jp@SD"
+  },
+  {
+   "canal": "Premier Sports 1",
+   "id": "PremierSports1.ie",
+   "pool_id": "PremierSports1.ie"
+  },
+  {
+   "canal": "Colors Cineplex",
+   "id": "ColorsCineplex.in@SD",
+   "pool_id": "ColorsCineplex.in@SD"
+  },
+  {
+   "canal": "Premier Sports 2",
+   "id": "PremierSports2.ie",
+   "pool_id": "PremierSports2.ie"
+  },
+  {
+   "canal": "SONY MAX2",
+   "id": "SonyMax2.in@SD",
+   "pool_id": "SonyMax2.in@SD"
+  },
+  {
+   "canal": "Eurosport 1HD",
+   "id": "Eurosport1.fr@UK",
+   "pool_id": "Eurosport1.fr@UK"
+  },
+  {
+   "canal": "Eurosport 2HD",
+   "id": "Eurosport2.fr@UK",
+   "pool_id": "Eurosport2.fr@UK"
+  },
+  {
+   "canal": "Colors Gujarati",
+   "id": "ColorsGujarati.in@SD",
+   "pool_id": "ColorsGujarati.in@SD"
+  }
  ],
  "fonte_por_canal": {
   "138": "recolha-fresca",
@@ -427,7 +531,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 2878,
+  "removidos_duplicados": 2870,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },
@@ -435,17 +539,17 @@
   {
    "id": "SkyCinemaComedy.uk@HD",
    "de": "Sky Comedy",
-   "para": "Sky Comedy SkyCinemaComedy uk HD"
+   "para": "Sky Comedy SkyCinemaComedy uk"
   },
   {
    "id": "SkyComedy.uk@HD",
    "de": "Sky Comedy",
-   "para": "Sky Comedy SkyComedy uk HD"
+   "para": "Sky Comedy SkyComedy uk"
   },
   {
    "id": "SkySportsF1.uk@HD",
    "de": "Sky Sports Darts",
-   "para": "Sky Sports Darts SkySportsF1 uk HD"
+   "para": "Sky Sports Darts SkySportsF1 uk"
   },
   {
    "id": "2259",

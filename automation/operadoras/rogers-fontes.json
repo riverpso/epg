@@ -1,16 +1,596 @@
 {
  "operadora": "rogers",
+ "ficheiro_saida": "epg-rogers.ca.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
- "canais_grelha": 645,
- "canais_com_programas": 361,
- "programas": 41382,
- "com_resumo": 38677,
- "com_categoria": 37817,
- "com_creditos": 19070,
+ "canais_grelha": 646,
+ "canais_com_programas": 341,
+ "programas": 34792,
+ "com_resumo": 33184,
+ "com_categoria": 31647,
+ "com_creditos": 15821,
  "guias_frescas_usadas": [],
+ "ausencias_fonte_pais": [
+  {
+   "canal": "Al Arabiya",
+   "id": "",
+   "fonte_removida": "AL.ARABIYA.fr"
+  },
+  {
+   "canal": "ART Aflam 2",
+   "id": "",
+   "fonte_removida": "ART.AFLAM.2.fr"
+  },
+  {
+   "canal": "AXS TV Canada",
+   "id": "",
+   "fonte_removida": "AXS.TV.us"
+  },
+  {
+   "canal": "Beijing TV",
+   "id": "",
+   "fonte_removida": "Beijing.TV.fr"
+  },
+  {
+   "canal": "CCTV Entertainment",
+   "id": "",
+   "fonte_removida": "CCTV.YuLe.fr"
+  },
+  {
+   "canal": "CMC TV",
+   "id": "",
+   "fonte_removida": "CMC.fr"
+  },
+  {
+   "canal": "DMC",
+   "id": "",
+   "fonte_removida": "DMC.fr"
+  },
+  {
+   "canal": "DMC Drama",
+   "id": "",
+   "fonte_removida": "DMC.Drama.fr"
+  },
+  {
+   "canal": "Dragon TV",
+   "id": "",
+   "fonte_removida": "Dragon.TV.fr"
+  },
+  {
+   "canal": "FilmRise Classic TV Canada",
+   "id": "",
+   "fonte_removida": "FilmRise.us"
+  },
+  {
+   "canal": "Hunan TV",
+   "id": "",
+   "fonte_removida": "Hunan.TV.fr"
+  },
+  {
+   "canal": "i24 News",
+   "id": "",
+   "fonte_removida": "i24.news.fr"
+  },
+  {
+   "canal": "LBC International",
+   "id": "",
+   "fonte_removida": "LBC.Sat.fr"
+  },
+  {
+   "canal": "ON TV",
+   "id": "",
+   "fonte_removida": "ON.TV.fr"
+  },
+  {
+   "canal": "Rotana Cinema",
+   "id": "",
+   "fonte_removida": "Rotana.Cinema.fr"
+  },
+  {
+   "canal": "Rotana Classic",
+   "id": "",
+   "fonte_removida": "Rotana.Classic.fr"
+  },
+  {
+   "canal": "Rotana Kids",
+   "id": "",
+   "fonte_removida": "Rotana.Kids.fr"
+  },
+  {
+   "canal": "Zee Cinema Canada",
+   "id": "",
+   "fonte_removida": "Zee.Cinema.uk"
+  },
+  {
+   "canal": "Action",
+   "id": "",
+   "fonte_removida": "Action.fr"
+  },
+  {
+   "canal": "Nickelodeon",
+   "id": "",
+   "fonte_removida": "Nickelodeon.us"
+  },
+  {
+   "canal": "OWN",
+   "id": "",
+   "fonte_removida": "OWN.us"
+  }
+ ],
+ "avisos_locale": [
+  {
+   "canal": "AAJ TAK",
+   "id": "AAJ.TAK.uk",
+   "pool_id": "AAJ.TAK.uk"
+  },
+  {
+   "canal": "Aapka Colors",
+   "id": "Aapka.Colors.us",
+   "pool_id": "Aapka.Colors.us"
+  },
+  {
+   "canal": "ABC Seattle (KOMO)",
+   "id": "KOMO.us",
+   "pool_id": "KOMO.us"
+  },
+  {
+   "canal": "ACC Digital Network",
+   "id": "ACC.Digital.Network.us",
+   "pool_id": "ACC.Digital.Network.us"
+  },
+  {
+   "canal": "America's Test Kitchen",
+   "id": "Americas.Test.Kitchen.us",
+   "pool_id": "Americas.Test.Kitchen.us"
+  },
+  {
+   "canal": "Antiques Road Trip",
+   "id": "Antiques.Road.Trip.us",
+   "pool_id": "Antiques.Road.Trip.us"
+  },
+  {
+   "canal": "ART Aflam 1",
+   "id": "ART.AFLAM.1.fr",
+   "pool_id": "ART.AFLAM.1.fr"
+  },
+  {
+   "canal": "ARY Digital USA",
+   "id": "ARY.Digital.uk",
+   "pool_id": "ARY.Digital.uk"
+  },
+  {
+   "canal": "Asharq News",
+   "id": "Asharq.News.fr",
+   "pool_id": "Asharq.News.fr"
+  },
+  {
+   "canal": "ATN &TV",
+   "id": "and.TV.us",
+   "pool_id": "and.TV.us"
+  },
+  {
+   "canal": "ATN Aastha TV",
+   "id": "Aastha.uk",
+   "pool_id": "Aastha.uk"
+  },
+  {
+   "canal": "ATN B4U Music",
+   "id": "B4U.Music.uk",
+   "pool_id": "B4U.Music.uk"
+  },
+  {
+   "canal": "ATN Movies",
+   "id": "ATN.Movies.us",
+   "pool_id": "ATN.Movies.us"
+  },
+  {
+   "canal": "Azteca Internacional",
+   "id": "Azteca.Internacional.us",
+   "pool_id": "Azteca.Internacional.us"
+  },
+  {
+   "canal": "beIN Sports En Español",
+   "id": "beIN.Sports.en.Espanol.us",
+   "pool_id": "beIN.Sports.en.Espanol.us"
+  },
+  {
+   "canal": "Benfica TV",
+   "id": "Benfica.TV.fr",
+   "pool_id": "Benfica.TV.fr"
+  },
+  {
+   "canal": "Big 12 Studios",
+   "id": "Big.12.Studios.us",
+   "pool_id": "Big.12.Studios.us"
+  },
+  {
+   "canal": "Big Ten Network (BTN)",
+   "id": "Big.Ten.Network.us",
+   "pool_id": "Big.Ten.Network.us"
+  },
+  {
+   "canal": "Billiard TV",
+   "id": "Billiard.TV.us",
+   "pool_id": "Billiard.TV.us"
+  },
+  {
+   "canal": "Bizaar",
+   "id": "Bizaar.us",
+   "pool_id": "Bizaar.us"
+  },
+  {
+   "canal": "CARACOL INTERNATIONAL",
+   "id": "CARACOL.INTERNATIONAL.us",
+   "pool_id": "CARACOL.INTERNATIONAL.us"
+  },
+  {
+   "canal": "CBS Seattle (KIRO)",
+   "id": "KIRO.us",
+   "pool_id": "KIRO.us"
+  },
+  {
+   "canal": "CCTV",
+   "id": "CCTV4-China.Central.TV.us",
+   "pool_id": "CCTV4-China.Central.TV.us"
+  },
+  {
+   "canal": "CGTN-News",
+   "id": "CGTN.pt",
+   "pool_id": "CGTN.pt"
+  },
+  {
+   "canal": "Cinelatino Rogers",
+   "id": "Cine.Latino.us",
+   "pool_id": "Cine.Latino.us"
+  },
+  {
+   "canal": "Cinema One",
+   "id": "Cinema.One.us",
+   "pool_id": "Cinema.One.us"
+  },
+  {
+   "canal": "Circle Country",
+   "id": "Circle.Country.us",
+   "pool_id": "Circle.Country.us"
+  },
+  {
+   "canal": "Cowboy Channel",
+   "id": "Cowboy.Channel.us",
+   "pool_id": "Cowboy.Channel.us"
+  },
+  {
+   "canal": "Cricket Plus",
+   "id": "Willow.us",
+   "pool_id": "Willow.us"
+  },
+  {
+   "canal": "Discovery Turbo",
+   "id": "Discovery.Turbo.uk",
+   "pool_id": "Discovery.Turbo.uk"
+  },
+  {
+   "canal": "euronews",
+   "id": "Euronews.uk",
+   "pool_id": "Euronews.uk"
+  },
+  {
+   "canal": "Fox Business Network",
+   "id": "Fox.Business.us",
+   "pool_id": "Fox.Business.us"
+  },
+  {
+   "canal": "FPTV-SICi",
+   "id": "SIC.Internacional.pt",
+   "pool_id": "SIC.Internacional.pt"
+  },
+  {
+   "canal": "France 24",
+   "id": "France.24.us",
+   "pool_id": "France.24.us"
+  },
+  {
+   "canal": "France 24 - FR",
+   "id": "France.24.(F).pt",
+   "pool_id": "France.24.(F).pt"
+  },
+  {
+   "canal": "GEO TV",
+   "id": "GEO.TV.uk",
+   "pool_id": "GEO.TV.uk"
+  },
+  {
+   "canal": "Globo TV Internacional",
+   "id": "Rede.Globo.TV.Internacional.us",
+   "pool_id": "Rede.Globo.TV.Internacional.us"
+  },
+  {
+   "canal": "GMA Life TV",
+   "id": "GMA.Life.TV.us",
+   "pool_id": "GMA.Life.TV.us"
+  },
+  {
+   "canal": "Hum TV",
+   "id": "HUM.EUROPE.uk",
+   "pool_id": "HUM.EUROPE.uk"
+  },
+  {
+   "canal": "i24 News English",
+   "id": "i24NEWS.us",
+   "pool_id": "i24NEWS.us"
+  },
+  {
+   "canal": "Kapatid TV5",
+   "id": "Kapatid.us",
+   "pool_id": "Kapatid.us"
+  },
+  {
+   "canal": "LBC",
+   "id": "LBC.uk",
+   "pool_id": "LBC.uk"
+  },
+  {
+   "canal": "M6 International",
+   "id": "M6.fr",
+   "pool_id": "M6.fr"
+  },
+  {
+   "canal": "Mexicanal",
+   "id": "Mexicanal.us",
+   "pool_id": "Mexicanal.us"
+  },
+  {
+   "canal": "Mezzo Live",
+   "id": "Mezzo.Live.HD.fr",
+   "pool_id": "Mezzo.Live.HD.fr"
+  },
+  {
+   "canal": "Museum TV",
+   "id": "MUSEUM.TV.fr",
+   "pool_id": "MUSEUM.TV.fr"
+  },
+  {
+   "canal": "MyZen",
+   "id": "My.Zen.TV.fr",
+   "pool_id": "My.Zen.TV.fr"
+  },
+  {
+   "canal": "NatureScape by Stringray",
+   "id": "Naturescape.us",
+   "pool_id": "Naturescape.us"
+  },
+  {
+   "canal": "NBC Seattle (KING)",
+   "id": "KING.us",
+   "pool_id": "KING.us"
+  },
+  {
+   "canal": "New Tang Dynasty Canada",
+   "id": "NTD.fr",
+   "pool_id": "NTD.fr"
+  },
+  {
+   "canal": "NHK World TV",
+   "id": "NHK.World.TV.us",
+   "pool_id": "NHK.World.TV.us"
+  },
+  {
+   "canal": "Nippon TV",
+   "id": "Nippon.TV.Channel.us",
+   "pool_id": "Nippon.TV.Channel.us"
+  },
+  {
+   "canal": "OTV",
+   "id": "OTV.pt",
+   "pool_id": "OTV.pt"
+  },
+  {
+   "canal": "PBS Antique Roadshow",
+   "id": "PBS.Antiques.Roadshow.us",
+   "pool_id": "PBS.Antiques.Roadshow.us"
+  },
+  {
+   "canal": "PBS Buffalo",
+   "id": "WNED.us",
+   "pool_id": "WNED.us"
+  },
+  {
+   "canal": "PBS Detroit (WTVS)",
+   "id": "WTVS.us",
+   "pool_id": "WTVS.us"
+  },
+  {
+   "canal": "PBS Seattle",
+   "id": "KCTSTV91.us",
+   "pool_id": "KCTSTV91.us"
+  },
+  {
+   "canal": "Pitaara TV",
+   "id": "Pitaara..uk",
+   "pool_id": "Pitaara..uk"
+  },
+  {
+   "canal": "Power Nation",
+   "id": "PowerNation.us",
+   "pool_id": "PowerNation.us"
+  },
+  {
+   "canal": "Property Brothers",
+   "id": "Property.Brothers.us",
+   "pool_id": "Property.Brothers.us"
+  },
+  {
+   "canal": "RAI News 24",
+   "id": "Rai.News.24..508.it",
+   "pool_id": "Rai.News.24..508.it"
+  },
+  {
+   "canal": "Rai Premium",
+   "id": "Rai.Premium..5025.it",
+   "pool_id": "Rai.Premium..5025.it"
+  },
+  {
+   "canal": "Real Madrid TV",
+   "id": "Real.Madrid.us",
+   "pool_id": "Real.Madrid.us"
+  },
+  {
+   "canal": "Record TV",
+   "id": "Record.TV.br",
+   "pool_id": "Record.TV.br"
+  },
+  {
+   "canal": "RFD",
+   "id": "RFD.TV.us",
+   "pool_id": "RFD.TV.us"
+  },
+  {
+   "canal": "Rotana Comedy",
+   "id": "Rotana.Comedy.fr",
+   "pool_id": "Rotana.Comedy.fr"
+  },
+  {
+   "canal": "RTP MUNDO",
+   "id": "RTP.Internacional.pt",
+   "pool_id": "RTP.Internacional.pt"
+  },
+  {
+   "canal": "SIC Noticias",
+   "id": "SIC.Notícias.HD.pt",
+   "pool_id": "SIC.Notícias.HD.pt"
+  },
+  {
+   "canal": "Sky News Arabia",
+   "id": "Sky.News.Arabia.uk",
+   "pool_id": "Sky.News.Arabia.uk"
+  },
+  {
+   "canal": "Sporting TV",
+   "id": "Sporting.TV.HD.pt",
+   "pool_id": "Sporting.TV.HD.pt"
+  },
+  {
+   "canal": "Tastemade",
+   "id": "Tastemade.us",
+   "pool_id": "Tastemade.us"
+  },
+  {
+   "canal": "Telecentro",
+   "id": "Telecentro.TV.us",
+   "pool_id": "Telecentro.TV.us"
+  },
+  {
+   "canal": "TGCOM 24",
+   "id": "TGCom.it",
+   "pool_id": "TGCom.it"
+  },
+  {
+   "canal": "The Africa Channel",
+   "id": "The.Africa.Channel.us",
+   "pool_id": "The.Africa.Channel.us"
+  },
+  {
+   "canal": "The Bob Ross Channel",
+   "id": "The.Bob.Ross.Channel.us",
+   "pool_id": "The.Bob.Ross.Channel.us"
+  },
+  {
+   "canal": "TLNovelas",
+   "id": "tlnovelas.us",
+   "pool_id": "tlnovelas.us"
+  },
+  {
+   "canal": "Travel XP",
+   "id": "Travelxp.uk",
+   "pool_id": "Travelxp.uk"
+  },
+  {
+   "canal": "True Crime",
+   "id": "True.Crime.uk",
+   "pool_id": "True.Crime.uk"
+  },
+  {
+   "canal": "TV Chile",
+   "id": "TV.Chile.us",
+   "pool_id": "TV.Chile.us"
+  },
+  {
+   "canal": "TVE Internacional",
+   "id": "TVE.Internacional.br",
+   "pool_id": "TVE.Internacional.br"
+  },
+  {
+   "canal": "TVI Portugal",
+   "id": "TVI.Internacional.pt",
+   "pool_id": "TVI.Internacional.pt"
+  },
+  {
+   "canal": "Untold Stories of the ER",
+   "id": "678533155e0e6a000828cd48.mx",
+   "pool_id": "678533155e0e6a000828cd48.mx"
+  },
+  {
+   "canal": "VGN TV",
+   "id": "VGN.TV.us",
+   "pool_id": "VGN.TV.us"
+  },
+  {
+   "canal": "WGRZ-DT",
+   "id": "WGRZ.us",
+   "pool_id": "WGRZ.us"
+  },
+  {
+   "canal": "Willow Sports",
+   "id": "Willow.us",
+   "pool_id": "Willow.us"
+  },
+  {
+   "canal": "WIVB-DT",
+   "id": "WIVB.us",
+   "pool_id": "WIVB.us"
+  },
+  {
+   "canal": "WKBW-DT",
+   "id": "WKBW.us",
+   "pool_id": "WKBW.us"
+  },
+  {
+   "canal": "WNLO-DT",
+   "id": "WNLO.DT.us",
+   "pool_id": "WNLO.DT.us"
+  },
+  {
+   "canal": "WNYO-DT",
+   "id": "WNYO.us",
+   "pool_id": "WNYO.us"
+  },
+  {
+   "canal": "WUTV-DT",
+   "id": "WUTV.us",
+   "pool_id": "WUTV.us"
+  },
+  {
+   "canal": "XUMO Free Horror & Thriller Movies",
+   "id": "Xumo.Free.Horror.and.Thriller.Movies.us",
+   "pool_id": "Xumo.Free.Horror.and.Thriller.Movies.us"
+  },
+  {
+   "canal": "Xumo Free Movies",
+   "id": "Xumo.Free.Movies.us",
+   "pool_id": "Xumo.Free.Movies.us"
+  },
+  {
+   "canal": "Xumo Free Westerns",
+   "id": "Xumo.Free.Westerns.us",
+   "pool_id": "Xumo.Free.Westerns.us"
+  },
+  {
+   "canal": "ZenLIFE by Stingray",
+   "id": "ZenLIFE.by.Stingray.us",
+   "pool_id": "ZenLIFE.by.Stingray.us"
+  }
+ ],
  "fonte_por_canal": {
   "A.and.E.Canada.HD.ca2": "pool",
   "AAJ.TAK.uk": "pool",
@@ -19,7 +599,6 @@
   "ACC.Digital.Network.us": "pool",
   "ADDIK.ca2": "pool",
   "Adult.Swim.ca2": "pool",
-  "AL.ARABIYA.fr": "pool",
   "Al.Jazeera.English.ca2": "pool",
   "AMC.Canada.HD.ca2": "pool",
   "Americas.Test.Kitchen.us": "pool",
@@ -31,7 +610,6 @@
   "Aboriginal.Peoples.Television.Network.HD.ca2": "pool",
   "APTN.Languages.ca2": "pool",
   "ART.AFLAM.1.fr": "pool",
-  "ART.AFLAM.2.fr": "pool",
   "ARY.Digital.uk": "pool",
   "Asharq.News.fr": "pool",
   "and.TV.us": "pool",
@@ -41,13 +619,11 @@
   "ATN.Movies.us": "pool",
   "ATN.Punjabi.ca2": "pool",
   "ATN.Star.Plus.ca2": "pool",
-  "AXS.TV.us": "pool",
   "Azteca.Internacional.us": "pool",
   "B4U.Canada.ca2": "pool",
   "BBC.Earth.ca2": "pool",
   "BBC.First.ca2": "pool",
   "BBC.News.(North.America).ca2": "pool",
-  "Beijing.TV.fr": "pool",
   "beIN.Sports.HD.(Canada).ca2": "pool",
   "beIN.Sports.en.Espanol.us": "pool",
   "Benfica.TV.fr": "pool",
@@ -73,7 +649,6 @@
   "CBC.Winnipeg.ca2": "pool",
   "KIRO.us": "pool",
   "CCTV4-China.Central.TV.us": "pool",
-  "CCTV.YuLe.fr": "pool",
   "CFJP.ca": "pool",
   "CFTM-DT.ca2": "pool",
   "CGTN.pt": "pool",
@@ -89,7 +664,6 @@
   "Citytv.Winnipeg.ca2": "pool",
   "CIVM.ca2": "pool",
   "CKCO.ca": "pool",
-  "CMC.fr": "pool",
   "Country.Music.Television.(CMT).ca2": "pool",
   "CNBC.Canadian.Feed.ca2": "pool",
   "Cable.News.Network.ca2": "pool",
@@ -102,7 +676,7 @@
   "Crave2.ca2": "pool",
   "Crave3.ca2": "pool",
   "Crave4.ca2": "pool",
-  "ATN.Cricket.Plus.us": "pool",
+  "Willow.us": "pool",
   "Crime.Plus.Investigation.SD.ca2": "pool",
   "CTV.Two.-.Atlantic.ca2": "pool",
   "CTV.Two.-.Vancouver/Victoria.ca2": "pool",
@@ -124,11 +698,8 @@
   "Deja.View.ca2": "pool",
   "Discovery.Channel.ca2": "pool",
   "Discovery.Turbo.uk": "pool",
-  "Disney.Channel.us": "pool",
-  "DMC.fr": "pool",
-  "DMC.Drama.fr": "pool",
+  "Disney.Channel.Canada.ca2": "pool",
   "66289716039f940008cf20a2.ca": "pool",
-  "Dragon.TV.fr": "pool",
   "DTOUR.ca2": "pool",
   "DW.HD.ca2": "pool",
   "E!.Entertainment.Television.Canada.ca2": "pool",
@@ -137,13 +708,12 @@
   "Euronews.uk": "pool",
   "Évasion.HD.ca2": "pool",
   "EWTNC.(EWTN.-.Canadian.Feed).ca2": "pool",
-  "FailArmy.us": "pool",
+  "62bdb5500c21270007218ce1.ca": "pool",
   "Fairchild.(Toronto).ca2": "pool",
   "Fairchild.2.SD.ca2": "pool",
   "CIIT.ca2": "pool",
   "The.Fight.Network.ca2": "pool",
   "Filipino.TV.ca2": "pool",
-  "FilmRise.us": "pool",
   "Flavour.Network.HD.ca2": "pool",
   "Food.Network.ca2": "pool",
   "62e92392a3e6270007f562e8.ca": "pool",
@@ -168,7 +738,7 @@
   "GMA.Pinoy.TV.ca2": "pool",
   "Golf.Channel.ca2": "pool",
   "HBO.Canada.1.HD.ca2": "pool",
-  "HBO.2.br": "pool",
+  "HBO.Canada.West.ca2": "pool",
   "Home.and.Garden.Television.ca2": "pool",
   "Historia.HD.ca2": "pool",
   "History.ca2": "pool",
@@ -183,8 +753,6 @@
   "HPItv.International.ca2": "pool",
   "HPItv.West.ca2": "pool",
   "HUM.EUROPE.uk": "pool",
-  "Hunan.TV.fr": "pool",
-  "i24.news.fr": "pool",
   "i24NEWS.us": "pool",
   "ICI.ARTV.Canada.ca2": "pool",
   "ICI.Explora.HD.ca2": "pool",
@@ -193,10 +761,9 @@
   "Investigation.Discovery.ca2": "pool",
   "CHNU.ca2": "pool",
   "Kapatid.us": "pool",
-  "KCPQ131.us": "pool",
+  "KCPQ-DT.ca2": "pool",
   "KTLA.ca2": "pool",
   "LBC.uk": "pool",
-  "LBC.Sat.fr": "pool",
   "Le.Canal.Nouvelles.TVA.ca2": "pool",
   "Lifetime.(Canada).ca2": "pool",
   "Love.Nature.ca2": "pool",
@@ -235,7 +802,6 @@
   "OMNI.East.HD.ca2": "pool",
   "ONETV.ca2": "pool",
   "Ontario.Legislature.HD.ca2": "pool",
-  "ON.TV.fr": "pool",
   "OTV.pt": "pool",
   "OUTtv.ca2": "pool",
   "Oxygen.True.Crime.HD.ca2": "pool",
@@ -255,17 +821,14 @@
   "PTC.Punjabi.TV.ca2": "pool",
   "64240d3d466225000827412b.ca": "pool",
   "Rai.Italia.ca2": "pool",
-  "Rai.News.24.us": "pool",
-  "Rai.Premium.us": "pool",
+  "Rai.News.24..508.it": "pool",
+  "Rai.Premium..5025.it": "pool",
   "Real.Madrid.us": "pool",
   "Record.TV.br": "pool",
   "REV.TV.Canada.ca2": "pool",
   "Rewind.HD.ca2": "pool",
   "RFD.TV.us": "pool",
-  "Rotana.Cinema.fr": "pool",
-  "Rotana.Classic.fr": "pool",
   "Rotana.Comedy.fr": "pool",
-  "Rotana.Kids.fr": "pool",
   "RTP.Internacional.pt": "pool",
   "RTV.International.ca2": "pool",
   "Réseau.des.Sports.Info.ca2": "pool",
@@ -313,7 +876,7 @@
   "Télétoon.Français.ca2": "pool",
   "TÉMOIN.ca2": "pool",
   "TFO.ca2": "pool",
-  "TGCOM24.fr": "pool",
+  "TGCom.it": "pool",
   "The.Africa.Channel.us": "pool",
   "The.Bob.Ross.Channel.us": "pool",
   "[TFC].Filipino.Channel.Canada.East.HD.ca2": "pool",
@@ -363,19 +926,15 @@
   "YesTV.ca2": "pool",
   "YTV.ca2": "pool",
   "Z.HD.ca2": "pool",
-  "Zee.Cinema.uk": "pool",
   "Zee.TV.Canada.ca2": "pool",
   "ZenLIFE.by.Stingray.us": "pool",
   "Zeste.ca2": "pool",
-  "Action.fr": "pool",
-  "Nickelodeon.us": "pool",
   "ICI.Tele.ca2": "pool",
   "CFTM.Montréal.ca2": "pool",
-  "OWN.us": "pool",
   "Cable.Public.Affairs.Channel.(French).ca2": "pool"
  },
  "fontes_contadas": {
-  "pool": 361
+  "pool": 340
  },
  "canais_fora": [
   {
@@ -412,6 +971,11 @@
    "canal": "Al Arabi 2",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Al Arabiya",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (AL.ARABIYA.fr)"
   },
   {
    "canal": "Al Hadath News",
@@ -467,6 +1031,11 @@
    "canal": "Aquarium Channel",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "ART Aflam 2",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (ART.AFLAM.2.fr)"
   },
   {
    "canal": "ART Cable (Arabic)",
@@ -664,6 +1233,11 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "AXS TV Canada",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (AXS.TV.us)"
+  },
+  {
    "canal": "Banijay channel (Deal or No Deal)",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -679,6 +1253,11 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "Beijing TV",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Beijing.TV.fr)"
+  },
+  {
    "canal": "Bein Sports Extra",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -692,6 +1271,11 @@
    "canal": "Canal de las Estrellas",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "CCTV Entertainment",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (CCTV.YuLe.fr)"
   },
   {
    "canal": "Channel 299",
@@ -729,6 +1313,11 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "CMC TV",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (CMC.fr)"
+  },
+  {
    "canal": "CNTV",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -764,6 +1353,21 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "DMC",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (DMC.fr)"
+  },
+  {
+   "canal": "DMC Drama",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (DMC.Drama.fr)"
+  },
+  {
+   "canal": "Dragon TV",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Dragon.TV.fr)"
+  },
+  {
    "canal": "Duplicate Rogers Super Sports Pack HD 20",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -777,6 +1381,11 @@
    "canal": "ET Now",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "FilmRise Classic TV Canada",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (FilmRise.us)"
   },
   {
    "canal": "Fireplace Channel",
@@ -859,6 +1468,16 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "Hunan TV",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Hunan.TV.fr)"
+  },
+  {
+   "canal": "i24 News",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (i24.news.fr)"
+  },
+  {
    "canal": "India Today",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -877,6 +1496,11 @@
    "canal": "Kiss Marry Kill",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "LBC International",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (LBC.Sat.fr)"
   },
   {
    "canal": "MBC 1",
@@ -972,6 +1596,11 @@
    "canal": "Only Music",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "ON TV",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (ON.TV.fr)"
   },
   {
    "canal": "PeopleTV",
@@ -1104,9 +1733,19 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "Rotana Cinema",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Rotana.Cinema.fr)"
+  },
+  {
    "canal": "Rotana Cinema+ US",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Rotana Classic",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Rotana.Classic.fr)"
   },
   {
    "canal": "Rotana Clip",
@@ -1122,6 +1761,11 @@
    "canal": "Rotana Khalijiah",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Rotana Kids",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Rotana.Kids.fr)"
   },
   {
    "canal": "Rotana Mousica",
@@ -1709,6 +2353,11 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "Zee Cinema Canada",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Zee.Cinema.uk)"
+  },
+  {
    "canal": "Zee Marathi",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -1739,6 +2388,11 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "Action",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Action.fr)"
+  },
+  {
    "canal": "BBC Canada",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -1762,6 +2416,16 @@
    "canal": "Family Jr.",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Nickelodeon",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Nickelodeon.us)"
+  },
+  {
+   "canal": "OWN",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (OWN.us)"
   },
   {
    "canal": "Free Preview Channel",

@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 32012,
+  "programas": 32648,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31394,
-  "programas_com_categoria": 206,
+  "programas_com_resumo": 32060,
+  "programas_com_categoria": 202,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "10:43",
-    "titulo": "Quem Dá Mais? : Peças e Pizzas"
+    "hora": "08:50",
+    "titulo": "Guerra no Trânsito : O Bom, o Morcego e o Feio"
    },
    {
     "canal": "AMC",
-    "hora": "09:00",
+    "hora": "08:30",
     "titulo": "Making the Movies"
    },
    {
     "canal": "AXN HD",
-    "hora": "11:00",
-    "titulo": "CSI : A Bullet Runs Through It"
+    "hora": "10:10",
+    "titulo": "9-1-1 : Animal Instincts"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 51026,
+  "programas": 51464,
   "sobreposicoes": 0,
-  "programas_com_resumo": 43032,
-  "programas_com_categoria": 5579,
+  "programas_com_resumo": 43786,
+  "programas_com_categoria": 5555,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,17 +1397,17 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "10:43",
-    "titulo": "Quem Dá Mais? : Peças e Pizzas"
+    "hora": "08:50",
+    "titulo": "Guerra no Trânsito : O Bom, o Morcego e o Feio"
    },
    {
     "canal": "AGROMAIS",
-    "hora": "07:00",
-    "titulo": "Brasil Verde"
+    "hora": "05:00",
+    "titulo": "Mulheres e Homens da Terra"
    },
    {
     "canal": "AMC HD",
-    "hora": "09:00",
+    "hora": "08:30",
     "titulo": "Making the Movies"
    }
   ]
@@ -1415,10 +1415,10 @@
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28856,
+  "programas": 29683,
   "sobreposicoes": 0,
-  "programas_com_resumo": 27072,
-  "programas_com_categoria": 5708,
+  "programas_com_resumo": 28767,
+  "programas_com_categoria": 5825,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "10:43",
-    "titulo": "Quem Dá Mais? : Peças e Pizzas"
+    "hora": "08:50",
+    "titulo": "Guerra no Trânsito : O Bom, o Morcego e o Feio"
    },
    {
     "canal": "AXN",
-    "hora": "11:00",
-    "titulo": "CSI : A Bullet Runs Through It"
+    "hora": "10:10",
+    "titulo": "9-1-1 : Animal Instincts"
    },
    {
     "canal": "Adult Swim",
-    "hora": "10:14",
-    "titulo": "Frieren e a Jornada para o Além : Como um Conto de Fadas"
+    "hora": "09:31",
+    "titulo": "Justiça Jovem : Deslocados"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 32395,
+  "programas": 32945,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30761,
-  "programas_com_categoria": 7319,
+  "programas_com_resumo": 32015,
+  "programas_com_categoria": 7044,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,17 +1992,17 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "10:43",
-    "titulo": "Quem Dá Mais? : Peças e Pizzas"
+    "hora": "08:50",
+    "titulo": "Guerra no Trânsito : O Bom, o Morcego e o Feio"
    },
    {
     "canal": "AMC Séries",
-    "hora": "09:00",
+    "hora": "08:30",
     "titulo": "Making the Movies"
    },
    {
     "canal": "AMC",
-    "hora": "09:00",
+    "hora": "08:30",
     "titulo": "Making the Movies"
    }
   ]

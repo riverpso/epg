@@ -1,18 +1,582 @@
 {
  "operadora": "sky-uk",
+ "ficheiro_saida": "epg-sky.uk.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
  "canais_grelha": 507,
  "canais_com_programas": 466,
- "programas": 104855,
- "com_resumo": 104234,
+ "programas": 104946,
+ "com_resumo": 104326,
  "com_categoria": 0,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-op-sky-uk.xml",
   "guide-uk-sky.xml"
+ ],
+ "ausencias_fonte_pais": [],
+ "avisos_locale": [
+  {
+   "canal": "AAJ TAK",
+   "id": "AajTak.in@SD",
+   "pool_id": "AajTak.in@SD"
+  },
+  {
+   "canal": "Aastha",
+   "id": "Aastha.in@SD",
+   "pool_id": "Aastha.in@SD"
+  },
+  {
+   "canal": "U&Alibi HD",
+   "id": "alibi.ie@HD",
+   "pool_id": "alibi.ie@HD"
+  },
+  {
+   "canal": "U&Alibi",
+   "id": "alibi.ie@SD",
+   "pool_id": "alibi.ie@SD"
+  },
+  {
+   "canal": "Al Jazeera HD",
+   "id": "AlJazeera.qa@English",
+   "pool_id": "AlJazeera.qa@English"
+  },
+  {
+   "canal": "Arirang TV HD",
+   "id": "ArirangWorld.kr@SD",
+   "pool_id": "ArirangWorld.kr@SD"
+  },
+  {
+   "canal": "ARY Digital",
+   "id": "ARYDigital.pk@UK",
+   "pool_id": "ARYDigital.pk@UK"
+  },
+  {
+   "canal": "QTV Religious",
+   "id": "ARYQtv.pk@SD",
+   "pool_id": "ARYQtv.pk@SD"
+  },
+  {
+   "canal": "B4U Movies",
+   "id": "B4UMovies.in@UK",
+   "pool_id": "B4UMovies.in@UK"
+  },
+  {
+   "canal": "B4U Music",
+   "id": "B4UMusic.in@UK",
+   "pool_id": "B4UMusic.in@UK"
+  },
+  {
+   "canal": "Bloomberg HD",
+   "id": "BloombergTV.us@Europe",
+   "pool_id": "BloombergTV.us@Europe"
+  },
+  {
+   "canal": "CBBC HD",
+   "id": "CBBC.ie@HD",
+   "pool_id": "CBBC.ie@HD"
+  },
+  {
+   "canal": "CBeebies HD",
+   "id": "CBeebies.ie@HD",
+   "pool_id": "CBeebies.ie@HD"
+  },
+  {
+   "canal": "Challenge",
+   "id": "Challenge.ie@SD",
+   "pool_id": "Challenge.ie@SD"
+  },
+  {
+   "canal": "Channels 24",
+   "id": "Channels24.ng@SD",
+   "pool_id": "Channels24.ng@SD"
+  },
+  {
+   "canal": "CNN HD",
+   "id": "CNNInternational.us@MENA",
+   "pool_id": "CNNInternational.us@MENA"
+  },
+  {
+   "canal": "COLORS",
+   "id": "Colors.in@SD",
+   "pool_id": "Colors.in@SD"
+  },
+  {
+   "canal": "ColorsCineplex",
+   "id": "ColorsCineplex.in@SD",
+   "pool_id": "ColorsCineplex.in@SD"
+  },
+  {
+   "canal": "ColorsGujarati",
+   "id": "ColorsGujarati.in@SD",
+   "pool_id": "ColorsGujarati.in@SD"
+  },
+  {
+   "canal": "COLORS HD",
+   "id": "ColorsMENA.in@HD",
+   "pool_id": "ColorsMENA.in@HD"
+  },
+  {
+   "canal": "ColorsRishtey",
+   "id": "ColorsRishteyEurope.in@SD",
+   "pool_id": "ColorsRishteyEurope.in@SD"
+  },
+  {
+   "canal": "ComedyCentral",
+   "id": "ComedyCentral.ie@SD",
+   "pool_id": "ComedyCentral.ie@SD"
+  },
+  {
+   "canal": "ComedyXtra",
+   "id": "ComedyCentralExtra.ie@SD",
+   "pool_id": "ComedyCentralExtra.ie@SD"
+  },
+  {
+   "canal": "Cúla4 HD",
+   "id": "Cula4.ie@HD",
+   "pool_id": "Cula4.ie@HD"
+  },
+  {
+   "canal": "U&Dave HD",
+   "id": "Dave.ie@HD",
+   "pool_id": "Dave.ie@HD"
+  },
+  {
+   "canal": "U&Dave",
+   "id": "Dave.ie@SD",
+   "pool_id": "Dave.ie@SD"
+  },
+  {
+   "canal": "DAYSTAR HD",
+   "id": "DaystarTV.us@SD",
+   "pool_id": "DaystarTV.us@SD"
+  },
+  {
+   "canal": "U&Drama",
+   "id": "Drama.ie@SD",
+   "pool_id": "Drama.ie@SD"
+  },
+  {
+   "canal": "Dunamis TV",
+   "id": "DunamisTV.ng@SD",
+   "pool_id": "DunamisTV.ng@SD"
+  },
+  {
+   "canal": "E4",
+   "id": "E4.ie@SD",
+   "pool_id": "E4.ie@SD"
+  },
+  {
+   "canal": "Euronews",
+   "id": "EuronewsEnglish.fr@SD",
+   "pool_id": "EuronewsEnglish.fr@SD"
+  },
+  {
+   "canal": "EWTN Catholic",
+   "id": "EWTN.us@English",
+   "pool_id": "EWTN.us@English"
+  },
+  {
+   "canal": "EWTN Catholic",
+   "id": "EWTN.us@Europe",
+   "pool_id": "EWTN.us@Europe"
+  },
+  {
+   "canal": "Film4",
+   "id": "Film4.ie@SD",
+   "pool_id": "Film4.ie@SD"
+  },
+  {
+   "canal": "Food Network",
+   "id": "FoodNetwork.ie@SD",
+   "pool_id": "FoodNetwork.ie@SD"
+  },
+  {
+   "canal": "FRANCE 24 HD",
+   "id": "France24.fr@English",
+   "pool_id": "France24.fr@English"
+  },
+  {
+   "canal": "GEO News",
+   "id": "GeoNewsInternational.pk@SD",
+   "pool_id": "GeoNewsInternational.pk@SD"
+  },
+  {
+   "canal": "GEO TV",
+   "id": "GeoUK.pk@SD",
+   "pool_id": "GeoUK.pk@SD"
+  },
+  {
+   "canal": "Great! TV",
+   "id": "GREATtv.ie@SD",
+   "pool_id": "GREATtv.ie@SD"
+  },
+  {
+   "canal": "HUM EUROPE",
+   "id": "HumEurope.pk@SD",
+   "pool_id": "HumEurope.pk@SD"
+  },
+  {
+   "canal": "NTD",
+   "id": "KWSMLD323.us@SD",
+   "pool_id": "KWSMLD323.us@SD"
+  },
+  {
+   "canal": "LoveWorld HD",
+   "id": "LoveWorldUK.ng@SD",
+   "pool_id": "LoveWorldUK.ng@SD"
+  },
+  {
+   "canal": "Madani Chnl",
+   "id": "MadaniChannelEnglish.pk@SD",
+   "pool_id": "MadaniChannelEnglish.pk@SD"
+  },
+  {
+   "canal": "HUM News",
+   "id": "MasalaTV.pk@SD",
+   "pool_id": "MasalaTV.pk@SD"
+  },
+  {
+   "canal": "More4",
+   "id": "More4.ie@SD",
+   "pool_id": "More4.ie@SD"
+  },
+  {
+   "canal": "MTV",
+   "id": "MTV.ie@SD",
+   "pool_id": "MTV.ie@SD"
+  },
+  {
+   "canal": "NDTV World",
+   "id": "NDTV24x7.in@SD",
+   "pool_id": "NDTV24x7.in@SD"
+  },
+  {
+   "canal": "NHK World HD",
+   "id": "NHKWorldJapan.jp@SD",
+   "pool_id": "NHKWorldJapan.jp@SD"
+  },
+  {
+   "canal": "Nickelodeon",
+   "id": "Nickelodeon.ie@SD",
+   "pool_id": "Nickelodeon.ie@SD"
+  },
+  {
+   "canal": "Nick Jr.",
+   "id": "NickJr.ie@SD",
+   "pool_id": "NickJr.ie@SD"
+  },
+  {
+   "canal": "NickJrPeppa",
+   "id": "NickJrToo.ie@SD",
+   "pool_id": "NickJrToo.ie@SD"
+  },
+  {
+   "canal": "Nick Alvinnn!!!",
+   "id": "Nicktoons.ie@SD",
+   "pool_id": "Nicktoons.ie@SD"
+  },
+  {
+   "canal": "NTV",
+   "id": "NTVEurope.bd@SD",
+   "pool_id": "NTVEurope.bd@SD"
+  },
+  {
+   "canal": "Oireachtas TV",
+   "id": "OireachtasTV.ie@SD",
+   "pool_id": "OireachtasTV.ie@SD"
+  },
+  {
+   "canal": "PCNE Chinese HD",
+   "id": "PhoenixCNEChannel.hk@HD",
+   "pool_id": "PhoenixCNEChannel.hk@HD"
+  },
+  {
+   "canal": "Pitaara",
+   "id": "Pitaara.in@SD",
+   "pool_id": "Pitaara.in@SD"
+  },
+  {
+   "canal": "Premier 1 HD",
+   "id": "PremierSports1.ie@HD",
+   "pool_id": "PremierSports1.ie@HD"
+  },
+  {
+   "canal": "Premier 2 HD",
+   "id": "PremierSports2.ie@HD",
+   "pool_id": "PremierSports2.ie@HD"
+  },
+  {
+   "canal": "PTC PUNJABI",
+   "id": "PTCPunjabi.in@SD",
+   "pool_id": "PTCPunjabi.in@SD"
+  },
+  {
+   "canal": "Quest Red",
+   "id": "QuestRed.ie@SD",
+   "pool_id": "QuestRed.ie@SD"
+  },
+  {
+   "canal": "Really",
+   "id": "Really.ie@SD",
+   "pool_id": "Really.ie@SD"
+  },
+  {
+   "canal": "RTÉ2 HD",
+   "id": "RTE2.ie@HD",
+   "pool_id": "RTE2.ie@HD"
+  },
+  {
+   "canal": "RTÉ2+1",
+   "id": "RTE2.ie@Plus1",
+   "pool_id": "RTE2.ie@Plus1"
+  },
+  {
+   "canal": "RTÉ KIDSjr",
+   "id": "RTEjr.ie@SD",
+   "pool_id": "RTEjr.ie@SD"
+  },
+  {
+   "canal": "RTÉ News",
+   "id": "RTENews.ie@SD",
+   "pool_id": "RTENews.ie@SD"
+  },
+  {
+   "canal": "RTÉ One HD",
+   "id": "RTEOne.ie@HD",
+   "pool_id": "RTEOne.ie@HD"
+  },
+  {
+   "canal": "RTÉ One+1",
+   "id": "RTEOne.ie@Plus1",
+   "pool_id": "RTEOne.ie@Plus1"
+  },
+  {
+   "canal": "Sanskar",
+   "id": "SanskarTV.in@SD",
+   "pool_id": "SanskarTV.in@SD"
+  },
+  {
+   "canal": "Sky Atlantic",
+   "id": "SkyAtlantic.ie@SD",
+   "pool_id": "SkyAtlantic.ie@SD"
+  },
+  {
+   "canal": "Sky Comedy",
+   "id": "SkyComedy.ie@SD",
+   "pool_id": "SkyComedy.ie@SD"
+  },
+  {
+   "canal": "Sky Crime HD",
+   "id": "SkyCrime.ie@HD",
+   "pool_id": "SkyCrime.ie@HD"
+  },
+  {
+   "canal": "Sky Crime",
+   "id": "SkyCrime.ie@SD",
+   "pool_id": "SkyCrime.ie@SD"
+  },
+  {
+   "canal": "SkyDocumntrs",
+   "id": "SkyDocumentaries.ie@SD",
+   "pool_id": "SkyDocumentaries.ie@SD"
+  },
+  {
+   "canal": "Sky Mix HD",
+   "id": "SkyMix.ie@HD",
+   "pool_id": "SkyMix.ie@HD"
+  },
+  {
+   "canal": "Sky News HD",
+   "id": "SkyNews.ie@HD",
+   "pool_id": "SkyNews.ie@HD"
+  },
+  {
+   "canal": "Sky News",
+   "id": "SkyNews.ie@SD",
+   "pool_id": "SkyNews.ie@SD"
+  },
+  {
+   "canal": "SkyNewsArabia",
+   "id": "SkyNewsArabia.ae@SD",
+   "pool_id": "SkyNewsArabia.ae@SD"
+  },
+  {
+   "canal": "SkySp Cricket",
+   "id": "SkySportsCricket.ie@SD",
+   "pool_id": "SkySportsCricket.ie@SD"
+  },
+  {
+   "canal": "SkySp F1",
+   "id": "SkySportsF1.ie@SD",
+   "pool_id": "SkySportsF1.ie@SD"
+  },
+  {
+   "canal": "SkySp F'ball",
+   "id": "SkySportsFootball.ie@SD",
+   "pool_id": "SkySportsFootball.ie@SD"
+  },
+  {
+   "canal": "SkySp Golf HD",
+   "id": "SkySportsGolf.ie@HD",
+   "pool_id": "SkySportsGolf.ie@HD"
+  },
+  {
+   "canal": "SkySp Golf",
+   "id": "SkySportsGolf.ie@SD",
+   "pool_id": "SkySportsGolf.ie@SD"
+  },
+  {
+   "canal": "SkySpMainEvHD",
+   "id": "SkySportsMainEvent.ie@HD",
+   "pool_id": "SkySportsMainEvent.ie@HD"
+  },
+  {
+   "canal": "SkySpMainEv",
+   "id": "SkySportsMainEvent.ie@SD",
+   "pool_id": "SkySportsMainEvent.ie@SD"
+  },
+  {
+   "canal": "SkySp News HD",
+   "id": "SkySportsNews.ie@HD",
+   "pool_id": "SkySportsNews.ie@HD"
+  },
+  {
+   "canal": "SkySp News",
+   "id": "SkySportsNews.ie@SD",
+   "pool_id": "SkySportsNews.ie@SD"
+  },
+  {
+   "canal": "SkySp Action",
+   "id": "SkySportsNFL.ie@SD",
+   "pool_id": "SkySportsNFL.ie@SD"
+  },
+  {
+   "canal": "SkySp PL HD",
+   "id": "SkySportsPremierLeague.ie@HD",
+   "pool_id": "SkySportsPremierLeague.ie@HD"
+  },
+  {
+   "canal": "SkySp PL",
+   "id": "SkySportsPremierLeague.ie@SD",
+   "pool_id": "SkySportsPremierLeague.ie@SD"
+  },
+  {
+   "canal": "SkySp Tennis",
+   "id": "SkySportsTennis.ie@SD",
+   "pool_id": "SkySportsTennis.ie@SD"
+  },
+  {
+   "canal": "Sky Witness HD",
+   "id": "SkyWitness.ie@HD",
+   "pool_id": "SkyWitness.ie@HD"
+  },
+  {
+   "canal": "Sky Witness",
+   "id": "SkyWitness.ie@SD",
+   "pool_id": "SkyWitness.ie@SD"
+  },
+  {
+   "canal": "SONY TV HD",
+   "id": "SonyEntertainmentTelevisionAsia.in@HD",
+   "pool_id": "SonyEntertainmentTelevisionAsia.in@HD"
+  },
+  {
+   "canal": "SONY TV",
+   "id": "SonyEntertainmentTelevisionAsia.in@SD",
+   "pool_id": "SonyEntertainmentTelevisionAsia.in@SD"
+  },
+  {
+   "canal": "SONY MAX 2",
+   "id": "SonyMax2.in@SD",
+   "pool_id": "SonyMax2.in@SD"
+  },
+  {
+   "canal": "SONY SAB",
+   "id": "SonySABAsia.in@SD",
+   "pool_id": "SonySABAsia.in@SD"
+  },
+  {
+   "canal": "TG4 HD",
+   "id": "TG4.ie@HD",
+   "pool_id": "TG4.ie@HD"
+  },
+  {
+   "canal": "TLC",
+   "id": "TLC.ie@SD",
+   "pool_id": "TLC.ie@SD"
+  },
+  {
+   "canal": "Travelxp",
+   "id": "Travelxp.in@SD",
+   "pool_id": "Travelxp.in@SD"
+  },
+  {
+   "canal": "TRT World HD",
+   "id": "TRTWorld.tr@HD",
+   "pool_id": "TRTWorld.tr@HD"
+  },
+  {
+   "canal": "TRT World",
+   "id": "TRTWorld.tr@SD",
+   "pool_id": "TRTWorld.tr@SD"
+  },
+  {
+   "canal": "TVC News",
+   "id": "TVCNews.ng@SD",
+   "pool_id": "TVCNews.ng@SD"
+  },
+  {
+   "canal": "Utsav Gold HD",
+   "id": "UtsavGold.in@HD",
+   "pool_id": "UtsavGold.in@HD"
+  },
+  {
+   "canal": "Utsav Gold",
+   "id": "UtsavGold.in@SD",
+   "pool_id": "UtsavGold.in@SD"
+  },
+  {
+   "canal": "Virgin Four HD",
+   "id": "VirginMediaFour.ie@HD",
+   "pool_id": "VirginMediaFour.ie@HD"
+  },
+  {
+   "canal": "Virgin One HD",
+   "id": "VirginMediaOne.ie@HD",
+   "pool_id": "VirginMediaOne.ie@HD"
+  },
+  {
+   "canal": "Virgin One+1",
+   "id": "VirginMediaOne.ie@Plus1",
+   "pool_id": "VirginMediaOne.ie@Plus1"
+  },
+  {
+   "canal": "Virgin Three",
+   "id": "VirginMediaThree.ie@SD",
+   "pool_id": "VirginMediaThree.ie@SD"
+  },
+  {
+   "canal": "Virgin Two HD",
+   "id": "VirginMediaTwo.ie@HD",
+   "pool_id": "VirginMediaTwo.ie@HD"
+  },
+  {
+   "canal": "U&W",
+   "id": "W.ie@SD",
+   "pool_id": "W.ie@SD"
+  },
+  {
+   "canal": "Zee Cinema",
+   "id": "ZeeCinema.in@SD",
+   "pool_id": "ZeeCinema.in@SD"
+  },
+  {
+   "canal": "Zee Punjabi",
+   "id": "ZeePunjabi.in@SD",
+   "pool_id": "ZeePunjabi.in@SD"
+  }
  ],
  "fonte_por_canal": {
   "GB#1005": "recolha-fresca",
@@ -694,8 +1258,8 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 211,
-  "removidos_duplicados": 68642,
+  "removidos_sobreposicao": 195,
+  "removidos_duplicados": 68701,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },
@@ -743,22 +1307,22 @@
   {
    "id": "alibi.ie@HD",
    "de": "U&Alibi",
-   "para": "U&Alibi alibi ie HD"
+   "para": "U&Alibi alibi ie"
   },
   {
    "id": "alibi.ie@SD",
    "de": "U&Alibi",
-   "para": "U&Alibi alibi ie SD"
+   "para": "U&Alibi alibi ie"
   },
   {
    "id": "UAlibi.uk@HD",
    "de": "U&Alibi",
-   "para": "U&Alibi UAlibi uk HD"
+   "para": "U&Alibi UAlibi uk"
   },
   {
    "id": "UAlibi.uk@SD",
    "de": "U&Alibi",
-   "para": "U&Alibi UAlibi uk SD"
+   "para": "U&Alibi UAlibi uk"
   },
   {
    "id": "BBCFour.uk@IrelandHD",
@@ -773,32 +1337,32 @@
   {
    "id": "CBBC.ie@HD",
    "de": "CBBC",
-   "para": "CBBC CBBC ie HD"
+   "para": "CBBC CBBC ie"
   },
   {
    "id": "CBBC.uk@HD",
    "de": "CBBC",
-   "para": "CBBC CBBC uk HD"
+   "para": "CBBC CBBC uk"
   },
   {
    "id": "CBeebies.ie@HD",
    "de": "CBeebies",
-   "para": "CBeebies CBeebies ie HD"
+   "para": "CBeebies CBeebies ie"
   },
   {
    "id": "CBeebies.uk@HD",
    "de": "CBeebies",
-   "para": "CBeebies CBeebies uk HD"
+   "para": "CBeebies CBeebies uk"
   },
   {
    "id": "Challenge.ie@SD",
    "de": "Challenge",
-   "para": "Challenge Challenge ie SD"
+   "para": "Challenge Challenge ie"
   },
   {
    "id": "Challenge.uk@SD",
    "de": "Challenge",
-   "para": "Challenge Challenge uk SD"
+   "para": "Challenge Challenge uk"
   },
   {
    "id": "Channel4.uk@IrelandHD",
@@ -823,62 +1387,62 @@
   {
    "id": "Colors.in@SD",
    "de": "COLORS",
-   "para": "COLORS Colors in SD"
+   "para": "COLORS Colors in"
   },
   {
    "id": "ColorsMENA.in@HD",
    "de": "COLORS",
-   "para": "COLORS ColorsMENA in HD"
+   "para": "COLORS ColorsMENA in"
   },
   {
    "id": "ComedyCentral.ie@SD",
    "de": "ComedyCentral",
-   "para": "ComedyCentral ComedyCentral ie SD"
+   "para": "ComedyCentral ComedyCentral ie"
   },
   {
    "id": "ComedyCentral.uk@SD",
    "de": "ComedyCentral",
-   "para": "ComedyCentral ComedyCentral uk SD"
+   "para": "ComedyCentral ComedyCentral uk"
   },
   {
    "id": "ComedyCentralExtra.ie@SD",
    "de": "ComedyXtra",
-   "para": "ComedyXtra ComedyCentralExtra ie SD"
+   "para": "ComedyXtra ComedyCentralExtra ie"
   },
   {
    "id": "ComedyCentralExtra.uk@SD",
    "de": "ComedyXtra",
-   "para": "ComedyXtra ComedyCentralExtra uk SD"
+   "para": "ComedyXtra ComedyCentralExtra uk"
   },
   {
    "id": "CrimePlusInvestigation.uk@HD",
    "de": "Crime+Inv",
-   "para": "Crime+Inv CrimePlusInvestigation uk HD"
+   "para": "Crime+Inv CrimePlusInvestigation uk"
   },
   {
    "id": "CrimePlusInvestigation.uk@SD",
    "de": "Crime+Inv",
-   "para": "Crime+Inv CrimePlusInvestigation uk SD"
+   "para": "Crime+Inv CrimePlusInvestigation uk"
   },
   {
    "id": "Dave.ie@HD",
    "de": "U&Dave",
-   "para": "U&Dave Dave ie HD"
+   "para": "U&Dave Dave ie"
   },
   {
    "id": "Dave.ie@SD",
    "de": "U&Dave",
-   "para": "U&Dave Dave ie SD"
+   "para": "U&Dave Dave ie"
   },
   {
    "id": "UDave.uk@HD",
    "de": "U&Dave",
-   "para": "U&Dave UDave uk HD"
+   "para": "U&Dave UDave uk"
   },
   {
    "id": "UDave.uk@SD",
    "de": "U&Dave",
-   "para": "U&Dave UDave uk SD"
+   "para": "U&Dave UDave uk"
   },
   {
    "id": "DiscoveryChannel.uk@Ireland",
@@ -908,27 +1472,27 @@
   {
    "id": "Drama.ie@SD",
    "de": "U&Drama",
-   "para": "U&Drama Drama ie SD"
+   "para": "U&Drama Drama ie"
   },
   {
    "id": "UDrama.uk@SD",
    "de": "U&Drama",
-   "para": "U&Drama UDrama uk SD"
+   "para": "U&Drama UDrama uk"
   },
   {
    "id": "E4.ie@SD",
    "de": "E4",
-   "para": "E4 E4 ie SD"
+   "para": "E4 E4 ie"
   },
   {
    "id": "E4.uk@HD",
    "de": "E4",
-   "para": "E4 E4 uk HD"
+   "para": "E4 E4 uk"
   },
   {
    "id": "E4.uk@SD",
    "de": "E4",
-   "para": "E4 E4 uk SD"
+   "para": "E4 E4 uk"
   },
   {
    "id": "EWTN.us@English",
@@ -943,32 +1507,32 @@
   {
    "id": "Film4.ie@SD",
    "de": "Film4",
-   "para": "Film4 Film4 ie SD"
+   "para": "Film4 Film4 ie"
   },
   {
    "id": "Film4.uk@HD",
    "de": "Film4",
-   "para": "Film4 Film4 uk HD"
+   "para": "Film4 Film4 uk"
   },
   {
    "id": "Film4.uk@SD",
    "de": "Film4",
-   "para": "Film4 Film4 uk SD"
+   "para": "Film4 Film4 uk"
   },
   {
    "id": "FoodNetwork.ie@SD",
    "de": "Food Network",
-   "para": "Food Network FoodNetwork ie SD"
+   "para": "Food Network FoodNetwork ie"
   },
   {
    "id": "FoodNetwork.uk@SD",
    "de": "Food Network",
-   "para": "Food Network FoodNetwork uk SD"
+   "para": "Food Network FoodNetwork uk"
   },
   {
    "id": "GREATaction.uk@SD",
    "de": "Great! Action",
-   "para": "Great! Action GREATaction uk SD"
+   "para": "Great! Action GREATaction uk"
   },
   {
    "id": "GREATromance.uk@Ireland",
@@ -988,12 +1552,12 @@
   {
    "id": "GREATtv.ie@SD",
    "de": "Great! TV",
-   "para": "Great! TV GREATtv ie SD"
+   "para": "Great! TV GREATtv ie"
   },
   {
    "id": "GREATtv.uk@SD",
    "de": "Great! TV",
-   "para": "Great! TV GREATtv uk SD"
+   "para": "Great! TV GREATtv uk"
   },
   {
    "id": "ITV1.uk@AngliaHD",
@@ -1023,372 +1587,372 @@
   {
    "id": "More4.ie@SD",
    "de": "More4",
-   "para": "More4 More4 ie SD"
+   "para": "More4 More4 ie"
   },
   {
    "id": "More4.uk@HD",
    "de": "More4",
-   "para": "More4 More4 uk HD"
+   "para": "More4 More4 uk"
   },
   {
    "id": "More4.uk@SD",
    "de": "More4",
-   "para": "More4 More4 uk SD"
+   "para": "More4 More4 uk"
   },
   {
    "id": "MTV.ie@SD",
    "de": "MTV",
-   "para": "MTV MTV ie SD"
+   "para": "MTV MTV ie"
   },
   {
    "id": "MTV.uk@HD",
    "de": "MTV",
-   "para": "MTV MTV uk HD"
+   "para": "MTV MTV uk"
   },
   {
    "id": "MTV.uk@SD",
    "de": "MTV",
-   "para": "MTV MTV uk SD"
+   "para": "MTV MTV uk"
   },
   {
    "id": "NationalGeographic.uk@HD",
    "de": "Nat Geo",
-   "para": "Nat Geo NationalGeographic uk HD"
+   "para": "Nat Geo NationalGeographic uk"
   },
   {
    "id": "NationalGeographic.uk@SD",
    "de": "Nat Geo",
-   "para": "Nat Geo NationalGeographic uk SD"
+   "para": "Nat Geo NationalGeographic uk"
   },
   {
    "id": "Nickelodeon.ie@SD",
    "de": "Nickelodeon",
-   "para": "Nickelodeon Nickelodeon ie SD"
+   "para": "Nickelodeon Nickelodeon ie"
   },
   {
    "id": "Nickelodeon.uk@SD",
    "de": "Nickelodeon",
-   "para": "Nickelodeon Nickelodeon uk SD"
+   "para": "Nickelodeon Nickelodeon uk"
   },
   {
    "id": "NickJr.ie@SD",
    "de": "Nick Jr.",
-   "para": "Nick Jr. NickJr ie SD"
+   "para": "Nick Jr. NickJr ie"
   },
   {
    "id": "NickJr.uk@HD",
    "de": "Nick Jr.",
-   "para": "Nick Jr. NickJr uk HD"
+   "para": "Nick Jr. NickJr uk"
   },
   {
    "id": "NickJr.uk@SD",
    "de": "Nick Jr.",
-   "para": "Nick Jr. NickJr uk SD"
+   "para": "Nick Jr. NickJr uk"
   },
   {
    "id": "NickJrToo.ie@SD",
    "de": "NickJrPeppa",
-   "para": "NickJrPeppa NickJrToo ie SD"
+   "para": "NickJrPeppa NickJrToo ie"
   },
   {
    "id": "NickJrToo.uk@SD",
    "de": "NickJrPeppa",
-   "para": "NickJrPeppa NickJrToo uk SD"
+   "para": "NickJrPeppa NickJrToo uk"
   },
   {
    "id": "Nicktoons.ie@SD",
    "de": "Nick Alvinnn!!!",
-   "para": "Nick Alvinnn!!! Nicktoons ie SD"
+   "para": "Nick Alvinnn!!! Nicktoons ie"
   },
   {
    "id": "Nicktoons.uk@SD",
    "de": "Nick Alvinnn!!!",
-   "para": "Nick Alvinnn!!! Nicktoons uk SD"
+   "para": "Nick Alvinnn!!! Nicktoons uk"
   },
   {
    "id": "QuestRed.ie@SD",
    "de": "Quest Red",
-   "para": "Quest Red QuestRed ie SD"
+   "para": "Quest Red QuestRed ie"
   },
   {
    "id": "QuestRed.uk@SD",
    "de": "Quest Red",
-   "para": "Quest Red QuestRed uk SD"
+   "para": "Quest Red QuestRed uk"
   },
   {
    "id": "Really.ie@SD",
    "de": "Really",
-   "para": "Really Really ie SD"
+   "para": "Really Really ie"
   },
   {
    "id": "Really.uk@SD",
    "de": "Really",
-   "para": "Really Really uk SD"
+   "para": "Really Really uk"
   },
   {
    "id": "SkyArts.uk@HD",
    "de": "Sky Arts",
-   "para": "Sky Arts SkyArts uk HD"
+   "para": "Sky Arts SkyArts uk"
   },
   {
    "id": "SkyArts.uk@SD",
    "de": "Sky Arts",
-   "para": "Sky Arts SkyArts uk SD"
+   "para": "Sky Arts SkyArts uk"
   },
   {
    "id": "SkyAtlantic.ie@SD",
    "de": "Sky Atlantic",
-   "para": "Sky Atlantic SkyAtlantic ie SD"
+   "para": "Sky Atlantic SkyAtlantic ie"
   },
   {
    "id": "SkyAtlantic.uk@HD",
    "de": "Sky Atlantic",
-   "para": "Sky Atlantic SkyAtlantic uk HD"
+   "para": "Sky Atlantic SkyAtlantic uk"
   },
   {
    "id": "SkyAtlantic.uk@SD",
    "de": "Sky Atlantic",
-   "para": "Sky Atlantic SkyAtlantic uk SD"
+   "para": "Sky Atlantic SkyAtlantic uk"
   },
   {
    "id": "SkyCinemaComedy.uk@HD",
    "de": "Sky Comedy",
-   "para": "Sky Comedy SkyCinemaComedy uk HD"
+   "para": "Sky Comedy SkyCinemaComedy uk"
   },
   {
    "id": "SkyComedy.ie@SD",
    "de": "Sky Comedy",
-   "para": "Sky Comedy SkyComedy ie SD"
+   "para": "Sky Comedy SkyComedy ie"
   },
   {
    "id": "SkyComedy.uk@HD",
    "de": "Sky Comedy",
-   "para": "Sky Comedy SkyComedy uk HD"
+   "para": "Sky Comedy SkyComedy uk"
   },
   {
    "id": "SkyComedy.uk@SD",
    "de": "Sky Comedy",
-   "para": "Sky Comedy SkyComedy uk SD"
+   "para": "Sky Comedy SkyComedy uk"
   },
   {
    "id": "SkyCrime.ie@HD",
    "de": "Sky Crime",
-   "para": "Sky Crime SkyCrime ie HD"
+   "para": "Sky Crime SkyCrime ie"
   },
   {
    "id": "SkyCrime.ie@SD",
    "de": "Sky Crime",
-   "para": "Sky Crime SkyCrime ie SD"
+   "para": "Sky Crime SkyCrime ie"
   },
   {
    "id": "SkyCrime.uk@HD",
    "de": "Sky Crime",
-   "para": "Sky Crime SkyCrime uk HD"
+   "para": "Sky Crime SkyCrime uk"
   },
   {
    "id": "SkyCrime.uk@SD",
    "de": "Sky Crime",
-   "para": "Sky Crime SkyCrime uk SD"
+   "para": "Sky Crime SkyCrime uk"
   },
   {
    "id": "SkyDocumentaries.ie@SD",
    "de": "SkyDocumntrs",
-   "para": "SkyDocumntrs SkyDocumentaries ie SD"
+   "para": "SkyDocumntrs SkyDocumentaries ie"
   },
   {
    "id": "SkyDocumentaries.uk@SD",
    "de": "SkyDocumntrs",
-   "para": "SkyDocumntrs SkyDocumentaries uk SD"
+   "para": "SkyDocumntrs SkyDocumentaries uk"
   },
   {
    "id": "SkyMix.ie@HD",
    "de": "Sky Mix",
-   "para": "Sky Mix SkyMix ie HD"
+   "para": "Sky Mix SkyMix ie"
   },
   {
    "id": "SkyMix.uk@HD",
    "de": "Sky Mix",
-   "para": "Sky Mix SkyMix uk HD"
+   "para": "Sky Mix SkyMix uk"
   },
   {
    "id": "SkyNature.uk@HD",
    "de": "Sky Nature",
-   "para": "Sky Nature SkyNature uk HD"
+   "para": "Sky Nature SkyNature uk"
   },
   {
    "id": "SkyNature.uk@SD",
    "de": "Sky Nature",
-   "para": "Sky Nature SkyNature uk SD"
+   "para": "Sky Nature SkyNature uk"
   },
   {
    "id": "SkyNews.ie@HD",
    "de": "Sky News",
-   "para": "Sky News SkyNews ie HD"
+   "para": "Sky News SkyNews ie"
   },
   {
    "id": "SkyNews.ie@SD",
    "de": "Sky News",
-   "para": "Sky News SkyNews ie SD"
+   "para": "Sky News SkyNews ie"
   },
   {
    "id": "SkyNews.uk@HD",
    "de": "Sky News",
-   "para": "Sky News SkyNews uk HD"
+   "para": "Sky News SkyNews uk"
   },
   {
    "id": "SkyNews.uk@SD",
    "de": "Sky News",
-   "para": "Sky News SkyNews uk SD"
+   "para": "Sky News SkyNews uk"
   },
   {
    "id": "SkySciFi.uk@HD",
    "de": "Sky Sci-Fi",
-   "para": "Sky Sci-Fi SkySciFi uk HD"
+   "para": "Sky Sci-Fi SkySciFi uk"
   },
   {
    "id": "SkySciFi.uk@SD",
    "de": "Sky Sci-Fi",
-   "para": "Sky Sci-Fi SkySciFi uk SD"
+   "para": "Sky Sci-Fi SkySciFi uk"
   },
   {
    "id": "SkySportsCricket.ie@SD",
    "de": "SkySp Cricket",
-   "para": "SkySp Cricket SkySportsCricket ie SD"
+   "para": "SkySp Cricket SkySportsCricket ie"
   },
   {
    "id": "SkySportsCricket.uk@SD",
    "de": "SkySp Cricket",
-   "para": "SkySp Cricket SkySportsCricket uk SD"
+   "para": "SkySp Cricket SkySportsCricket uk"
   },
   {
    "id": "SkySportsF1.ie@SD",
    "de": "SkySp F1",
-   "para": "SkySp F1 SkySportsF1 ie SD"
+   "para": "SkySp F1 SkySportsF1 ie"
   },
   {
    "id": "SkySportsF1.uk@HD",
    "de": "SkySp F1",
-   "para": "SkySp F1 SkySportsF1 uk HD"
+   "para": "SkySp F1 SkySportsF1 uk"
   },
   {
    "id": "SkySportsF1.uk@SD",
    "de": "SkySp F1",
-   "para": "SkySp F1 SkySportsF1 uk SD"
+   "para": "SkySp F1 SkySportsF1 uk"
   },
   {
    "id": "SkySportsFootball.ie@SD",
    "de": "SkySp F'ball",
-   "para": "SkySp F'ball SkySportsFootball ie SD"
+   "para": "SkySp F'ball SkySportsFootball ie"
   },
   {
    "id": "SkySportsFootball.uk@HD",
    "de": "SkySp F'ball",
-   "para": "SkySp F'ball SkySportsFootball uk HD"
+   "para": "SkySp F'ball SkySportsFootball uk"
   },
   {
    "id": "SkySportsFootball.uk@SD",
    "de": "SkySp F'ball",
-   "para": "SkySp F'ball SkySportsFootball uk SD"
+   "para": "SkySp F'ball SkySportsFootball uk"
   },
   {
    "id": "SkySportsGolf.ie@HD",
    "de": "SkySp Golf",
-   "para": "SkySp Golf SkySportsGolf ie HD"
+   "para": "SkySp Golf SkySportsGolf ie"
   },
   {
    "id": "SkySportsGolf.ie@SD",
    "de": "SkySp Golf",
-   "para": "SkySp Golf SkySportsGolf ie SD"
+   "para": "SkySp Golf SkySportsGolf ie"
   },
   {
    "id": "SkySportsGolf.uk@HD",
    "de": "SkySp Golf",
-   "para": "SkySp Golf SkySportsGolf uk HD"
+   "para": "SkySp Golf SkySportsGolf uk"
   },
   {
    "id": "SkySportsGolf.uk@SD",
    "de": "SkySp Golf",
-   "para": "SkySp Golf SkySportsGolf uk SD"
+   "para": "SkySp Golf SkySportsGolf uk"
   },
   {
    "id": "SkySportsMainEvent.ie@HD",
    "de": "SkySpMainEvHD",
-   "para": "SkySpMainEvHD SkySportsMainEvent ie HD"
+   "para": "SkySpMainEvHD SkySportsMainEvent ie"
   },
   {
    "id": "SkySportsMainEvent.uk@HD",
    "de": "SkySpMainEvHD",
-   "para": "SkySpMainEvHD SkySportsMainEvent uk HD"
+   "para": "SkySpMainEvHD SkySportsMainEvent uk"
   },
   {
    "id": "SkySportsMainEvent.ie@SD",
    "de": "SkySpMainEv",
-   "para": "SkySpMainEv SkySportsMainEvent ie SD"
+   "para": "SkySpMainEv SkySportsMainEvent ie"
   },
   {
    "id": "SkySportsMainEvent.uk@SD",
    "de": "SkySpMainEv",
-   "para": "SkySpMainEv SkySportsMainEvent uk SD"
+   "para": "SkySpMainEv SkySportsMainEvent uk"
   },
   {
    "id": "SkySportsMix.uk@HD",
    "de": "SkySp Mix",
-   "para": "SkySp Mix SkySportsMix uk HD"
+   "para": "SkySp Mix SkySportsMix uk"
   },
   {
    "id": "SkySportsMix.uk@SD",
    "de": "SkySp Mix",
-   "para": "SkySp Mix SkySportsMix uk SD"
+   "para": "SkySp Mix SkySportsMix uk"
   },
   {
    "id": "SkySportsNews.ie@HD",
    "de": "SkySp News",
-   "para": "SkySp News SkySportsNews ie HD"
+   "para": "SkySp News SkySportsNews ie"
   },
   {
    "id": "SkySportsNews.ie@SD",
    "de": "SkySp News",
-   "para": "SkySp News SkySportsNews ie SD"
+   "para": "SkySp News SkySportsNews ie"
   },
   {
    "id": "SkySportsNews.uk@HD",
    "de": "SkySp News",
-   "para": "SkySp News SkySportsNews uk HD"
+   "para": "SkySp News SkySportsNews uk"
   },
   {
    "id": "SkySportsNews.uk@SD",
    "de": "SkySp News",
-   "para": "SkySp News SkySportsNews uk SD"
+   "para": "SkySp News SkySportsNews uk"
   },
   {
    "id": "SkySportsNFL.ie@SD",
    "de": "SkySp Action",
-   "para": "SkySp Action SkySportsNFL ie SD"
+   "para": "SkySp Action SkySportsNFL ie"
   },
   {
    "id": "SkySportsNFL.uk@SD",
    "de": "SkySp Action",
-   "para": "SkySp Action SkySportsNFL uk SD"
+   "para": "SkySp Action SkySportsNFL uk"
   },
   {
    "id": "SkySportsPremierLeague.ie@HD",
    "de": "SkySp PL",
-   "para": "SkySp PL SkySportsPremierLeague ie HD"
+   "para": "SkySp PL SkySportsPremierLeague ie"
   },
   {
    "id": "SkySportsPremierLeague.ie@SD",
    "de": "SkySp PL",
-   "para": "SkySp PL SkySportsPremierLeague ie SD"
+   "para": "SkySp PL SkySportsPremierLeague ie"
   },
   {
    "id": "SkySportsPremierLeague.uk@HD",
    "de": "SkySp PL",
-   "para": "SkySp PL SkySportsPremierLeague uk HD"
+   "para": "SkySp PL SkySportsPremierLeague uk"
   },
   {
    "id": "SkySportsPremierLeague.uk@SD",
    "de": "SkySp PL",
-   "para": "SkySp PL SkySportsPremierLeague uk SD"
+   "para": "SkySp PL SkySportsPremierLeague uk"
   },
   {
    "id": "SkySportsRacing.uk@IrelandHD",
@@ -1403,132 +1967,132 @@
   {
    "id": "SkySportsTennis.ie@SD",
    "de": "SkySp Tennis",
-   "para": "SkySp Tennis SkySportsTennis ie SD"
+   "para": "SkySp Tennis SkySportsTennis ie"
   },
   {
    "id": "SkySportsTennis.uk@SD",
    "de": "SkySp Tennis",
-   "para": "SkySp Tennis SkySportsTennis uk SD"
+   "para": "SkySp Tennis SkySportsTennis uk"
   },
   {
    "id": "SkyWitness.ie@HD",
    "de": "Sky Witness",
-   "para": "Sky Witness SkyWitness ie HD"
+   "para": "Sky Witness SkyWitness ie"
   },
   {
    "id": "SkyWitness.ie@SD",
    "de": "Sky Witness",
-   "para": "Sky Witness SkyWitness ie SD"
+   "para": "Sky Witness SkyWitness ie"
   },
   {
    "id": "SkyWitness.uk@HD",
    "de": "Sky Witness",
-   "para": "Sky Witness SkyWitness uk HD"
+   "para": "Sky Witness SkyWitness uk"
   },
   {
    "id": "SkyWitness.uk@SD",
    "de": "Sky Witness",
-   "para": "Sky Witness SkyWitness uk SD"
+   "para": "Sky Witness SkyWitness uk"
   },
   {
    "id": "SonyEntertainmentTelevisionAsia.in@HD",
    "de": "SONY TV",
-   "para": "SONY TV SonyEntertainmentTelevisionAsia in HD"
+   "para": "SONY TV SonyEntertainmentTelevisionAsia in"
   },
   {
    "id": "SonyEntertainmentTelevisionAsia.in@SD",
    "de": "SONY TV",
-   "para": "SONY TV SonyEntertainmentTelevisionAsia in SD"
+   "para": "SONY TV SonyEntertainmentTelevisionAsia in"
   },
   {
    "id": "SonyMax.uk@HD",
    "de": "SONY MAX",
-   "para": "SONY MAX SonyMax uk HD"
+   "para": "SONY MAX SonyMax uk"
   },
   {
    "id": "SonyMax.uk@SD",
    "de": "SONY MAX",
-   "para": "SONY MAX SonyMax uk SD"
+   "para": "SONY MAX SonyMax uk"
   },
   {
    "id": "STV.uk@HD",
    "de": "STV",
-   "para": "STV STV uk HD"
+   "para": "STV STV uk"
   },
   {
    "id": "STV.uk@SD",
    "de": "STV",
-   "para": "STV STV uk SD"
+   "para": "STV STV uk"
   },
   {
    "id": "TLC.uk@HD",
    "de": "TLC",
-   "para": "TLC TLC uk HD"
+   "para": "TLC TLC uk"
   },
   {
    "id": "TLC.uk@SD",
    "de": "TLC",
-   "para": "TLC TLC uk SD"
+   "para": "TLC TLC uk"
   },
   {
    "id": "TRTWorld.tr@HD",
    "de": "TRT World",
-   "para": "TRT World TRTWorld tr HD"
+   "para": "TRT World TRTWorld tr"
   },
   {
    "id": "TRTWorld.tr@SD",
    "de": "TRT World",
-   "para": "TRT World TRTWorld tr SD"
+   "para": "TRT World TRTWorld tr"
   },
   {
    "id": "UGold.uk@HD",
    "de": "U&Gold",
-   "para": "U&Gold UGold uk HD"
+   "para": "U&Gold UGold uk"
   },
   {
    "id": "UGold.uk@SD",
    "de": "U&Gold",
-   "para": "U&Gold UGold uk SD"
+   "para": "U&Gold UGold uk"
   },
   {
    "id": "UtsavGold.in@HD",
    "de": "Utsav Gold",
-   "para": "Utsav Gold UtsavGold in HD"
+   "para": "Utsav Gold UtsavGold in"
   },
   {
    "id": "UtsavGold.in@SD",
    "de": "Utsav Gold",
-   "para": "Utsav Gold UtsavGold in SD"
+   "para": "Utsav Gold UtsavGold in"
   },
   {
    "id": "UtsavPlus.uk@HD",
    "de": "Utsav Plus",
-   "para": "Utsav Plus UtsavPlus uk HD"
+   "para": "Utsav Plus UtsavPlus uk"
   },
   {
    "id": "UtsavPlus.uk@SD",
    "de": "Utsav Plus",
-   "para": "Utsav Plus UtsavPlus uk SD"
+   "para": "Utsav Plus UtsavPlus uk"
   },
   {
    "id": "UW.uk@SD",
    "de": "U&W",
-   "para": "U&W UW uk SD"
+   "para": "U&W UW uk"
   },
   {
    "id": "W.ie@SD",
    "de": "U&W",
-   "para": "U&W W ie SD"
+   "para": "U&W W ie"
   },
   {
    "id": "ZeeTVUK.uk@HD",
    "de": "Zee TV",
-   "para": "Zee TV ZeeTVUK uk HD"
+   "para": "Zee TV ZeeTVUK uk"
   },
   {
    "id": "ZeeTVUK.uk@SD",
    "de": "Zee TV",
-   "para": "Zee TV ZeeTVUK uk SD"
+   "para": "Zee TV ZeeTVUK uk"
   }
  ],
  "recusa_registada": "",

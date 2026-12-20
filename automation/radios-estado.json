@@ -1,0 +1,2182 @@
+{
+ "gerado_em": "2026-12-20T06:53:10.811000+00:00",
+ "totais": {
+  "radios_m3upt": 85,
+  "com_grelha_real": 10,
+  "com_blocos_genericos": 72,
+  "fora_nao_pt": 3,
+  "com_logotipo": 10,
+  "programas_reais": 787,
+  "programas_genericos": 13824
+ },
+ "radios": [
+  {
+   "nome": "Rádio RTP Antena 1",
+   "id": "Antena.1.pt",
+   "estado": "real",
+   "fonte": "EPG único (operadoras)",
+   "programas": 144,
+   "titulos_distintos": null,
+   "logo": {
+    "ficheiro": "Antena.1.pt.png",
+    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1.png",
+    "pasta": "original"
+   },
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena1",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://cdn-images.rtp.pt/common/img/channels/logos/gray/horizontal/rtp_2026.png?w=300",
+     "resultado": "logo sem cor"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio RTP Antena 2",
+   "id": "Antena.2.pt",
+   "estado": "real",
+   "fonte": "EPG único (operadoras)",
+   "programas": 112,
+   "titulos_distintos": null,
+   "logo": {
+    "ficheiro": "Antena.2.pt.png",
+    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2.png",
+    "pasta": "original"
+   },
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena2/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena2",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://cdn-images.rtp.pt/common/img/channels/logos/gray/horizontal/rtp_2026.png?w=300",
+     "resultado": "logo sem cor"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio RTP Antena 3",
+   "id": "Antena.3.pt",
+   "estado": "real",
+   "fonte": "EPG único (operadoras)",
+   "programas": 98,
+   "titulos_distintos": null,
+   "logo": {
+    "ficheiro": "Antena.3.pt.png",
+    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena3.png",
+    "pasta": "original"
+   },
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena3/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena3",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://cdn-images.rtp.pt/common/img/channels/logos/gray/horizontal/rtp_2026.png?w=300",
+     "resultado": "logo sem cor"
+    }
+   ]
+  },
+  {
+   "nome": "RTP Antena 1 Açores",
+   "id": "RTP.Antena.1.Acores.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1acores/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena1acores",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1-acores/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena1-acores",
+     "resultado": "sem programas"
+    }
+   ]
+  },
+  {
+   "nome": "RTP Antena 1 Madeira",
+   "id": "RTP.Antena.1.Madeira.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1madeira/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena1madeira",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1-madeira/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena1-madeira",
+     "resultado": "sem programas"
+    }
+   ]
+  },
+  {
+   "nome": "RTP Antena 3 Madeira",
+   "id": "RTP.Antena.3.Madeira.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena3madeira/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena3madeira",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena3-madeira/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena3-madeira",
+     "resultado": "sem programas"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio RTP Mundo",
+   "id": "Radio.RTP.Mundo.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rdpinternacional/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "rdpinternacional",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rtpmundo/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "rtpmundo",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/mundo/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "mundo",
+     "resultado": "sem programas"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio RTP África",
+   "id": "Radio.RTP.Africa.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rdpafrica/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "rdpafrica",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rtpafrica/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "rtpafrica",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/africa/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "africa",
+     "resultado": "sem programas"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio RTP Vida",
+   "id": "Radio.RTP.Vida.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1vida/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena1vida",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/vida/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "vida",
+     "resultado": "sem programas"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio RTP Lusitânia",
+   "id": "Radio.RTP.Lusitania.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/lusitania/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "lusitania",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1lusitania/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena1lusitania",
+     "resultado": "sem programas"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio RTP Fado",
+   "id": "Radio.RTP.Fado.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/fado/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "fado",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1fado/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena1fado",
+     "resultado": "sem programas"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio RTP Jazzin'",
+   "id": "Radio.RTP.Jazzin.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/jazzin/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "jazzin",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena2jazzin/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena2jazzin",
+     "resultado": "sem programas"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio RTP Ópera",
+   "id": "Radio.RTP.Opera.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/opera/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "opera",
+     "resultado": "sem programas"
+    },
+    {
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena2opera/19-12-2026/lis",
+     "resultado": "erro HTTP Error 500: Internal Server Error"
+    },
+    {
+     "fonte": "antena2opera",
+     "resultado": "sem programas"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Amália",
+   "id": "Radio.Amalia.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.radioamalia.pt/programas/segunda-feira",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://www.radioamalia.pt/programas/terca-feira",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://www.radioamalia.pt/programas/quarta-feira",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://www.radioamalia.pt/programas/quinta-feira",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://www.radioamalia.pt/programas/sexta-feira",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://www.radioamalia.pt/programas/sabado",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://www.radioamalia.pt/programas/domingo",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://www.radioamalia.pt/programas",
+     "resultado": "sem grelha por dia"
+    },
+    {
+     "fonte": "https://www.radioamalia.pt/programas",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Cidade FM",
+   "id": "Radio.Cidade.FM.pt",
+   "estado": "real",
+   "fonte": "https://cidade.fm/programas/domingo",
+   "programas": 21,
+   "titulos_distintos": 1,
+   "logo": {
+    "ficheiro": "Radio.Cidade.FM.pt.png",
+    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_Radio_Cidade_FM_256x256.avif",
+    "pasta": "original",
+    "monocromatico": true
+   },
+   "tentativas": [
+    {
+     "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_Radio_Cidade_FM_256x256.avif",
+     "resultado": "logo sem cor"
+    },
+    {
+     "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_Radio_Cidade_FM_256x256.png",
+     "resultado": "logo sem cor"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Cidade Hip Hop",
+   "id": "Radio.Cidade.Hip.Hop.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Cidade Latina",
+   "id": "Radio.Cidade.Latina.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Comercial",
+   "id": "Radio.Comercial.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radiocomercial.pt/programas/segunda-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiocomercial.pt/programas/terca-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiocomercial.pt/programas/quarta-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiocomercial.pt/programas/quinta-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiocomercial.pt/programas/sexta-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiocomercial.pt/programas/sabado",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiocomercial.pt/programas/domingo",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiocomercial.pt/programas",
+     "resultado": "sem grelha por dia"
+    },
+    {
+     "fonte": "fonte_paginas",
+     "resultado": "erro '<' not supported between instances of 'NoneType' and 'int'"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Comercial Rock",
+   "id": "Radio.Comercial.Rock.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Comercial Dance",
+   "id": "Radio.Comercial.Dance.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Comercial By Night",
+   "id": "Radio.Comercial.By.Night.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Comercial One Hit Wonders",
+   "id": "Radio.Comercial.One.Hit.Wonders.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Comercial Kids",
+   "id": "Radio.Comercial.Kids.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Comercial Portugal",
+   "id": "Radio.Comercial.Portugal.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Comercial Brasil",
+   "id": "Radio.Comercial.Brasil.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Comercial 90s",
+   "id": "Radio.Comercial.90s.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Comercial 2000s",
+   "id": "Radio.Comercial.2000s.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio M80",
+   "id": "Radio.M80.pt",
+   "estado": "real",
+   "fonte": "https://m80.pt/programas",
+   "programas": 29,
+   "titulos_distintos": 11,
+   "logo": {
+    "ficheiro": "Radio.M80.pt.png",
+    "fonte": "https://m80.pt/upload/I/img-share-m80-1200x680.jpg",
+    "pasta": "original"
+   },
+   "tentativas": [
+    {
+     "fonte": "https://m80.pt/programas",
+     "resultado": "sem grelha por dia"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Mega Hits",
+   "id": "Radio.Mega.Hits.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://megahits.pt/ajax/programacao/getgrelha.aspx",
+     "resultado": "sem grelha"
+    },
+    {
+     "fonte": "https://www.megahits.pt/ajax/programacao/getgrelha.aspx",
+     "resultado": "sem grelha"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio MEO Music",
+   "id": "Radio.MEO.Music.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Nostalgia FM 🇪🇸",
+   "id": "Radio.Nostalgia.FM.pt",
+   "estado": "fora-nao-pt",
+   "fonte": "",
+   "programas": 0,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Nova Era",
+   "id": "Radio.Nova.Era.pt",
+   "estado": "real",
+   "fonte": "https://www.radionovaera.pt/programacao",
+   "programas": 43,
+   "titulos_distintos": 13,
+   "logo": {
+    "ficheiro": "Radio.Nova.Era.pt.png",
+    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo.png",
+    "pasta": "original"
+   },
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Nova 98.9 FM - Porto",
+   "id": "Radio.Nova.98.9.FM.Porto.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radionova.pt/programacao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radionova.pt/programas",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radionova.pt/grelha",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radionova.pt/horarios",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radionova.pt/emissao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radionova.pt",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Observador",
+   "id": "Radio.Observador.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://observador.pt/radio/programacao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://observador.pt/radio/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://observador.pt/radio/grelha",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://observador.pt/radio/horarios",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://observador.pt/radio/emissao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://observador.pt/radio",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://observador.pt/programacao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://observador.pt/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://observador.pt/grelha",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://observador.pt/horarios",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://observador.pt/emissao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://observador.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Orbital",
+   "id": "Radio.Orbital.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://orbital.fm/programacao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://orbital.fm/programas",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://orbital.fm/grelha",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://orbital.fm/horarios",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://orbital.fm/emissao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://orbital.fm",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Oxigénio",
+   "id": "Radio.Oxigenio.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://oxigenio.fm/programacao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://oxigenio.fm/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://oxigenio.fm/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://oxigenio.fm/horarios",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://oxigenio.fm/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://oxigenio.fm",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Radar",
+   "id": "Radio.Radar.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radarlisboa.fm/programacao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radarlisboa.fm/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radarlisboa.fm/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radarlisboa.fm/horarios",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radarlisboa.fm/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radarlisboa.fm",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radar.fm/programacao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radar.fm/programas",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radar.fm/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radar.fm/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radar.fm/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radar.fm",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Renascença",
+   "id": "Radio.Renascenca.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://rr.pt/ajax/programacao/getgrelha.aspx",
+     "resultado": "sem grelha"
+    },
+    {
+     "fonte": "https://www.rr.pt/ajax/programacao/getgrelha.aspx",
+     "resultado": "sem grelha"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio RFM",
+   "id": "Radio.RFM.pt",
+   "estado": "real",
+   "fonte": "https://rfm.pt/ajax/programacao/getgrelha.aspx",
+   "programas": 22,
+   "titulos_distintos": 9,
+   "logo": {
+    "ficheiro": "Radio.RFM.pt.png",
+    "fonte": "https://rfm.pt/apple-touch-icon.png",
+    "pasta": "original"
+   },
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio RFM Oitentas",
+   "id": "Radio.RFM.Oitentas.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio RFM On The Rock",
+   "id": "Radio.RFM.On.The.Rock.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio RFM Dancefloor",
+   "id": "Radio.RFM.Dancefloor.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio RFM Oceano Pacífico",
+   "id": "Radio.RFM.Oceano.Pacifico.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio SBSR",
+   "id": "Radio.SBSR.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://sbsr.pt/programacao",
+     "resultado": "erro <urlopen error timed out>"
+    },
+    {
+     "fonte": "https://sbsr.pt/programas",
+     "resultado": "erro <urlopen error timed out>"
+    },
+    {
+     "fonte": "https://sbsr.pt/grelha",
+     "resultado": "erro <urlopen error timed out>"
+    },
+    {
+     "fonte": "https://sbsr.pt/horarios",
+     "resultado": "erro <urlopen error timed out>"
+    },
+    {
+     "fonte": "https://sbsr.pt/emissao",
+     "resultado": "erro <urlopen error timed out>"
+    },
+    {
+     "fonte": "https://sbsr.pt",
+     "resultado": "erro <urlopen error timed out>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Smooth FM",
+   "id": "Radio.Smooth.FM.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://smoothfm.pt/programas/segunda-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://smoothfm.pt/programas/terca-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://smoothfm.pt/programas/quarta-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://smoothfm.pt/programas/quinta-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://smoothfm.pt/programas/sexta-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://smoothfm.pt/programas/sabado",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://smoothfm.pt/programas/domingo",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://smoothfm.pt/programas",
+     "resultado": "sem grelha por dia"
+    },
+    {
+     "fonte": "https://smoothfm.pt/programas",
+     "resultado": "erro HTTP Error 404: Not Found"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Super FM",
+   "id": "Radio.Super.FM.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.superfm.pt/programacao",
+     "resultado": "erro <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.superfm.pt'. (_ssl.c:1011)>"
+    },
+    {
+     "fonte": "https://www.superfm.pt/programas",
+     "resultado": "erro <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.superfm.pt'. (_ssl.c:1011)>"
+    },
+    {
+     "fonte": "https://www.superfm.pt/grelha",
+     "resultado": "erro <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.superfm.pt'. (_ssl.c:1011)>"
+    },
+    {
+     "fonte": "https://www.superfm.pt/horarios",
+     "resultado": "erro <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.superfm.pt'. (_ssl.c:1011)>"
+    },
+    {
+     "fonte": "https://www.superfm.pt/emissao",
+     "resultado": "erro <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.superfm.pt'. (_ssl.c:1011)>"
+    },
+    {
+     "fonte": "https://www.superfm.pt",
+     "resultado": "erro <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.superfm.pt'. (_ssl.c:1011)>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio TSF",
+   "id": "Radio.TSF.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.tsf.pt/programacao",
+     "resultado": "erro HTTP Error 403: Forbidden"
+    },
+    {
+     "fonte": "https://www.tsf.pt/programas",
+     "resultado": "erro HTTP Error 403: Forbidden"
+    },
+    {
+     "fonte": "https://www.tsf.pt/grelha",
+     "resultado": "erro HTTP Error 403: Forbidden"
+    },
+    {
+     "fonte": "https://www.tsf.pt/horarios",
+     "resultado": "erro HTTP Error 403: Forbidden"
+    },
+    {
+     "fonte": "https://www.tsf.pt/emissao",
+     "resultado": "erro HTTP Error 403: Forbidden"
+    },
+    {
+     "fonte": "https://www.tsf.pt",
+     "resultado": "erro HTTP Error 403: Forbidden"
+    }
+   ]
+  },
+  {
+   "nome": "batida.fm",
+   "id": "Batida.FM.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://batida.fm/programas/segunda-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://batida.fm/programas/terca-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://batida.fm/programas/quarta-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://batida.fm/programas/quinta-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://batida.fm/programas/sexta-feira",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://batida.fm/programas/sabado",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://batida.fm/programas/domingo",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://batida.fm/programas",
+     "resultado": "sem grelha por dia"
+    },
+    {
+     "fonte": "https://batida.fm/programas",
+     "resultado": "erro HTTP Error 404: Not Found"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Miúdos",
+   "id": "Radio.Miudos.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://www.radiomiudos.pt/programacao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://www.radiomiudos.pt/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://www.radiomiudos.pt/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://www.radiomiudos.pt/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://www.radiomiudos.pt/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://www.radiomiudos.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio RTP Zig Zag",
+   "id": "Radio.RTP.Zig.Zag.pt",
+   "estado": "real",
+   "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/zigzag/23-12-2026/lis",
+   "programas": 167,
+   "titulos_distintos": 43,
+   "logo": {
+    "ficheiro": "Radio.RTP.Zig.Zag.pt.png",
+    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_RadioZigZag.png",
+    "pasta": "original"
+   },
+   "tentativas": [
+    {
+     "fonte": "https://cdn-images.rtp.pt/common/img/channels/logos/gray/horizontal/rtp_2026.png?w=300",
+     "resultado": "logo sem cor"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Quinta do Conde",
+   "id": "Radio.Quinta.Do.Conde.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radioquintadoconde.pt/programacao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioquintadoconde.pt/programas",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioquintadoconde.pt/grelha",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioquintadoconde.pt/horarios",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioquintadoconde.pt/emissao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioquintadoconde.pt",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Clube de Lamego",
+   "id": "Radio.Clube.De.Lamego.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radioclubelamego.pt/programacao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioclubelamego.pt/programas",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioclubelamego.pt/grelha",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioclubelamego.pt/horarios",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioclubelamego.pt/emissao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioclubelamego.pt",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Cascais",
+   "id": "Radio.Cascais.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radiocascais.pt/programacao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radiocascais.pt/programas",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radiocascais.pt/grelha",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radiocascais.pt/horarios",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radiocascais.pt/emissao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radiocascais.pt",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Castelo Branco",
+   "id": "Radio.Castelo.Branco.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radiocastelobranco.pt/programacao",
+     "resultado": "erro <urlopen error timed out>"
+    },
+    {
+     "fonte": "https://radiocastelobranco.pt/programas",
+     "resultado": "erro <urlopen error timed out>"
+    },
+    {
+     "fonte": "https://radiocastelobranco.pt/grelha",
+     "resultado": "erro <urlopen error timed out>"
+    },
+    {
+     "fonte": "https://radiocastelobranco.pt/horarios",
+     "resultado": "erro <urlopen error timed out>"
+    },
+    {
+     "fonte": "https://radiocastelobranco.pt/emissao",
+     "resultado": "erro <urlopen error timed out>"
+    },
+    {
+     "fonte": "https://radiocastelobranco.pt",
+     "resultado": "erro <urlopen error timed out>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Clube Penafiel",
+   "id": "Radio.Clube.Penafiel.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radioclubepenafiel.pt/programacao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioclubepenafiel.pt/programas",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioclubepenafiel.pt/grelha",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioclubepenafiel.pt/horarios",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioclubepenafiel.pt/emissao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioclubepenafiel.pt",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    }
+   ]
+  },
+  {
+   "nome": "JM Madeira",
+   "id": "JM.Madeira.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://jm-madeira.pt/programacao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://jm-madeira.pt/programas",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://jm-madeira.pt/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://jm-madeira.pt/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://jm-madeira.pt/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://jm-madeira.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Hiper FM",
+   "id": "Hiper.FM.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://hiperfm.pt/programacao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://hiperfm.pt/programas",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://hiperfm.pt/grelha",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://hiperfm.pt/horarios",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://hiperfm.pt/emissao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://hiperfm.pt",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Hertz",
+   "id": "Radio.Hertz.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radiohertz.pt/programacao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiohertz.pt/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radiohertz.pt/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiohertz.pt/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiohertz.pt/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiohertz.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Linear",
+   "id": "Radio.Linear.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radiolinear.pt/programacao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiolinear.pt/programas",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiolinear.pt/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiolinear.pt/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiolinear.pt/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiolinear.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Marcoense FM",
+   "id": "Marcoense.FM.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://marcoensefm.pt/programacao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://marcoensefm.pt/programas",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://marcoensefm.pt/grelha",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://marcoensefm.pt/horarios",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://marcoensefm.pt/emissao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://marcoensefm.pt",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Monsanto",
+   "id": "Radio.Monsanto.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radiomonsanto.pt/programacao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiomonsanto.pt/programas",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiomonsanto.pt/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiomonsanto.pt/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiomonsanto.pt/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiomonsanto.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Montemuro",
+   "id": "Radio.Montemuro.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radiomontemuro.pt/programacao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radiomontemuro.pt/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radiomontemuro.pt/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiomontemuro.pt/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiomontemuro.pt/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radiomontemuro.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio NoAr",
+   "id": "Radio.Noar.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radionoar.pt/programacao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radionoar.pt/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radionoar.pt/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radionoar.pt/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radionoar.pt/emissao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radionoar.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Nove3Cinco",
+   "id": "Nove3cinco.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://nove3cinco.pt/programacao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://nove3cinco.pt/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://nove3cinco.pt/grelha",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://nove3cinco.pt/horarios",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://nove3cinco.pt/emissao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://nove3cinco.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Portalegre",
+   "id": "Radio.Portalegre.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radioportalegre.pt/programacao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioportalegre.pt/programas",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioportalegre.pt/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioportalegre.pt/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioportalegre.pt/emissao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radioportalegre.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Portuense",
+   "id": "Radio.Portuense.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radioportuense.pt/programacao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioportuense.pt/programas",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioportuense.pt/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioportuense.pt/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioportuense.pt/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioportuense.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Regional",
+   "id": "Radio.Regional.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radioregional.pt/programacao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radioregional.pt/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radioregional.pt/grelha",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radioregional.pt/horarios",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radioregional.pt/emissao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radioregional.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Regional [Alternativa]",
+   "id": "Radio.Regional.Alternativa.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Regional Rock",
+   "id": "Radio.Regional.Rock.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Regional Dance & DJS",
+   "id": "Radio.Regional.Dance.DJS.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Regional Love Songs",
+   "id": "Radio.Regional.Love.Songs.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Regional Oldies",
+   "id": "Radio.Regional.Oldies.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Regional Portuguesa",
+   "id": "Radio.Regional.Portuguesa.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Regional Arouca",
+   "id": "Radio.Regional.Arouca.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Sines",
+   "id": "Radio.Sines.pt",
+   "estado": "real",
+   "fonte": "https://radiosines.pt/programacao",
+   "programas": 25,
+   "titulos_distintos": 12,
+   "logo": {
+    "ficheiro": "Radio.Sines.pt.png",
+    "fonte": "https://radiosines.pt/assets/dist/img/favicons/apple-icon-57x57.png",
+    "pasta": "original"
+   },
+   "tentativas": []
+  },
+  {
+   "nome": "Fama Rádio",
+   "id": "Fama.Radio.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://famaradio.pt/programacao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://famaradio.pt/programas",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://famaradio.pt/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://famaradio.pt/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://famaradio.pt/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://famaradio.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Terra Nova",
+   "id": "Radio.Terra.Nova.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radioterranova.pt/programacao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioterranova.pt/programas",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioterranova.pt/grelha",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioterranova.pt/horarios",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioterranova.pt/emissao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://radioterranova.pt",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Universitária de Coimbra",
+   "id": "Radio.Universitaria.De.Coimbra.pt",
+   "estado": "real",
+   "fonte": "https://ruc.pt/grelha",
+   "programas": 126,
+   "titulos_distintos": 78,
+   "logo": {
+    "ficheiro": "Radio.Universitaria.De.Coimbra.pt.png",
+    "fonte": "https://ruc.pt/apple-icon.png",
+    "pasta": "original",
+    "monocromatico": true
+   },
+   "tentativas": [
+    {
+     "fonte": "https://ruc.pt/programacao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://ruc.pt/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://ruc.pt/apple-icon.png",
+     "resultado": "logo sem cor"
+    },
+    {
+     "fonte": "https://www.ruc.pt/RUC_logo_thumbnail.png",
+     "resultado": "logo sem cor"
+    },
+    {
+     "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Logo-RUC-2020_assinaturas_Prancheta-1-copia.png",
+     "resultado": "logo sem cor"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Universitária do Minho",
+   "id": "Radio.Universitaria.Do.Minho.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://rum.pt/programacao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://rum.pt/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://rum.pt/grelha",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://rum.pt/horarios",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://rum.pt/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://rum.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Vale do Minho",
+   "id": "Radio.Vale.Do.Minho.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radiovaledominho.pt/programacao",
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+     "fonte": "https://radiovaledominho.pt/programas",
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+     "fonte": "https://radiovaledominho.pt/grelha",
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+     "fonte": "https://radiovaledominho.pt/horarios",
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+     "fonte": "https://radiovaledominho.pt/emissao",
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+     "fonte": "https://radiovaledominho.pt",
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
+    }
+   ]
+  },
+  {
+   "nome": "RFPtv - Rádio só Folclore de Portugal tv",
+   "id": "Rfptv.Radio.So.Folclore.De.Portugal.Tv.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Rádio Quântica",
+   "id": "Radio.Quantica.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radioquantica.com/programacao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioquantica.com/programas",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioquantica.com/grelha",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioquantica.com/horarios",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioquantica.com/emissao",
+     "resultado": "erro HTTP Error 404: Not Found"
+    },
+    {
+     "fonte": "https://radioquantica.com",
+     "resultado": "sem grelha legível"
+    }
+   ]
+  },
+  {
+   "nome": "AVFM",
+   "id": "AVFM.pt",
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://avfm.pt/programacao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://avfm.pt/programas",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://avfm.pt/grelha",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://avfm.pt/horarios",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://avfm.pt/emissao",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "fonte": "https://avfm.pt",
+     "resultado": "erro <urlopen error [Errno -2] Name or service not known>"
+    }
+   ]
+  },
+  {
+   "nome": "Venice Classic Radio - Auditorium",
+   "id": "Venice.Classic.Radio.Auditorium.pt",
+   "estado": "fora-nao-pt",
+   "fonte": "",
+   "programas": 0,
+   "logo": null,
+   "tentativas": []
+  },
+  {
+   "nome": "Venice Classic Radio - Live",
+   "id": "Venice.Classic.Radio.Live.pt",
+   "estado": "fora-nao-pt",
+   "fonte": "",
+   "programas": 0,
+   "logo": null,
+   "tentativas": []
+  }
+ ]
+}

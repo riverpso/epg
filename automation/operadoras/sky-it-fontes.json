@@ -1,18 +1,37 @@
 {
  "operadora": "sky-it",
+ "ficheiro_saida": "epg-sky.it.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
  "canais_grelha": 143,
- "canais_com_programas": 131,
- "programas": 14037,
- "com_resumo": 13829,
- "com_categoria": 11632,
- "com_creditos": 3745,
+ "canais_com_programas": 129,
+ "programas": 13990,
+ "com_resumo": 13857,
+ "com_categoria": 11749,
+ "com_creditos": 3791,
  "guias_frescas_usadas": [
   "guide-op-sky-it.xml"
  ],
+ "ausencias_fonte_pais": [
+  {
+   "canal": "DAZN3",
+   "id": "ZonaDAZN3.it@SD",
+   "fonte_removida": "DAZN.3.es"
+  },
+  {
+   "canal": "DAZN4",
+   "id": "ZonaDAZN4.it@SD",
+   "fonte_removida": "DAZN.4.es"
+  },
+  {
+   "canal": "Discovery Turbo",
+   "id": "DiscoveryTurbo.it@SD",
+   "fonte_removida": "Discovery.Turbo.br"
+  }
+ ],
+ "avisos_locale": [],
  "fonte_por_canal": {
   "ClassCNBC.it@SD": "pool",
   "CNNInternational.us@MENA": "pool",
@@ -129,8 +148,6 @@
   "SkySport252.it@SD": "pool",
   "SkySport251.it@SD": "pool",
   "Value24TV.it@SD": "pool",
-  "ZonaDAZN3.it@SD": "pool",
-  "ZonaDAZN4.it@SD": "pool",
   "SkyAdventure.it@SD": "pool",
   "SkySportMix.it@SD": "pool",
   "SkySportLegend.it@SD": "pool",
@@ -140,15 +157,15 @@
   "La7Cinema.it@HD": "pool",
   "Giallo.it@SD": "pool",
   "DMAX.it@HD": "pool",
-  "DiscoveryTurbo.it@SD": "pool",
+  "DiscoveryTurbo.it@SD": "recolha-fresca",
   "FoodNetwork.it@HD": "pool",
   "HGTV.it@HD": "pool",
   "SkySportUno.it@SD": "pool",
   "DiscoveryChannel.it@SD": "pool"
  },
  "fontes_contadas": {
-  "pool": 129,
-  "recolha-fresca": 2
+  "pool": 126,
+  "recolha-fresca": 3
  },
  "canais_fora": [
   {
@@ -207,6 +224,16 @@
    "razao": "xmltv_id duplicado na grelha (mesmo canal listado duas vezes)"
   },
   {
+   "canal": "DAZN3",
+   "id": "ZonaDAZN3.it@SD",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (DAZN.3.es) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "DAZN4",
+   "id": "ZonaDAZN4.it@SD",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (DAZN.4.es) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "Sky Adventure",
    "id": "SkyAdventure.it@SD",
    "razao": "xmltv_id duplicado na grelha (mesmo canal listado duas vezes)"
@@ -214,7 +241,7 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 0,
+  "removidos_sobreposicao": 1,
   "removidos_duplicados": 0,
   "removidos_invalidos": 0,
   "cortados_48h": 2
@@ -223,62 +250,62 @@
   {
    "id": "CacciaePesca.it@SD",
    "de": "CACCIA e Pesca",
-   "para": "CACCIA e Pesca CacciaePesca it SD"
+   "para": "CACCIA e Pesca CacciaePesca it"
   },
   {
    "id": "PescaeCaccia.it@SD",
    "de": "CACCIA e Pesca",
-   "para": "CACCIA e Pesca PescaeCaccia it SD"
+   "para": "CACCIA e Pesca PescaeCaccia it"
   },
   {
    "id": "SkySport259.it@SD",
    "de": "Sky Sport",
-   "para": "Sky Sport SkySport259 it SD"
+   "para": "Sky Sport SkySport259 it"
   },
   {
    "id": "SkySport258.it@SD",
    "de": "Sky Sport",
-   "para": "Sky Sport SkySport258 it SD"
+   "para": "Sky Sport SkySport258 it"
   },
   {
    "id": "SkySport4K.it@UHD",
    "de": "Sky Sport",
-   "para": "Sky Sport SkySport4K it UHD"
+   "para": "Sky Sport SkySport4K it"
   },
   {
    "id": "SkySport257.it@SD",
    "de": "Sky Sport",
-   "para": "Sky Sport SkySport257 it SD"
+   "para": "Sky Sport SkySport257 it"
   },
   {
    "id": "SkySport254.it@SD",
    "de": "Sky Sport",
-   "para": "Sky Sport SkySport254 it SD"
+   "para": "Sky Sport SkySport254 it"
   },
   {
    "id": "SkySport255.it@SD",
    "de": "Sky Sport",
-   "para": "Sky Sport SkySport255 it SD"
+   "para": "Sky Sport SkySport255 it"
   },
   {
    "id": "SkySport256.it@SD",
    "de": "Sky Sport",
-   "para": "Sky Sport SkySport256 it SD"
+   "para": "Sky Sport SkySport256 it"
   },
   {
    "id": "SkySport253.it@SD",
    "de": "Sky Sport",
-   "para": "Sky Sport SkySport253 it SD"
+   "para": "Sky Sport SkySport253 it"
   },
   {
    "id": "SkySport252.it@SD",
    "de": "Sky Sport",
-   "para": "Sky Sport SkySport252 it SD"
+   "para": "Sky Sport SkySport252 it"
   },
   {
    "id": "SkySport251.it@SD",
    "de": "Sky Sport",
-   "para": "Sky Sport SkySport251 it SD"
+   "para": "Sky Sport SkySport251 it"
   }
  ],
  "recusa_registada": "guidatv.sky.it: recolha recusada; mensagem lida: \"ERR: Failed to establish tunnel to apid.sky.it:443 via http://hatch-egress-proxy:3128/: HTTP/1.1 403 Forbidden\"; por curl directo, \"curl: (56) CONNECT tunnel failed, response 403\". Programas datados dos mesmos canais a partir do pool. Canais +1 sem programas próprios no pool recebem os programas do canal base deslocados +1h, registado por canal.",

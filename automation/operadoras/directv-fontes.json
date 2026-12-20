@@ -1,17 +1,26 @@
 {
  "operadora": "directv",
+ "ficheiro_saida": "epg-directv.us.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
  "canais_grelha": 355,
  "canais_com_programas": 326,
- "programas": 65024,
- "com_resumo": 60391,
- "com_categoria": 64461,
+ "programas": 65325,
+ "com_resumo": 60654,
+ "com_categoria": 64779,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-us-directv-com.xml"
+ ],
+ "ausencias_fonte_pais": [],
+ "avisos_locale": [
+  {
+   "canal": "BBC News",
+   "id": "BBCNews.uk@NorthAmerica",
+   "pool_id": "BBCNews.uk@NorthAmerica"
+  }
  ],
  "fonte_por_canal": {
   "CookingChannel.us@SD": "recolha-fresca",
@@ -494,7 +503,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 2264,
+  "removidos_duplicados": 2267,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },

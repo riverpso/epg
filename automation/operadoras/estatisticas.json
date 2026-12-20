@@ -2,7 +2,7 @@
  "nos": {
   "grelha": 164,
   "canais": 164,
-  "programas": 39584,
+  "programas": 39996,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
@@ -13,20 +13,20 @@
    },
    {
     "canal": "1+1",
-    "hora": "07:01",
+    "hora": "05:00",
     "titulo": "United News"
    },
    {
     "canal": "TVE 24h",
-    "hora": "14:41",
-    "titulo": "Teledeporte 1"
+    "hora": "13:54",
+    "titulo": "Telediario 1"
    }
   ]
  },
  "digi": {
   "grelha": 89,
   "canais": 88,
-  "programas": 23604,
+  "programas": 23750,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -95,7 +95,7 @@
    "National Geographic": "Vodafone directa",
    "National Geographic Wild": "Vodafone directa",
    "Discovery Channel": "Vodafone directa",
-   "ID - Investigation Discovery": "Vodafone directa",
+   "ID - Investigation Discovery": "epgshare RO1",
    "AMC Crime": "Vodafone directa",
    "Odisseia": "Vodafone directa",
    "História": "Vodafone directa",
@@ -126,8 +126,8 @@
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "11:20",
-    "titulo": "Nigella: Cozinhar Com Paixão, Especial de Natal"
+    "hora": "12:19",
+    "titulo": "Prato do Dia"
    },
    {
     "canal": "360 TuneBox",
@@ -137,31 +137,31 @@
    {
     "canal": "A Bola TV",
     "hora": "09:40",
-    "titulo": "Magazine FMP"
+    "titulo": "OFF"
    }
   ]
  },
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 39166,
+  "programas": 39492,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "11:20",
-    "titulo": "Nigella: Cozinhar Com Paixão, Especial de Natal"
+    "hora": "12:19",
+    "titulo": "Prato do Dia"
    },
    {
     "canal": "A Bola TV",
     "hora": "09:40",
-    "titulo": "Magazine FMP"
+    "titulo": "OFF"
    },
    {
     "canal": "AMC",
-    "hora": "10:04",
-    "titulo": "A Vida por um Fio"
+    "hora": "12:13",
+    "titulo": "Polícias em Grandes Apuros"
    }
   ]
  }

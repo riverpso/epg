@@ -1,16 +1,176 @@
 {
  "operadora": "orange-fr",
+ "ficheiro_saida": "epg-orange.fr.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
  "canais_grelha": 397,
- "canais_com_programas": 217,
- "programas": 26311,
- "com_resumo": 18430,
- "com_categoria": 24092,
- "com_creditos": 1236,
+ "canais_com_programas": 208,
+ "programas": 21921,
+ "com_resumo": 14186,
+ "com_categoria": 19888,
+ "com_creditos": 635,
  "guias_frescas_usadas": [],
+ "ausencias_fonte_pais": [
+  {
+   "canal": "BET",
+   "id": "BET.fr@SD",
+   "fonte_removida": "BET.us"
+  },
+  {
+   "canal": "DISNEY CHANNEL",
+   "id": "DisneyChannel.fr@SD",
+   "fonte_removida": "Disney.Channel.br"
+  },
+  {
+   "canal": "EUROCHANNEL",
+   "id": "Eurochannel.uk@SD",
+   "fonte_removida": "EuroChannel.pt"
+  },
+  {
+   "canal": "FOOD NETWORK",
+   "id": "FoodNetwork.us@East",
+   "fonte_removida": "Food.Network.us"
+  },
+  {
+   "canal": "NATIONAL GEOGRAPHIC",
+   "id": "NationalGeographic.fr@SD",
+   "fonte_removida": "Nat.Geo.uk"
+  },
+  {
+   "canal": "PARAMOUNT NETWORK",
+   "id": "ParamountChannel.fr@SD",
+   "fonte_removida": "Paramount.Network.us"
+  },
+  {
+   "canal": "STINGRAY CLASSICA",
+   "id": "StingrayClassica.ca@SD",
+   "fonte_removida": "Stingray.Classica.es"
+  },
+  {
+   "canal": "TRAVEL CHANNEL",
+   "id": "TravelChannel.us@East",
+   "fonte_removida": "Travel.Channel.us"
+  },
+  {
+   "canal": "TVT",
+   "id": "TVT.mx@SD",
+   "fonte_removida": "TVT.br"
+  }
+ ],
+ "avisos_locale": [
+  {
+   "canal": "CANAL 24 HORAS",
+   "id": "24Horas.es@SD",
+   "pool_id": "Canal.24.horas.es"
+  },
+  {
+   "canal": "AL JAZEERA Arabic",
+   "id": "AlJazeera.qa@Arabic",
+   "pool_id": "Al.Jazeera.Arabic.us"
+  },
+  {
+   "canal": "ANTENA 3",
+   "id": "Antena3.es@National",
+   "pool_id": "Antena.3.es"
+  },
+  {
+   "canal": "ARIRANG TV",
+   "id": "ArirangTV.kr@SD",
+   "pool_id": "Arirang.TV.uk"
+  },
+  {
+   "canal": "A3 SERIES",
+   "id": "Atreseries.es@SD",
+   "pool_id": "Atreseries.es"
+  },
+  {
+   "canal": "CLUBBING TV",
+   "id": "ClubbingTV.us@France",
+   "pool_id": "ClubbingTV.us"
+  },
+  {
+   "canal": "IQRAA",
+   "id": "IqraTV.uk@SD",
+   "pool_id": "IQRA.TV.uk"
+  },
+  {
+   "canal": "KBS WORLD",
+   "id": "KBSWorld.kr@SD",
+   "pool_id": "KBS.World.HD.pt"
+  },
+  {
+   "canal": "MEDIASET ITALIA",
+   "id": "MediasetItalia.it@SD",
+   "pool_id": "Mediaset.Italia.-.Europa.e.Africa.it"
+  },
+  {
+   "canal": "PHOENIX INFONEWS",
+   "id": "PhoenixInfoNewsChannel.hk@SD",
+   "pool_id": "Phoenix.Info.News.pt"
+  },
+  {
+   "canal": "RAI 1",
+   "id": "Rai1.it@SD",
+   "pool_id": "Rai1.it"
+  },
+  {
+   "canal": "RAI 2",
+   "id": "Rai2.it@SD",
+   "pool_id": "Rai2.it"
+  },
+  {
+   "canal": "RAI 3",
+   "id": "Rai3.it@HD",
+   "pool_id": "Rai3.it"
+  },
+  {
+   "canal": "RAI STORIA",
+   "id": "RaiStoria.it@SD",
+   "pool_id": "RaiStoria.it"
+  },
+  {
+   "canal": "SIC INTERNACIONAL",
+   "id": "SICInternacional.pt@SD",
+   "pool_id": "SIC.Internacional.pt"
+  },
+  {
+   "canal": "SIC NOTICIAS",
+   "id": "SICNoticias.pt@SD",
+   "pool_id": "SIC.Notícias.pt"
+  },
+  {
+   "canal": "TRT WORLD",
+   "id": "TRTWorld.tr@SD",
+   "pool_id": "TRT.World.uk"
+  },
+  {
+   "canal": "TV3 CATALUNYA",
+   "id": "TV3CAT.es@SD",
+   "pool_id": "TV3CAT.es"
+  },
+  {
+   "canal": "CORREIO DA MANHA TV",
+   "id": "TVCorreio.br@SD",
+   "pool_id": "CMTV.HD.pt"
+  },
+  {
+   "canal": "V+ TVI",
+   "id": "TVIFiccao.pt@SD",
+   "pool_id": "V+.pt"
+  },
+  {
+   "canal": "TVI INTERNACIONAL",
+   "id": "TVIInternacional.pt@SD",
+   "pool_id": "TVI.Internacional.pt"
+  },
+  {
+   "canal": "RAI NEWS 24",
+   "id": "RaiNews24.it@SD",
+   "pool_id": "RaiNews24.it"
+  }
+ ],
  "fonte_por_canal": {
   "AlJazeera.qa@English": "pool",
   "BBCNews.uk@Europe": "pool",
@@ -55,7 +215,6 @@
   "beINSportsMax8.qa@France": "pool",
   "beINSportsMax9.qa@France": "pool",
   "beINSportsMax10.qa@France": "pool",
-  "BET.fr@SD": "pool",
   "BeurTV.fr@SD": "pool",
   "BFMBusiness.fr@SD": "pool",
   "BFMLyon.fr@SD": "pool",
@@ -84,7 +243,6 @@
   "CRTV.cm@SD": "pool",
   "CStar.fr@SD": "pool",
   "DiscoveryChannel.fr@SD": "pool",
-  "DisneyChannel.fr@SD": "pool",
   "DreamWorks.fr@SD": "pool",
   "DubaiTV.ae@SD": "pool",
   "DW.de@English": "pool",
@@ -93,8 +251,6 @@
   "ElBiladTV.dz@SD": "pool",
   "EnnaharTV.dz@SD": "pool",
   "Equidia.fr@SD": "pool",
-  "Eurochannel.uk@SD": "pool",
-  "FoodNetwork.us@East": "pool",
   "France2.fr@SD": "pool",
   "France3.fr@Alpes": "pool",
   "France3.fr@Alsace": "pool",
@@ -147,7 +303,6 @@
   "MTV.fr@SD": "pool",
   "MuseumTVFrench.fr@SD": "pool",
   "MyZenTV.fr@SD": "pool",
-  "NationalGeographic.fr@SD": "pool",
   "NCI.ci@SD": "pool",
   "Nickelodeon.fr@Plus1": "pool",
   "Nickelodeon.fr@SD": "pool",
@@ -157,7 +312,6 @@
   "NovelasTV.fr@SD": "pool",
   "NRJHits.fr@SD": "pool",
   "ORTM1.ml@SD": "pool",
-  "ParamountChannel.fr@SD": "pool",
   "ParisPremiere.fr@SD": "pool",
   "PhoenixCNEChannel.hk@SD": "pool",
   "PhoenixInfoNewsChannel.hk@SD": "pool",
@@ -183,7 +337,6 @@
   "SICNoticias.pt@SD": "pool",
   "SkyNews.uk@SD": "pool",
   "SportenFrance.fr@SD": "pool",
-  "StingrayClassica.ca@SD": "pool",
   "SunuYeuf.sn@SD": "pool",
   "Syfy.fr@SD": "pool",
   "T18.fr@HD": "pool",
@@ -206,7 +359,6 @@
   "TraceGospel.fr@SD": "pool",
   "TraceLatina.fr@SD": "pool",
   "TraceUrban.fr@SD": "pool",
-  "TravelChannel.us@East": "pool",
   "TRTWorld.tr@SD": "pool",
   "TV2.dz@SD": "pool",
   "TV3CAT.es@SD": "pool",
@@ -218,7 +370,6 @@
   "TVIFiccao.pt@SD": "pool",
   "TVIInternacional.pt@SD": "pool",
   "TVMonaco.mc@SD": "pool",
-  "TVT.mx@SD": "pool",
   "TVTours.fr@SD": "pool",
   "UshuaiaTV.fr@SD": "pool",
   "VosgesTV.fr@SD": "pool",
@@ -231,7 +382,7 @@
   "RTPInternacional.pt@SD": "pool"
  },
  "fontes_contadas": {
-  "pool": 217
+  "pool": 208
  },
  "canais_fora": [
   {
@@ -630,6 +781,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "BET",
+   "id": "BET.fr@SD",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (BET.us) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "BSMART 4CHANGE",
    "id": "BSmartTV.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -700,6 +856,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "DISNEY CHANNEL",
+   "id": "DisneyChannel.fr@SD",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Disney.Channel.br) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "SHANGHAI DRAGON TV",
    "id": "DragonTV.cn@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -730,6 +891,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "EUROCHANNEL",
+   "id": "Eurochannel.uk@SD",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (EuroChannel.pt) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "EURONEWS Français",
    "id": "EuronewsFrench.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -738,6 +904,11 @@
    "canal": "FASHIONTV PARIS",
    "id": "FashionTVEurope.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "FOOD NETWORK",
+   "id": "FoodNetwork.us@East",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Food.Network.us) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "FUSION TV",
@@ -900,6 +1071,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "NATIONAL GEOGRAPHIC",
+   "id": "NationalGeographic.fr@SD",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Nat.Geo.uk) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "NESSMA EL JADIDA",
    "id": "NessmaElJadida.tn@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -923,6 +1099,11 @@
    "canal": "BENIN TV",
    "id": "ORTBTV.bj@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "PARAMOUNT NETWORK",
+   "id": "ParamountChannel.fr@SD",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Paramount.Network.us) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "PARAMOUNT NETWORK DECALE",
@@ -1030,6 +1211,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "STINGRAY CLASSICA",
+   "id": "StingrayClassica.ca@SD",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Stingray.Classica.es) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "TAMAZIGHT TV",
    "id": "TamazightTV.ma@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1085,6 +1271,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "TRAVEL CHANNEL",
+   "id": "TravelChannel.us@East",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Travel.Channel.us) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "TV5 TURKEY",
    "id": "TV5.tr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1120,6 +1311,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "TVT",
+   "id": "TVT.mx@SD",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (TVT.br) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "WEO La Voix du Nord",
    "id": "Weo.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1140,7 +1336,7 @@
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
   "removidos_invalidos": 0,
-  "cortados_48h": 1
+  "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "chaines-tv.orange.fr: recolha recusada; mensagens lidas: \"ERR: socket hang up\", \"timeout of 30000ms exceeded\" e HTTP 451 (resposta vazia) do rp-ott-mediation-tv.woopic.com. Programas datados dos mesmos canais a partir do pool.",

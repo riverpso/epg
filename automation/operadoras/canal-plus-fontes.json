@@ -1,24 +1,66 @@
 {
  "operadora": "canal-plus",
+ "ficheiro_saida": "epg-canal-plus.fr.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
  "canais_grelha": 368,
- "canais_com_programas": 115,
- "programas": 15649,
- "com_resumo": 11362,
- "com_categoria": 14877,
- "com_creditos": 880,
+ "canais_com_programas": 114,
+ "programas": 12204,
+ "com_resumo": 8368,
+ "com_categoria": 11336,
+ "com_creditos": 546,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
   "guide-op-canal-plus-batch-02.xml",
   "guide-op-canal-plus-batch-03.xml",
+  "guide-op-canal-plus-batch-06.xml",
   "guide-op-canal-plus-batch-08.xml",
   "guide-op-canal-plus-batch-09.xml",
   "guide-op-canal-plus-batch-13.xml",
+  "guide-op-canal-plus-batch-15.xml",
   "guide-op-canal-plus-batch-17.xml",
   "guide-op-canal-plus.xml"
+ ],
+ "ausencias_fonte_pais": [
+  {
+   "canal": "BET",
+   "id": "BET.fr@SD",
+   "fonte_removida": "BET.us"
+  },
+  {
+   "canal": "EUROSPORT 1",
+   "id": "Eurosport1.fr@France",
+   "fonte_removida": "Eurosport.1.es"
+  },
+  {
+   "canal": "EUROSPORT 2",
+   "id": "Eurosport2.fr@France",
+   "fonte_removida": "Eurosport.2.es"
+  },
+  {
+   "canal": "PARAMOUNT NETWORK",
+   "id": "ParamountChannel.fr@SD",
+   "fonte_removida": "Paramount.Network.us"
+  }
+ ],
+ "avisos_locale": [
+  {
+   "canal": "ARIRANG TV",
+   "id": "ArirangWorld.kr@SD",
+   "pool_id": "Arirang.TV.uk"
+  },
+  {
+   "canal": "ARD DAS ERSTE",
+   "id": "DasErste.de@SD",
+   "pool_id": "DasErste.de"
+  },
+  {
+   "canal": "DORCEL TV",
+   "id": "DorcelTV.nl@SD",
+   "pool_id": "DORCEL.TV.ca2"
+  }
  ],
  "fonte_por_canal": {
   "AlJazeera.qa@English": "pool+recolha-fresca",
@@ -42,7 +84,6 @@
   "beINSportsMax8.qa@France": "pool",
   "beINSportsMax9.qa@France": "pool",
   "beINSportsMax10.qa@France": "pool",
-  "BET.fr@SD": "pool",
   "BFMBusiness.fr@SD": "pool",
   "BFMTV.fr@SD": "pool",
   "BloombergTV.us@Europe": "pool",
@@ -64,8 +105,6 @@
   "DorcelTV.nl@SD": "pool",
   "Equidia.fr@SD": "pool",
   "EuronewsFrench.fr@SD": "pool",
-  "Eurosport1.fr@France": "pool",
-  "Eurosport2.fr@France": "pool",
   "Eurosport360HD7.fr@SD": "recolha-fresca",
   "Eurosport360HD8.fr@SD": "recolha-fresca",
   "France2.fr@SD": "pool+recolha-fresca",
@@ -102,6 +141,9 @@
   "Franceinfo.fr@SD": "pool",
   "Gulli.fr@SD": "pool",
   "i24NEWSFrench.il@SD": "pool",
+  "LaChaineMeteo.fr@SD": "recolha-fresca",
+  "LCI.fr@SD": "recolha-fresca",
+  "LCP.fr@SD": "recolha-fresca",
   "LEquipe.fr@SD": "pool",
   "M6.fr@HD": "pool",
   "Mangas.fr@SD": "pool",
@@ -115,7 +157,6 @@
   "NickelodeonTeen.fr@SD": "pool",
   "NovelasTV.fr@SD": "pool",
   "NRJHits.fr@SD": "pool",
-  "ParamountChannel.fr@SD": "pool",
   "ParisPremiere.fr@SD": "pool",
   "RFMTV.fr@SD": "pool+recolha-fresca",
   "RMCDecouverte.fr@SD": "pool+recolha-fresca",
@@ -139,8 +180,8 @@
  },
  "fontes_contadas": {
   "pool+recolha-fresca": 4,
-  "pool": 109,
-  "recolha-fresca": 2
+  "pool": 105,
+  "recolha-fresca": 5
  },
  "canais_fora": [
   {
@@ -1134,6 +1175,11 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "BET",
+   "id": "BET.fr@SD",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (BET.us) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "BLUE ZOOM",
    "id": "BlueZoomD.ch@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1187,6 +1233,16 @@
    "canal": "DORCEL XXX",
    "id": "DorcelXXX.nl@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "EUROSPORT 1",
+   "id": "Eurosport1.fr@France",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Eurosport.1.es) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "EUROSPORT 2",
+   "id": "Eurosport2.fr@France",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Eurosport.2.es) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "EUROSPORT 360 1",
@@ -1244,23 +1300,8 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "LA CHAINE METEO",
-   "id": "LaChaineMeteo.fr@SD",
-   "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "LA TELE",
    "id": "LaTele.ch@SD",
-   "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "LCI",
-   "id": "LCI.fr@SD",
-   "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "LCP",
-   "id": "LCP.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
@@ -1332,6 +1373,11 @@
    "canal": "ORF 1",
    "id": "ORF1.at@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "PARAMOUNT NETWORK",
+   "id": "ParamountChannel.fr@SD",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Paramount.Network.us) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "PINK X",
@@ -1411,10 +1457,10 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 2,
-  "removidos_duplicados": 238,
+  "removidos_sobreposicao": 11,
+  "removidos_duplicados": 440,
   "removidos_invalidos": 0,
-  "cortados_48h": 1
+  "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "canalplus.com: autenticação intermitente nesta rede; mensagens lidas: \"Request failed with status code 401\", \"timeout of 45000ms exceeded\" e HTTP 403 com corpo \"Unexpected Request\" (Akamai). Máximo 3 tentativas por lote; canais e dias sem recolha levam programas do pool.",
@@ -1432,6 +1478,11 @@
   {
    "guia": "guide-op-canal-plus-batch-01.xml",
    "estado": "falha-zero-sem-anterior",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
+   "guia": "guide-op-canal-plus-batch-02.xml",
+   "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
   {
@@ -1466,16 +1517,6 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-05.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-06.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-06.xml",
    "estado": "falha-zero-sem-anterior",
    "mensagem": "recolha terminou com zero programas"
   },
@@ -1571,21 +1612,6 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-14.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-15.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-15.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-15.xml",
    "estado": "falha-zero-sem-anterior",
    "mensagem": "recolha terminou com zero programas"
   },

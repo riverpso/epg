@@ -1,16 +1,191 @@
 {
  "operadora": "bell",
+ "ficheiro_saida": "epg-bell.ca.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
  "canais_grelha": 278,
- "canais_com_programas": 209,
- "programas": 28649,
- "com_resumo": 27916,
- "com_categoria": 27600,
- "com_creditos": 16078,
+ "canais_com_programas": 193,
+ "programas": 20737,
+ "com_resumo": 20295,
+ "com_categoria": 20076,
+ "com_creditos": 12167,
  "guias_frescas_usadas": [],
+ "ausencias_fonte_pais": [
+  {
+   "canal": "Discovery Science",
+   "id": "",
+   "fonte_removida": "Discovery.Science.uk"
+  },
+  {
+   "canal": "Animal Planet",
+   "id": "",
+   "fonte_removida": "Animal.Planet.us"
+  },
+  {
+   "canal": "OWN Canada",
+   "id": "",
+   "fonte_removida": "OWN.us"
+  },
+  {
+   "canal": "Nickelodeon",
+   "id": "",
+   "fonte_removida": "Nickelodeon.us"
+  },
+  {
+   "canal": "MTV",
+   "id": "",
+   "fonte_removida": "MTV.us"
+  },
+  {
+   "canal": "BET",
+   "id": "",
+   "fonte_removida": "BET.us"
+  },
+  {
+   "canal": "Fashion Television Channel",
+   "id": "",
+   "fonte_removida": "Fashion.TV.fr"
+  },
+  {
+   "canal": "Cooking Channel Canada",
+   "id": "",
+   "fonte_removida": "Cooking.Channel.us"
+  },
+  {
+   "canal": "The Paramount Network",
+   "id": "",
+   "fonte_removida": "Paramount.Network.us"
+  },
+  {
+   "canal": "CCTV-9 Documentary",
+   "id": "",
+   "fonte_removida": "CGTN.pt"
+  },
+  {
+   "canal": "Discovery Velocity",
+   "id": "",
+   "fonte_removida": "MotorTrend.us"
+  },
+  {
+   "canal": "Disney Junior English",
+   "id": "",
+   "fonte_removida": "Disney.Junior.us"
+  },
+  {
+   "canal": "Disney XD",
+   "id": "",
+   "fonte_removida": "Disney.XD.us"
+  },
+  {
+   "canal": "CCTV-Français",
+   "id": "",
+   "fonte_removida": "CGTN-Français.fr"
+  },
+  {
+   "canal": "IFC",
+   "id": "",
+   "fonte_removida": "IFC.us"
+  },
+  {
+   "canal": "Sundance",
+   "id": "",
+   "fonte_removida": "Sundance.TV.us"
+  }
+ ],
+ "avisos_locale": [
+  {
+   "canal": "NBC East",
+   "id": "NBC.us",
+   "pool_id": "NBC.us"
+  },
+  {
+   "canal": "ABC East",
+   "id": "ABC.us",
+   "pool_id": "ABC.us"
+  },
+  {
+   "canal": "CBS East",
+   "id": "CBS.us",
+   "pool_id": "CBS.us"
+  },
+  {
+   "canal": "Fox East",
+   "id": "WNYW51.us",
+   "pool_id": "WNYW51.us"
+  },
+  {
+   "canal": "PBS East",
+   "id": "PBS.us",
+   "pool_id": "PBS.us"
+  },
+  {
+   "canal": "NBC Seattle",
+   "id": "KING.us",
+   "pool_id": "KING.us"
+  },
+  {
+   "canal": "ABC Seattle",
+   "id": "KOMO.us",
+   "pool_id": "KOMO.us"
+  },
+  {
+   "canal": "CBS Seattle",
+   "id": "KIRO.us",
+   "pool_id": "KIRO.us"
+  },
+  {
+   "canal": "PBS Seattle",
+   "id": "KCTSTV91.us",
+   "pool_id": "KCTSTV91.us"
+  },
+  {
+   "canal": "CCTV-News (English)",
+   "id": "CGTN.pt",
+   "pool_id": "CGTN.pt"
+  },
+  {
+   "canal": "Jewish Life TV",
+   "id": "Jewish.Life.TV.us",
+   "pool_id": "Jewish.Life.TV.us"
+  },
+  {
+   "canal": "France 24",
+   "id": "France.24.us",
+   "pool_id": "France.24.us"
+  },
+  {
+   "canal": "EuroNews en francais",
+   "id": "Euronews.fr",
+   "pool_id": "Euronews.fr"
+  },
+  {
+   "canal": "MGG TV",
+   "id": "MGG.TV.fr",
+   "pool_id": "MGG.TV.fr"
+  },
+  {
+   "canal": "MyTV Buffalo (WNYO-TV)",
+   "id": "WNYO.us",
+   "pool_id": "WNYO.us"
+  },
+  {
+   "canal": "CBS Sports Network",
+   "id": "CBS.Sports.Network.us",
+   "pool_id": "CBS.Sports.Network.us"
+  },
+  {
+   "canal": "Mezzo Live",
+   "id": "Mezzo.Live.HD.fr",
+   "pool_id": "Mezzo.Live.HD.fr"
+  },
+  {
+   "canal": "FYI",
+   "id": "FYI.us",
+   "pool_id": "FYI.us"
+  }
+ ],
  "fonte_por_canal": {
   "Accessible.Media.Inc..ca2": "pool",
   "AMI-télé.ca2": "pool",
@@ -69,7 +244,7 @@
   "KING.us": "pool",
   "KOMO.us": "pool",
   "KIRO.us": "pool",
-  "KCPQ131.us": "pool",
+  "KCPQ-DT.ca2": "pool",
   "KCTSTV91.us": "pool",
   "WPCH.Cable.HD.ca2": "pool",
   "WGN.(Chicago).ca2": "pool",
@@ -114,23 +289,17 @@
   "Discovery.Channel.ca2": "pool",
   "The.Learning.Channel.Canada.ca2": "pool",
   "History.ca2": "pool",
-  "Discovery.Science.uk": "pool",
   "National.Geographic.(Canada).ca2": "pool",
-  "Animal.Planet.us": "pool",
-  "OWN.us": "pool",
   "T+E.ca2": "pool",
   "Investigation.Discovery.ca2": "pool",
   "YTV.ca2": "pool",
   "YTVP.ca2": "pool",
   "Cartoon.Network.Canada.ca2": "pool",
   "Cartoon.Network.Canada.(Pacific).ca2": "pool",
-  "Nickelodeon.us": "pool",
   "Treehouse.ca2": "pool",
   "Toon-A-Vision.ca2": "pool",
   "Much.Music.HD.ca2": "pool",
-  "MTV.us": "pool",
   "Country.Music.Television.(CMT).ca2": "pool",
-  "BET.us": "pool",
   "Stingray.RETRO.ca2": "pool",
   "Stingray.VIBE.ca2": "pool",
   "Stingray.LOUD.ca2": "pool",
@@ -139,11 +308,9 @@
   "SLICE.ca2": "pool",
   "W.Network.ca2": "pool",
   "Food.Network.ca2": "pool",
-  "Fashion.TV.fr": "pool",
   "ONETV.ca2": "pool",
   "Magnolia.Network.ca2": "pool",
   "OUTtv.ca2": "pool",
-  "Cooking.Channel.us": "pool",
   "TSC.ca2": "pool",
   "A.and.E.Canada.HD.ca2": "pool",
   "Showcase.Canada.HD.ca2": "pool",
@@ -154,7 +321,6 @@
   "CTV.COMEDY.CHANNEL.ca2": "pool",
   "CTV.COMEDY.CHANNEL.WEST.ca2": "pool",
   "CTV.SCI-FI.CHANNEL.HD.ca2": "pool",
-  "Paramount.Network.us": "pool",
   "HISTORY.2.ca2": "pool",
   "American.Heroes.Channel.-.Canada.ca2": "pool",
   "Daystar.Canada.ca2": "pool",
@@ -172,11 +338,8 @@
   "MétéoMédia.(MM).HD.ca2": "pool",
   "CTV.Halifax.ca2": "pool",
   "CTV.Two.-.Toronto.ca2": "pool",
-  "MotorTrend.us": "pool",
   "MSNBC.Canada,.Caribbean.and.International.HD.ca2": "pool",
-  "Disney.Junior.us": "pool",
-  "Disney.XD.us": "pool",
-  "Disney.Channel.us": "pool",
+  "Disney.Channel.Canada.ca2": "pool",
   "Smithsonian.Channel.ca2": "pool",
   "Love.Nature.ca2": "pool",
   "BBC.Earth.ca2": "pool",
@@ -205,7 +368,6 @@
   "Prise.2.ca2": "pool",
   "CIVM.ca2": "pool",
   "Savoir.média.ca2": "pool",
-  "Disney.Channel.Canada.ca2": "pool",
   "MGG.TV.fr": "pool",
   "CinéPop.ca2": "pool",
   "Natyf.TV.ca2": "pool",
@@ -215,15 +377,12 @@
   "GameTV.Canada.ca2": "pool",
   "Al.Jazeera.English.ca2": "pool",
   "National.Geographic.Wild.Canada.HD.ca2": "pool",
-  "CGTN-Français.fr": "pool",
   "Mezzo.Live.HD.fr": "pool",
   "REV.TV.Canada.ca2": "pool",
-  "IFC.us": "pool",
-  "Sundance.TV.us": "pool",
   "FYI.us": "pool"
  },
  "fontes_contadas": {
-  "pool": 209
+  "pool": 193
  },
  "canais_fora": [
   {
@@ -240,6 +399,21 @@
    "canal": "MAVTV Canada",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Discovery Science",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Discovery.Science.uk)"
+  },
+  {
+   "canal": "Animal Planet",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Animal.Planet.us)"
+  },
+  {
+   "canal": "OWN Canada",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (OWN.us)"
   },
   {
    "canal": "BookTelevision",
@@ -262,6 +436,11 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "Nickelodeon",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Nickelodeon.us)"
+  },
+  {
    "canal": "CHRGD",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -277,9 +456,34 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "MTV",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (MTV.us)"
+  },
+  {
    "canal": "Razer",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "BET",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (BET.us)"
+  },
+  {
+   "canal": "Fashion Television Channel",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Fashion.TV.fr)"
+  },
+  {
+   "canal": "Cooking Channel Canada",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Cooking.Channel.us)"
+  },
+  {
+   "canal": "The Paramount Network",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Paramount.Network.us)"
   },
   {
    "canal": "BBC Canada",
@@ -292,9 +496,29 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "CCTV-9 Documentary",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (CGTN.pt)"
+  },
+  {
    "canal": "TLN+",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Discovery Velocity",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (MotorTrend.us)"
+  },
+  {
+   "canal": "Disney Junior English",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Disney.Junior.us)"
+  },
+  {
+   "canal": "Disney XD",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Disney.XD.us)"
   },
   {
    "canal": "HIFI",
@@ -352,6 +576,11 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "CCTV-Français",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (CGTN-Français.fr)"
+  },
+  {
    "canal": "Planete+",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
@@ -370,6 +599,16 @@
    "canal": "G4 Tech TV",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "IFC",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (IFC.us)"
+  },
+  {
+   "canal": "Sundance",
+   "id": "",
+   "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Sundance.TV.us)"
   },
   {
    "canal": "AUX TV",

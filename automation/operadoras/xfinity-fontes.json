@@ -1,16 +1,25 @@
 {
  "operadora": "xfinity",
+ "ficheiro_saida": "epg-xfinity.us.xml.gz",
  "janela": {
-  "inicio": "2026-12-19",
+  "inicio": "2026-12-20",
   "dias": 8
  },
  "canais_grelha": 208,
  "canais_com_programas": 192,
- "programas": 36755,
- "com_resumo": 34825,
- "com_categoria": 35763,
- "com_creditos": 10919,
+ "programas": 36626,
+ "com_resumo": 34738,
+ "com_categoria": 35661,
+ "com_creditos": 11095,
  "guias_frescas_usadas": [],
+ "ausencias_fonte_pais": [],
+ "avisos_locale": [
+  {
+   "canal": "TeleFórmula",
+   "id": "63d2c140c111bc0008cb890b.mx",
+   "pool_id": "63d2c140c111bc0008cb890b.mx"
+  }
+ ],
  "fonte_por_canal": {
   "A.and.E.us": "pool",
   "ABC.us": "pool",
