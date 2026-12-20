@@ -1127,9 +1127,11 @@ def main():
             _txt = _prog_todos.sub(_rep_todos, _txt)
 
             # Fusão de programas consecutivos com canal,
-            # título, sub-título, resumo e categorias iguais:
-            # o primeiro fica com o fim do último. Sem perda
-            # de conteúdo, com menos elementos de programa.
+            # título, sub-título, resumo, categorias,
+            # episódio, data, classificação e créditos
+            # iguais: o primeiro fica com o fim do último.
+            # Sem perda de conteúdo, com menos elementos
+            # de programa.
             _blocos = list(_prog_todos.finditer(_txt))
             if _blocos:
                 _saida = []
@@ -1149,12 +1151,24 @@ def main():
                     _cats = tuple(_re.findall(
                         r"<category[^>]*>([^<]*)</category>",
                         m.group(2)))
+                    _eps = tuple(_re.findall(
+                        r"<episode-num[^>]*>([^<]*)</episode-num>",
+                        m.group(2)))
+                    _datas = tuple(_re.findall(
+                        r"<date>([^<]*)</date>", m.group(2)))
+                    _ratings = tuple(_re.findall(
+                        r"<rating[^>]*>\s*<value>([^<]*)</value>",
+                        m.group(2)))
+                    _cred = _re.search(
+                        r"<credits>.*?</credits>", m.group(2),
+                        _re.S)
                     return (
                         _cid.group(1) if _cid else "",
                         _tit.group(1) if _tit else "",
                         _sub.group(1) if _sub else "",
                         _desc.group(1) if _desc else "",
-                        _cats)
+                        _cats, _eps, _datas, _ratings,
+                        _cred.group(0) if _cred else "")
 
                 _fundidos = 0
                 for _m in _blocos:
