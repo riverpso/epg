@@ -109,10 +109,11 @@ programas entram no ficheiro de operadora M3UPT e no EPG
 único. No EPG único o canal leva o logótipo branco guardado
 em `logos/vodafone/`; no ficheiro M3UPT mantém o logótipo a
 cores do pacote `logos/m3upt/`. Canal registado: Assim é
-Portugal (`AssimePortugal.pt`), domingo às 14h de
-America/Sao_Paulo, 60 minutos, da página oficial do programa,
-com blocos horários «🎵🎶 A melhor música de Portugal 🎶🎵»
-fora dessa hora, por excepção expressa registada.
+Portugal (`AssimePortugal.pt`), domingo às 14h, segunda às
+22h e quinta às 17h de America/Sao_Paulo, 60 minutos cada,
+da página oficial do programa, com blocos horários
+«🎵🎶 A melhor música de Portugal 🎶🎵» nas restantes horas,
+por excepção expressa registada.
 
 ## RTP Mundo
 

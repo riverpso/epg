@@ -857,11 +857,27 @@
       "nome": "Assim é Portugal",
       "fuso": "America/Sao_Paulo",
       "fonte_url": "https://assimeportugal.com/",
-      "prova": "Página oficial do programa, bloco SOUL TV: Domingo 14h. A mesma página declara a duração de 60 minutos e lista as edições semanais de domingo. Segunda e Quinta aparecem no bloco SOUL TV sem hora publicada e ficam fora da grelha até a hora ser publicada pela fonte.",
+      "prova": "Página oficial do programa: exibições de domingo às 14h, segunda às 22h e quinta às 17h em America/Sao_Paulo, com duração de 60 minutos declarada. Em UTC: domingo 17:00, terça 01:00 e quinta 20:00. Nas restantes horas, blocos de uma hora «🎵🎶 A melhor música de Portugal 🎶🎵» por excepção expressa do utilizador registada a 20 de Dezembro de 2026, no mesmo desenho do guia Soul publicado.",
       "slots": [
         {
           "dia_semana": 6,
           "hora": "14:00",
+          "duracao_min": 60,
+          "titulo": "Assim é Portugal",
+          "desc": "Programa semanal sobre Portugal, apresentado por José Carlos Pereira: destinos conhecidos e desconhecidos, música e eventos no Brasil e em Portugal.",
+          "categoria": "Viagem"
+        },
+        {
+          "dia_semana": 0,
+          "hora": "22:00",
+          "duracao_min": 60,
+          "titulo": "Assim é Portugal",
+          "desc": "Programa semanal sobre Portugal, apresentado por José Carlos Pereira: destinos conhecidos e desconhecidos, música e eventos no Brasil e em Portugal.",
+          "categoria": "Viagem"
+        },
+        {
+          "dia_semana": 3,
+          "hora": "17:00",
           "duracao_min": 60,
           "titulo": "Assim é Portugal",
           "desc": "Programa semanal sobre Portugal, apresentado por José Carlos Pereira: destinos conhecidos e desconhecidos, música e eventos no Brasil e em Portugal.",
