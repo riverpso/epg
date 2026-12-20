@@ -55,6 +55,27 @@ programas FIFA+ ficam só os elementos com uso no TiviMate:
 title, sub-title, desc, category, episode-num, date e rating.
 O icon do canal fica.
 
+## Rádios portuguesas
+
+As rádios portuguesas da lista M3UPT entram no EPG único
+pela etapa final/radios_pt.py, com nomes de exibição
+exactos da lista. As grelhas reais vêm das fontes oficiais:
+JSON EPG da RTP para as rádios RTP, grelha dos sítios do
+grupo Renascença para RFM, Renascença e Mega Hits, páginas
+de programas Bauer para Comercial, M80, Cidade FM, Smooth
+FM e Amália, e páginas de programação dos sítios das
+restantes estações. Antena 1, Antena 2 e Antena 3 mantêm a
+grelha real das operadoras perante falha do JSON da RTP. As
+rádios sem grelha real recebem blocos hora a hora com o
+título «A ouvir a rádio», com cobertura de 7 dias. Rádios
+com grelha real levam o logótipo oficial colorido da
+estação, guardado em logos/original e registado no
+manifesto; rádios só com blocos genéricos ficam sem
+logótipo. O estado por rádio, com a fonte usada ou a
+ausência de grelha no sítio oficial, fica em
+automation/radios-estado.json. Nos programas de rádio ficam
+só title, desc e category.
+
 ## RTP Mundo
 
 O canal RTP Mundo mantém o identificador e o nome de

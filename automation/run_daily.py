@@ -830,6 +830,37 @@ def main():
                   env=env) and os.path.exists(rtpmundo_candidato):
             shutil.copyfile(rtpmundo_candidato, final_candidato)
 
+
+    # Rádios portuguesas do M3UPT no EPG único: grelhas reais
+    # das fontes oficiais (JSON da RTP, grelha dos sítios do
+    # grupo Renascença, páginas de programas Bauer e páginas
+    # de programação das estações) e blocos hora a hora
+    # «A ouvir a rádio» nas rádios sem grelha real, com
+    # cobertura de 7 dias. Rádios com grelha real levam o
+    # logótipo oficial colorido guardado em logos/original e
+    # registado no manifesto; rádios só com blocos genéricos
+    # ficam sem logótipo. Nomes de exibição exactos da lista
+    # M3UPT. O estado por rádio, com a fonte usada ou a
+    # ausência de grelha, fica em automation/radios-estado.json.
+    # Perante falha da etapa, o EPG único fica como está e a
+    # falha regista-se nas estatísticas.
+    if final_logos_ok and os.path.exists(final_candidato):
+        radios_candidato = os.path.join(
+            BUILD, "epg-radios-candidato.xml.gz")
+        if correr("radios-pt",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "radios_pt.py"),
+                   "--epg", final_candidato,
+                   "--out", radios_candidato,
+                   "--stats", os.path.join(
+                       LOGS, "radios-pt.json"),
+                   "--estado", os.path.join(
+                       AUT, "radios-estado.json"),
+                   "--manifest", manifest_work,
+                   "--logos-dir", LOGOS],
+                  env=env) and os.path.exists(radios_candidato):
+            shutil.copyfile(radios_candidato, final_candidato)
+
     # sem sobreposições no EPG único: por canal, programas
     # ordenados por início e fim; mantém-se o primeiro e
     # descartam-se os que sobrepõem um programa mantido. Os
