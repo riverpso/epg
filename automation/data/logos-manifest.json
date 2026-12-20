@@ -130282,5 +130282,14 @@
   "canonico": "Canal.Evasion.ca2",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "TVIFiccao.pt": {
+  "ficheiro": "TVIFiccao.pt.png",
+  "origem": "convertido",
+  "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVIFiccao.pt.png",
+  "metodo": "silhueta",
+  "canonico": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está",
+  "nome_texto": ""
  }
 }

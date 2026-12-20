@@ -783,6 +783,29 @@ def main():
                   env=env) and os.path.exists(ukesit_candidato):
             shutil.copyfile(ukesit_candidato, final_candidato)
 
+    # TVI Ficção no EPG único: canal TVIFiccao.pt com a grelha
+    # das páginas de guia do sítio da TVI convertidas para
+    # XMLTV, com televisao.tv como fonte de recurso perante
+    # falha da fonte oficial. Nos programas ficam só os
+    # elementos com uso no TiviMate: title, sub-title, desc,
+    # category, episode-num, date e rating; o icon do canal
+    # fica, com o logótipo branco guardado em
+    # logos/vodafone/TVIFiccao.pt.png. Perante falha das duas
+    # fontes, o canal fica como está e a falha regista-se nas
+    # estatísticas da etapa.
+    if final_logos_ok and os.path.exists(final_candidato):
+        tvificcao_candidato = os.path.join(
+            BUILD, "epg-tvi-ficcao-candidato.xml.gz")
+        if correr("tvi-ficcao",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "tvi_ficcao.py"),
+                   "--epg", final_candidato,
+                   "--out", tvificcao_candidato,
+                   "--stats", os.path.join(
+                       LOGS, "tvi-ficcao.json")],
+                  env=env) and os.path.exists(tvificcao_candidato):
+            shutil.copyfile(tvificcao_candidato, final_candidato)
+
     # sem sobreposições no EPG único: por canal, programas
     # ordenados por início e fim; mantém-se o primeiro e
     # descartam-se os que sobrepõem um programa mantido. Os
