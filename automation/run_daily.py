@@ -1046,16 +1046,13 @@ def main():
                 _corpo = _re.sub(r"<credits>.*?</credits>", "",
                                  _corpo, flags=_re.S)
                 if profundo:
-                    # passagem funda de recurso: sem sub-título
-                    # nem número de episódio e sem espaços de
-                    # formatação entre elementos, sem tocar no
-                    # texto dos elementos
-                    _corpo = _re.sub(
-                        r"<sub-title[^>]*>[^<]*</sub-title>", "",
-                        _corpo)
-                    _corpo = _re.sub(
-                        r"<episode-num[^>]*>[^<]*</episode-num>",
-                        "", _corpo)
+                    # passagem funda de recurso: sem ícones de
+                    # programa e sem espaços de formatação
+                    # entre elementos, com sub-título e número
+                    # de episódio mantidos
+                    _corpo = _re.sub(r"<icon[^>]*/>", "", _corpo)
+                    _corpo = _re.sub(r"<icon[^>]*>.*?</icon>", "",
+                                     _corpo, flags=_re.S)
                     _corpo = _re.sub(r">\s+<", "><", _corpo)
                 if sem_uso:
                     # elementos de programa sem uso no
