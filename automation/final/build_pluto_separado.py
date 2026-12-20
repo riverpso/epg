@@ -212,7 +212,7 @@ def _substituir_desc_prefixo(kept, donor):
             kept.remove(alvo)
             kept.insert(idx, copy.deepcopy(new_desc))
             changed = True
-    for tag in ("category", "sub-title", "episode-num", "credits", "icon"):
+    for tag in ("category", "sub-title", "episode-num", "credits"):
         if kept.find(tag) is None and donor.find(tag) is not None:
             kept.append(copy.deepcopy(donor.find(tag)))
             changed = True
@@ -438,6 +438,19 @@ for hexid, els in _hex_canais.items():
 desc_255_restantes = sum(
     1 for _el in prog_els
     if any(len(d.text or '') == 255 for d in _el.findall('desc')))
+
+# Limpeza final dos programas Pluto: só os elementos que o
+# TiviMate mostra, com créditos mantidos perante dúvida
+# registada. O icon do canal fica; icon de programa sai.
+_PLUTO_MANTER_SEP = {"title", "sub-title", "desc", "credits",
+                     "date", "category", "episode-num", "rating"}
+for _el in prog_els:
+    for _filho in list(_el):
+        if (_filho.tag not in _PLUTO_MANTER_SEP
+                or (_filho.tag == "episode-num"
+                    and (_filho.get("system") or "")
+                    not in ("onscreen", ""))):
+            _el.remove(_filho)
 
 prog_els.sort(key=lambda e: (e.get('channel') or '', e.get('start') or ''))
 progs = [ET.tostring(_el, encoding='unicode') for _el in prog_els]
