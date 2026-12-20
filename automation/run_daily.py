@@ -1249,6 +1249,42 @@ def main():
                 log(f"nomes limpos em {_nome_cand}: "
                     f"{_res_n['nomes_alterados']}")
 
+    # Nomes de exibição do EPG único com operadora e país entre
+    # parênteses, por exemplo «History (Claro BR)»: país em
+    # maiúsculas, operadora com primeira letra maiúscula e siglas
+    # oficiais mantidas. Só o EPG único; ficheiros de operadora e
+    # Pluto separados mantêm o nome do canal. Etiquetas e
+    # logótipos intactos.
+
+    try:
+
+        from nomes_operadora import renomear_ficheiro as _renomear_op
+
+    except Exception as _e_renomear:  # noqa: BLE001
+
+        _renomear_op = None
+
+        falhas_globais.append(
+            {"etapa": "nomes-operadora", "rc": 1,
+             "mensagem": f"módulo de nomes com operadora indisponível: "
+                         f"{type(_e_renomear).__name__}: {_e_renomear}"[:300]})
+
+    if _renomear_op is not None and os.path.exists(final_candidato):
+
+        try:
+
+            _res_op = _renomear_op(final_candidato)
+
+            log(f"nomes com operadora no EPG único: "
+                f"{_res_op['nomes_alterados']} alterados, "
+                f"excepções {_res_op['excepcoes']}")
+
+        except Exception as _e_op:  # noqa: BLE001
+
+            falhas_globais.append(
+                {"etapa": "nomes-operadora", "rc": 1,
+                 "mensagem": f"epg.xml.gz: "
+                             f"{type(_e_op).__name__}: {_e_op}"[:300]})
 
     # Par Pluto atómico: branco e cores publicam apenas em
     # conjunto, perante verificações aprovadas nos dois

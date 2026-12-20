@@ -451,7 +451,9 @@ def main():
                         "detalhe": f"ficheiro oficial guardado: "
                                    f"{mapa_pt[cid]}.png"})
             if anterior.get("origem") in ("criado", "criado-numerado") \
-                    and anterior.get("nome_texto") != nome:
+                    and anterior.get("nome_texto") != re.sub(
+                        r"\s*\((?:[^()]*\s[A-Z]{2}|Sky Italia)\)\s*$",
+                        "", nome):
                 candidatos.append({
                     "canal_id": cid, "nome_exibicao": nome,
                     "defeito": "texto_com_nome_desactualizado",

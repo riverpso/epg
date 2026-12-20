@@ -20,6 +20,24 @@ entradas por operadora, o nome de exibição traz só o nome do
 canal, sem nome de operadora. A operadora distingue-se apenas no
 identificador técnico e no ficheiro de logótipo.
 
+No EPG único, cada nome de exibição leva a operadora e o país
+entre parênteses no fim, por exemplo «History (Claro BR)» e
+«History (NOS PT)», pela etapa nomes-operadora de
+`nomes_operadora.py`, depois da limpeza de nomes. País sempre em
+maiúsculas. Nomes das operadoras exactamente como cada marca os
+escreve: DirecTV, TIMvision, Xfinity, Movistar Plus+, Canal+,
+Sky UK, Virgin Media, NOS, DIGI, MEO. Operadoras com país no
+nome da marca ficam só com o nome da marca entre parênteses,
+«History (Sky UK)», sem código do país outra vez. A operadora e
+o país lêem-se da origem de cada entrada; entradas sem operadora
+definida levam a origem e o país, por exemplo «(Pluto US)».
+Nome do canal sem pontos, sem hífenes, sem dois pontos e sem
+palavras coladas, excepto quando o nome verdadeiro do canal já
+traz algum desses sinais na marca oficial, com as excepções
+registadas por classe no módulo. Etiquetas e logótipos intactos.
+Ficheiros de operadora e Pluto separados mantêm só o nome do
+canal.
+
 ## EPG único completo
 
 O EPG único leva categorias, créditos e resumos completos em

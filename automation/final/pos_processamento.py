@@ -347,7 +347,13 @@ def _display_de(cid):
         if ch is not None:
             dn = ch.find("display-name")
             if dn is not None and (dn.text or "").strip():
-                return (dn.text or "").strip()
+                nome = (dn.text or "").strip()
+                # Sufixo de operadora e país do EPG único publicado
+                # fora da comparação com títulos de programas.
+                nome = re.sub(
+                    r"\s*\((?:[^()]*\s[A-Z]{2}|Sky Italia)\)\s*$",
+                    "", nome)
+                return nome.strip()
     return ""
 
 
