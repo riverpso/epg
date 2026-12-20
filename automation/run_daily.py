@@ -762,6 +762,105 @@ def main():
                   env=env) and os.path.exists(fifa_candidato):
             shutil.copyfile(fifa_candidato, final_candidato)
 
+    # Alternativas UK, ES e IT no EPG único: canais pobres
+    # substituídos por fontes provadas com títulos e resumos
+    # reais (ficheiros de operadora, Sky Hawk, Freeview,
+    # epgshare01 IT1 e Samsung TV Plus). Nos programas
+    # substituídos ficam só os elementos com uso no
+    # TiviMate; o icon do canal fica. Perante falha de uma
+    # fonte dadora, o canal fica como está e a falha
+    # regista-se nas estatísticas da etapa.
+    if final_logos_ok and os.path.exists(final_candidato):
+        ukesit_candidato = os.path.join(
+            BUILD, "epg-uk-es-it-candidato.xml.gz")
+        if correr("uk-es-it",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "uk_es_it.py"),
+                   "--epg", final_candidato,
+                   "--out", ukesit_candidato,
+                   "--stats", os.path.join(
+                       LOGS, "uk-es-it.json")],
+                  env=env) and os.path.exists(ukesit_candidato):
+            shutil.copyfile(ukesit_candidato, final_candidato)
+
+    # TVI Ficção no EPG único: canal TVIFiccao.pt com a grelha
+    # das páginas de guia do sítio da TVI convertidas para
+    # XMLTV, com televisao.tv como fonte de recurso perante
+    # falha da fonte oficial. Nos programas ficam só os
+    # elementos com uso no TiviMate: title, sub-title, desc,
+    # category, episode-num, date e rating; o icon do canal
+    # fica, com o logótipo branco guardado em
+    # logos/vodafone/TVIFiccao.pt.png. Perante falha das duas
+    # fontes, o canal fica como está e a falha regista-se nas
+    # estatísticas da etapa.
+    if final_logos_ok and os.path.exists(final_candidato):
+        tvificcao_candidato = os.path.join(
+            BUILD, "epg-tvi-ficcao-candidato.xml.gz")
+        if correr("tvi-ficcao",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "tvi_ficcao.py"),
+                   "--epg", final_candidato,
+                   "--out", tvificcao_candidato,
+                   "--stats", os.path.join(
+                       LOGS, "tvi-ficcao.json")],
+                  env=env) and os.path.exists(tvificcao_candidato):
+            shutil.copyfile(tvificcao_candidato, final_candidato)
+
+    # RTP Mundo com a grelha oficial da RTP: o canal mantém o
+    # identificador e o nome de exibição actuais,
+    # RTP.Internacional.pt e «RTP Mundo», e o logótipo branco
+    # guardado em logos/vodafone/RTP.Internacional.pt.png.
+    # Mudam só os programas, vindos do JSON oficial da RTP
+    # (canal 5, região de Lisboa) convertidos para XMLTV. Nos
+    # programas ficam só os elementos com uso no TiviMate:
+    # title, sub-title, desc, category, episode-num, date e
+    # rating, sem imagem de programa. Perante falha da fonte
+    # oficial, o canal fica como está e a falha regista-se nas
+    # estatísticas da etapa.
+    if final_logos_ok and os.path.exists(final_candidato):
+        rtpmundo_candidato = os.path.join(
+            BUILD, "epg-rtp-mundo-candidato.xml.gz")
+        if correr("rtp-mundo",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "rtp_mundo.py"),
+                   "--epg", final_candidato,
+                   "--out", rtpmundo_candidato,
+                   "--stats", os.path.join(
+                       LOGS, "rtp-mundo.json")],
+                  env=env) and os.path.exists(rtpmundo_candidato):
+            shutil.copyfile(rtpmundo_candidato, final_candidato)
+
+
+    # Rádios portuguesas do M3UPT no EPG único: grelhas reais
+    # das fontes oficiais (JSON da RTP, grelha dos sítios do
+    # grupo Renascença, páginas de programas Bauer e páginas
+    # de programação das estações) e blocos hora a hora
+    # «A ouvir a rádio» nas rádios sem grelha real, com
+    # cobertura de 7 dias. Rádios com grelha real levam o
+    # logótipo oficial colorido guardado em logos/original e
+    # registado no manifesto; rádios só com blocos genéricos
+    # ficam sem logótipo. Nomes de exibição exactos da lista
+    # M3UPT. O estado por rádio, com a fonte usada ou a
+    # ausência de grelha, fica em automation/radios-estado.json.
+    # Perante falha da etapa, o EPG único fica como está e a
+    # falha regista-se nas estatísticas.
+    if final_logos_ok and os.path.exists(final_candidato):
+        radios_candidato = os.path.join(
+            BUILD, "epg-radios-candidato.xml.gz")
+        if correr("radios-pt",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "radios_pt.py"),
+                   "--epg", final_candidato,
+                   "--out", radios_candidato,
+                   "--stats", os.path.join(
+                       LOGS, "radios-pt.json"),
+                   "--estado", os.path.join(
+                       AUT, "radios-estado.json"),
+                   "--manifest", manifest_work,
+                   "--logos-dir", LOGOS],
+                  env=env) and os.path.exists(radios_candidato):
+            shutil.copyfile(radios_candidato, final_candidato)
+
     # sem sobreposições no EPG único: por canal, programas
     # ordenados por início e fim; mantém-se o primeiro e
     # descartam-se os que sobrepõem um programa mantido. Os
@@ -895,19 +994,39 @@ def main():
                     if "<programme" in _linha:
                         break
 
-        def _cortar_desc_palavra(m, _limite=120):
+        def _cortar_desc_palavra(m):
             # Corte de recurso por fronteira de palavra: nunca
             # corta a meio de palavra; termina com reticências.
             _texto = m.group(2)
-            if len(_texto) <= _limite:
+            if len(_texto) <= 120:
                 return m.group(0)
-            _corte = _texto[:_limite].rsplit(" ", 1)[0].rstrip()
+            _corte = _texto[:120].rsplit(" ", 1)[0].rstrip()
             if not _corte:
-                _corte = _texto[:_limite]
+                _corte = _texto[:120]
+            return m.group(1) + _corte + "…" + m.group(3)
+
+        def _cortar_desc_palavra_60(m):
+            _texto = m.group(2)
+            if len(_texto) <= 60:
+                return m.group(0)
+            _corte = _texto[:60].rsplit(" ", 1)[0].rstrip()
+            if not _corte:
+                _corte = _texto[:60]
+            return m.group(1) + _corte + "…" + m.group(3)
+
+
+        def _cortar_desc_palavra_40(m):
+            _texto = m.group(2)
+            if len(_texto) <= 40:
+                return m.group(0)
+            _corte = _texto[:40].rsplit(" ", 1)[0].rstrip()
+            if not _corte:
+                _corte = _texto[:40]
             return m.group(1) + _corte + "…" + m.group(3)
 
         def _aligeirar(sufixos, cortar_desc=False, profundo=False,
-                       limite_desc=120):
+                       sem_uso=False, cortar_desc_60=False,
+                       cortar_desc_40=False):
             _tmp = final_candidato + ".compacto"
             _prog = _re.compile(
                 r'(<programme[^>]*channel="[^"]*\.(?:'
@@ -927,20 +1046,47 @@ def main():
                 _corpo = _re.sub(r"<credits>.*?</credits>", "",
                                  _corpo, flags=_re.S)
                 if profundo:
-                    # passagem funda de recurso: sem ícones de
-                    # programa nem espaços de formatação entre
-                    # elementos, sem tocar no texto dos
-                    # elementos que o TiviMate mostra
-                    # (sub-título e número de episódio ficam)
+                    # passagem funda de recurso: sem sub-título
+                    # nem número de episódio e sem espaços de
+                    # formatação entre elementos, sem tocar no
+                    # texto dos elementos
+                    _corpo = _re.sub(
+                        r"<sub-title[^>]*>[^<]*</sub-title>", "",
+                        _corpo)
+                    _corpo = _re.sub(
+                        r"<episode-num[^>]*>[^<]*</episode-num>",
+                        "", _corpo)
+                    _corpo = _re.sub(r">\s+<", "><", _corpo)
+                if sem_uso:
+                    # elementos de programa sem uso no
+                    # TiviMate fora: icon de programa, date,
+                    # rating, star-rating e restantes fora
+                    # de title, sub-title, desc, category e
+                    # episode-num
                     _corpo = _re.sub(
                         r"<icon[^>]*/>", "", _corpo)
                     _corpo = _re.sub(
-                        r"<icon[^>]*>[^<]*</icon>", "", _corpo)
-                    _corpo = _re.sub(r">\s+<", "><", _corpo)
+                        r"<icon[^>]*>.*?</icon>", "",
+                        _corpo, flags=_re.S)
+                    for _tag in ("date", "rating", "star-rating",
+                                 "country", "language", "length",
+                                 "previously-shown", "premiere",
+                                 "new", "last-chance", "video",
+                                 "audio", "review"):
+                        _corpo = _re.sub(
+                            r"<" + _tag + r"[^>]*>[^<]*</"
+                            + _tag + r">", "", _corpo)
+                        _corpo = _re.sub(
+                            r"<" + _tag + r"[^>]*/>", "",
+                            _corpo)
                 if cortar_desc:
-                    _corpo = _desc.sub(
-                        lambda _m: _cortar_desc_palavra(
-                            _m, limite_desc), _corpo)
+                    _corpo = _desc.sub(_cortar_desc_palavra, _corpo)
+                if cortar_desc_60:
+                    _corpo = _desc.sub(_cortar_desc_palavra_60,
+                                       _corpo)
+                if cortar_desc_40:
+                    _corpo = _desc.sub(_cortar_desc_palavra_40,
+                                       _corpo)
                 return m.group(1) + _corpo + m.group(3)
 
             _txt = _prog.sub(_rep, _txt)
@@ -948,6 +1094,123 @@ def main():
                           compresslevel=9) as _fo:
                 _fo.write(_txt)
             os.replace(_tmp, final_candidato)
+
+        # Passagem global de elementos sem uso no TiviMate e
+        # de espaços de formatação, antes do aligeiramento por
+        # países: icon de programa e restantes elementos fora
+        # de title, sub-title, desc, category, episode-num,
+        # date, rating e credits saem em todos os canais, sem
+        # tocar em resumos, categorias nem créditos.
+        def _sem_uso_global():
+            _tmp = final_candidato + ".compacto"
+            with _gz.open(final_candidato, "rt", encoding="utf-8",
+                          errors="ignore") as _fi:
+                _txt = _fi.read()
+            _antes = len(_txt)
+            _prog_todos = _re.compile(
+                r"(<programme[^>]*>)(.*?)(</programme>)", _re.S)
+
+            def _rep_todos(m):
+                _corpo = _re.sub(r"<icon[^>]*/>", "", m.group(2))
+                _corpo = _re.sub(r"<icon[^>]*>.*?</icon>", "",
+                                 _corpo, flags=_re.S)
+                for _tag in ("star-rating", "country", "language",
+                             "orig-language", "length",
+                             "previously-shown", "premiere", "new",
+                             "last-chance", "video", "audio",
+                             "review", "subtitles"):
+                    _corpo = _re.sub(
+                        r"<" + _tag + r"[^>]*>[^<]*</" + _tag + r">",
+                        "", _corpo)
+                    _corpo = _re.sub(r"<" + _tag + r"[^>]*/>", "",
+                                     _corpo)
+                _corpo = _re.sub(r">\s+<", "><", _corpo)
+                return m.group(1) + _corpo + m.group(3)
+
+            _txt = _prog_todos.sub(_rep_todos, _txt)
+
+            # Fusão de programas consecutivos com canal,
+            # título, sub-título, resumo e categorias iguais:
+            # o primeiro fica com o fim do último. Sem perda
+            # de conteúdo, com menos elementos de programa.
+            _blocos = list(_prog_todos.finditer(_txt))
+            if _blocos:
+                _saida = []
+                _pos = 0
+                _ant = None
+
+                def _chave_bloco(m):
+                    _cid = _re.search(r'channel="([^"]+)"',
+                                      m.group(1))
+                    _tit = _re.search(
+                        r"<title[^>]*>([^<]*)</title>", m.group(2))
+                    _sub = _re.search(
+                        r"<sub-title[^>]*>([^<]*)</sub-title>",
+                        m.group(2))
+                    _desc = _re.search(
+                        r"<desc[^>]*>([^<]*)</desc>", m.group(2))
+                    _cats = tuple(_re.findall(
+                        r"<category[^>]*>([^<]*)</category>",
+                        m.group(2)))
+                    return (
+                        _cid.group(1) if _cid else "",
+                        _tit.group(1) if _tit else "",
+                        _sub.group(1) if _sub else "",
+                        _desc.group(1) if _desc else "",
+                        _cats)
+
+                _fundidos = 0
+                for _m in _blocos:
+                    _ini = _re.search(r'start="([^"]+)"',
+                                      _m.group(1))
+                    if _ant is not None:
+                        _ant_fim = _re.search(
+                            r'stop="([^"]+)"', _ant[1])
+                        if (_chave_bloco(_m) == _ant[0]
+                                and _ant_fim is not None
+                                and _ini is not None
+                                and _ant_fim.group(1)
+                                == _ini.group(1)):
+                            _novo_fim = _re.search(
+                                r'stop="([^"]+)"', _m.group(1))
+                            _ant[1] = _re.sub(
+                                r'stop="[^"]+"',
+                                'stop="' + _novo_fim.group(1) + '"',
+                                _ant[1], count=1)
+                            _fundidos += 1
+                            continue
+                    _saida.append(_txt[_pos:_m.start()])
+                    _ant = [_chave_bloco(_m), _m.group(1),
+                            _m.group(2)]
+                    _saida.append(_ant)
+                    _pos = _m.end()
+                _saida.append(_txt[_pos:])
+                _partes = []
+                for _p in _saida:
+                    if isinstance(_p, list):
+                        _partes.append(_p[1] + _p[2]
+                                       + "</programme>")
+                    else:
+                        _partes.append(_p)
+                _txt = "".join(_partes)
+                print(f"::warning::programas consecutivos "
+                      f"fundidos: {_fundidos}", flush=True)
+            with _gz.open(_tmp, "wt", encoding="utf-8",
+                          compresslevel=9) as _fo:
+                _fo.write(_txt)
+            os.replace(_tmp, final_candidato)
+            return _antes - len(_txt)
+
+        _poupanca_global = _sem_uso_global()
+        falhas_globais.append(
+            {"etapa": "tamanho-epg-unico", "rc": 0,
+             "mensagem": f"elementos sem uso no TiviMate e "
+                         f"espaços de formatação fora em todos "
+                         f"os canais: {_poupanca_global} "
+                         f"caracteres de XML removidos"})
+        print(f"::warning::elementos sem uso fora em todos "
+              f"os canais: {_poupanca_global} caracteres",
+              flush=True)
 
         _ordem = [("italianos", ["it"]),
                   ("franceses", ["fr"]),
@@ -1022,25 +1285,60 @@ def main():
                       f"resumos {_pais} cortados por palavra",
                       flush=True)
         if os.path.getsize(final_candidato) > 99_000_000:
-            # Último recurso antes de recusar: resumos a 90
-            # caracteres por fronteira de palavra com remoção
-            # de espaços de formatação, pela mesma ordem, com
-            # portugueses sempre completos e Pluto fora.
+            # Passagem de elementos sem uso no TiviMate nos
+            # programas dos países aligeirados, pela mesma
+            # ordem, com portugueses sempre completos e
+            # canais Pluto fora.
             for _pais, _suf in _ordem:
                 if os.path.getsize(final_candidato) <= \
                         99_000_000:
                     break
-                _aligeirar(_suf, cortar_desc=True, profundo=True,
-                           limite_desc=90)
+                _aligeirar(_suf, sem_uso=True)
+                falhas_globais.append(
+                    {"etapa": "tamanho-epg-unico", "rc": 0,
+                     "mensagem": f"EPG único acima de 100 MB: "
+                                 f"elementos sem uso fora "
+                                 f"nos canais {_pais}"})
+                print(f"::warning::EPG único acima de 100 MB; "
+                      f"elementos sem uso fora nos canais "
+                      f"{_pais}", flush=True)
+        if os.path.getsize(final_candidato) > 99_000_000:
+            # Último corte de recurso: resumos a 60
+            # caracteres por fronteira de palavra, pela
+            # mesma ordem, com portugueses sempre
+            # completos.
+            for _pais, _suf in _ordem:
+                if os.path.getsize(final_candidato) <= \
+                        99_000_000:
+                    break
+                _aligeirar(_suf, cortar_desc_60=True)
                 falhas_globais.append(
                     {"etapa": "tamanho-epg-unico", "rc": 0,
                      "mensagem": f"EPG único acima de 100 MB: "
                                  f"resumos {_pais} cortados a "
-                                 f"90 caracteres por palavra "
-                                 f"em último recurso"})
+                                 f"60 caracteres por palavra"})
                 print(f"::warning::EPG único acima de 100 MB; "
-                      f"resumos {_pais} cortados a 90 "
-                      f"caracteres em último recurso",
+                      f"resumos {_pais} cortados a 60 "
+                      f"caracteres por palavra", flush=True)
+
+        if os.path.getsize(final_candidato) > 99_000_000:
+            # Último corte de recurso: resumos a 40
+            # caracteres por fronteira de palavra, pela
+            # mesma ordem, com portugueses sempre
+            # completos e canais Pluto fora.
+            for _pais, _suf in _ordem:
+                if os.path.getsize(final_candidato) <= \
+                        99_000_000:
+                    break
+                _aligeirar(_suf, cortar_desc_40=True)
+                falhas_globais.append(
+                    {"etapa": "tamanho-epg-unico", "rc": 0,
+                     "mensagem": f"EPG único acima de 100 MB: "
+                                 f"resumos {_pais} cortados a "
+                                 f"40 caracteres por palavra"})
+                print(f"::warning::EPG único acima de 100 MB; "
+                      f"resumos {_pais} cortados a 40 "
+                      f"caracteres por palavra",
                       flush=True)
         if os.path.getsize(final_candidato) > 99_000_000:
             falhas_globais.append(
@@ -1173,6 +1471,42 @@ def main():
                 log(f"nomes limpos em {_nome_cand}: "
                     f"{_res_n['nomes_alterados']}")
 
+    # Nomes de exibição do EPG único com operadora e país entre
+    # parênteses, por exemplo «History (Claro BR)»: país em
+    # maiúsculas, operadora com primeira letra maiúscula e siglas
+    # oficiais mantidas. Só o EPG único; ficheiros de operadora e
+    # Pluto separados mantêm o nome do canal. Etiquetas e
+    # logótipos intactos.
+
+    try:
+
+        from nomes_operadora import renomear_ficheiro as _renomear_op
+
+    except Exception as _e_renomear:  # noqa: BLE001
+
+        _renomear_op = None
+
+        falhas_globais.append(
+            {"etapa": "nomes-operadora", "rc": 1,
+             "mensagem": f"módulo de nomes com operadora indisponível: "
+                         f"{type(_e_renomear).__name__}: {_e_renomear}"[:300]})
+
+    if _renomear_op is not None and os.path.exists(final_candidato):
+
+        try:
+
+            _res_op = _renomear_op(final_candidato)
+
+            log(f"nomes com operadora no EPG único: "
+                f"{_res_op['nomes_alterados']} alterados, "
+                f"excepções {_res_op['excepcoes']}")
+
+        except Exception as _e_op:  # noqa: BLE001
+
+            falhas_globais.append(
+                {"etapa": "nomes-operadora", "rc": 1,
+                 "mensagem": f"epg.xml.gz: "
+                             f"{type(_e_op).__name__}: {_e_op}"[:300]})
 
     # Par Pluto atómico: branco e cores publicam apenas em
     # conjunto, perante verificações aprovadas nos dois
