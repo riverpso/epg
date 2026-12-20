@@ -94,6 +94,53 @@ def hoje_lisboa():
     return local.date()
 
 
+def parse_data_xmltv(s):
+    """Instante UTC de uma data XMLTV (AAAAMMDDHHMMSS +0000)."""
+    s = (s or "").strip()
+    for formato in ("%Y%m%d%H%M%S %z", "%Y%m%d%H%M%S"):
+        try:
+            dt = datetime.strptime(s, formato)
+        except ValueError:
+            continue
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    return None
+
+
+def programas_existentes_de(caminho, ids):
+    """Programas (ini, fim, título, resumo) dos ids num EPG gz.
+
+    Serve de recurso de grelha real para as Antena 1, 2 e 3
+    quando a fonte oficial não responde: no EPG único os
+    programas vêm das operadoras no próprio ficheiro; no
+    ficheiro M3UPT vêm do EPG único publicado.
+    """
+    achados = {}
+    if not caminho or not os.path.exists(caminho):
+        return achados
+    with gzip.open(caminho, "rb") as f:
+        for _ev, el in ET.iterparse(f, events=("end",)):
+            if el.tag == "programme":
+                cid = el.get("channel")
+                if cid in ids:
+                    ini = parse_data_xmltv(el.get("start"))
+                    fim = parse_data_xmltv(el.get("stop"))
+                    tit = el.find("title")
+                    titulo = (tit.text or "").strip() \
+                        if tit is not None else ""
+                    desc_el = el.find("desc")
+                    desc = (desc_el.text or "").strip() \
+                        if desc_el is not None else ""
+                    if ini and fim and fim > ini and titulo:
+                        achados.setdefault(cid, []).append(
+                            (ini, fim, titulo, desc))
+                el.clear()
+    for cid in achados:
+        achados[cid].sort(key=lambda p: (p[0], p[1]))
+    return achados
+
+
 def get(url, data=None, timeout=30, headers=None):
     h = {"User-Agent": UA, "Accept-Encoding": "identity"}
     if headers:
@@ -841,6 +888,10 @@ def main():
     ap.add_argument("--estado", required=True)
     ap.add_argument("--manifest", required=True)
     ap.add_argument("--logos-dir", required=True)
+    ap.add_argument("--existentes-epg", default=None,
+                    help="EPG publicado com programas das "
+                         "Antena 1, 2 e 3 para recurso de "
+                         "grelha real (ficheiro M3UPT)")
     args = ap.parse_args()
 
     hoje = hoje_lisboa()
@@ -849,8 +900,8 @@ def main():
     if len(radios) < 50:
         raise RuntimeError(f"lista M3UPT com {len(radios)} rádios")
 
-    # programas existentes das Antena 1, 2 e 3 no candidato
-    existentes = {}
+    # programas existentes das Antena 1, 2 e 3 no candidato e,
+    # no ficheiro M3UPT, no EPG único publicado
     canais_existentes = set()
     with gzip.open(args.epg, "rb") as f:
         for _ev, el in ET.iterparse(f, events=("end",)):
@@ -858,11 +909,14 @@ def main():
                 canais_existentes.add(el.get("id"))
                 el.clear()
             elif el.tag == "programme":
-                cid = el.get("channel")
-                if cid in IDS_EXISTENTES.values():
-                    existentes.setdefault(cid, []).append(
-                        ET.tostring(el, encoding="utf-8"))
                 el.clear()
+    existentes = programas_existentes_de(
+        args.epg, set(IDS_EXISTENTES.values()))
+    for cid, progs in programas_existentes_de(
+            args.existentes_epg,
+            set(IDS_EXISTENTES.values())).items():
+        if len(progs) > len(existentes.get(cid, [])):
+            existentes[cid] = progs
 
     estado = []
     canais_novos = {}       # cid -> (nome, logo|None)
@@ -892,12 +946,14 @@ def main():
                 achado = None
             if achado:
                 break
+        de_existentes = False
         if achado:
             programas = achado["programas"]
             fonte = achado["fonte"]
             tipo = "real"
         elif cid in existentes and len(existentes[cid]) >= 20:
-            programas = None  # ficam os programas existentes
+            programas = existentes[cid]
+            de_existentes = True
             fonte = "EPG único (operadoras)"
             tipo = "real"
         else:
@@ -910,12 +966,11 @@ def main():
         return {
             "nome": nome, "id": cid, "estado": tipo,
             "fonte": fonte,
-            "programas": len(programas) if programas else
-            len(existentes.get(cid, [])),
-            "titulos_distintos": len({p[2] for p in programas})
-            if programas else None,
+            "programas": len(programas),
+            "titulos_distintos": len({p[2] for p in programas}),
             "logo": logo, "tentativas": tentativas[:12],
             "_programas": programas,
+            "_de_existentes": de_existentes,
         }
 
     from concurrent.futures import ThreadPoolExecutor
@@ -923,6 +978,7 @@ def main():
         resultados = list(ex.map(processar, radios))
     for res in resultados:
         programas = res.pop("_programas")
+        de_existentes = res.pop("_de_existentes", False)
         nome, cid, tipo, logo = (res["nome"], res["id"],
                                  res["estado"], res["logo"])
         if tipo == "real" and logo:
@@ -940,9 +996,13 @@ def main():
             estado.append(res)
             continue
         if cid in canais_existentes:
-            substituicoes[cid] = {"nome": nome, "logo": logo,
-                                  "programas": programas,
-                                  "tipo": tipo}
+            # programas vindos do próprio ficheiro ficam como
+            # estão, com todos os elementos; os novos só
+            # substituem perante grelha recolhida na fonte
+            substituicoes[cid] = {
+                "nome": nome, "logo": logo,
+                "programas": None if de_existentes else programas,
+                "tipo": tipo}
         else:
             if cid in canais_novos:
                 cid = cid.replace(".pt", ".Radio.pt")
