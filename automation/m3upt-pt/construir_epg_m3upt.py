@@ -143,6 +143,31 @@ def gerar_grelhas_proprias(registos, inicio, fim):
                     c.text = slot["categoria"]
                 lista.append(pr)
             dia += timedelta(days=1)
+        blocos = reg.get("blocos_horarios")
+        if blocos:
+            hora_ini = inicio.replace(minute=0, second=0, microsecond=0)
+            ocupados = [(datetime.strptime(p.get("start"), "%Y%m%d%H%M%S +0000").replace(tzinfo=timezone.utc),
+                         datetime.strptime(p.get("stop"), "%Y%m%d%H%M%S +0000").replace(tzinfo=timezone.utc))
+                        for p in lista]
+            t = hora_ini
+            while t < fim:
+                t_fim = t + timedelta(hours=1)
+                if not any(t < o_fim and o_ini < t_fim for o_ini, o_fim in ocupados):
+                    pr = ET.Element("programme", {
+                        "start": t.strftime("%Y%m%d%H%M%S +0000"),
+                        "stop": t_fim.strftime("%Y%m%d%H%M%S +0000"),
+                        "channel": reg["tvg_id"]})
+                    tt = ET.SubElement(pr, "title")
+                    tt.text = blocos["titulo"]
+                    if blocos.get("desc"):
+                        dd = ET.SubElement(pr, "desc")
+                        dd.text = blocos["desc"]
+                    if blocos.get("categoria"):
+                        cc = ET.SubElement(pr, "category")
+                        cc.text = blocos["categoria"]
+                    lista.append(pr)
+                t = t_fim
+            lista.sort(key=lambda p: p.get("start"))
         saida[reg["tvg_id"]] = lista
     return saida
 

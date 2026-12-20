@@ -526,7 +526,12 @@
           "desc": "Programa semanal sobre Portugal, apresentado por José Carlos Pereira: destinos conhecidos e desconhecidos, música e eventos no Brasil e em Portugal.",
           "categoria": "Viagem"
         }
-      ]
+      ],
+      "blocos_horarios": {
+        "titulo": "🎵🎶 A melhor música de Portugal 🎶🎵",
+        "categoria": "Música",
+        "nota": "Blocos de uma hora por excepção expressa do utilizador registada a 20 de Dezembro de 2026; o programa semanal de domingo mantém o título real e substitui o bloco dessa hora."
+      }
     }
   ]
 }
