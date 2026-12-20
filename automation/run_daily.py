@@ -806,17 +806,19 @@ def main():
                   env=env) and os.path.exists(tvificcao_candidato):
             shutil.copyfile(tvificcao_candidato, final_candidato)
 
-    # RTP Mundo com a grelha oficial da RTP: o canal mantém o
-    # identificador e o nome de exibição actuais,
-    # RTP.Internacional.pt e «RTP Mundo», e o logótipo branco
-    # guardado em logos/vodafone/RTP.Internacional.pt.png.
-    # Mudam só os programas, vindos do JSON oficial da RTP
-    # (canal 5, região de Lisboa) convertidos para XMLTV. Nos
-    # programas ficam só os elementos com uso no TiviMate:
-    # title, sub-title, desc, category, episode-num, date e
-    # rating, sem imagem de programa. Perante falha da fonte
-    # oficial, o canal fica como está e a falha regista-se nas
-    # estatísticas da etapa.
+    # RTP Mundo com a fonte M3UPT (decisão de 2026-12-20): o
+    # canal mantém o identificador e o nome de exibição
+    # actuais, RTP.Internacional.pt e «RTP Mundo», e o
+    # logótipo branco guardado em
+    # logos/vodafone/RTP.Internacional.pt.png. Mudam só os
+    # programas, vindos do canal RTPMundo.pt do guia M3UPT,
+    # com a grelha oficial RTP recolhida para 20 e 21 de
+    # Dezembro de 2026 a prevalecer nas janelas desses dias.
+    # Nos programas ficam só os elementos com uso no
+    # TiviMate: title, sub-title, desc, category,
+    # episode-num, date e rating, sem imagem de programa.
+    # Perante falha da fonte M3UPT, o canal fica como está e
+    # a falha regista-se nas estatísticas da etapa.
     if final_logos_ok and os.path.exists(final_candidato):
         rtpmundo_candidato = os.path.join(
             BUILD, "epg-rtp-mundo-candidato.xml.gz")
