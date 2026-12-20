@@ -19,6 +19,10 @@ date e rating. O icon do canal fica; icon de programa sai.
 Perante falha de uma fonte dadora, o canal fica como está
 e a falha regista-se nas estatísticas, sem falhar a etapa.
 
+Leitura e escrita em fluxo (iterparse), sem árvore completa
+em memória: o candidato tem cerca de dois milhões de
+programas e a árvore inteira rebenta a memória do runner.
+
 Uso: uk_es_it.py --epg <epg.xml.gz> --out <saida.xml.gz>
 --stats <stats.json>.
 """
@@ -32,6 +36,7 @@ import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from xml.sax.saxutils import quoteattr
 
 ELEMENTOS_TIVIMATE = {"title", "sub-title", "desc", "category",
                       "episode-num", "date", "rating"}
@@ -98,16 +103,17 @@ FREEVIEW = {
 FREEVIEW_GUIA = ("https://www.freeview.co.uk/api/tv-guide"
                  "?nid=64257&start={}")
 FREEVIEW_PROGRAMA = "https://www.freeview.co.uk/api/program?pid={}"
+ALVOS = set(MAPA) | set(FREEVIEW) | set(POPUP_ALVOS)
 
 
-def descarregar(url, headers=None, tentativas=3):
+def descarregar(url, headers=None, tentativas=3, timeout=180):
     ultimo = None
     for t in range(tentativas):
         try:
             h = {"User-Agent": "Mozilla/5.0"}
             h.update(headers or {})
             req = urllib.request.Request(url, headers=h)
-            with urllib.request.urlopen(req, timeout=180) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
         except Exception as exc:
             ultimo = exc
@@ -160,39 +166,138 @@ def filtrar(pr):
     return pr
 
 
-def cobertura(progs):
+def desc_real(pr):
+    return texto(pr, "desc").lower() not in ("", "no info available")
+
+
+def nome_base(nome):
+    """Nome sem o sufixo de operadora e país entre parênteses."""
+    return norm(re.sub(r"\(.*?\)", " ", nome or ""))
+
+
+def generico_elem(pr, base):
+    t = norm(texto(pr, "title"))
+    return (not t or t == base) and not texto(pr, "sub-title")
+
+
+def cobertura_elems(progs, nome_canal=""):
+    """Cobertura de resumos reais fora dos blocos genéricos.
+
+    Um bloco só com o nome do canal e um resumo de chapa
+    («Fishing Tv») não conta como resumo real.
+    """
     if not progs:
         return 0.0
-    com = sum(1 for p in progs
-              if texto(p, "desc").lower()
-              not in ("", "no info available"))
-    return com / len(progs)
+    base = nome_base(nome_canal)
+    return sum(1 for p in progs
+               if desc_real(p) and not generico_elem(p, base)) \
+        / len(progs)
 
 
-def genericos(progs, nome_canal):
-    alvo = norm(nome_canal)
-    n = 0
-    for p in progs:
-        t = norm(texto(p, "title"))
-        st = texto(p, "sub-title")
-        if (not t or t == alvo) and not st:
-            n += 1
-    return n
+def genericos_elems(progs, nome_canal):
+    base = nome_base(nome_canal)
+    return sum(1 for p in progs if generico_elem(p, base))
+
+
+def resumos_elems(progs, nome_canal=""):
+    base = nome_base(nome_canal)
+    return sum(1 for p in progs
+               if desc_real(p) and not generico_elem(p, base))
+
+
+def ler_candidato(caminho):
+    """Passagem 1: nomes, datas e registos leves dos alvos.
+
+    Devolve (nomes, datas, actuais) com actuais[cid] a lista
+    de registos (inicio, fim, titulo_norm, tem_desc,
+    generico) dos programas actuais de cada canal alvo.
+    """
+    nomes = {}
+    datas = set()
+    actuais = {cid: [] for cid in ALVOS}
+    with gzip.open(caminho, "rb") as f:
+        contexto = ET.iterparse(f, events=("start", "end"))
+        _, raiz = next(contexto)
+        for evento, el in contexto:
+            if evento != "end":
+                continue
+            if el.tag == "channel":
+                nomes[el.get("id")] = texto(el, "display-name")
+                el.clear()
+                raiz.clear()
+            elif el.tag == "programme":
+                ini = parse_dt(el.get("start"))
+                if ini:
+                    datas.add(ini.strftime("%Y%m%d"))
+                cid = el.get("channel")
+                if cid in actuais:
+                    fim = parse_dt(el.get("stop")) or ini
+                    titulo = norm(texto(el, "title"))
+                    generico = (not titulo or
+                                titulo == nome_base(
+                                    nomes.get(cid, ""))) \
+                        and not texto(el, "sub-title")
+                    actuais[cid].append(
+                        (ini, fim, titulo,
+                         desc_real(el) and not generico, generico))
+                el.clear()
+                raiz.clear()
+    return nomes, sorted(datas)[:10], actuais
+
+
+def cobertura_reg(regs):
+    if not regs:
+        return 0.0
+    return sum(1 for r in regs if r[3]) / len(regs)
+
+
+def genericos_reg(regs):
+    return sum(1 for r in regs if r[4])
+
+
+IDS_POR_FICHEIRO = {}
+for _alvo, _dadores in MAPA.items():
+    for _chave, _did in _dadores:
+        IDS_POR_FICHEIRO.setdefault(_chave, set()).add(_did)
 
 
 def programas_ficheiro(cache, chave, cid, stats):
+    """Programas do dador (ficheiro, id) por iterparse.
+
+    Guarda só os programas dos ids dadores pedidos nesse
+    ficheiro; o resto passa em fluxo sem ficar em memória.
+    """
     if chave not in cache:
+        por_id = {}
+        pedidos = IDS_POR_FICHEIRO.get(chave, set())
         try:
             dados = descarregar(FICHEIROS[chave])
-            cache[chave] = ET.fromstring(gzip.decompress(dados))
+            import io
+            fonte = gzip.GzipFile(fileobj=io.BytesIO(dados)) \
+                if dados[:2] == b"\x1f\x8b" else io.BytesIO(dados)
+            contexto = ET.iterparse(fonte, events=("start", "end"))
+            _, raiz = next(contexto)
+            for evento, el in contexto:
+                if evento != "end":
+                    continue
+                if el.tag == "programme":
+                    dono = el.get("channel")
+                    if dono in pedidos:
+                        por_id.setdefault(dono, []).append(
+                            copy.deepcopy(el))
+                    el.clear()
+                    raiz.clear()
+                elif el.tag == "channel":
+                    el.clear()
+                    raiz.clear()
+            cache[chave] = por_id
         except Exception as exc:
             cache[chave] = None
             stats.setdefault("falhas_fontes", {})[chave] = str(exc)
-    raiz = cache[chave]
-    if raiz is None:
+    por_id = cache[chave]
+    if por_id is None:
         return []
-    return [p for p in raiz.iter("programme")
-            if p.get("channel") == cid]
+    return por_id.get(cid, [])
 
 
 def hawk_eventos(sid, datas, stats):
@@ -235,19 +340,18 @@ def hawk_programas(eventos, cid):
     return progs
 
 
-def coincidencia(actuais, eventos):
+def coincidencia(regs, eventos):
     """Coincidências de horário (5 min) e título normalizado."""
     indice = {}
     for ev in eventos:
         if ev.get("st"):
             indice.setdefault(ev["st"] // 300, []).append(ev)
     n = 0
-    for p in actuais:
-        ini = parse_dt(p.get("start"))
+    for ini, _fim, titulo, _desc, _gen in regs:
         if not ini:
             continue
         for ev in indice.get(int(ini.timestamp()) // 300, []):
-            if norm(ev.get("t")) == norm(texto(p, "title")):
+            if norm(ev.get("t")) == titulo:
                 n += 1
                 break
     return n
@@ -257,6 +361,7 @@ def freeview_programas(service_id, datas, stats):
     """Programas Freeview com sinopse; [] perante falha."""
     progs = []
     vistos = set()
+    falhas_sinopse = 0
     for data in datas:
         try:
             bruto = descarregar(FREEVIEW_GUIA.format(
@@ -294,11 +399,11 @@ def freeview_programas(service_id, datas, stats):
                 except Exception:
                     continue
                 sinopse = ev.get("synopsis") or ""
-                if pid and not sinopse:
+                if pid and not sinopse and falhas_sinopse < 5:
                     try:
                         pb = descarregar(
                             FREEVIEW_PROGRAMA.format(pid),
-                            tentativas=2)
+                            tentativas=1, timeout=20)
                         pd = json.loads(pb.decode(
                             "utf-8", "replace"))
                         sinopse = (pd.get("synopsis")
@@ -306,8 +411,10 @@ def freeview_programas(service_id, datas, stats):
                         if isinstance(pd.get("programme"), dict):
                             sinopse = sinopse or pd["programme"] \
                                 .get("synopsis", "")
+                        if not sinopse:
+                            falhas_sinopse += 1
                     except Exception:
-                        pass
+                        falhas_sinopse += 1
                 pr = ET.Element("programme", {
                     "start": fmt_dt(ini_dt), "stop": fmt_dt(fim_dt),
                     "channel": ""})
@@ -320,79 +427,115 @@ def freeview_programas(service_id, datas, stats):
     return progs
 
 
-def substituir(actuais, cid, novos, nome_canal, stats, fonte):
-    # Devolve a lista final de programas do canal quando há
-    # substituição ou fusão; devolve None quando os programas
-    # actuais ficam como estão.
+def decidir(cid, novos, regs, nome_canal, stats, fonte):
+    """Decide a substituição; devolve plano ou None.
+
+    Plano: {"programas": [elementos filtrados],
+    "intervalos": [(ini, fim)] ou None perante substituição
+    completa}. Perante janela do dador mais curta do que
+    metade da actual, funde: saem os actuais sobrepostos
+    aos do dador e os restantes actuais ficam.
+    """
     reg = {
         "fonte": fonte,
-        "antes_programas": len(actuais),
-        "antes_resumos": sum(
-            1 for p in actuais
-            if texto(p, "desc").lower()
-            not in ("", "no info available")),
-        "antes_genericos": genericos(actuais, nome_canal),
+        "antes_programas": len(regs),
+        "antes_resumos": sum(1 for r in regs if r[3]),
+        "antes_genericos": genericos_reg(regs),
     }
     if not novos:
         reg["resultado"] = "sem dador"
         stats["canais"][cid] = reg
-        return False
-    if cobertura(novos) <= cobertura(actuais) and \
-            genericos(novos, nome_canal) >= \
-            genericos(actuais, nome_canal):
+        return None
+    cob_n = cobertura_elems(novos, nome_canal)
+    cob_a = cobertura_reg(regs)
+    gen_n = genericos_elems(novos, nome_canal)
+    gen_a = genericos_reg(regs)
+    res_n = resumos_elems(novos, nome_canal)
+    res_a = sum(1 for r in regs if r[3])
+    melhora = cob_n > cob_a or \
+        (gen_n < gen_a and cob_n >= cob_a) or \
+        (res_n > res_a and cob_n >= cob_a and
+         len(novos) > len(regs))
+    if not melhora:
         reg["resultado"] = "dador nao melhora"
         stats["canais"][cid] = reg
-        return False
-    # perante janela do dador mais curta do que a actual,
-    # funde: saem os actuais sobrepostos aos do dador e os
-    # restantes actuais ficam.
-    def span(progs):
-        inicios = [parse_dt(p.get("start")) for p in progs]
-        inicios = [i for i in inicios if i]
-        return (min(inicios), max(inicios)) if inicios else (None, None)
-    ini_n, fim_n = span(novos)
-    ini_a, fim_a = span(actuais)
-    # fusão só perante janela do dador muito mais curta
-    # (menos de metade da duração actual); nos restantes
-    # casos, substituição completa.
-    fusao = False
-    if ini_n and ini_a and fim_n and fim_a:
-        dur_n = (fim_n - ini_n).total_seconds()
-        dur_a = (fim_a - ini_a).total_seconds()
-        fusao = dur_a > 0 and dur_n < 0.5 * dur_a
-    if fusao:
-        intervalos = []
-        for p in novos:
-            i = parse_dt(p.get("start"))
-            f = parse_dt(p.get("stop")) or i
-            if i:
-                intervalos.append((i, f))
-        finais = []
-        for p in actuais:
-            i = parse_dt(p.get("start"))
-            f = parse_dt(p.get("stop")) or i
-            if i and any(i < f2 and i2 < f
-                         for i2, f2 in intervalos):
-                continue
-            finais.append(p)
-        reg["fusao"] = True
-    else:
-        finais = []
+        return None
+    filtrados = []
+    intervalos = []
+    inicios_n = []
     for p in novos:
         q = filtrar(copy.deepcopy(p))
         q.set("channel", cid)
-        finais.append(q)
+        filtrados.append(q)
+        i = parse_dt(q.get("start"))
+        if i:
+            inicios_n.append(i)
+            intervalos.append((i, parse_dt(q.get("stop")) or i))
+    inicios_a = [r[0] for r in regs if r[0]]
+    fusao = False
+    if inicios_n and inicios_a:
+        dur_n = (max(inicios_n) - min(inicios_n)).total_seconds()
+        dur_a = (max(inicios_a) - min(inicios_a)).total_seconds()
+        fusao = dur_a > 0 and dur_n < 0.5 * dur_a
+    mantidos = []
+    if fusao:
+        reg["fusao"] = True
+        mantidos = [r for r in regs
+                    if not (r[0] and any(r[0] < f2 and i2 < r[1]
+                                         for i2, f2 in intervalos))]
     reg.update({
         "resultado": "substituido",
-        "depois_programas": len(finais),
-        "depois_resumos": sum(
-            1 for p in finais
-            if texto(p, "desc").lower()
-            not in ("", "no info available")),
-        "depois_genericos": genericos(finais, nome_canal),
+        "depois_programas": len(filtrados) + len(mantidos),
+        "depois_resumos": resumos_elems(filtrados, nome_canal) +
+        sum(1 for r in mantidos if r[3]),
+        "depois_genericos": genericos_elems(filtrados, nome_canal) +
+        sum(1 for r in mantidos if r[4]),
     })
     stats["canais"][cid] = reg
-    return finais
+    return {"programas": filtrados,
+            "intervalos": intervalos if fusao else None}
+
+
+def escrever(caminho_in, caminho_out, planos):
+    """Passagem 2: copia em fluxo com as substituições."""
+    with gzip.open(caminho_in, "rb") as fin, \
+            gzip.open(caminho_out, "wb") as fout:
+        contexto = ET.iterparse(fin, events=("start", "end"))
+        _, raiz = next(contexto)
+        fout.write(b"<?xml version='1.0' encoding='utf-8'?>\n")
+        atributos = "".join(
+            f" {k}={quoteattr(v)}" for k, v in raiz.attrib.items())
+        fout.write(f"<{raiz.tag}{atributos}>\n".encode("utf-8"))
+        for evento, el in contexto:
+            if evento != "end":
+                continue
+            if el.tag == "channel":
+                fout.write(ET.tostring(el, encoding="utf-8"))
+                fout.write(b"\n")
+                el.clear()
+                raiz.clear()
+            elif el.tag == "programme":
+                cid = el.get("channel")
+                plano = planos.get(cid)
+                if plano is None:
+                    fout.write(ET.tostring(el, encoding="utf-8"))
+                    fout.write(b"\n")
+                elif plano["intervalos"] is not None:
+                    ini = parse_dt(el.get("start"))
+                    fim = parse_dt(el.get("stop")) or ini
+                    sobreposto = ini and any(
+                        ini < f2 and i2 < fim
+                        for i2, f2 in plano["intervalos"])
+                    if not sobreposto:
+                        fout.write(ET.tostring(el, encoding="utf-8"))
+                        fout.write(b"\n")
+                el.clear()
+                raiz.clear()
+        for plano in planos.values():
+            for pr in plano["programas"]:
+                fout.write(ET.tostring(pr, encoding="utf-8"))
+                fout.write(b"\n")
+        fout.write(f"</{raiz.tag}>\n".encode("utf-8"))
 
 
 def main():
@@ -401,45 +544,11 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--stats", required=True)
     args = ap.parse_args()
-    # Leitura em fluxo: a árvore completa do EPG final não
-    # cabe em memória no executor; guardam-se apenas os
-    # programas dos canais alvo e escreve-se em fluxo.
-    alvos = set(MAPA) | set(FREEVIEW) | set(POPUP_ALVOS)
-    nomes = {}
-    actuais_por_canal = {cid: [] for cid in alvos}
-    datas = set()
-    raiz_atributos = {}
-    with gzip.open(args.epg, "rb") as f:
-        contexto = ET.iterparse(f, events=("start", "end"))
-        for evento, el in contexto:
-            if evento == "start":
-                if el.tag == "tv":
-                    raiz_atributos = dict(el.attrib)
-                continue
-            if el.tag == "channel":
-                nomes[el.get("id")] = texto(el, "display-name")
-            elif el.tag == "programme":
-                ini = parse_dt(el.get("start"))
-                if ini:
-                    datas.add(ini.strftime("%Y%m%d"))
-                cid_el = el.get("channel")
-                if cid_el in actuais_por_canal:
-                    actuais_por_canal[cid_el].append(
-                        copy.deepcopy(el))
-            if el.tag in ("channel", "programme"):
-                el.clear()
+    nomes, datas, actuais = ler_candidato(args.epg)
     stats = {"canais": {}, "falhas_fontes": {}}
     cache = {}
-    datas = sorted(datas)[:10]
     datas_iso = [f"{d[:4]}-{d[4:6]}-{d[6:]}" for d in datas]
-    substituicoes = {}
-
-    def registar(cid, novos, fonte):
-        finais = substituir(
-            actuais_por_canal.get(cid, []), cid, novos,
-            nomes.get(cid, cid), stats, fonte)
-        if finais is not None and finais is not False:
-            substituicoes[cid] = finais
+    planos = {}
 
     # canais com dador de ficheiro; Freeview entra como
     # dador preferido perante programas com resumos.
@@ -447,13 +556,14 @@ def main():
         if cid not in nomes:
             stats["canais"][cid] = {"resultado": "canal ausente"}
             continue
-        actuais = actuais_por_canal.get(cid, [])
+        regs = actuais.get(cid, [])
         melhor = None
         fonte_melhor = ""
         if cid in FREEVIEW:
             fv = freeview_programas(FREEVIEW[cid], datas_iso,
                                     stats)
-            if fv and cobertura(fv) > cobertura(actuais):
+            if fv and cobertura_elems(fv, nomes.get(cid, cid)) > \
+                    cobertura_reg(regs):
                 melhor, fonte_melhor = fv, \
                     f"freeview {FREEVIEW[cid]}"
         if melhor is None:
@@ -461,18 +571,27 @@ def main():
                 cand = programas_ficheiro(cache, chave, donor_id,
                                           stats)
                 if cand and (melhor is None or
-                             cobertura(cand) >
-                             cobertura(melhor)):
+                             cobertura_elems(
+                                 cand, nomes.get(cid, cid)) >
+                             cobertura_elems(
+                                 melhor, nomes.get(cid, cid))):
                     melhor, fonte_melhor = cand, \
                         f"{chave} {donor_id}"
-        registar(cid, melhor or [], fonte_melhor)
+        plano = decidir(cid, melhor or [], regs,
+                        nomes.get(cid, cid), stats, fonte_melhor)
+        if plano:
+            planos[cid] = plano
 
     # canais só Freeview
     for cid, sid in FREEVIEW.items():
         if cid in MAPA or cid not in nomes:
             continue
         fv = freeview_programas(sid, datas_iso, stats)
-        registar(cid, fv, f"freeview {sid}")
+        plano = decidir(cid, fv, actuais.get(cid, []),
+                        nomes.get(cid, cid), stats,
+                        f"freeview {sid}")
+        if plano:
+            planos[cid] = plano
 
     # Sky Cinema pop-up por Sky Hawk
     eventos_sid = {sid: hawk_eventos(sid, datas, stats)
@@ -482,9 +601,9 @@ def main():
         if cid not in nomes:
             stats["canais"][cid] = {"resultado": "canal ausente"}
             continue
-        actuais = actuais_por_canal.get(cid, [])
+        regs = actuais.get(cid, [])
         pontuacoes = sorted(
-            ((coincidencia(actuais, eventos_sid[sid]), sid)
+            ((coincidencia(regs, eventos_sid[sid]), sid)
              for sid in POPUP_SIDS if sid not in usados),
             reverse=True)
         if not pontuacoes:
@@ -492,47 +611,18 @@ def main():
         sid = pontuacoes[0][1]
         usados.add(sid)
         novos = hawk_programas(eventos_sid[sid], cid)
-        registar(cid, novos,
-                 f"sky-hawk {sid} coincidencia "
-                 f"{pontuacoes[0][0]}")
+        plano = decidir(cid, novos, regs, nomes.get(cid, cid),
+                        stats,
+                        f"sky-hawk {sid} coincidencia "
+                        f"{pontuacoes[0][0]}")
+        if plano:
+            planos[cid] = plano
 
-    # escrita em fluxo: canais e programas não substituídos
-    # como estão; programas substituídos no fim, pela ordem
-    # calculada.
-    with gzip.open(args.epg, "rb") as fin, \
-            gzip.open(args.out, "wb") as fout:
-        fout.write(b'<?xml version="1.0" encoding="UTF-8"?>\n')
-        atributos = "".join(
-            f' {k}="{_escapar_atributo(v)}"'
-            for k, v in raiz_atributos.items())
-        fout.write(f"<tv{atributos}>\n".encode("utf-8"))
-        contexto = ET.iterparse(fin, events=("end",))
-        for _evento, el in contexto:
-            if el.tag == "programme" and \
-                    el.get("channel") in substituicoes:
-                el.clear()
-                continue
-            if el.tag in ("channel", "programme"):
-                fout.write(ET.tostring(el, encoding="utf-8"))
-                fout.write(b"\n")
-                el.clear()
-        for cid in sorted(substituicoes):
-            for p in substituicoes[cid]:
-                fout.write(ET.tostring(p, encoding="utf-8"))
-                fout.write(b"\n")
-        fout.write(b"</tv>\n")
+    escrever(args.epg, args.out, planos)
     with open(args.stats, "w", encoding="utf-8") as f:
         json.dump(stats, f, ensure_ascii=False, indent=1)
-    sub = sum(1 for v in stats["canais"].values()
-              if v.get("resultado") == "substituido")
-    print(f"uk-es-it: {sub} canais substituidos")
+    print(f"uk-es-it: {len(planos)} canais substituidos")
     return 0
-
-
-def _escapar_atributo(valor):
-    return (str(valor).replace("&", "&amp;")
-            .replace("<", "&lt;").replace(">", "&gt;")
-            .replace('"', "&quot;"))
 
 
 if __name__ == "__main__":
