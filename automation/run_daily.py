@@ -762,105 +762,6 @@ def main():
                   env=env) and os.path.exists(fifa_candidato):
             shutil.copyfile(fifa_candidato, final_candidato)
 
-    # Alternativas UK, ES e IT no EPG único: canais pobres
-    # substituídos por fontes provadas com títulos e resumos
-    # reais (ficheiros de operadora, Sky Hawk, Freeview,
-    # epgshare01 IT1 e Samsung TV Plus). Nos programas
-    # substituídos ficam só os elementos com uso no
-    # TiviMate; o icon do canal fica. Perante falha de uma
-    # fonte dadora, o canal fica como está e a falha
-    # regista-se nas estatísticas da etapa.
-    if final_logos_ok and os.path.exists(final_candidato):
-        ukesit_candidato = os.path.join(
-            BUILD, "epg-uk-es-it-candidato.xml.gz")
-        if correr("uk-es-it",
-                  [sys.executable, os.path.join(
-                      AUT, "final", "uk_es_it.py"),
-                   "--epg", final_candidato,
-                   "--out", ukesit_candidato,
-                   "--stats", os.path.join(
-                       LOGS, "uk-es-it.json")],
-                  env=env) and os.path.exists(ukesit_candidato):
-            shutil.copyfile(ukesit_candidato, final_candidato)
-
-    # TVI Ficção no EPG único: canal TVIFiccao.pt com a grelha
-    # das páginas de guia do sítio da TVI convertidas para
-    # XMLTV, com televisao.tv como fonte de recurso perante
-    # falha da fonte oficial. Nos programas ficam só os
-    # elementos com uso no TiviMate: title, sub-title, desc,
-    # category, episode-num, date e rating; o icon do canal
-    # fica, com o logótipo branco guardado em
-    # logos/vodafone/TVIFiccao.pt.png. Perante falha das duas
-    # fontes, o canal fica como está e a falha regista-se nas
-    # estatísticas da etapa.
-    if final_logos_ok and os.path.exists(final_candidato):
-        tvificcao_candidato = os.path.join(
-            BUILD, "epg-tvi-ficcao-candidato.xml.gz")
-        if correr("tvi-ficcao",
-                  [sys.executable, os.path.join(
-                      AUT, "final", "tvi_ficcao.py"),
-                   "--epg", final_candidato,
-                   "--out", tvificcao_candidato,
-                   "--stats", os.path.join(
-                       LOGS, "tvi-ficcao.json")],
-                  env=env) and os.path.exists(tvificcao_candidato):
-            shutil.copyfile(tvificcao_candidato, final_candidato)
-
-    # RTP Mundo com a grelha oficial da RTP: o canal mantém o
-    # identificador e o nome de exibição actuais,
-    # RTP.Internacional.pt e «RTP Mundo», e o logótipo branco
-    # guardado em logos/vodafone/RTP.Internacional.pt.png.
-    # Mudam só os programas, vindos do JSON oficial da RTP
-    # (canal 5, região de Lisboa) convertidos para XMLTV. Nos
-    # programas ficam só os elementos com uso no TiviMate:
-    # title, sub-title, desc, category, episode-num, date e
-    # rating, sem imagem de programa. Perante falha da fonte
-    # oficial, o canal fica como está e a falha regista-se nas
-    # estatísticas da etapa.
-    if final_logos_ok and os.path.exists(final_candidato):
-        rtpmundo_candidato = os.path.join(
-            BUILD, "epg-rtp-mundo-candidato.xml.gz")
-        if correr("rtp-mundo",
-                  [sys.executable, os.path.join(
-                      AUT, "final", "rtp_mundo.py"),
-                   "--epg", final_candidato,
-                   "--out", rtpmundo_candidato,
-                   "--stats", os.path.join(
-                       LOGS, "rtp-mundo.json")],
-                  env=env) and os.path.exists(rtpmundo_candidato):
-            shutil.copyfile(rtpmundo_candidato, final_candidato)
-
-
-    # Rádios portuguesas do M3UPT no EPG único: grelhas reais
-    # das fontes oficiais (JSON da RTP, grelha dos sítios do
-    # grupo Renascença, páginas de programas Bauer e páginas
-    # de programação das estações) e blocos hora a hora
-    # «A ouvir a rádio» nas rádios sem grelha real, com
-    # cobertura de 7 dias. Rádios com grelha real levam o
-    # logótipo oficial colorido guardado em logos/original e
-    # registado no manifesto; rádios só com blocos genéricos
-    # ficam sem logótipo. Nomes de exibição exactos da lista
-    # M3UPT. O estado por rádio, com a fonte usada ou a
-    # ausência de grelha, fica em automation/radios-estado.json.
-    # Perante falha da etapa, o EPG único fica como está e a
-    # falha regista-se nas estatísticas.
-    if final_logos_ok and os.path.exists(final_candidato):
-        radios_candidato = os.path.join(
-            BUILD, "epg-radios-candidato.xml.gz")
-        if correr("radios-pt",
-                  [sys.executable, os.path.join(
-                      AUT, "final", "radios_pt.py"),
-                   "--epg", final_candidato,
-                   "--out", radios_candidato,
-                   "--stats", os.path.join(
-                       LOGS, "radios-pt.json"),
-                   "--estado", os.path.join(
-                       AUT, "radios-estado.json"),
-                   "--manifest", manifest_work,
-                   "--logos-dir", LOGOS],
-                  env=env) and os.path.exists(radios_candidato):
-            shutil.copyfile(radios_candidato, final_candidato)
-
     # sem sobreposições no EPG único: por canal, programas
     # ordenados por início e fim; mantém-se o primeiro e
     # descartam-se os que sobrepõem um programa mantido. Os
@@ -994,15 +895,15 @@ def main():
                     if "<programme" in _linha:
                         break
 
-        def _cortar_desc_palavra(m, limite=120):
+        def _cortar_desc_palavra(m, _limite=120):
             # Corte de recurso por fronteira de palavra: nunca
             # corta a meio de palavra; termina com reticências.
             _texto = m.group(2)
-            if len(_texto) <= limite:
+            if len(_texto) <= _limite:
                 return m.group(0)
-            _corte = _texto[:limite].rsplit(" ", 1)[0].rstrip()
+            _corte = _texto[:_limite].rsplit(" ", 1)[0].rstrip()
             if not _corte:
-                _corte = _texto[:limite]
+                _corte = _texto[:_limite]
             return m.group(1) + _corte + "…" + m.group(3)
 
         def _aligeirar(sufixos, cortar_desc=False, profundo=False,
@@ -1026,21 +927,20 @@ def main():
                 _corpo = _re.sub(r"<credits>.*?</credits>", "",
                                  _corpo, flags=_re.S)
                 if profundo:
-                    # passagem funda de recurso: sem sub-título
-                    # nem número de episódio e sem espaços de
-                    # formatação entre elementos, sem tocar no
-                    # texto dos elementos
+                    # passagem funda de recurso: sem ícones de
+                    # programa nem espaços de formatação entre
+                    # elementos, sem tocar no texto dos
+                    # elementos que o TiviMate mostra
+                    # (sub-título e número de episódio ficam)
                     _corpo = _re.sub(
-                        r"<sub-title[^>]*>[^<]*</sub-title>", "",
-                        _corpo)
+                        r"<icon[^>]*/>", "", _corpo)
                     _corpo = _re.sub(
-                        r"<episode-num[^>]*>[^<]*</episode-num>",
-                        "", _corpo)
+                        r"<icon[^>]*>[^<]*</icon>", "", _corpo)
                     _corpo = _re.sub(r">\s+<", "><", _corpo)
                 if cortar_desc:
                     _corpo = _desc.sub(
-                        lambda m: _cortar_desc_palavra(
-                            m, limite_desc), _corpo)
+                        lambda _m: _cortar_desc_palavra(
+                            _m, limite_desc), _corpo)
                 return m.group(1) + _corpo + m.group(3)
 
             _txt = _prog.sub(_rep, _txt)
@@ -1122,48 +1022,25 @@ def main():
                       f"resumos {_pais} cortados por palavra",
                       flush=True)
         if os.path.getsize(final_candidato) > 99_000_000:
-            # Compactação de formatação: espaços e quebras entre
-            # elementos fora do texto, em todo o ficheiro, sem
-            # tocar no conteúdo de nenhum elemento; portugueses
-            # mantêm todo o conteúdo.
-            _tmp_c = final_candidato + ".compacto"
-            with _gz.open(final_candidato, "rt",
-                          encoding="utf-8",
-                          errors="ignore") as _fi:
-                _txt_c = _fi.read()
-            _txt_c = _re.sub(r">\s+<", "><", _txt_c)
-            with _gz.open(_tmp_c, "wt", encoding="utf-8",
-                          compresslevel=9) as _fo:
-                _fo.write(_txt_c)
-            os.replace(_tmp_c, final_candidato)
-            falhas_globais.append(
-                {"etapa": "tamanho-epg-unico", "rc": 0,
-                 "mensagem": "EPG único acima de 100 MB: "
-                             "formatação entre elementos "
-                             "compactada"})
-            print("::warning::EPG único acima de 100 MB; "
-                  "formatação compactada", flush=True)
-        for _limite_desc in (90, 60):
-            if os.path.getsize(final_candidato) <= 99_000_000:
-                break
-            # Corte de recurso mais fundo, só perante excesso
-            # real depois de todas as passagens anteriores,
-            # pela mesma ordem, com paragem assim que couber.
+            # Último recurso antes de recusar: resumos a 90
+            # caracteres por fronteira de palavra com remoção
+            # de espaços de formatação, pela mesma ordem, com
+            # portugueses sempre completos e Pluto fora.
             for _pais, _suf in _ordem:
                 if os.path.getsize(final_candidato) <= \
                         99_000_000:
                     break
-                _aligeirar(_suf, cortar_desc=True,
-                           limite_desc=_limite_desc)
+                _aligeirar(_suf, cortar_desc=True, profundo=True,
+                           limite_desc=90)
                 falhas_globais.append(
                     {"etapa": "tamanho-epg-unico", "rc": 0,
                      "mensagem": f"EPG único acima de 100 MB: "
                                  f"resumos {_pais} cortados a "
-                                 f"{_limite_desc} caracteres "
-                                 f"por palavra"})
+                                 f"90 caracteres por palavra "
+                                 f"em último recurso"})
                 print(f"::warning::EPG único acima de 100 MB; "
-                      f"resumos {_pais} cortados a "
-                      f"{_limite_desc} caracteres por palavra",
+                      f"resumos {_pais} cortados a 90 "
+                      f"caracteres em último recurso",
                       flush=True)
         if os.path.getsize(final_candidato) > 99_000_000:
             falhas_globais.append(
@@ -1296,42 +1173,6 @@ def main():
                 log(f"nomes limpos em {_nome_cand}: "
                     f"{_res_n['nomes_alterados']}")
 
-    # Nomes de exibição do EPG único com operadora e país entre
-    # parênteses, por exemplo «History (Claro BR)»: país em
-    # maiúsculas, operadora com primeira letra maiúscula e siglas
-    # oficiais mantidas. Só o EPG único; ficheiros de operadora e
-    # Pluto separados mantêm o nome do canal. Etiquetas e
-    # logótipos intactos.
-
-    try:
-
-        from nomes_operadora import renomear_ficheiro as _renomear_op
-
-    except Exception as _e_renomear:  # noqa: BLE001
-
-        _renomear_op = None
-
-        falhas_globais.append(
-            {"etapa": "nomes-operadora", "rc": 1,
-             "mensagem": f"módulo de nomes com operadora indisponível: "
-                         f"{type(_e_renomear).__name__}: {_e_renomear}"[:300]})
-
-    if _renomear_op is not None and os.path.exists(final_candidato):
-
-        try:
-
-            _res_op = _renomear_op(final_candidato)
-
-            log(f"nomes com operadora no EPG único: "
-                f"{_res_op['nomes_alterados']} alterados, "
-                f"excepções {_res_op['excepcoes']}")
-
-        except Exception as _e_op:  # noqa: BLE001
-
-            falhas_globais.append(
-                {"etapa": "nomes-operadora", "rc": 1,
-                 "mensagem": f"epg.xml.gz: "
-                             f"{type(_e_op).__name__}: {_e_op}"[:300]})
 
     # Par Pluto atómico: branco e cores publicam apenas em
     # conjunto, perante verificações aprovadas nos dois
