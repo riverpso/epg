@@ -270,7 +270,18 @@ def hash_programas(caminho):
     with gzip.open(caminho, 'rb') as f:
         for _ev, el in ET.iterparse(f, events=('end',)):
             if el.tag == 'programme':
-                h.update(ET.tostring(el, encoding='utf-8'))
+                # hash semântico: canal, início, fim e elementos
+                # do programa sem icon, com atributos ordenados;
+                # diferenças de serialização não contam
+                _filhos = tuple(
+                    (ch.tag, tuple(sorted(ch.attrib.items())),
+                     (ch.text or '').strip(),
+                     tuple((n.tag, tuple(sorted(n.attrib.items())),
+                            (n.text or '').strip())
+                           for n in ch))
+                    for ch in el if ch.tag != 'icon')
+                h.update(repr((el.get('channel'), el.get('start'),
+                               el.get('stop'), _filhos)).encode())
                 h.update(b'\n')
                 n += 1
                 if any(len(d.text or '') == 255
