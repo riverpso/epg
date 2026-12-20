@@ -806,6 +806,30 @@ def main():
                   env=env) and os.path.exists(tvificcao_candidato):
             shutil.copyfile(tvificcao_candidato, final_candidato)
 
+    # RTP Mundo com a grelha oficial da RTP: o canal mantém o
+    # identificador e o nome de exibição actuais,
+    # RTP.Internacional.pt e «RTP Mundo», e o logótipo branco
+    # guardado em logos/vodafone/RTP.Internacional.pt.png.
+    # Mudam só os programas, vindos do JSON oficial da RTP
+    # (canal 5, região de Lisboa) convertidos para XMLTV. Nos
+    # programas ficam só os elementos com uso no TiviMate:
+    # title, sub-title, desc, category, episode-num, date e
+    # rating, sem imagem de programa. Perante falha da fonte
+    # oficial, o canal fica como está e a falha regista-se nas
+    # estatísticas da etapa.
+    if final_logos_ok and os.path.exists(final_candidato):
+        rtpmundo_candidato = os.path.join(
+            BUILD, "epg-rtp-mundo-candidato.xml.gz")
+        if correr("rtp-mundo",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "rtp_mundo.py"),
+                   "--epg", final_candidato,
+                   "--out", rtpmundo_candidato,
+                   "--stats", os.path.join(
+                       LOGS, "rtp-mundo.json")],
+                  env=env) and os.path.exists(rtpmundo_candidato):
+            shutil.copyfile(rtpmundo_candidato, final_candidato)
+
     # sem sobreposições no EPG único: por canal, programas
     # ordenados por início e fim; mantém-se o primeiro e
     # descartam-se os que sobrepõem um programa mantido. Os

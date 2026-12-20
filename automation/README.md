@@ -55,6 +55,18 @@ programas FIFA+ ficam só os elementos com uso no TiviMate:
 title, sub-title, desc, category, episode-num, date e rating.
 O icon do canal fica.
 
+## RTP Mundo
+
+O canal RTP Mundo mantém o identificador e o nome de
+exibição actuais, RTP.Internacional.pt e «RTP Mundo», e o
+logótipo branco guardado em
+logos/vodafone/RTP.Internacional.pt.png. Mudam só os
+programas: a grelha vem do JSON oficial da RTP (canal 5,
+região de Lisboa) convertida para XMLTV pela etapa
+final/rtp_mundo.py. Nos programas ficam só os elementos com
+uso no TiviMate: title, sub-title, desc, category,
+episode-num, date e rating, sem imagem de programa.
+
 ## Operadoras a cores dos outros países
 
 Regras registadas na automação publicada neste repositório e
