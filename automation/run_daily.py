@@ -1005,7 +1005,17 @@ def main():
                 _corte = _texto[:120]
             return m.group(1) + _corte + "…" + m.group(3)
 
-        def _aligeirar(sufixos, cortar_desc=False, profundo=False):
+        def _cortar_desc_palavra_60(m):
+            _texto = m.group(2)
+            if len(_texto) <= 60:
+                return m.group(0)
+            _corte = _texto[:60].rsplit(" ", 1)[0].rstrip()
+            if not _corte:
+                _corte = _texto[:60]
+            return m.group(1) + _corte + "…" + m.group(3)
+
+        def _aligeirar(sufixos, cortar_desc=False, profundo=False,
+                       sem_uso=False, cortar_desc_60=False):
             _tmp = final_candidato + ".compacto"
             _prog = _re.compile(
                 r'(<programme[^>]*channel="[^"]*\.(?:'
@@ -1036,8 +1046,33 @@ def main():
                         r"<episode-num[^>]*>[^<]*</episode-num>",
                         "", _corpo)
                     _corpo = _re.sub(r">\s+<", "><", _corpo)
+                if sem_uso:
+                    # elementos de programa sem uso no
+                    # TiviMate fora: icon de programa, date,
+                    # rating, star-rating e restantes fora
+                    # de title, sub-title, desc, category e
+                    # episode-num
+                    _corpo = _re.sub(
+                        r"<icon[^>]*/>", "", _corpo)
+                    _corpo = _re.sub(
+                        r"<icon[^>]*>.*?</icon>", "",
+                        _corpo, flags=_re.S)
+                    for _tag in ("date", "rating", "star-rating",
+                                 "country", "language", "length",
+                                 "previously-shown", "premiere",
+                                 "new", "last-chance", "video",
+                                 "audio", "review"):
+                        _corpo = _re.sub(
+                            r"<" + _tag + r"[^>]*>[^<]*</"
+                            + _tag + r">", "", _corpo)
+                        _corpo = _re.sub(
+                            r"<" + _tag + r"[^>]*/>", "",
+                            _corpo)
                 if cortar_desc:
                     _corpo = _desc.sub(_cortar_desc_palavra, _corpo)
+                if cortar_desc_60:
+                    _corpo = _desc.sub(_cortar_desc_palavra_60,
+                                       _corpo)
                 return m.group(1) + _corpo + m.group(3)
 
             _txt = _prog.sub(_rep, _txt)
@@ -1118,6 +1153,42 @@ def main():
                 print(f"::warning::EPG único acima de 100 MB; "
                       f"resumos {_pais} cortados por palavra",
                       flush=True)
+        if os.path.getsize(final_candidato) > 99_000_000:
+            # Passagem de elementos sem uso no TiviMate nos
+            # programas dos países aligeirados, pela mesma
+            # ordem, com portugueses sempre completos e
+            # canais Pluto fora.
+            for _pais, _suf in _ordem:
+                if os.path.getsize(final_candidato) <= \
+                        99_000_000:
+                    break
+                _aligeirar(_suf, sem_uso=True)
+                falhas_globais.append(
+                    {"etapa": "tamanho-epg-unico", "rc": 0,
+                     "mensagem": f"EPG único acima de 100 MB: "
+                                 f"elementos sem uso fora "
+                                 f"nos canais {_pais}"})
+                print(f"::warning::EPG único acima de 100 MB; "
+                      f"elementos sem uso fora nos canais "
+                      f"{_pais}", flush=True)
+        if os.path.getsize(final_candidato) > 99_000_000:
+            # Último corte de recurso: resumos a 60
+            # caracteres por fronteira de palavra, pela
+            # mesma ordem, com portugueses sempre
+            # completos.
+            for _pais, _suf in _ordem:
+                if os.path.getsize(final_candidato) <= \
+                        99_000_000:
+                    break
+                _aligeirar(_suf, cortar_desc_60=True)
+                falhas_globais.append(
+                    {"etapa": "tamanho-epg-unico", "rc": 0,
+                     "mensagem": f"EPG único acima de 100 MB: "
+                                 f"resumos {_pais} cortados a "
+                                 f"60 caracteres por palavra"})
+                print(f"::warning::EPG único acima de 100 MB; "
+                      f"resumos {_pais} cortados a 60 "
+                      f"caracteres por palavra", flush=True)
         if os.path.getsize(final_candidato) > 99_000_000:
             falhas_globais.append(
                 {"etapa": "tamanho-epg-unico", "rc": 1,
