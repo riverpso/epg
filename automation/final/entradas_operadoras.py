@@ -405,8 +405,9 @@ def main():
                                  if _dn is not None else "")}
                     _el.clear()
                 elif _el.tag == "programme":
+                    # fontes com canais e programas intercalados
+                    # (mitv): continuar a ler canais até ao fim
                     _el.clear()
-                    break
         return _canais
 
     def _carregar_programas_extra(caminho):
