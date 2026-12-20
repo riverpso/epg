@@ -994,28 +994,19 @@ def main():
                     if "<programme" in _linha:
                         break
 
-        def _cortar_desc_palavra(m):
+        def _cortar_desc_palavra(m, limite=120):
             # Corte de recurso por fronteira de palavra: nunca
             # corta a meio de palavra; termina com reticências.
             _texto = m.group(2)
-            if len(_texto) <= 120:
+            if len(_texto) <= limite:
                 return m.group(0)
-            _corte = _texto[:120].rsplit(" ", 1)[0].rstrip()
+            _corte = _texto[:limite].rsplit(" ", 1)[0].rstrip()
             if not _corte:
-                _corte = _texto[:120]
-            return m.group(1) + _corte + "…" + m.group(3)
-
-        def _cortar_desc_palavra_60(m):
-            _texto = m.group(2)
-            if len(_texto) <= 60:
-                return m.group(0)
-            _corte = _texto[:60].rsplit(" ", 1)[0].rstrip()
-            if not _corte:
-                _corte = _texto[:60]
+                _corte = _texto[:limite]
             return m.group(1) + _corte + "…" + m.group(3)
 
         def _aligeirar(sufixos, cortar_desc=False, profundo=False,
-                       sem_uso=False, cortar_desc_60=False):
+                       limite_desc=120):
             _tmp = final_candidato + ".compacto"
             _prog = _re.compile(
                 r'(<programme[^>]*channel="[^"]*\.(?:'
@@ -1046,33 +1037,10 @@ def main():
                         r"<episode-num[^>]*>[^<]*</episode-num>",
                         "", _corpo)
                     _corpo = _re.sub(r">\s+<", "><", _corpo)
-                if sem_uso:
-                    # elementos de programa sem uso no
-                    # TiviMate fora: icon de programa, date,
-                    # rating, star-rating e restantes fora
-                    # de title, sub-title, desc, category e
-                    # episode-num
-                    _corpo = _re.sub(
-                        r"<icon[^>]*/>", "", _corpo)
-                    _corpo = _re.sub(
-                        r"<icon[^>]*>.*?</icon>", "",
-                        _corpo, flags=_re.S)
-                    for _tag in ("date", "rating", "star-rating",
-                                 "country", "language", "length",
-                                 "previously-shown", "premiere",
-                                 "new", "last-chance", "video",
-                                 "audio", "review"):
-                        _corpo = _re.sub(
-                            r"<" + _tag + r"[^>]*>[^<]*</"
-                            + _tag + r">", "", _corpo)
-                        _corpo = _re.sub(
-                            r"<" + _tag + r"[^>]*/>", "",
-                            _corpo)
                 if cortar_desc:
-                    _corpo = _desc.sub(_cortar_desc_palavra, _corpo)
-                if cortar_desc_60:
-                    _corpo = _desc.sub(_cortar_desc_palavra_60,
-                                       _corpo)
+                    _corpo = _desc.sub(
+                        lambda m: _cortar_desc_palavra(
+                            m, limite_desc), _corpo)
                 return m.group(1) + _corpo + m.group(3)
 
             _txt = _prog.sub(_rep, _txt)
@@ -1154,41 +1122,49 @@ def main():
                       f"resumos {_pais} cortados por palavra",
                       flush=True)
         if os.path.getsize(final_candidato) > 99_000_000:
-            # Passagem de elementos sem uso no TiviMate nos
-            # programas dos países aligeirados, pela mesma
-            # ordem, com portugueses sempre completos e
-            # canais Pluto fora.
+            # Compactação de formatação: espaços e quebras entre
+            # elementos fora do texto, em todo o ficheiro, sem
+            # tocar no conteúdo de nenhum elemento; portugueses
+            # mantêm todo o conteúdo.
+            _tmp_c = final_candidato + ".compacto"
+            with _gz.open(final_candidato, "rt",
+                          encoding="utf-8",
+                          errors="ignore") as _fi:
+                _txt_c = _fi.read()
+            _txt_c = _re.sub(r">\s+<", "><", _txt_c)
+            with _gz.open(_tmp_c, "wt", encoding="utf-8",
+                          compresslevel=9) as _fo:
+                _fo.write(_txt_c)
+            os.replace(_tmp_c, final_candidato)
+            falhas_globais.append(
+                {"etapa": "tamanho-epg-unico", "rc": 0,
+                 "mensagem": "EPG único acima de 100 MB: "
+                             "formatação entre elementos "
+                             "compactada"})
+            print("::warning::EPG único acima de 100 MB; "
+                  "formatação compactada", flush=True)
+        for _limite_desc in (90, 60):
+            if os.path.getsize(final_candidato) <= 99_000_000:
+                break
+            # Corte de recurso mais fundo, só perante excesso
+            # real depois de todas as passagens anteriores,
+            # pela mesma ordem, com paragem assim que couber.
             for _pais, _suf in _ordem:
                 if os.path.getsize(final_candidato) <= \
                         99_000_000:
                     break
-                _aligeirar(_suf, sem_uso=True)
-                falhas_globais.append(
-                    {"etapa": "tamanho-epg-unico", "rc": 0,
-                     "mensagem": f"EPG único acima de 100 MB: "
-                                 f"elementos sem uso fora "
-                                 f"nos canais {_pais}"})
-                print(f"::warning::EPG único acima de 100 MB; "
-                      f"elementos sem uso fora nos canais "
-                      f"{_pais}", flush=True)
-        if os.path.getsize(final_candidato) > 99_000_000:
-            # Último corte de recurso: resumos a 60
-            # caracteres por fronteira de palavra, pela
-            # mesma ordem, com portugueses sempre
-            # completos.
-            for _pais, _suf in _ordem:
-                if os.path.getsize(final_candidato) <= \
-                        99_000_000:
-                    break
-                _aligeirar(_suf, cortar_desc_60=True)
+                _aligeirar(_suf, cortar_desc=True,
+                           limite_desc=_limite_desc)
                 falhas_globais.append(
                     {"etapa": "tamanho-epg-unico", "rc": 0,
                      "mensagem": f"EPG único acima de 100 MB: "
                                  f"resumos {_pais} cortados a "
-                                 f"60 caracteres por palavra"})
+                                 f"{_limite_desc} caracteres "
+                                 f"por palavra"})
                 print(f"::warning::EPG único acima de 100 MB; "
-                      f"resumos {_pais} cortados a 60 "
-                      f"caracteres por palavra", flush=True)
+                      f"resumos {_pais} cortados a "
+                      f"{_limite_desc} caracteres por palavra",
+                      flush=True)
         if os.path.getsize(final_candidato) > 99_000_000:
             falhas_globais.append(
                 {"etapa": "tamanho-epg-unico", "rc": 1,
