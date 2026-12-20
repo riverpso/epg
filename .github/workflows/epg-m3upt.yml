@@ -56,6 +56,16 @@ jobs:
                     f"- Resumos em falta: {d['resumos_em_falta']}",
                     f"- Resumos completados nesta construção: {d['resumos_aplicados']}",
                     f"- Canais sem programas: {len(d['canais_sem_programas'])}"]
+          if d.get("radios"):
+              r = d["radios"]
+              linhas += ["",
+                         f"- Rádios M3UPT: {r['radios_m3upt']}",
+                         f"- Rádios com grelha real: {r['com_grelha_real']}",
+                         f"- Rádios com blocos genéricos: {r['com_blocos_genericos']}",
+                         f"- Rádios fora por não portuguesas: {r['fora_nao_pt']}",
+                         f"- Rádios com logótipo: {r['com_logotipo']}",
+                         f"- Programas reais de rádio: {r['programas_reais']}",
+                         f"- Programas genéricos de rádio: {r['programas_genericos']}"]
           if d["fontes_falhadas"]:
               linhas += ["", "Fontes falhadas:"]
               for f in d["fontes_falhadas"]:
