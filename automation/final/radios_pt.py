@@ -761,18 +761,17 @@ def _guardar_logo(im, destino):
 def obter_logo(radio, logos_dir, tentativas):
     cid = id_radio(radio["nome"])
     destino = os.path.join(logos_dir, "original", cid + ".png")
-    # Logótipo guardado manda: a construção diária nunca cria
-    # nem substitui logótipos; perante ficheiro guardado válido,
-    # usa-o sem descarregar nada.
+    # Construção diária nunca cria nem substitui logótipos
+    # guardados: logótipo existente fica como está; em falta,
+    # o canal sai sem ícone e a falta regista-se para criação
+    # pelo Muse fora da construção diária.
     if os.path.exists(destino):
-        try:
-            with open(destino, "rb") as _fg:
-                if _logo_valido(_fg.read()):
-                    return {"ficheiro": cid + ".png",
-                            "fonte": "guardado",
-                            "pasta": "original"}
-        except Exception:  # noqa: BLE001
-            pass
+        return {"ficheiro": cid + ".png", "fonte": "guardado",
+                "pasta": "original"}
+    tentativas.append({"fonte": destino,
+                       "resultado": "logótipo em falta: criação "
+                                    "fora da construção diária"})
+    return None
     candidatos = []
     for base in SITIOS.get(radio["nome"], []) + \
             ([BAUER_PAGINAS[radio["nome"]].rsplit("/", 1)[0]]
