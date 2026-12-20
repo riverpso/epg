@@ -320,9 +320,10 @@ def freeview_programas(service_id, datas, stats):
     return progs
 
 
-def substituir(raiz, cid, novos, nome_canal, stats, fonte):
-    actuais = [p for p in raiz.iter("programme")
-               if p.get("channel") == cid]
+def substituir(actuais, cid, novos, nome_canal, stats, fonte):
+    # Devolve a lista final de programas do canal quando há
+    # substituição ou fusão; devolve None quando os programas
+    # actuais ficam como estão.
     reg = {
         "fonte": fonte,
         "antes_programas": len(actuais),
@@ -366,22 +367,21 @@ def substituir(raiz, cid, novos, nome_canal, stats, fonte):
             f = parse_dt(p.get("stop")) or i
             if i:
                 intervalos.append((i, f))
+        finais = []
         for p in actuais:
             i = parse_dt(p.get("start"))
             f = parse_dt(p.get("stop")) or i
             if i and any(i < f2 and i2 < f
                          for i2, f2 in intervalos):
-                raiz.remove(p)
+                continue
+            finais.append(p)
         reg["fusao"] = True
     else:
-        for p in actuais:
-            raiz.remove(p)
+        finais = []
     for p in novos:
         q = filtrar(copy.deepcopy(p))
         q.set("channel", cid)
-        raiz.append(q)
-    finais = [p for p in raiz.iter("programme")
-              if p.get("channel") == cid]
+        finais.append(q)
     reg.update({
         "resultado": "substituido",
         "depois_programas": len(finais),
@@ -392,7 +392,7 @@ def substituir(raiz, cid, novos, nome_canal, stats, fonte):
         "depois_genericos": genericos(finais, nome_canal),
     })
     stats["canais"][cid] = reg
-    return True
+    return finais
 
 
 def main():
@@ -401,21 +401,45 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--stats", required=True)
     args = ap.parse_args()
-    with gzip.open(args.epg, "rb") as f:
-        raiz = ET.fromstring(f.read())
+    # Leitura em fluxo: a árvore completa do EPG final não
+    # cabe em memória no executor; guardam-se apenas os
+    # programas dos canais alvo e escreve-se em fluxo.
+    alvos = set(MAPA) | set(FREEVIEW) | set(POPUP_ALVOS)
     nomes = {}
-    for ch in raiz.iter("channel"):
-        nomes[ch.get("id")] = texto(ch, "display-name")
+    actuais_por_canal = {cid: [] for cid in alvos}
+    datas = set()
+    raiz_atributos = {}
+    with gzip.open(args.epg, "rb") as f:
+        contexto = ET.iterparse(f, events=("start", "end"))
+        for evento, el in contexto:
+            if evento == "start":
+                if el.tag == "tv":
+                    raiz_atributos = dict(el.attrib)
+                continue
+            if el.tag == "channel":
+                nomes[el.get("id")] = texto(el, "display-name")
+            elif el.tag == "programme":
+                ini = parse_dt(el.get("start"))
+                if ini:
+                    datas.add(ini.strftime("%Y%m%d"))
+                cid_el = el.get("channel")
+                if cid_el in actuais_por_canal:
+                    actuais_por_canal[cid_el].append(
+                        copy.deepcopy(el))
+            if el.tag in ("channel", "programme"):
+                el.clear()
     stats = {"canais": {}, "falhas_fontes": {}}
     cache = {}
-    # janela de datas a partir dos programas actuais
-    datas = set()
-    for p in raiz.iter("programme"):
-        ini = parse_dt(p.get("start"))
-        if ini:
-            datas.add(ini.strftime("%Y%m%d"))
     datas = sorted(datas)[:10]
     datas_iso = [f"{d[:4]}-{d[4:6]}-{d[6:]}" for d in datas]
+    substituicoes = {}
+
+    def registar(cid, novos, fonte):
+        finais = substituir(
+            actuais_por_canal.get(cid, []), cid, novos,
+            nomes.get(cid, cid), stats, fonte)
+        if finais is not None and finais is not False:
+            substituicoes[cid] = finais
 
     # canais com dador de ficheiro; Freeview entra como
     # dador preferido perante programas com resumos.
@@ -423,8 +447,7 @@ def main():
         if cid not in nomes:
             stats["canais"][cid] = {"resultado": "canal ausente"}
             continue
-        actuais = [p for p in raiz.iter("programme")
-                   if p.get("channel") == cid]
+        actuais = actuais_por_canal.get(cid, [])
         melhor = None
         fonte_melhor = ""
         if cid in FREEVIEW:
@@ -442,16 +465,14 @@ def main():
                              cobertura(melhor)):
                     melhor, fonte_melhor = cand, \
                         f"{chave} {donor_id}"
-        substituir(raiz, cid, melhor or [], nomes.get(cid, cid),
-                   stats, fonte_melhor)
+        registar(cid, melhor or [], fonte_melhor)
 
     # canais só Freeview
     for cid, sid in FREEVIEW.items():
         if cid in MAPA or cid not in nomes:
             continue
         fv = freeview_programas(sid, datas_iso, stats)
-        substituir(raiz, cid, fv, nomes.get(cid, cid), stats,
-                   f"freeview {sid}")
+        registar(cid, fv, f"freeview {sid}")
 
     # Sky Cinema pop-up por Sky Hawk
     eventos_sid = {sid: hawk_eventos(sid, datas, stats)
@@ -461,8 +482,7 @@ def main():
         if cid not in nomes:
             stats["canais"][cid] = {"resultado": "canal ausente"}
             continue
-        actuais = [p for p in raiz.iter("programme")
-                   if p.get("channel") == cid]
+        actuais = actuais_por_canal.get(cid, [])
         pontuacoes = sorted(
             ((coincidencia(actuais, eventos_sid[sid]), sid)
              for sid in POPUP_SIDS if sid not in usados),
@@ -472,19 +492,47 @@ def main():
         sid = pontuacoes[0][1]
         usados.add(sid)
         novos = hawk_programas(eventos_sid[sid], cid)
-        substituir(raiz, cid, novos, nomes.get(cid, cid), stats,
-                   f"sky-hawk {sid} coincidencia "
-                   f"{pontuacoes[0][0]}")
+        registar(cid, novos,
+                 f"sky-hawk {sid} coincidencia "
+                 f"{pontuacoes[0][0]}")
 
-    with gzip.open(args.out, "wb") as f:
-        f.write(ET.tostring(raiz, encoding="utf-8",
-                            xml_declaration=True))
+    # escrita em fluxo: canais e programas não substituídos
+    # como estão; programas substituídos no fim, pela ordem
+    # calculada.
+    with gzip.open(args.epg, "rb") as fin, \
+            gzip.open(args.out, "wb") as fout:
+        fout.write(b'<?xml version="1.0" encoding="UTF-8"?>\n')
+        atributos = "".join(
+            f' {k}="{_escapar_atributo(v)}"'
+            for k, v in raiz_atributos.items())
+        fout.write(f"<tv{atributos}>\n".encode("utf-8"))
+        contexto = ET.iterparse(fin, events=("end",))
+        for _evento, el in contexto:
+            if el.tag == "programme" and \
+                    el.get("channel") in substituicoes:
+                el.clear()
+                continue
+            if el.tag in ("channel", "programme"):
+                fout.write(ET.tostring(el, encoding="utf-8"))
+                fout.write(b"\n")
+                el.clear()
+        for cid in sorted(substituicoes):
+            for p in substituicoes[cid]:
+                fout.write(ET.tostring(p, encoding="utf-8"))
+                fout.write(b"\n")
+        fout.write(b"</tv>\n")
     with open(args.stats, "w", encoding="utf-8") as f:
         json.dump(stats, f, ensure_ascii=False, indent=1)
     sub = sum(1 for v in stats["canais"].values()
               if v.get("resultado") == "substituido")
     print(f"uk-es-it: {sub} canais substituidos")
     return 0
+
+
+def _escapar_atributo(valor):
+    return (str(valor).replace("&", "&amp;")
+            .replace("<", "&lt;").replace(">", "&gt;")
+            .replace('"', "&quot;"))
 
 
 if __name__ == "__main__":
