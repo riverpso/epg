@@ -4,11 +4,15 @@ Formato: nome do canal seguido de operadora e país entre
 parênteses, por exemplo «History (Claro BR)», «History (NOS PT)»,
 «AXN WHITE (Orange UK)». País sempre em maiúsculas. Nomes das
 operadoras exactamente como cada marca os escreve: DirecTV,
-TIMvision, Xfinity, Movistar Plus+, Canal+, Sky UK, Virgin
-Media, NOS, DIGI, MEO, sem normalização de maiúsculas quando a
-marca usa outra forma. Operadoras com país no nome da marca
+TIMvision, Xfinity, Canal+, Sky UK, NOS, DIGI, MEO, sem
+normalização de maiúsculas quando a marca usa outra forma.
+Excepções curtas por decisão do utilizador: Movistar Plus+
+fica Movistar no sufixo, «(Movistar ES)», Virgin Media fica
+Virgin no sufixo, «(Virgin UK)», TIMvision fica TIM no
+sufixo, «(TIM IT)» e Sky Italia fica Sky no sufixo,
+«(Sky IT)», com o país uma só vez. Operadoras com país no nome da marca
 ficam só com o nome da marca entre parênteses, «History (Sky
-UK)» e «History (Sky Italia)», sem código do país outra vez.
+UK)», sem código do país outra vez.
 
 Regras de limpeza do nome do canal: sem pontos, sem hífenes, sem
 dois pontos e sem palavras coladas, excepto quando o nome
@@ -65,7 +69,8 @@ _PASTA_OPERADORA = {
 }
 
 # Operadora por segmento do identificador, padrão base.<op>.<país>.
-# Nome da marca exactamente como a marca o escreve.
+# Nome da marca exactamente como a marca o escreve, com as
+# excepções curtas Movistar e Virgin no sufixo.
 _SEG_OPERADORA = {
     "nos": ("NOS", "PT"),
     "digi": ("DIGI", "PT"),
@@ -76,13 +81,13 @@ _SEG_OPERADORA = {
     "sky": ("Sky", "BR"),
     "vivo": ("Vivo", "BR"),
     "sky-uk": ("Sky UK", "UK"),
-    "virgin-media": ("Virgin Media", "UK"),
-    "movistar": ("Movistar Plus+", "ES"),
+    "virgin-media": ("Virgin", "UK"),
+    "movistar": ("Movistar", "ES"),
     "orange-es": ("Orange", "ES"),
     "canal-plus": ("Canal+", "FR"),
     "orange-fr": ("Orange", "FR"),
-    "sky-it": ("Sky Italia", "IT"),
-    "timvision": ("TIMvision", "IT"),
+    "sky-it": ("Sky", "IT"),
+    "timvision": ("TIM", "IT"),
     "bell": ("Bell", "CA"),
     "rogers": ("Rogers", "CA"),
     "directv": ("DirecTV", "US"),
@@ -93,7 +98,7 @@ _SEG_OPERADORA = {
 
 # Marcas com o país no nome: o sufixo fica só com o nome da marca,
 # sem código do país outra vez.
-_MARCAS_COM_PAIS = {"Sky UK", "Sky Italia"}
+_MARCAS_COM_PAIS = {"Sky UK"}
 
 # País por sufixo do identificador.
 _SUFIXO_PAIS = {
@@ -108,8 +113,8 @@ _SUFIXO_PAIS = {
 # Origem das entradas base sem operadora, por país: a guia do país
 # que alimenta a entrada base na construção.
 _BASE_PAIS = {
-    "UK": "Sky UK", "ES": "Movistar Plus+", "FR": "Canal+",
-    "IT": "Sky Italia", "CA": "Bell", "US": "DirecTV",
+    "UK": "Sky UK", "ES": "Movistar", "FR": "Canal+",
+    "IT": "Sky", "CA": "Bell", "US": "DirecTV",
     "PT": "Vodafone", "BR": "Vivo", "DE": "ARD", "MX": "Televisa",
 }
 
@@ -135,6 +140,10 @@ _RE_CC_FINAL = re.compile(r"\s([A-Z]{2})$")
 
 def _sufixos_conhecidos():
     sufixos = set(_MARCAS_COM_PAIS)
+    # Sufixos antigos substituídos pelas formas curtas: ficam
+    # reconhecidos para a regeneração retirar a forma anterior.
+    sufixos.update({"Movistar Plus+ ES", "Virgin Media UK",
+                    "TIMvision IT", "Sky Italia"})
     for rotulo, pais in list(_PASTA_OPERADORA.values()) + \
             list(_SEG_OPERADORA.values()) + \
             list(_SUFIXO_ORIGEM.values()) + \

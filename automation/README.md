@@ -25,8 +25,11 @@ entre parênteses no fim, por exemplo «History (Claro BR)» e
 «History (NOS PT)», pela etapa nomes-operadora de
 `nomes_operadora.py`, depois da limpeza de nomes. País sempre em
 maiúsculas. Nomes das operadoras exactamente como cada marca os
-escreve: DirecTV, TIMvision, Xfinity, Movistar Plus+, Canal+,
-Sky UK, Virgin Media, NOS, DIGI, MEO. Operadoras com país no
+escreve: DirecTV, Xfinity, Canal+, Sky UK, NOS, DIGI, MEO.
+Excepções curtas no sufixo, por decisão do utilizador: Movistar
+Plus+ fica Movistar, «(Movistar ES)», Virgin Media fica Virgin,
+«(Virgin UK)», TIMvision fica TIM, «(TIM IT)» e Sky Italia fica
+Sky, «(Sky IT)», com o país uma só vez. Operadoras com país no
 nome da marca ficam só com o nome da marca entre parênteses,
 «History (Sky UK)», sem código do país outra vez. A operadora e
 o país lêem-se da origem de cada entrada; entradas sem operadora
