@@ -479,7 +479,7 @@ def main():
             if not _n or _c == "FashionTV.HD.br" or _n == "FashionTV HD":
                 return False
             return bool(
-                re.search(r"(?i)(?:^|[\s\-–—/\(\[])(?:UHD|FHD|HD|SD|4K)"
+                re.search(r"(?i)(?:^|[^0-9A-Za-zÀ-ÿ])(?:UHD|FHD|HD|SD|4K)"
                           r"[\s\)\]\.]*$", _n)
                 or re.search(r"(?<=[A-Za-z0-9À-ÿ])(?:UHD|FHD|HD|SD|4K)"
                              r"[\s\)\]\.]*$", _n))

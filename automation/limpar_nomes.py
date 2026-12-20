@@ -33,7 +33,7 @@ PAISES_FRAGMENTO = {
 }
 
 _RE_SEPARADO = re.compile(
-    r"(?i)(?:^|[\s\-–—/\(\[])((?:UHD|FHD|HD|SD|4K))[\s\)\]\.]*$")
+    r"(?i)(^|[^0-9A-Za-zÀ-ÿ])((?:UHD|FHD|HD|SD|4K))[\s\)\]\.]*$")
 _RE_COLADO = re.compile(
     r"(?<=[A-Za-z0-9À-ÿ])((?:UHD|FHD|HD|SD|4K))[\s\)\]\.]*$")
 _RE_GRUPO_FINAL = re.compile(r"\s*\(([^()]*)\)\s*$")
@@ -45,7 +45,7 @@ def token_final(nome):
     n = (nome or "").strip()
     m = _RE_SEPARADO.search(n)
     if m:
-        return m.group(1).upper(), "separado"
+        return m.group(2).upper(), "separado"
     m = _RE_COLADO.search(n)
     if m and len(n) > len(m.group(1)):
         return m.group(1).upper(), "colado"
@@ -81,8 +81,8 @@ def _cortar_token(nome):
             colado = True
             n = _RE_COLADO.sub("", n)
         else:
-            n = _RE_SEPARADO.sub("", n)
-        n = n.rstrip(" \t-–—/([")
+            n = _RE_SEPARADO.sub(r"\1", n)
+        n = n.rstrip(" \t-–—/([.:;\"'")
     return n.strip(), colado
 
 
