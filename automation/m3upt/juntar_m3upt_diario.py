@@ -60,6 +60,51 @@ def carregar(ids, inicio, fim):
     return programas
 
 
+
+def gerar_grelhas_proprias(registos, inicio, fim):
+    """Programas semanais recorrentes das grelhas próprias registadas.
+
+    Cada registo traz fuso, fonte e slots com dia da semana
+    (segunda=0 a domingo=6), hora local e duração. Só entram
+    horários publicados pela fonte registada; a conversão para
+    UTC faz-se pelo fuso do registo. Sem datas inventadas: os
+    programas repetem o padrão semanal publicado dentro da
+    janela pedida.
+    """
+    saida = {}
+    for reg in registos or []:
+        fuso = ZoneInfo(reg["fuso"])
+        lista = []
+        dia = inicio.date() - timedelta(days=1)
+        ultimo = fim.date() + timedelta(days=1)
+        while dia <= ultimo:
+            for slot in reg.get("slots", []):
+                if dia.weekday() != int(slot["dia_semana"]):
+                    continue
+                hora, minuto = (int(x) for x in slot["hora"].split(":"))
+                ini_local = datetime(dia.year, dia.month, dia.day,
+                                     hora, minuto, tzinfo=fuso)
+                ini = ini_local.astimezone(timezone.utc)
+                fim_pr = ini + timedelta(minutes=int(slot["duracao_min"]))
+                if fim_pr <= inicio or ini >= fim:
+                    continue
+                pr = ET.Element("programme", {
+                    "start": ini.strftime("%Y%m%d%H%M%S +0000"),
+                    "stop": fim_pr.strftime("%Y%m%d%H%M%S +0000"),
+                    "channel": reg["tvg_id"]})
+                t = ET.SubElement(pr, "title")
+                t.text = slot["titulo"]
+                if slot.get("desc"):
+                    d = ET.SubElement(pr, "desc")
+                    d.text = slot["desc"]
+                if slot.get("categoria"):
+                    c = ET.SubElement(pr, "category")
+                    c.text = slot["categoria"]
+                lista.append(pr)
+            dia += timedelta(days=1)
+        saida[reg["tvg_id"]] = lista
+    return saida
+
 def limpar(lista):
     vistos, ordenados = set(), []
     for pr in sorted(lista, key=lambda p: (parse_data(p.get('start')), parse_data(p.get('stop')) or parse_data(p.get('start')))):
@@ -118,11 +163,18 @@ def main():
     lista = json.load(open(f'{BASE}/lista-confirmada.json'))
     ids25 = [c['tvg_id'] for c in lista['lista25']]
     so_v3 = {c['tvg_id'] for c in lista['lista25'] if c['ja_na_final']}
+    grelhas = lista.get('grelhas_proprias', [])
+    ids_grelha = [g['tvg_id'] for g in grelhas]
     ids = ids25 + ['MovieSphere.us'] if args.via == 'v3' else [i for i in ids25 if i not in so_v3] + ['MovieSphere.us']
+    ids = ids + [i for i in ids_grelha if i not in ids]
     nomes = {c['tvg_id']: c['nome'] for c in lista['lista25']}
     nomes['MovieSphere.us'] = 'MovieSphere'
+    nomes.update({g['tvg_id']: g['nome'] for g in grelhas})
     descarregar()
     programas = carregar(set(ids), inicio, fim)
+    for cid, gerados in gerar_grelhas_proprias(grelhas, inicio, fim).items():
+        if not programas.get(cid):
+            programas[cid] = gerados
     canais_txt, progs_txt, stats = [], [], {}
     for cid in ids:
         limpos = limpar(programas.get(cid, []))

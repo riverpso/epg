@@ -601,12 +601,6 @@
       "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
     },
     {
-      "tvg_id": "AssimePortugal.pt",
-      "canal": "Assim é Portugal",
-      "pais": "Portugal",
-      "razao": "Sem grelha datada nas fontes consultadas por esta ordem: EPG riverpso e ficheiros de operadora, guias i.mjh.nz, epgshare, iptv-org e grelhas oficiais verificadas. Sem programas inventados."
-    },
-    {
       "tvg_id": "ONFM.pt",
       "canal": "On FM Portugal",
       "pais": "Portugal",
@@ -856,5 +850,24 @@
     "myDeejay.it",
     "savoir.ca"
   ],
-  "nota_fontes_locais": "As copias locais lg-mx.xml e rakuten-gb-epg.xml da recolha foram substituidas pelas fontes vivas equivalentes do BuddyChewChew com o mesmo canal_na_fonte, verificadas a 2026-12-19."
+  "nota_fontes_locais": "As copias locais lg-mx.xml e rakuten-gb-epg.xml da recolha foram substituidas pelas fontes vivas equivalentes do BuddyChewChew com o mesmo canal_na_fonte, verificadas a 2026-12-19.",
+  "grelhas_proprias": [
+    {
+      "tvg_id": "AssimePortugal.pt",
+      "nome": "Assim é Portugal",
+      "fuso": "America/Sao_Paulo",
+      "fonte_url": "https://assimeportugal.com/",
+      "prova": "Página oficial do programa, bloco SOUL TV: Domingo 14h. A mesma página declara a duração de 60 minutos e lista as edições semanais de domingo. Segunda e Quinta aparecem no bloco SOUL TV sem hora publicada e ficam fora da grelha até a hora ser publicada pela fonte.",
+      "slots": [
+        {
+          "dia_semana": 6,
+          "hora": "14:00",
+          "duracao_min": 60,
+          "titulo": "Assim é Portugal",
+          "desc": "Programa semanal sobre Portugal, apresentado por José Carlos Pereira: destinos conhecidos e desconhecidos, música e eventos no Brasil e em Portugal.",
+          "categoria": "Viagem"
+        }
+      ]
+    }
+  ]
 }

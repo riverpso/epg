@@ -97,6 +97,21 @@ ausência de grelha no sítio oficial, fica em
 automation/radios-estado.json. Nos programas de rádio ficam
 só title, desc e category.
 
+## Grelhas próprias M3UPT
+
+Canais M3UPT sem programas nas fontes de guia recebem os
+programas semanais publicados pela fonte oficial do próprio
+canal, registados com prova em `grelhas_proprias` de
+`m3upt/lista-confirmada.json` e de `m3upt-pt/mapeamento.json`.
+Só entram horários publicados pela fonte, convertidos para
+UTC pelo fuso registado, sem datas inventadas. Os mesmos
+programas entram no ficheiro de operadora M3UPT e no EPG
+único. No EPG único o canal leva o logótipo branco guardado
+em `logos/vodafone/`; no ficheiro M3UPT mantém o logótipo a
+cores do pacote `logos/m3upt/`. Canal registado: Assim é
+Portugal (`AssimePortugal.pt`), domingo às 14h de
+America/Sao_Paulo, 60 minutos, da página oficial do programa.
+
 ## RTP Mundo
 
 O canal RTP Mundo mantém o identificador e o nome de

@@ -241,9 +241,11 @@ def failure_messages_for(cid):
 lista = json.load(open(os.path.join(os.environ.get("EPG_M3UPT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "m3upt")), "lista-confirmada.json"), encoding="utf-8"))
 ids25 = [c["tvg_id"] for c in lista["lista25"]]
 ja_final = {c["tvg_id"] for c in lista["lista25"] if c["ja_na_final"]}
-M3UPT_IDS = [i for i in ids25 if i not in ja_final] + ["MovieSphere.us"]
+grelhas_proprias = lista.get("grelhas_proprias", [])
+M3UPT_IDS = [i for i in ids25 if i not in ja_final] + ["MovieSphere.us"] + [g["tvg_id"] for g in grelhas_proprias if g["tvg_id"] not in ids25]
 nomes_m3upt = {c["tvg_id"]: c["nome"] for c in lista["lista25"]}
 nomes_m3upt["MovieSphere.us"] = "MovieSphere"
+nomes_m3upt.update({g["tvg_id"]: g["nome"] for g in grelhas_proprias})
 
 # ---------- construção fresca ----------
 channels = {}
@@ -487,6 +489,9 @@ m3upt_falha = None
 try:
     m3upt.descarregar()
     fresh_m3upt = m3upt.carregar(set(M3UPT_IDS), WIN_START, WIN_END)
+    for cid, gerados in m3upt.gerar_grelhas_proprias(grelhas_proprias, WIN_START, WIN_END).items():
+        if not fresh_m3upt.get(cid):
+            fresh_m3upt[cid] = gerados
 except Exception as e:
     m3upt_falha = f"{type(e).__name__}: {e}"
     fresh_m3upt = {}

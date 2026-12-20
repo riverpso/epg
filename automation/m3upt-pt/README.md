@@ -19,7 +19,11 @@ Construção: `construir_epg_m3upt.py` lê a lista e o guia M3UPT frescos,
 junta os programas das fontes registadas em `mapeamento.json` para os
 canais sem guia e para os canais do guia sem programas e completa
 resumos em falta com correspondência provada por título e sobreposição
-de horário. Sem programas inventados e sem sobreposições por canal.
+de horário. Canais sem programas das fontes com grelha própria
+registada em `grelhas_proprias` do mapeamento recebem os programas
+semanais publicados pela fonte oficial do canal, com o logótipo a
+cores do pacote `logos/m3upt/` sem troca. Sem programas inventados
+e sem sobreposições por canal.
 
 Regeneração diária pelo fluxo `.github/workflows/epg-m3upt.yml`, depois
 da actualização diária do EPG principal. Perante falha de construção ou

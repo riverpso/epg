@@ -5,7 +5,7 @@ Lê a lista M3UPT fresca e o guia M3UPT fresco, junta os programas das
 fontes registadas em mapeamento.json para os canais sem guia e para os
 canais do guia sem programas, completa resumos em falta com
 correspondência provada por título e sobreposição de horário, junta as
-rádios portuguesas do M3UPT com a produção da etapa radios-pt do EPG
+grelhas próprias registadas no mapeamento para canais sem programas das fontes, rádios portuguesas do M3UPT com a produção da etapa radios-pt do EPG
 único (grelha real das fontes oficiais, blocos genéricos sem logótipo
 nas restantes, logótipos oficiais coloridos guardados nas rádios com
 grelha real), e escreve o ficheiro com canais primeiro e programas
@@ -100,6 +100,51 @@ def parse_data(s):
 def fmt_data(dt):
     return dt.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000")
 
+
+
+def gerar_grelhas_proprias(registos, inicio, fim):
+    """Programas semanais recorrentes das grelhas próprias registadas.
+
+    Cada registo traz fuso, fonte e slots com dia da semana
+    (segunda=0 a domingo=6), hora local e duração. Só entram
+    horários publicados pela fonte registada; a conversão para
+    UTC faz-se pelo fuso do registo. Sem datas inventadas: os
+    programas repetem o padrão semanal publicado dentro da
+    janela pedida.
+    """
+    saida = {}
+    for reg in registos or []:
+        fuso = ZoneInfo(reg["fuso"])
+        lista = []
+        dia = inicio.date() - timedelta(days=1)
+        ultimo = fim.date() + timedelta(days=1)
+        while dia <= ultimo:
+            for slot in reg.get("slots", []):
+                if dia.weekday() != int(slot["dia_semana"]):
+                    continue
+                hora, minuto = (int(x) for x in slot["hora"].split(":"))
+                ini_local = datetime(dia.year, dia.month, dia.day,
+                                     hora, minuto, tzinfo=fuso)
+                ini = ini_local.astimezone(timezone.utc)
+                fim_pr = ini + timedelta(minutes=int(slot["duracao_min"]))
+                if fim_pr <= inicio or ini >= fim:
+                    continue
+                pr = ET.Element("programme", {
+                    "start": ini.strftime("%Y%m%d%H%M%S +0000"),
+                    "stop": fim_pr.strftime("%Y%m%d%H%M%S +0000"),
+                    "channel": reg["tvg_id"]})
+                t = ET.SubElement(pr, "title")
+                t.text = slot["titulo"]
+                if slot.get("desc"):
+                    d = ET.SubElement(pr, "desc")
+                    d.text = slot["desc"]
+                if slot.get("categoria"):
+                    c = ET.SubElement(pr, "category")
+                    c.text = slot["categoria"]
+                lista.append(pr)
+            dia += timedelta(days=1)
+        saida[reg["tvg_id"]] = lista
+    return saida
 
 def limpar_nome(nome):
     n = (nome or "").strip()
@@ -411,6 +456,18 @@ def main():
                 novo.set("channel", item["tvg_id"])
                 programas[item["tvg_id"]].append(novo)
                 metricas["fontes_programas"] += 1
+
+
+    # Grelhas próprias registadas: canais sem programas das fontes
+    # recebem os programas semanais publicados pela fonte oficial
+    # do canal, com prova registada no mapeamento.
+    metricas["grelhas_proprias_programas"] = 0
+    for tid, gerados in gerar_grelhas_proprias(
+            mapeamento.get("grelhas_proprias"), inicio_janela,
+            inicio_janela + timedelta(days=14)).items():
+        if tid in tv_ids and not programas[tid] and gerados:
+            programas[tid].extend(gerados)
+            metricas["grelhas_proprias_programas"] += len(gerados)
 
     # Resumos complementares.
     pedidos_resumos = {}
