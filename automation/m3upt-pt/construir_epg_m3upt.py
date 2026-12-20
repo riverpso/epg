@@ -4,8 +4,12 @@
 Lê a lista M3UPT fresca e o guia M3UPT fresco, junta os programas das
 fontes registadas em mapeamento.json para os canais sem guia e para os
 canais do guia sem programas, completa resumos em falta com
-correspondência provada por título e sobreposição de horário, e escreve
-o ficheiro com canais primeiro e programas depois.
+correspondência provada por título e sobreposição de horário, junta as
+rádios portuguesas do M3UPT com a produção da etapa radios-pt do EPG
+único (grelha real das fontes oficiais, blocos genéricos sem logótipo
+nas restantes, logótipos oficiais coloridos guardados nas rádios com
+grelha real), e escreve o ficheiro com canais primeiro e programas
+depois.
 
 Guarda de manutenção: perante falha de construção ou queda de cobertura
 acima de 40 por cento face à versão anterior (canais com programas ou
@@ -22,7 +26,10 @@ import gzip
 import json
 import lzma
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -244,6 +251,81 @@ def metricas_de_ficheiro(caminho):
             "programas": programas}
 
 
+def contar_final(caminho):
+    """Contagens completas do ficheiro final, rádios incluídas."""
+    canais, com_prog, programas, resumos, vazios = 0, set(), 0, 0, 0
+    ids, por_canal = [], {}
+    with gzip.open(caminho, "rb") as f:
+        for _ev, el in ET.iterparse(f, events=("end",)):
+            if el.tag == "channel":
+                canais += 1
+                ids.append(el.get("id"))
+                el.clear()
+            elif el.tag == "programme":
+                programas += 1
+                com_prog.add(el.get("channel"))
+                por_canal[el.get("channel")] = \
+                    por_canal.get(el.get("channel"), 0) + 1
+                if tem_desc(el):
+                    resumos += 1
+                if not titulo_de(el):
+                    vazios += 1
+                el.clear()
+    return {"canais": canais, "canais_com_programas": len(com_prog),
+            "programas": programas, "resumos_presentes": resumos,
+            "titulos_vazios": vazios, "ids": ids,
+            "por_canal": por_canal}
+
+
+def juntar_radios(caminho_tv, caminho_final, metricas):
+    """Junta as rádios portuguesas do M3UPT ao ficheiro.
+
+    A mesma produção da etapa radios-pt do EPG único
+    (automation/final/radios_pt.py): grelha real das fontes
+    oficiais onde existe, blocos hora a hora «A ouvir a rádio»
+    sem logótipo nas restantes, logótipos oficiais coloridos
+    guardados em logos/original nas rádios com grelha real,
+    nomes e identificadores exactos do M3UPT. As Antena 1, 2
+    e 3 tomam os programas das operadoras do EPG único
+    publicado perante falha da fonte da RTP. Perante falha da
+    etapa, a construção pára e a versão anterior fica intacta.
+    """
+    repo = Path(__file__).resolve().parents[2]
+    radios_py = repo / "automation" / "final" / "radios_pt.py"
+    with tempfile.TemporaryDirectory(prefix="radios-m3upt-") as td:
+        td = Path(td)
+        manifesto = td / "logos-manifest.json"
+        base_manifesto = repo / "automation" / "data" / \
+            "logos-manifest.json"
+        if base_manifesto.exists():
+            shutil.copyfile(base_manifesto, manifesto)
+        stats = td / "radios-pt.json"
+        cmd = [sys.executable, str(radios_py),
+               "--epg", str(caminho_tv),
+               "--out", str(caminho_final),
+               "--stats", str(stats),
+               "--estado", str(td / "radios-estado.json"),
+               "--manifest", str(manifesto),
+               "--logos-dir", str(repo / "logos")]
+        epg_unico = repo / "epg.xml.gz"
+        if epg_unico.exists():
+            cmd += ["--existentes-epg", str(epg_unico)]
+        r = subprocess.run(cmd, capture_output=True, text=True,
+                           timeout=3600)
+        if r.returncode != 0 or not Path(caminho_final).exists():
+            raise SystemExit(
+                "Etapa de rádios falhou; versão anterior mantida. "
+                f"Saída: {r.stdout[-500:]} Erro: {r.stderr[-500:]}")
+        registo = json.loads(stats.read_text(encoding="utf-8"))
+    metricas["radios"] = registo["totais"]
+    metricas["radios_estado"] = [
+        {"nome": e["nome"], "id": e["id"], "estado": e["estado"],
+         "fonte": e["fonte"], "programas": e["programas"],
+         "logotipo": bool(e["logo"])}
+        for e in registo["radios"]]
+    return registo
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--saida", required=True)
@@ -408,10 +490,26 @@ def main():
         raise SystemExit(f"Cobertura insuficiente: {metricas['canais_com_programas']} canais, "
                          f"{metricas['programas']} programas; versão anterior mantida.")
 
-    # Guarda de queda acima de 40 por cento face à versão anterior.
+    # Guarda de queda acima de 40 por cento face à versão
+    # anterior, medida só nos canais de televisão: as rádios
+    # entram depois e não mascaram uma queda de televisão.
     if args.anterior and Path(args.anterior).exists():
-        antes = metricas_de_ficheiro(args.anterior)
+        antes_total = contar_final(args.anterior)
+        antes = {
+            "canais_com_programas": sum(
+                1 for tid in tv_ids
+                if antes_total["por_canal"].get(tid, 0) > 0),
+            "programas": sum(
+                antes_total["por_canal"].get(tid, 0)
+                for tid in tv_ids),
+        }
         metricas["anterior"] = antes
+        metricas["anterior_total"] = {
+            "canais": antes_total["canais"],
+            "canais_com_programas":
+                antes_total["canais_com_programas"],
+            "programas": antes_total["programas"],
+        }
         for chave in ("canais_com_programas", "programas"):
             if antes[chave] and metricas[chave] < 0.6 * antes[chave]:
                 print(json.dumps(metricas, ensure_ascii=False, indent=2))
@@ -447,7 +545,44 @@ def main():
     if lidos["canais"] != len(ordem) or lidos["programas"] != metricas["programas"]:
         tmp.unlink(missing_ok=True)
         raise SystemExit(f"Verificação estrutural falhou: {lidos} contra {metricas['programas']}.")
-    tmp.replace(args.saida)
+
+    # Rádios portuguesas do M3UPT no mesmo ficheiro, com a
+    # produção da etapa radios-pt do EPG único.
+    tmp_radios = Path(args.saida).with_suffix(".radios.tmp.gz")
+    registo_radios = juntar_radios(tmp, tmp_radios, metricas)
+    tmp.unlink(missing_ok=True)
+
+    final = contar_final(tmp_radios)
+    radios_novas = [e for e in registo_radios["radios"]
+                    if e["estado"] != "fora-nao-pt"
+                    and e["id"] not in tv_ids]
+    esperado_canais = len(ordem) + len(radios_novas)
+    if final["canais"] != esperado_canais or final["titulos_vazios"]:
+        tmp_radios.unlink(missing_ok=True)
+        raise SystemExit(
+            f"Verificação final falhou: {final['canais']} canais "
+            f"contra {esperado_canais} esperados, "
+            f"{final['titulos_vazios']} títulos vazios; "
+            "versão anterior mantida.")
+    # Canais de televisão intactos: programas por canal iguais
+    # aos da construção de televisão.
+    for tid in ordem:
+        if final["por_canal"].get(tid, 0) != len(finais[tid]):
+            tmp_radios.unlink(missing_ok=True)
+            raise SystemExit(
+                f"Canal de televisão {tid} alterado pela etapa "
+                "de rádios; versão anterior mantida.")
+    metricas["canais_declarados"] = final["canais"]
+    metricas["canais_com_programas"] = final["canais_com_programas"]
+    metricas["programas"] = final["programas"]
+    metricas["resumos_presentes"] = final["resumos_presentes"]
+    metricas["resumos_em_falta"] = \
+        final["programas"] - final["resumos_presentes"]
+    metricas["canais_sem_programas"] = [
+        cid for cid in final["ids"]
+        if final["por_canal"].get(cid, 0) == 0]
+    metricas["titulos_vazios"] = final["titulos_vazios"]
+    tmp_radios.replace(args.saida)
     print(json.dumps(metricas, ensure_ascii=False, indent=2))
 
 
