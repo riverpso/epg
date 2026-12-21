@@ -174,14 +174,26 @@ def _falta(cid, pacote, ficheiro, guia):
         'ficheiro_esperado': ficheiro, 'guia': guia,
         'razao': 'ficheiro em falta na pasta'})
 
+_HEXFN = re.compile(r'(?i)[0-9a-f]{24}([.][a-z]{2})?[.]png$')
+
 branco_de = {}
 cores_de = {}
 for cid, fn in file_of.items():
     novo = mapa[fn]
+    # nome novo com identificador interno hexadecimal não serve
+    # de ícone: o canal sai sem ícone e a falta regista-se, em
+    # vez de apontar para ficheiro com nome hexadecimal
+    if _HEXFN.match(novo):
+        stats['branco_em_falta'].append(fn)
+        _falta(cid, 'pluto-branco', novo, 'epg-pluto.xml.gz')
+        stats['cores_em_falta'].append(fn)
+        _falta(cid, 'pluto-cores', novo, 'epg-plutotv-cores.xml.gz')
+        continue
     if os.path.exists(os.path.join(branco, novo)):
         branco_de[cid] = novo
         stats['branco_guardados'] += 1
-    elif os.path.exists(os.path.join(branco, fn)):
+    elif os.path.exists(os.path.join(branco, fn)) \
+            and not _HEXFN.match(fn):
         branco_de[cid] = fn
         stats['branco_guardados'] += 1
     else:
@@ -190,7 +202,8 @@ for cid, fn in file_of.items():
     if os.path.exists(os.path.join(cores, novo)):
         cores_de[cid] = novo
         stats['cores_guardados'] += 1
-    elif os.path.exists(os.path.join(cores, fn)):
+    elif os.path.exists(os.path.join(cores, fn)) \
+            and not _HEXFN.match(fn):
         cores_de[cid] = fn
         stats['cores_guardados'] += 1
     else:
@@ -211,7 +224,13 @@ def reescrever_icones(destino, pasta, mapa_icones):
     for _grupo in _por_hash.values():
         if len(_grupo) < 2:
             continue
-        _can = sorted(set(_grupo), key=lambda c: (len(c), c))[0]
+        # o canónico nunca é o ficheiro com nome hexadecimal
+        # perante alias com nome de canal: o ícone aponta para
+        # o nome do canal, sem identificador interno
+        _can = sorted(
+            set(_grupo),
+            key=lambda c: (1 if _HEXFN.match(c) else 0,
+                           len(c), c))[0]
         for _fn in _grupo:
             _canonico[_fn] = _can
     tmp = destino + '.tmp'

@@ -76,6 +76,8 @@ def analisar(path):
     nomes_tecnicos = 0
     categorias = 0
     usca_com_icon_programa = 0
+    us_programas = 0
+    us_resumos = 0
     resumos_por_canal = {}
     por_canal = {}
     minimo = None
@@ -117,6 +119,11 @@ def analisar(path):
                     maximo = st if maximo is None or st > maximo else maximo
                 if (el.findtext("title") or "").strip():
                     titulos += 1
+                if cid and cid.endswith((".us", ".us2",
+                                         ".us_locals1")):
+                    us_programas += 1
+                    if (el.findtext("desc") or "").strip():
+                        us_resumos += 1
                 if (el.findtext("desc") or "").strip():
                     resumos += 1
                     resumos_por_canal[cid] = \
@@ -159,6 +166,8 @@ def analisar(path):
         "ids_canal_repetidos": ids_repetidos,
         "programas_stop_invalido": stop_invalido,
         "usca_programas_com_icon": usca_com_icon_programa,
+        "us_programas": us_programas,
+        "us_resumos": us_resumos,
         "_resumos_por_canal": resumos_por_canal,
         "_programas_por_canal": {c: len(v)
                                  for c, v in por_canal.items()},
@@ -397,10 +406,26 @@ def main():
             "Cheddar.News.us", 0)
         res["cheddar_news_resumos"] = _cheddar_resumos
         res["cheddar_news_programas"] = _cheddar_total
+        _us_total = res.get("us_programas", 0)
+        _us_res = res.get("us_resumos", 0)
+        res["us_resumos_pct"] = round(
+            _us_res / _us_total * 100, 2) if _us_total else 0
         if _cheddar_resumos / _cheddar_total < 0.5:
-            falhas.append(
-                f"Cheddar.News.us com {_cheddar_resumos} resumos em "
-                f"{_cheddar_total} programas, abaixo de metade")
+            # Sentinela dos resumos norte-americanos: recusa
+            # perante perda geral de resumos nos programas US,
+            # sinal de quebra da via de resumos. Perante resumos
+            # US saudáveis, a ausência no Cheddar é ausência da
+            # fonte (DirecTV sem desc no Cheddar e tvtv.us sem
+            # resposta para o canal, leitura de 21 de Dezembro
+            # de 2026): regista-se sem recusar o guia inteiro.
+            if _us_total and _us_res / _us_total < 0.5:
+                falhas.append(
+                    f"Cheddar.News.us com {_cheddar_resumos} "
+                    f"resumos em {_cheddar_total} programas, "
+                    f"abaixo de metade, com resumos US em "
+                    f"{res['us_resumos_pct']}%")
+            else:
+                res["cheddar_news_fonte_sem_resumos"] = True
     res.pop("_resumos_por_canal", None)
     res.pop("_programas_por_canal", None)
     if res["programas"] > 0:

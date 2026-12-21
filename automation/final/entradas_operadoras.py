@@ -565,8 +565,13 @@ def main():
                 vb_pack = os.path.join(os.path.dirname(args.cores_pack),
                                        "vivo-branco")
                 destino = os.path.join(vb_pack, ficheiro)
+                _wl_novo = os.path.join(
+                    os.path.dirname(args.cores_pack),
+                    "white-logos", ficheiro)
                 if os.path.exists(destino):
                     url = RAW + "vivo-branco/" + ficheiro
+                elif os.path.exists(_wl_novo):
+                    url = RAW + "white-logos/" + ficheiro
                 else:
                     url = logo_operadora_url(op, ocid)
                     faltas_logos.append({
@@ -868,6 +873,22 @@ def main():
         if os.path.exists(destino):
             return RAW + "vivo-branco/" + ficheiro, \
                 "vivo-branco-existente"
+        # ficheiro do manifesto guardado em vivo-branco ou em
+        # white-logos: branco guardado do mesmo canal, sem
+        # conversão nem criação na construção diária
+        _mf = (manifest.get(cid, {}) or {}).get("ficheiro") or ""
+        for _cand in (_mf, ficheiro):
+            if _cand and os.path.exists(
+                    os.path.join(vivo_branco_pack, _cand)):
+                return RAW + "vivo-branco/" + _cand, \
+                    "vivo-branco-manifesto"
+        _wl_pack = os.path.join(os.path.dirname(args.cores_pack),
+                                "white-logos")
+        for _cand in (_mf, ficheiro):
+            if _cand and os.path.exists(
+                    os.path.join(_wl_pack, _cand)):
+                return RAW + "white-logos/" + _cand, \
+                    "branco-white-logos-guardado"
         faltas_logos.append({
             "canal_id": cid, "nome_exibicao": nome,
             "pacote": "vivo-branco", "pais": "BR",

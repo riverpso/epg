@@ -306,7 +306,11 @@ def _hash_programas_epg(caminho):
     """Hash canónico dos programas de um EPG: canal, início,
     fim e elementos completos de cada programa. Ícones de canal
     ficam fora, pelo que branco e cores têm o mesmo hash
-    perante programas iguais."""
+    perante programas iguais. Hash semântico, igual ao de
+    build_pluto_pastas.hash_programas: atributos ordenados,
+    texto sem espaços de formatação e icon de programa fora;
+    diferenças só de serialização não contam como programas
+    diferentes."""
     import gzip as _gz_h
     import xml.etree.ElementTree as _ET_h
     h = hashlib.sha256()
@@ -314,7 +318,17 @@ def _hash_programas_epg(caminho):
     with _gz_h.open(caminho, "rb") as f:
         for _ev, el in _ET_h.iterparse(f, events=("end",)):
             if el.tag == "programme":
-                h.update(_ET_h.tostring(el, encoding="utf-8"))
+                _filhos = tuple(
+                    (ch.tag, tuple(sorted(ch.attrib.items())),
+                     (ch.text or "").strip(),
+                     tuple((nn.tag,
+                            tuple(sorted(nn.attrib.items())),
+                            (nn.text or "").strip())
+                           for nn in ch))
+                    for ch in el if ch.tag != "icon")
+                h.update(repr((el.get("channel"), el.get("start"),
+                               el.get("stop"),
+                               _filhos)).encode())
                 h.update(b"\n")
                 n += 1
                 el.clear()
@@ -948,6 +962,272 @@ def main():
             log(f"sobreposições removidas do EPG único: "
                 f"{_descartados}")
 
+    # Paridade de resumos reparada antes da verificação: programa
+    # de entrada de operadora sem resumo com resumo no mesmo
+    # programa da entrada base ou do ficheiro completo da
+    # operadora recebe esse resumo, com o mesmo emparelhamento
+    # da guarda de paridade (início e título normalizado, ou
+    # início e fim). Nenhum resumo é inventado: só entra resumo
+    # que já existe numa das vias do mesmo programa.
+    if final_logos_ok and os.path.exists(final_candidato):
+        try:
+            sys.path.insert(0, AUT)
+            from verify_epg import (_entrada_operadora as _ent_op,
+                                    _chave as _chave_par,
+                                    parse_dt as _parse_par)
+            import gzip as _gz_par
+            import xml.etree.ElementTree as _ET_par
+
+            def _desc_de(_el):
+                for _d in _el.findall("desc"):
+                    if (_d.text or "").strip():
+                        return (_d.text, dict(_d.attrib))
+                return None
+
+            def _indice_resumos(_path):
+                _canais_i = {}
+                _idx_t = {}
+                _idx_f = {}
+                with _gz_par.open(_path, "rb") as _f:
+                    for _ev, _el in _ET_par.iterparse(
+                            _f, events=("end",)):
+                        if _el.tag == "channel":
+                            if _el.get("id"):
+                                _canais_i[_el.get("id")] = \
+                                    _el.findtext(
+                                        "display-name") or ""
+                            _el.clear()
+                        elif _el.tag == "programme":
+                            _desc = _desc_de(_el)
+                            _st = _parse_par(_el.get("start"))
+                            if _desc and _st is not None:
+                                _sp = _parse_par(_el.get("stop"))
+                                _tit = _chave_par(
+                                    _el.findtext("title") or "")
+                                _cid_i = _el.get("channel")
+                                _idx_t.setdefault(
+                                    _cid_i, {})[
+                                        (_st.isoformat(), _tit)] = \
+                                    _desc
+                                _idx_f.setdefault(
+                                    _cid_i, {})[
+                                        (_st.isoformat(),
+                                         _sp.isoformat()
+                                         if _sp else "")] = _desc
+                            _el.clear()
+                return _canais_i, _idx_t, _idx_f
+
+            _canais_par, _base_t, _base_f = _indice_resumos(
+                final_candidato)
+            _entradas_par = {}
+            for _cid_par in _canais_par:
+                _r_par = _ent_op(_cid_par, _canais_par)
+                if _r_par:
+                    _entradas_par[_cid_par] = _r_par
+            _reparados = 0
+            if _entradas_par:
+                _comp_par = {}
+                for _slug_par in sorted(
+                        {s for _b, s in _entradas_par.values()}):
+                    _path_c = os.path.join(
+                        OPW, f"epg-{_slug_par}-completo.xml.gz")
+                    if not os.path.exists(_path_c):
+                        _comp_par[_slug_par] = {}
+                        continue
+                    _cc, _ct, _cf = _indice_resumos(_path_c)
+                    _por_chave = {}
+                    for _ccid, _cnome in _cc.items():
+                        for _chave_c in {_chave_par(_ccid),
+                                         _chave_par(_cnome)}:
+                            if not _chave_c:
+                                continue
+                            _a, _b = _por_chave.get(
+                                _chave_c, ({}, {}))
+                            _a.update(_ct.get(_ccid, {}))
+                            _b.update(_cf.get(_ccid, {}))
+                            _por_chave[_chave_c] = (_a, _b)
+                    _comp_par[_slug_par] = _por_chave
+
+                def _resumo_fonte(_cid_p, _el_p):
+                    _base_p, _slug_p = _entradas_par[_cid_p]
+                    _st = _parse_par(_el_p.get("start"))
+                    if _st is None:
+                        return None
+                    _sp = _parse_par(_el_p.get("stop"))
+                    _tit = _chave_par(
+                        _el_p.findtext("title") or "")
+                    _kt = (_st.isoformat(), _tit)
+                    _kf = (_st.isoformat(),
+                           _sp.isoformat() if _sp else "")
+                    _d = _base_t.get(_base_p, {}).get(_kt) or \
+                        _base_f.get(_base_p, {}).get(_kf)
+                    if _d:
+                        return _d
+                    for _chave_c in {_chave_par(_base_p),
+                                     _chave_par(
+                                         _canais_par.get(
+                                             _base_p, ""))}:
+                        _a, _b = _comp_par.get(_slug_p, {}).get(
+                            _chave_c, ({}, {}))
+                        _d = _a.get(_kt) or _b.get(_kf)
+                        if _d:
+                            return _d
+                    return None
+
+                _tmp_par = final_candidato + ".paridade"
+                with _gz_par.open(final_candidato, "rb") as _fin, \
+                        _gz_par.open(_tmp_par, "wb") as _fout:
+                    _fout.write(
+                        b"<?xml version='1.0' encoding='utf-8'?>\n")
+                    _aberto_par = False
+                    for _ev, _el in _ET_par.iterparse(
+                            _fin, events=("start", "end")):
+                        if _ev == "start" and _el.tag == "tv" \
+                                and not _aberto_par:
+                            _attrs = "".join(
+                                f' {k}="'
+                                f'{_ET_par._escape_attrib(v)}"'
+                                for k, v in _el.attrib.items())
+                            _fout.write(
+                                f"<tv{_attrs}>\n".encode("utf-8"))
+                            _aberto_par = True
+                        elif _ev == "end" and _el.tag == "channel":
+                            _fout.write(_ET_par.tostring(
+                                _el, encoding="utf-8") + b"\n")
+                            _el.clear()
+                        elif _ev == "end" and \
+                                _el.tag == "programme":
+                            _cid_p = _el.get("channel")
+                            if _cid_p in _entradas_par and \
+                                    not _desc_de(_el):
+                                _d = _resumo_fonte(_cid_p, _el)
+                                if _d:
+                                    _novo_desc = _ET_par.Element(
+                                        "desc", _d[1])
+                                    _novo_desc.text = _d[0]
+                                    _pos_d = 0
+                                    for _i_d, _filho in enumerate(
+                                            _el):
+                                        if _filho.tag in (
+                                                "title",
+                                                "sub-title"):
+                                            _pos_d = _i_d + 1
+                                    _el.insert(_pos_d, _novo_desc)
+                                    _reparados += 1
+                            _fout.write(_ET_par.tostring(
+                                _el, encoding="utf-8") + b"\n")
+                            _el.clear()
+                    _fout.write(b"</tv>\n")
+                os.replace(_tmp_par, final_candidato)
+            log(f"resumos de paridade reparados no EPG único: "
+                f"{_reparados}")
+        except Exception as _e_par:  # noqa: BLE001
+            falhas_globais.append(
+                {"etapa": "paridade-reparacao", "rc": 1,
+                 "mensagem": f"{type(_e_par).__name__}: "
+                             f"{_e_par}"[:300]})
+            print(f"::error::Reparação de paridade falhou: "
+                  f"{_e_par}", flush=True)
+
+    # Preparação dos candidatos de operadora antes da
+    # verificação: ids de canal repetidos fora (fica a primeira
+    # declaração), programas sobrepostos por canal fora (fica o
+    # primeiro por início e fim) e icon de programa fora nos
+    # ficheiros US e CA, elemento sem uso no TiviMate. A mesma
+    # regra de sobreposições do EPG único, sem tocar em títulos,
+    # resumos, categorias nem créditos dos programas mantidos.
+    def _preparar_operadora(_path_op, _sem_icon_programa):
+        import gzip as _gz_op
+        import xml.etree.ElementTree as _ET_op
+        from datetime import datetime as _dt_op
+
+        def _inst_op(_txt):
+            _txt = (_txt or "").strip()
+            for _fmt in ("%Y%m%d%H%M%S %z", "%Y%m%d%H%M%S"):
+                try:
+                    return _dt_op.strptime(
+                        _txt, _fmt).timestamp()
+                except Exception:
+                    continue
+            return None
+
+        _intervalos_op = {}
+        _idx_op = 0
+        with _gz_op.open(_path_op, "rb") as _f:
+            for _ev, _el in _ET_op.iterparse(_f, events=("end",)):
+                if _el.tag == "programme":
+                    _si = _inst_op(_el.get("start"))
+                    _ei = _inst_op(_el.get("stop"))
+                    _intervalos_op.setdefault(
+                        _el.get("channel"), []).append(
+                            (_si if _si is not None else 0.0,
+                             _ei if _ei is not None else 0.0,
+                             _idx_op))
+                    _idx_op += 1
+                    _el.clear()
+                elif _el.tag == "channel":
+                    _el.clear()
+        _manter_op = set()
+        for _ivs_op in _intervalos_op.values():
+            _ivs_op.sort()
+            _fim_op = None
+            for _s_op, _e_op, _i_op in _ivs_op:
+                if _fim_op is not None and _s_op < _fim_op:
+                    continue
+                _manter_op.add(_i_op)
+                _fim_op = _e_op if _fim_op is None or \
+                    _e_op > _fim_op else _fim_op
+        _tmp_op = _path_op + ".preparado"
+        _vistos_op = set()
+        _idx_op = 0
+        with _gz_op.open(_path_op, "rb") as _fin, \
+                _gz_op.open(_tmp_op, "wb") as _fout:
+            _fout.write(b"<?xml version='1.0' encoding='utf-8'?>\n")
+            _aberto_op = False
+            for _ev, _el in _ET_op.iterparse(
+                    _fin, events=("start", "end")):
+                if _ev == "start" and _el.tag == "tv" \
+                        and not _aberto_op:
+                    _attrs = "".join(
+                        f' {k}="{_ET_op._escape_attrib(v)}"'
+                        for k, v in _el.attrib.items())
+                    _fout.write(f"<tv{_attrs}>\n".encode("utf-8"))
+                    _aberto_op = True
+                elif _ev == "end" and _el.tag == "channel":
+                    _cid_op = _el.get("id")
+                    if _cid_op not in _vistos_op:
+                        _vistos_op.add(_cid_op)
+                        _fout.write(_ET_op.tostring(
+                            _el, encoding="utf-8") + b"\n")
+                    _el.clear()
+                elif _ev == "end" and _el.tag == "programme":
+                    if _idx_op in _manter_op:
+                        if _sem_icon_programa:
+                            for _ic_op in _el.findall("icon"):
+                                _el.remove(_ic_op)
+                        _fout.write(_ET_op.tostring(
+                            _el, encoding="utf-8") + b"\n")
+                    _idx_op += 1
+                    _el.clear()
+            _fout.write(b"</tv>\n")
+        os.replace(_tmp_op, _path_op)
+
+    for _op_prep in OPERADORAS:
+        _cand_prep = os.path.join(
+            OPW, SAIDA_POR_OPERADORA[_op_prep])
+        if os.path.exists(_cand_prep):
+            try:
+                _preparar_operadora(
+                    _cand_prep,
+                    _op_prep in ("bell", "rogers", "directv",
+                                 "xfinity"))
+            except Exception as _e_prep:  # noqa: BLE001
+                falhas_globais.append(
+                    {"etapa": "preparacao-operadora", "rc": 1,
+                     "mensagem": f"{_op_prep}: "
+                                 f"{type(_e_prep).__name__}: "
+                                 f"{_e_prep}"[:300]})
+
     # --- 6. verificação e publicação por ficheiro ---
     resultados = {}
     # EPG único completo em todos os países: categorias,
@@ -1191,6 +1471,11 @@ def main():
                                 'stop="' + _novo_fim.group(1) + '"',
                                 _ant[1], count=1)
                             _fundidos += 1
+                            # o bloco fundido sai do texto: sem
+                            # avançar _pos, o programa original
+                            # voltava a sair entre blocos e
+                            # sobrepunha o programa fundido
+                            _pos = _m.end()
                             continue
                     _saida.append(_txt[_pos:_m.start()])
                     _ant = [_chave_bloco(_m), _m.group(1),
@@ -1679,6 +1964,20 @@ def main():
                     "exemplos_icones_em_falta",
                     "paridade_operadoras") if k in v})
                 entrada["falhas"].extend(v.get("falhas", []))
+                if v.get("cheddar_news_fonte_sem_resumos"):
+                    falhas_globais.append(
+                        {"etapa": "cheddar-fonte", "rc": 0,
+                         "mensagem": "Cheddar.News.us sem "
+                                     "resumos na fonte com "
+                                     "resumos US saudáveis: "
+                                     f"{v.get('cheddar_news_resumos', 0)}"
+                                     f" resumos em "
+                                     f"{v.get('cheddar_news_programas', 0)}"
+                                     f" programas, resumos US "
+                                     f"{v.get('us_resumos_pct', 0)}%"})
+                    print("::warning::Cheddar.News.us sem resumos "
+                          "na fonte; resumos US saudáveis",
+                          flush=True)
                 _paridade = v.get("paridade_operadoras") or {}
                 if _paridade.get("programas_perdidos"):
                     falhas_globais.append(
