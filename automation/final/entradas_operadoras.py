@@ -508,9 +508,49 @@ def main():
             inv[op].setdefault(bcid, ocid)
 
     def logo_operadora_url(op, ocid):
+        """Endereço do logótipo a cores da operadora, resolvido
+        para ficheiro guardado na pasta da operadora perante
+        existência (nome do ícone da guia da operadora, mapa
+        exacto do resolvedor, identificador do canal e da
+        base e ficheiro do manifesto). Perante ficheiro em
+        falta em todas as vias, o endereço fica o do nome
+        esperado e a falta regista-se para criação fora da
+        construção diária."""
         info = op_canais[op].get(ocid, {})
         url = info.get("url") or ""
         ficheiro = url.rsplit("/", 1)[-1] if url else ocid + ".png"
+        pack = os.path.join(os.path.dirname(args.cores_pack), op)
+        candidatos = [ficheiro, ocid + ".png"]
+        _cam = exacts.get(op, {}).get(ocid)
+        if _cam:
+            candidatos.append(os.path.basename(_cam))
+        _base_l = op_mapa.get(op, {}).get(ocid)
+        if _base_l:
+            candidatos.append(_base_l + ".png")
+            candidatos.append(bc.fname_for(_base_l, {}))
+            _mf_l = (manifest.get(_base_l, {}) or {}).get(
+                "ficheiro")
+            if _mf_l:
+                candidatos.append(_mf_l)
+        candidatos.append(bc.fname_for(ocid, {}))
+        for _fn_l in candidatos:
+            if _fn_l and os.path.exists(
+                    os.path.join(pack, _fn_l)):
+                return RAW + op + "/" + _fn_l
+        _falta_l = {
+            "canal_id": _base_l or ocid,
+            "nome_exibicao": info.get("nome") or ocid,
+            "pacote": op,
+            "pais": "PT" if op in OPS_PT else "BR",
+            "ficheiro_esperado": ficheiro,
+            "guia": "epg.xml.gz",
+            "razao": "sem ficheiro a cores guardado na pasta "
+                     "da operadora"}
+        if not any(f.get("pacote") == op and
+                   f.get("ficheiro_esperado") == ficheiro and
+                   f.get("canal_id") == _falta_l["canal_id"]
+                   for f in faltas_logos):
+            faltas_logos.append(_falta_l)
         return RAW + op + "/" + ficheiro
 
     def base_de(op, ocid):
@@ -926,21 +966,31 @@ def main():
         """Canais base com sufixo de operadora no identificador
         (ex.: SIC.nos.pt, SIC.Replay.NOS.pt) são entradas de
         operadora: logótipo a cores da operadora, não o branco
-        Vodafone da entrada principal."""
-        for op in ("nos", "digi", "claro", "oi", "sky"):
-            sufixo = ".pt" if op in OPS_PT else ".br"
-            for marca in (f".{op}{sufixo}", f".{op.upper()}{sufixo}"):
-                if cid.endswith(marca):
-                    base = cid[: -len(marca)] + sufixo
-                    if base not in canais:
-                        return None  # canal com nome da operadora
-                    if op == "nos" and base in sic_nos:
-                        return RAW + "nos/" + sic_nos[base]
-                    ocid = inv.get(op, {}).get(base)
-                    if ocid:
-                        return logo_operadora_url(op, ocid)
-                    return RAW + op + "/" + base + ".png"
-        return None
+        Vodafone da entrada principal. O sufixo reconhece-se
+        sem distinção de maiúsculas, com a mesma expressão da
+        guarda de verificação."""
+        _m_op = re.search(
+            r"\.(nos|digi|claro|oi|sky)\.(pt|br)$", cid,
+            re.IGNORECASE)
+        if not _m_op:
+            return None
+        op = _m_op.group(1).lower()
+        sufixo = "." + _m_op.group(2).lower()
+        base = cid[: -len(_m_op.group(0))] + sufixo
+        if base not in canais:
+            # base com a grafia do sufixo do identificador
+            base_alt = cid[: -len(_m_op.group(0))] + "." + \
+                _m_op.group(2)
+            if base_alt in canais:
+                base = base_alt
+            else:
+                return None  # canal com nome da operadora
+        if op == "nos" and base in sic_nos:
+            return RAW + "nos/" + sic_nos[base]
+        ocid = inv.get(op, {}).get(base)
+        if ocid:
+            return logo_operadora_url(op, ocid)
+        return RAW + op + "/" + base + ".png"
 
     for cid in order:
         nome = canais[cid]["nome"]

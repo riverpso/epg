@@ -81,31 +81,44 @@ grab() {
   fi
 }
 
-grab pt-custom custom.channels.xml guide.xml --maxConnections=5 --delay=100 --timeout=45000
-grab nos nos.channels.xml guide-nos.xml --maxConnections=5 --delay=100 --timeout=45000
-grab br br.channels.xml guide-br.xml --maxConnections=5 --delay=100 --timeout=45000
-grab br-mi br-mi.channels.xml guide-br-mi.xml --maxConnections=5 --delay=100 --timeout=45000
-grab br-mi2 br-mi2.channels.xml guide-br-mi2.xml --maxConnections=5 --delay=100 --timeout=45000
-grab br-mi3 br-mi3.channels.xml guide-br-mi3.xml --maxConnections=5 --delay=100 --timeout=45000
-grab br-alt-mi br-alt-mi.channels.xml guide-br-alt-mi.xml --maxConnections=3 --timeout=60000
-grab br-alt-mi2 br-alt-mi2.channels.xml guide-br-alt-mi2.xml --maxConnections=3 --timeout=60000
-grab br-alt-vivoplay br-alt-vivoplay.channels.xml guide-br-alt-vivoplay.xml --maxConnections=3 --timeout=60000
-grab br-alt-mi-retry "$OVERLAY/br-alt-agregadores-mi.channels.xml" guide-br-alt-mi-retry.xml --maxConnections=3 --timeout=60000
-grab br-sky-oi br-sky-oi.channels.xml guide-br-sky-oi.xml --maxConnections=2 --delay=500 --timeout=60000
+# Recolhas PT/BR em lotes paralelos de sítios distintos: as
+# guias, os registos (flock) e os ficheiros temporários são
+# independentes por recolha.
+grab pt-custom custom.channels.xml guide.xml --maxConnections=5 --delay=100 --timeout=45000 &
+grab br-mi br-mi.channels.xml guide-br-mi.xml --maxConnections=5 --delay=100 --timeout=45000 &
+grab br-alt-mi br-alt-mi.channels.xml guide-br-alt-mi.xml --maxConnections=3 --timeout=60000 &
+grab br-sky-oi br-sky-oi.channels.xml guide-br-sky-oi.xml --maxConnections=2 --delay=500 --timeout=60000 &
+wait
+grab nos nos.channels.xml guide-nos.xml --maxConnections=5 --delay=100 --timeout=45000 &
+grab br-mi2 br-mi2.channels.xml guide-br-mi2.xml --maxConnections=5 --delay=100 --timeout=45000 &
+grab br-alt-mi2 br-alt-mi2.channels.xml guide-br-alt-mi2.xml --maxConnections=3 --timeout=60000 &
+grab br-alt-vivoplay br-alt-vivoplay.channels.xml guide-br-alt-vivoplay.xml --maxConnections=3 --timeout=60000 &
+wait
+grab br br.channels.xml guide-br.xml --maxConnections=5 --delay=100 --timeout=45000 &
+grab br-mi3 br-mi3.channels.xml guide-br-mi3.xml --maxConnections=5 --delay=100 --timeout=45000 &
+grab br-alt-mi-retry "$OVERLAY/br-alt-agregadores-mi.channels.xml" guide-br-alt-mi-retry.xml --maxConnections=3 --timeout=60000 &
+grab vivo-full sites/vivoplay.com.br/vivoplay.com.br.channels.xml guide-vivo-full.xml --maxConnections=3 --delay=300 --timeout=60000 &
+wait
 
+recolher_oficiais() {
 echo "=== br-alt-oficiais $(date -u +%H:%M:%S) ===" | tee -a "$LOGD/recolhas.log"
 python3 "$ALT/recolher_oficiais_br.py" > "$LOGD/recolher-oficiais.log" 2>&1
 rc=$?; counts=$(count_progs guides/guide-br-alt-oficiais.xml)
 echo "br-alt-oficiais rc=$rc $counts" | tee -a "$LOGD/recolhas.log"
 if [ $rc -ne 0 ] || [ "$(echo $counts|awk '{print $2}')" = "0" ]; then if [ -f "$REC/guias-anteriores/guide-br-alt-oficiais.xml" ]; then cp "$REC/guias-anteriores/guide-br-alt-oficiais.xml" guides/guide-br-alt-oficiais.xml; record guide-br-alt-oficiais.xml falha-reposta-anterior 0 0 "rc=$rc $(tail -n 5 $LOGD/recolher-oficiais.log | tr '\n' ' ')"; else record guide-br-alt-oficiais.xml falha-sem-anterior 0 0 "rc=$rc $(tail -n 5 $LOGD/recolher-oficiais.log | tr '\n' ' ')"; fi; else record guide-br-alt-oficiais.xml ok "$(echo $counts|awk '{print $1}')" "$(echo $counts|awk '{print $2}')" ""; fi
+}
 
+recolher_agregadores() {
 echo "=== br-alt-agregadores $(date -u +%H:%M:%S) ===" | tee -a "$LOGD/recolhas.log"
 python3 "$ALT/grab_agregadores.py" > "$LOGD/grab-agregadores.log" 2>&1
 rc=$?; counts=$(count_progs guides/guide-br-alt-agregadores.xml)
 echo "br-alt-agregadores rc=$rc $counts" | tee -a "$LOGD/recolhas.log"
 if [ $rc -ne 0 ] || [ "$(echo $counts|awk '{print $2}')" = "0" ]; then if [ -f "$REC/guias-anteriores/guide-br-alt-agregadores.xml" ]; then cp "$REC/guias-anteriores/guide-br-alt-agregadores.xml" guides/guide-br-alt-agregadores.xml; record guide-br-alt-agregadores.xml falha-reposta-anterior 0 0 "rc=$rc $(tail -n 5 $LOGD/grab-agregadores.log | tr '\n' ' ')"; else record guide-br-alt-agregadores.xml falha-sem-anterior 0 0 "rc=$rc $(tail -n 5 $LOGD/grab-agregadores.log | tr '\n' ' ')"; fi; else record guide-br-alt-agregadores.xml ok "$(echo $counts|awk '{print $1}')" "$(echo $counts|awk '{print $2}')" ""; fi
+}
 
-grab vivo-full sites/vivoplay.com.br/vivoplay.com.br.channels.xml guide-vivo-full.xml --maxConnections=3 --delay=300 --timeout=60000
+recolher_oficiais &
+recolher_agregadores &
+wait
 
 echo "=== us por sitio (paralelo) $(date -u +%H:%M:%S) ===" | tee -a "$LOGD/recolhas.log"
 grab us-directv-com us-directv-com.channels.xml guide-us-directv-com.xml --maxConnections=5 --delay=100 --timeout=45000 &
@@ -287,14 +300,15 @@ counts=$(count_progs guides/guide-us.xml)
 if [ "$(echo $counts|awk '{print $2}')" -gt 0 ] 2>/dev/null; then record guide-us.xml ok "$(echo $counts|awk '{print $1}')" "$(echo $counts|awk '{print $2}')" ""; else record guide-us.xml falha-zero-sem-anterior 0 0 "fusao US sem programas"; fi
 
 V6="$OVERLAY/uk"
+# freeview com mais ligações: 2120 pedidos por execução
+# esgotavam o limite de 2700 s com 5 ligações
 grab uk-sky "$V6/uk-sky.channels.xml" guide-uk-sky.xml --maxConnections=5 --delay=100 --timeout=45000 &
 grab uk-ee "$V6/uk-ee.channels.xml" guide-uk-ee.xml --maxConnections=5 --delay=100 --timeout=45000 &
 grab uk-mytelly "$V6/uk-mytelly.channels.xml" guide-uk-mytelly.xml --maxConnections=5 --delay=100 --timeout=45000 &
+grab uk-freeview "$V6/uk-freeview.channels.xml" guide-uk-freeview.xml --maxConnections=10 --delay=50 --timeout=45000 &
 wait
-grab uk-freeview "$V6/uk-freeview.channels.xml" guide-uk-freeview.xml --maxConnections=5 --delay=100 --timeout=45000 &
 grab uk-virgin "$V6/uk-virgin-reduced.channels.xml" guide-uk-virgin.xml --maxConnections=5 --delay=100 --timeout=45000 &
 grab uk-mytelly2 "$V6/uk-mytelly-reduced.channels.xml" guide-uk-mytelly2.xml --maxConnections=5 --delay=100 --timeout=45000 &
-wait
 grab uk-mytelly3 "$V6/uk-mytelly-reduced2.channels.xml" guide-uk-mytelly3.xml --maxConnections=5 --delay=100 --timeout=45000 &
 grab uk-itvfix "$V6/uk-itvfix.channels.xml" guide-uk-itvfix.xml --maxConnections=5 --delay=100 --timeout=45000 &
 grab uk-itvfix2 "$V6/uk-itvfix2.channels.xml" guide-uk-itvfix2.xml --maxConnections=5 --delay=100 --timeout=45000 &
@@ -360,6 +374,14 @@ grab op-movistar "$OVERLAY/op-movistar.channels.xml" guide-op-movistar.xml --max
 grab op-orange-es "$OVERLAY/op-orange-es.channels.xml" guide-op-orange-es.xml --maxConnections=3 --delay=200 --timeout=60000 &
 wait
 
+# Orange FR e Sky IT em segundo plano durante os lotes Canal+:
+# sítios distintos, guias e registos independentes; a espera
+# fecha antes do fim das recolhas
+grab3 op-orange-fr "$OVERLAY/op-orange-fr.channels.xml" guide-op-orange-fr.xml --maxConnections=2 --timeout=60000 &
+PID_ORANGE_FR=$!
+grab3 op-sky-it "$OVERLAY/op-sky-it.channels.xml" guide-op-sky-it.xml --maxConnections=2 --timeout=60000 &
+PID_SKY_IT=$!
+
 # Canal+ em lotes de 20 canais, até 3 tentativas por lote
 # (canalplus.com 401/timeout/403 Akamai intermitente)
 echo "=== op-canal-plus em lotes $(date -u +%H:%M:%S) ===" | tee -a "$LOGD/recolhas.log"
@@ -399,8 +421,7 @@ PYEOF
 counts=$(count_progs guides/guide-op-canal-plus.xml)
 if [ "$(echo $counts|awk '{print $2}')" -gt 0 ] 2>/dev/null; then record guide-op-canal-plus.xml ok "$(echo $counts|awk '{print $1}')" "$(echo $counts|awk '{print $2}')" ""; else record guide-op-canal-plus.xml falha-zero-sem-anterior 0 0 "lotes Canal+ sem programas (401/timeout/403 Akamai); programas do pool no construtor"; fi
 
-grab3 op-orange-fr "$OVERLAY/op-orange-fr.channels.xml" guide-op-orange-fr.xml --maxConnections=2 --timeout=60000
-grab3 op-sky-it "$OVERLAY/op-sky-it.channels.xml" guide-op-sky-it.xml --maxConnections=2 --timeout=60000
+wait $PID_ORANGE_FR $PID_SKY_IT
 
 echo "=== RECOLHAS TERMINADAS $(date -u +%H:%M:%S) ===" | tee -a "$LOGD/recolhas.log"
 cat "$RESULTS"

@@ -136,6 +136,55 @@ def remover_icones_sem_ficheiro(caminho, guia, correccoes=None,
     pacote_guia = OPERADORA_POR_SAIDA.get(guia) or (
         "pluto-branco" if guia == "epg-pluto.xml.gz" else
         "pluto-cores" if guia == "epg-plutotv-cores.xml.gz" else "")
+    # identificadores do guia, para reconhecer entradas de
+    # operadora com base presente (mesma regra da guarda)
+    _ids_guia = set()
+    try:
+        with _gz.open(caminho, "rb") as _f_ids:
+            for _ev_i, _el_i in _ET.iterparse(
+                    _f_ids, events=("end",)):
+                if _el_i.tag == "channel":
+                    if _el_i.get("id"):
+                        _ids_guia.add(_el_i.get("id"))
+                    _el_i.clear()
+                elif _el_i.tag == "programme":
+                    break
+    except Exception:
+        _ids_guia = set()
+
+    def _entrada_op(cid):
+        _m = re.search(r"\.(nos|digi|claro|oi|sky)\.(pt|br)$",
+                       cid, re.IGNORECASE)
+        if not _m:
+            return None
+        _base = cid[: -len(_m.group(0))] + "." + _m.group(2)
+        if _base in _ids_guia:
+            return _m.group(1).lower(), _base
+        _base2 = cid[: -len(_m.group(0))] + "." + \
+            _m.group(2).lower()
+        if _base2 in _ids_guia:
+            return _m.group(1).lower(), _base2
+        return None
+
+    _hashes_pacote = {}
+
+    def _ficheiro_por_hash(pacote, hash_alvo):
+        if not pacote or not hash_alvo:
+            return None
+        if pacote not in _hashes_pacote:
+            _mapa = {}
+            _dir = os.path.join(LOGOS, pacote)
+            if os.path.isdir(_dir):
+                for _fn in sorted(os.listdir(_dir)):
+                    if _fn.endswith(".png"):
+                        _h = _hash_ficheiro_logo(
+                            pacote + "/" + _fn)
+                        if _h:
+                            _mapa.setdefault(_h, _fn)
+            _hashes_pacote[pacote] = _mapa
+        _fn = _hashes_pacote[pacote].get(hash_alvo)
+        return pacote + "/" + _fn if _fn else None
+
     faltas = []
     tmp = caminho + ".sem-faltas.tmp"
     with _gz.open(caminho, "rb") as fin, _gz.open(tmp, "wb") as fout:
@@ -165,34 +214,99 @@ def remover_icones_sem_ficheiro(caminho, guia, correccoes=None,
                         razao="correcção registada: sem logótipo "
                               "correcto"))
                 elif reg is not None:
-                    # candidatos a ficheiro guardado do canal
-                    candidatos = []
+                    # candidatos a ficheiro guardado do canal,
+                    # pela pasta certa do canal: entrada de
+                    # operadora fica com o logótipo a cores da
+                    # operadora (o hash corrigido registado é o
+                    # da versão branca da entrada principal e
+                    # não substitui o a cores); guias Pluto
+                    # ficam na pasta Pluto do guia, sem nomes
+                    # hexadecimais; entrada principal nunca
+                    # recebe logótipo de pasta de operadora.
                     _mf = manifest.get(cid, {}).get("ficheiro")
-                    if _mf:
-                        candidatos.append(
-                            ("vodafone" if _mf.endswith(".pt.png")
-                             else "white-logos") + "/" + _mf)
-                    if pacote_guia:
-                        candidatos.append(f"{pacote_guia}/{cid}.png")
-                        candidatos.append(
-                            f"{pacote_guia}/"
-                            f"{_ficheiro_saneado_logo(cid)}")
+                    _srcs = []
                     for ic in icones:
                         src = ic.get("src") or ""
                         if src.startswith(RAW_BASE):
-                            candidatos.insert(
-                                0, src[len(RAW_BASE):].lstrip("/"))
+                            _srcs.append(
+                                src[len(RAW_BASE):].lstrip("/"))
+                    _e_pluto_g = guia in PLUTO_PAR
+                    _op_e = _entrada_op(cid) \
+                        if guia == "epg.xml.gz" else None
+                    candidatos = []
+                    _hash_c = reg.get("hash_corrigido")
+                    if _e_pluto_g:
+                        _hexfn = re.compile(
+                            r"(?i)[0-9a-f]{24}([.][a-z]{2})?"
+                            r"[.]png$")
+                        for rel in _srcs:
+                            if rel.startswith(
+                                    pacote_guia + "/") and \
+                                    not _hexfn.match(
+                                        rel.rsplit("/", 1)[-1]):
+                                candidatos.append(rel)
+                        _por_hash = _ficheiro_por_hash(
+                            pacote_guia, _hash_c)
+                        if _por_hash and not _hexfn.match(
+                                _por_hash.rsplit("/", 1)[-1]):
+                            candidatos.append(_por_hash)
+                        candidatos.append(
+                            f"{pacote_guia}/"
+                            f"{_ficheiro_saneado_logo(cid)}")
+                    elif _op_e:
+                        _op_c, _base_c = _op_e
+                        for rel in _srcs:
+                            if rel.startswith(_op_c + "/"):
+                                candidatos.append(rel)
+                        _por_hash = _ficheiro_por_hash(
+                            _op_c, _hash_c)
+                        if _por_hash:
+                            candidatos.append(_por_hash)
+                        for _fn_c in (
+                                _base_c + ".png", cid + ".png",
+                                _ficheiro_saneado_logo(_base_c),
+                                _ficheiro_saneado_logo(cid),
+                                _mf or "",
+                                reg.get("ficheiro") or ""):
+                            if _fn_c:
+                                candidatos.append(
+                                    _op_c + "/" + _fn_c)
+                    else:
+                        candidatos.extend(_srcs)
+                        if _mf:
+                            candidatos.append(
+                                ("vodafone"
+                                 if _mf.endswith(".pt.png")
+                                 else "white-logos") + "/" + _mf)
+                        if pacote_guia:
+                            candidatos.append(
+                                f"{pacote_guia}/{cid}.png")
+                            candidatos.append(
+                                f"{pacote_guia}/"
+                                f"{_ficheiro_saneado_logo(cid)}")
+                        if guia == "epg.xml.gz":
+                            candidatos = [
+                                r for r in candidatos
+                                if not re.match(
+                                    r"(nos|digi|claro|oi|sky)/",
+                                    r)]
                     corrigido_rel = None
                     for rel in candidatos:
                         h = _hash_ficheiro_logo(rel)
                         if h is None:
                             continue
-                        if reg.get("hash_corrigido"):
-                            if h == reg["hash_corrigido"]:
-                                corrigido_rel = rel
-                                break
-                        elif not lm.url_e_defeituosa_registada(
-                                f"{RAW_BASE}/{rel}", reg, h):
+                        if _hash_c and h == _hash_c:
+                            corrigido_rel = rel
+                            break
+                        if (_e_pluto_g or _op_e) and \
+                                not lm.url_e_defeituosa_registada(
+                                    f"{RAW_BASE}/{rel}", reg, h):
+                            corrigido_rel = rel
+                            break
+                        if not (_e_pluto_g or _op_e) and \
+                                not _hash_c and \
+                                not lm.url_e_defeituosa_registada(
+                                    f"{RAW_BASE}/{rel}", reg, h):
                             corrigido_rel = rel
                             break
                     for ic in icones:
@@ -207,10 +321,12 @@ def remover_icones_sem_ficheiro(caminho, guia, correccoes=None,
                                 pos = i + 1
                         el.insert(pos, novo)
                     else:
-                        _fic = (_mf or f"{cid}.png")
+                        _fic = (_mf or reg.get("ficheiro")
+                                or f"{cid}.png")
+                        _pac_f = (_op_e[0] if _op_e else
+                                  pacote_guia or "white-logos")
                         faltas.append(lm.entrada_falta(
-                            cid, nome,
-                            pacote_guia or "white-logos", _fic, guia,
+                            cid, nome, _pac_f, _fic, guia,
                             razao="correcção registada pendente de "
                                   "ficheiro corrigido na pasta"))
                 else:
@@ -223,10 +339,39 @@ def remover_icones_sem_ficheiro(caminho, guia, correccoes=None,
                             ficheiro = rel.rsplit("/", 1)[-1]
                             if not os.path.exists(
                                     os.path.join(LOGOS, rel)):
-                                el.remove(ic)
-                                faltas.append(lm.entrada_falta(
-                                    cid, nome, pacote, ficheiro,
-                                    guia))
+                                # entrada de operadora com o
+                                # ficheiro guardado na pasta da
+                                # operadora sob outro nome do
+                                # canal: o endereço passa para
+                                # esse ficheiro
+                                _op_e2 = _entrada_op(cid) \
+                                    if guia == "epg.xml.gz" \
+                                    else None
+                                _alt = None
+                                if _op_e2:
+                                    for _fn_a in (
+                                            _op_e2[1] + ".png",
+                                            cid + ".png",
+                                            _ficheiro_saneado_logo(
+                                                _op_e2[1]),
+                                            ficheiro):
+                                        _rel_a = (_op_e2[0] + "/"
+                                                  + _fn_a)
+                                        if os.path.exists(
+                                                os.path.join(
+                                                    LOGOS, _rel_a)):
+                                            _alt = _rel_a
+                                            break
+                                if _alt:
+                                    ic.set(
+                                        "src",
+                                        f"{RAW_BASE}/{_alt}")
+                                else:
+                                    el.remove(ic)
+                                    faltas.append(
+                                        lm.entrada_falta(
+                                            cid, nome, pacote,
+                                            ficheiro, guia))
                 fout.write(_ET.tostring(el, encoding="utf-8") + b"\n")
                 el.clear()
             elif ev == "end" and el.tag == "programme":
@@ -962,244 +1107,249 @@ def main():
             log(f"sobreposições removidas do EPG único: "
                 f"{_descartados}")
 
-    # Paridade de resumos reparada antes da verificação: programa
-    # de entrada de operadora sem resumo com resumo no mesmo
-    # programa da entrada base ou do ficheiro completo da
-    # operadora recebe esse resumo, com o mesmo emparelhamento
-    # da guarda de paridade (início e título normalizado, ou
-    # início e fim). Nenhum resumo é inventado: só entra resumo
-    # que já existe numa das vias do mesmo programa.
-    if final_logos_ok and os.path.exists(final_candidato):
-        try:
-            sys.path.insert(0, AUT)
-            from verify_epg import (_entrada_operadora as _ent_op,
-                                    _chave as _chave_par,
-                                    parse_dt as _parse_par)
-            import gzip as _gz_par
-            import xml.etree.ElementTree as _ET_par
+    _paridade_estado = [False]
 
-            def _desc_de(_el):
-                for _d in _el.findall("desc"):
-                    if (_d.text or "").strip():
-                        return (_d.text, dict(_d.attrib))
-                return None
+    def _reparar_paridade():
+        # Paridade de resumos reparada antes da verificação: programa
+        # de entrada de operadora sem resumo com resumo no mesmo
+        # programa da entrada base ou do ficheiro completo da
+        # operadora recebe esse resumo, com o mesmo emparelhamento
+        # da guarda de paridade (início e título normalizado, ou
+        # início e fim). Nenhum resumo é inventado: só entra resumo
+        # que já existe numa das vias do mesmo programa.
+        if final_logos_ok and os.path.exists(final_candidato):
+            try:
+                sys.path.insert(0, AUT)
+                from verify_epg import (_entrada_operadora as _ent_op,
+                                        _chave as _chave_par,
+                                        parse_dt as _parse_par)
+                import gzip as _gz_par
+                import xml.etree.ElementTree as _ET_par
 
-            # Passagem leve em três leituras: primeiro as
-            # chaves necessárias (programas de entradas de
-            # operadora sem resumo), depois o índice só com os
-            # resumos dessas chaves e por fim a escrita. O
-            # índice completo de resumos ocupava memória a mais
-            # e derrubava o corredor nas passagens seguintes.
-            _canais_par = {}
-            _entradas_par = {}
-            _nec_base_t = set()
-            _nec_base_f = set()
-            _nec_comp = {}
-            with _gz_par.open(final_candidato, "rb") as _f:
-                for _ev, _el in _ET_par.iterparse(
-                        _f, events=("end",)):
-                    if _el.tag == "channel":
-                        if _el.get("id"):
-                            _canais_par[_el.get("id")] = \
-                                _el.findtext(
-                                    "display-name") or ""
-                        _el.clear()
-                    elif _el.tag == "programme":
-                        _cid_n = _el.get("channel")
-                        if _cid_n not in _entradas_par:
-                            _r_n = _ent_op(_cid_n, _canais_par)
-                            _entradas_par[_cid_n] = _r_n
-                        _r_n = _entradas_par[_cid_n]
-                        if _r_n and not _desc_de(_el):
-                            _st = _parse_par(_el.get("start"))
-                            if _st is not None:
-                                _sp = _parse_par(_el.get("stop"))
-                                _kt = (_st.isoformat(),
-                                       _chave_par(
-                                           _el.findtext(
-                                               "title") or ""))
-                                _kf = (_st.isoformat(),
-                                       _sp.isoformat()
-                                       if _sp else "")
-                                _base_n, _slug_n = _r_n
-                                _nec_base_t.add((_base_n, _kt))
-                                _nec_base_f.add((_base_n, _kf))
-                                for _ch_n in {
-                                        _chave_par(_base_n),
-                                        _chave_par(
-                                            _canais_par.get(
-                                                _base_n, ""))}:
-                                    if _ch_n:
-                                        _nec_comp.setdefault(
-                                            _slug_n, set()).add(
-                                                (_ch_n, _kt))
-                                        _nec_comp[_slug_n].add(
-                                            (_ch_n, _kf))
-                        _el.clear()
-            _entradas_par = {k: v for k, v in
-                             _entradas_par.items() if v}
+                def _desc_de(_el):
+                    for _d in _el.findall("desc"):
+                        if (_d.text or "").strip():
+                            return (_d.text, dict(_d.attrib))
+                    return None
 
-            def _indice_filtrado(_path, _aceita):
-                _canais_i = {}
-                _idx_t = {}
-                _idx_f = {}
-                with _gz_par.open(_path, "rb") as _f:
+                # Passagem leve em três leituras: primeiro as
+                # chaves necessárias (programas de entradas de
+                # operadora sem resumo), depois o índice só com os
+                # resumos dessas chaves e por fim a escrita. O
+                # índice completo de resumos ocupava memória a mais
+                # e derrubava o corredor nas passagens seguintes.
+                _canais_par = {}
+                _entradas_par = {}
+                _nec_base_t = set()
+                _nec_base_f = set()
+                _nec_comp = {}
+                with _gz_par.open(final_candidato, "rb") as _f:
                     for _ev, _el in _ET_par.iterparse(
                             _f, events=("end",)):
                         if _el.tag == "channel":
                             if _el.get("id"):
-                                _canais_i[_el.get("id")] = \
+                                _canais_par[_el.get("id")] = \
                                     _el.findtext(
                                         "display-name") or ""
                             _el.clear()
                         elif _el.tag == "programme":
-                            _desc = _desc_de(_el)
-                            _st = _parse_par(_el.get("start"))
-                            if _desc and _st is not None:
-                                _sp = _parse_par(_el.get("stop"))
-                                _kt = (_st.isoformat(),
-                                       _chave_par(
-                                           _el.findtext(
-                                               "title") or ""))
-                                _kf = (_st.isoformat(),
-                                       _sp.isoformat()
-                                       if _sp else "")
-                                _cid_i = _el.get("channel")
-                                if _aceita(_cid_i, _canais_i,
-                                           _kt, _kf):
-                                    _idx_t.setdefault(
-                                        _cid_i, {})[_kt] = _desc
-                                    _idx_f.setdefault(
-                                        _cid_i, {})[_kf] = _desc
+                            _cid_n = _el.get("channel")
+                            if _cid_n not in _entradas_par:
+                                _r_n = _ent_op(_cid_n, _canais_par)
+                                _entradas_par[_cid_n] = _r_n
+                            _r_n = _entradas_par[_cid_n]
+                            if _r_n and not _desc_de(_el):
+                                _st = _parse_par(_el.get("start"))
+                                if _st is not None:
+                                    _sp = _parse_par(_el.get("stop"))
+                                    _kt = (_st.isoformat(),
+                                           _chave_par(
+                                               _el.findtext(
+                                                   "title") or ""))
+                                    _kf = (_st.isoformat(),
+                                           _sp.isoformat()
+                                           if _sp else "")
+                                    _base_n, _slug_n = _r_n
+                                    _nec_base_t.add((_base_n, _kt))
+                                    _nec_base_f.add((_base_n, _kf))
+                                    for _ch_n in {
+                                            _chave_par(_base_n),
+                                            _chave_par(
+                                                _canais_par.get(
+                                                    _base_n, ""))}:
+                                        if _ch_n:
+                                            _nec_comp.setdefault(
+                                                _slug_n, set()).add(
+                                                    (_ch_n, _kt))
+                                            _nec_comp[_slug_n].add(
+                                                (_ch_n, _kf))
                             _el.clear()
-                return _canais_i, _idx_t, _idx_f
+                _entradas_par = {k: v for k, v in
+                                 _entradas_par.items() if v}
 
-            _reparados = 0
-            if _entradas_par and (_nec_base_t or _nec_base_f):
-                _canais_b, _base_t, _base_f = _indice_filtrado(
-                    final_candidato,
-                    lambda _c, _m, _kt, _kf:
-                        (_c, _kt) in _nec_base_t or
-                        (_c, _kf) in _nec_base_f)
-                _comp_par = {}
-                for _slug_par in sorted(
-                        {s for _b, s in _entradas_par.values()}):
-                    _path_c = os.path.join(
-                        OPW, f"epg-{_slug_par}-completo.xml.gz")
-                    _nec_s = _nec_comp.get(_slug_par, set())
-                    if not os.path.exists(_path_c) or not _nec_s:
-                        _comp_par[_slug_par] = {}
-                        continue
-                    _cc, _ct, _cf = _indice_filtrado(
-                        _path_c,
-                        lambda _c, _m, _kt, _kf, _n=_nec_s:
-                            any((_ch, _kt) in _n or
-                                (_ch, _kf) in _n
-                                for _ch in
-                                {_chave_par(_c),
-                                 _chave_par(_m.get(_c, ""))}
-                                if _ch))
-                    _por_chave = {}
-                    for _ccid, _cnome in _cc.items():
-                        for _chave_c in {_chave_par(_ccid),
-                                         _chave_par(_cnome)}:
-                            if not _chave_c:
-                                continue
-                            _a, _b = _por_chave.get(
-                                _chave_c, ({}, {}))
-                            _a.update(_ct.get(_ccid, {}))
-                            _b.update(_cf.get(_ccid, {}))
-                            _por_chave[_chave_c] = (_a, _b)
-                    _comp_par[_slug_par] = _por_chave
+                def _indice_filtrado(_path, _aceita):
+                    _canais_i = {}
+                    _idx_t = {}
+                    _idx_f = {}
+                    with _gz_par.open(_path, "rb") as _f:
+                        for _ev, _el in _ET_par.iterparse(
+                                _f, events=("end",)):
+                            if _el.tag == "channel":
+                                if _el.get("id"):
+                                    _canais_i[_el.get("id")] = \
+                                        _el.findtext(
+                                            "display-name") or ""
+                                _el.clear()
+                            elif _el.tag == "programme":
+                                _desc = _desc_de(_el)
+                                _st = _parse_par(_el.get("start"))
+                                if _desc and _st is not None:
+                                    _sp = _parse_par(_el.get("stop"))
+                                    _kt = (_st.isoformat(),
+                                           _chave_par(
+                                               _el.findtext(
+                                                   "title") or ""))
+                                    _kf = (_st.isoformat(),
+                                           _sp.isoformat()
+                                           if _sp else "")
+                                    _cid_i = _el.get("channel")
+                                    if _aceita(_cid_i, _canais_i,
+                                               _kt, _kf):
+                                        _idx_t.setdefault(
+                                            _cid_i, {})[_kt] = _desc
+                                        _idx_f.setdefault(
+                                            _cid_i, {})[_kf] = _desc
+                                _el.clear()
+                    return _canais_i, _idx_t, _idx_f
 
-                def _resumo_fonte(_cid_p, _el_p):
-                    _base_p, _slug_p = _entradas_par[_cid_p]
-                    _st = _parse_par(_el_p.get("start"))
-                    if _st is None:
-                        return None
-                    _sp = _parse_par(_el_p.get("stop"))
-                    _tit = _chave_par(
-                        _el_p.findtext("title") or "")
-                    _kt = (_st.isoformat(), _tit)
-                    _kf = (_st.isoformat(),
-                           _sp.isoformat() if _sp else "")
-                    _d = _base_t.get(_base_p, {}).get(_kt) or \
-                        _base_f.get(_base_p, {}).get(_kf)
-                    if _d:
-                        return _d
-                    for _chave_c in {_chave_par(_base_p),
-                                     _chave_par(
-                                         _canais_par.get(
-                                             _base_p, ""))}:
-                        _a, _b = _comp_par.get(_slug_p, {}).get(
-                            _chave_c, ({}, {}))
-                        _d = _a.get(_kt) or _b.get(_kf)
+                _reparados = 0
+                if _entradas_par and (_nec_base_t or _nec_base_f):
+                    _canais_b, _base_t, _base_f = _indice_filtrado(
+                        final_candidato,
+                        lambda _c, _m, _kt, _kf:
+                            (_c, _kt) in _nec_base_t or
+                            (_c, _kf) in _nec_base_f)
+                    _comp_par = {}
+                    for _slug_par in sorted(
+                            {s for _b, s in _entradas_par.values()}):
+                        _path_c = os.path.join(
+                            OPW, f"epg-{_slug_par}-completo.xml.gz")
+                        _nec_s = _nec_comp.get(_slug_par, set())
+                        if not os.path.exists(_path_c) or not _nec_s:
+                            _comp_par[_slug_par] = {}
+                            continue
+                        _cc, _ct, _cf = _indice_filtrado(
+                            _path_c,
+                            lambda _c, _m, _kt, _kf, _n=_nec_s:
+                                any((_ch, _kt) in _n or
+                                    (_ch, _kf) in _n
+                                    for _ch in
+                                    {_chave_par(_c),
+                                     _chave_par(_m.get(_c, ""))}
+                                    if _ch))
+                        _por_chave = {}
+                        for _ccid, _cnome in _cc.items():
+                            for _chave_c in {_chave_par(_ccid),
+                                             _chave_par(_cnome)}:
+                                if not _chave_c:
+                                    continue
+                                _a, _b = _por_chave.get(
+                                    _chave_c, ({}, {}))
+                                _a.update(_ct.get(_ccid, {}))
+                                _b.update(_cf.get(_ccid, {}))
+                                _por_chave[_chave_c] = (_a, _b)
+                        _comp_par[_slug_par] = _por_chave
+
+                    def _resumo_fonte(_cid_p, _el_p):
+                        _base_p, _slug_p = _entradas_par[_cid_p]
+                        _st = _parse_par(_el_p.get("start"))
+                        if _st is None:
+                            return None
+                        _sp = _parse_par(_el_p.get("stop"))
+                        _tit = _chave_par(
+                            _el_p.findtext("title") or "")
+                        _kt = (_st.isoformat(), _tit)
+                        _kf = (_st.isoformat(),
+                               _sp.isoformat() if _sp else "")
+                        _d = _base_t.get(_base_p, {}).get(_kt) or \
+                            _base_f.get(_base_p, {}).get(_kf)
                         if _d:
                             return _d
-                    return None
+                        for _chave_c in {_chave_par(_base_p),
+                                         _chave_par(
+                                             _canais_par.get(
+                                                 _base_p, ""))}:
+                            _a, _b = _comp_par.get(_slug_p, {}).get(
+                                _chave_c, ({}, {}))
+                            _d = _a.get(_kt) or _b.get(_kf)
+                            if _d:
+                                return _d
+                        return None
 
-                _tmp_par = final_candidato + ".paridade"
-                with _gz_par.open(final_candidato, "rb") as _fin, \
-                        _gz_par.open(_tmp_par, "wb") as _fout:
-                    _fout.write(
-                        b"<?xml version='1.0' encoding='utf-8'?>\n")
-                    _aberto_par = False
-                    for _ev, _el in _ET_par.iterparse(
-                            _fin, events=("start", "end")):
-                        if _ev == "start" and _el.tag == "tv" \
-                                and not _aberto_par:
-                            _attrs = "".join(
-                                f' {k}="'
-                                f'{_ET_par._escape_attrib(v)}"'
-                                for k, v in _el.attrib.items())
-                            _fout.write(
-                                f"<tv{_attrs}>\n".encode("utf-8"))
-                            _aberto_par = True
-                        elif _ev == "end" and _el.tag == "channel":
-                            _fout.write(_ET_par.tostring(
-                                _el, encoding="utf-8") + b"\n")
-                            _el.clear()
-                        elif _ev == "end" and \
-                                _el.tag == "programme":
-                            _cid_p = _el.get("channel")
-                            if _cid_p in _entradas_par and \
-                                    not _desc_de(_el):
-                                _d = _resumo_fonte(_cid_p, _el)
-                                if _d:
-                                    _novo_desc = _ET_par.Element(
-                                        "desc", _d[1])
-                                    _novo_desc.text = _d[0]
-                                    _pos_d = 0
-                                    for _i_d, _filho in enumerate(
-                                            _el):
-                                        if _filho.tag in (
-                                                "title",
-                                                "sub-title"):
-                                            _pos_d = _i_d + 1
-                                    _el.insert(_pos_d, _novo_desc)
-                                    _reparados += 1
-                            _fout.write(_ET_par.tostring(
-                                _el, encoding="utf-8") + b"\n")
-                            _el.clear()
-                    _fout.write(b"</tv>\n")
-                os.replace(_tmp_par, final_candidato)
-            log(f"resumos de paridade reparados no EPG único: "
-                f"{_reparados}")
-            import gc as _gc_par
-            try:
-                del _base_t, _base_f, _comp_par
-            except NameError:
-                pass
-            del _nec_base_t, _nec_base_f, _nec_comp
-            del _canais_par, _entradas_par
-            _gc_par.collect()
-        except Exception as _e_par:  # noqa: BLE001
-            falhas_globais.append(
-                {"etapa": "paridade-reparacao", "rc": 1,
-                 "mensagem": f"{type(_e_par).__name__}: "
-                             f"{_e_par}"[:300]})
-            print(f"::error::Reparação de paridade falhou: "
-                  f"{_e_par}", flush=True)
+                    _tmp_par = final_candidato + ".paridade"
+                    with _gz_par.open(final_candidato, "rb") as _fin, \
+                            _gz_par.open(_tmp_par, "wb") as _fout:
+                        _fout.write(
+                            b"<?xml version='1.0' encoding='utf-8'?>\n")
+                        _aberto_par = False
+                        for _ev, _el in _ET_par.iterparse(
+                                _fin, events=("start", "end")):
+                            if _ev == "start" and _el.tag == "tv" \
+                                    and not _aberto_par:
+                                _attrs = "".join(
+                                    f' {k}="'
+                                    f'{_ET_par._escape_attrib(v)}"'
+                                    for k, v in _el.attrib.items())
+                                _fout.write(
+                                    f"<tv{_attrs}>\n".encode("utf-8"))
+                                _aberto_par = True
+                            elif _ev == "end" and _el.tag == "channel":
+                                _fout.write(_ET_par.tostring(
+                                    _el, encoding="utf-8") + b"\n")
+                                _el.clear()
+                            elif _ev == "end" and \
+                                    _el.tag == "programme":
+                                _cid_p = _el.get("channel")
+                                if _cid_p in _entradas_par and \
+                                        not _desc_de(_el):
+                                    _d = _resumo_fonte(_cid_p, _el)
+                                    if _d:
+                                        _novo_desc = _ET_par.Element(
+                                            "desc", _d[1])
+                                        _novo_desc.text = _d[0]
+                                        _pos_d = 0
+                                        for _i_d, _filho in enumerate(
+                                                _el):
+                                            if _filho.tag in (
+                                                    "title",
+                                                    "sub-title"):
+                                                _pos_d = _i_d + 1
+                                        _el.insert(_pos_d, _novo_desc)
+                                        _reparados += 1
+                                _fout.write(_ET_par.tostring(
+                                    _el, encoding="utf-8") + b"\n")
+                                _el.clear()
+                        _fout.write(b"</tv>\n")
+                    os.replace(_tmp_par, final_candidato)
+                log(f"resumos de paridade reparados no EPG único: "
+                    f"{_reparados}")
+                import gc as _gc_par
+                try:
+                    del _base_t, _base_f, _comp_par
+                except NameError:
+                    pass
+                del _nec_base_t, _nec_base_f, _nec_comp
+                del _canais_par, _entradas_par
+                _gc_par.collect()
+            except Exception as _e_par:  # noqa: BLE001
+                falhas_globais.append(
+                    {"etapa": "paridade-reparacao", "rc": 1,
+                     "mensagem": f"{type(_e_par).__name__}: "
+                                 f"{_e_par}"[:300]})
+                print(f"::error::Reparação de paridade falhou: "
+                      f"{_e_par}", flush=True)
+
+        _paridade_estado[0] = True
 
     # Preparação dos candidatos de operadora antes da
     # verificação: ids de canal repetidos fora (fica a primeira
@@ -1575,6 +1725,7 @@ def main():
             return _antes - len(_txt)
 
         _poupanca_global = _sem_uso_global()
+        _reparar_paridade()
         falhas_globais.append(
             {"etapa": "tamanho-epg-unico", "rc": 0,
              "mensagem": f"elementos sem uso no TiviMate e "
@@ -1734,6 +1885,9 @@ def main():
                   f"({os.path.getsize(final_candidato)} bytes); "
                   f"não publica", flush=True)
             final_logos_ok = False
+
+    if not _paridade_estado[0]:
+        _reparar_paridade()
 
     # Garantia mecânica de ícones: nenhum candidato referencia
     # ficheiro em falta e nenhuma correcção registada reverte
