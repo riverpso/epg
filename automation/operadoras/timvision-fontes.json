@@ -2,15 +2,15 @@
  "operadora": "timvision",
  "ficheiro_saida": "epg-timvision.it.xml.gz",
  "janela": {
-  "inicio": "2026-12-20",
+  "inicio": "2026-12-21",
   "dias": 8
  },
  "canais_grelha": 32,
  "canais_com_programas": 26,
- "programas": 2325,
- "com_resumo": 2321,
- "com_categoria": 1419,
- "com_creditos": 160,
+ "programas": 2300,
+ "com_resumo": 2292,
+ "com_categoria": 1408,
+ "com_creditos": 150,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {

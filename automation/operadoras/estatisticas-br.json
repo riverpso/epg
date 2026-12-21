@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 32648,
+  "programas": 32237,
   "sobreposicoes": 0,
-  "programas_com_resumo": 32060,
-  "programas_com_categoria": 202,
+  "programas_com_resumo": 31649,
+  "programas_com_categoria": 192,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "08:50",
-    "titulo": "Guerra no Trânsito : O Bom, o Morcego e o Feio"
+    "hora": "09:20",
+    "titulo": "As Primeiras 48 Horas : Amigos e Inimigos"
    },
    {
     "canal": "AMC",
-    "hora": "08:30",
-    "titulo": "Making the Movies"
+    "hora": "09:00",
+    "titulo": "Planet Action"
    },
    {
     "canal": "AXN HD",
-    "hora": "10:10",
-    "titulo": "9-1-1 : Animal Instincts"
+    "hora": "09:20",
+    "titulo": "CSI: Miami : Ashes to Ashes"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 51464,
+  "programas": 51380,
   "sobreposicoes": 0,
-  "programas_com_resumo": 43786,
-  "programas_com_categoria": 5555,
+  "programas_com_resumo": 44586,
+  "programas_com_categoria": 5188,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,28 +1397,28 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "08:50",
-    "titulo": "Guerra no Trânsito : O Bom, o Morcego e o Feio"
+    "hora": "09:20",
+    "titulo": "As Primeiras 48 Horas : Amigos e Inimigos"
    },
    {
     "canal": "AGROMAIS",
-    "hora": "05:00",
-    "titulo": "Mulheres e Homens da Terra"
+    "hora": "06:30",
+    "titulo": "Terraviva DBO na TV"
    },
    {
     "canal": "AMC HD",
-    "hora": "08:30",
-    "titulo": "Making the Movies"
+    "hora": "09:00",
+    "titulo": "Planet Action"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 29683,
+  "programas": 29560,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28767,
-  "programas_com_categoria": 5825,
+  "programas_com_resumo": 28598,
+  "programas_com_categoria": 5676,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "08:50",
-    "titulo": "Guerra no Trânsito : O Bom, o Morcego e o Feio"
+    "hora": "09:20",
+    "titulo": "As Primeiras 48 Horas : Amigos e Inimigos"
    },
    {
     "canal": "AXN",
-    "hora": "10:10",
-    "titulo": "9-1-1 : Animal Instincts"
+    "hora": "09:20",
+    "titulo": "CSI: Miami : Ashes to Ashes"
    },
    {
     "canal": "Adult Swim",
-    "hora": "09:31",
-    "titulo": "Justiça Jovem : Deslocados"
+    "hora": "09:40",
+    "titulo": "Batman: The Animated Series : Tempo Esgotado"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 32945,
+  "programas": 32896,
   "sobreposicoes": 0,
-  "programas_com_resumo": 32015,
-  "programas_com_categoria": 7044,
+  "programas_com_resumo": 31901,
+  "programas_com_categoria": 6900,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "08:50",
-    "titulo": "Guerra no Trânsito : O Bom, o Morcego e o Feio"
+    "hora": "09:20",
+    "titulo": "As Primeiras 48 Horas : Amigos e Inimigos"
    },
    {
     "canal": "AMC Séries",
-    "hora": "08:30",
-    "titulo": "Making the Movies"
+    "hora": "09:00",
+    "titulo": "Planet Action"
    },
    {
     "canal": "AMC",
-    "hora": "08:30",
-    "titulo": "Making the Movies"
+    "hora": "09:00",
+    "titulo": "Planet Action"
    }
   ]
  }

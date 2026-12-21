@@ -43,7 +43,7 @@
    "sem": 0
   },
   "virgin-media": {
-   "guardado": 193,
+   "guardado": 190,
    "oficial_convertido": 0,
    "criado": 1,
    "sem": 0
@@ -61,7 +61,7 @@
    "sem": 0
   },
   "canal-plus": {
-   "guardado": 114,
+   "guardado": 111,
    "oficial_convertido": 0,
    "criado": 0,
    "sem": 0
@@ -70,7 +70,7 @@
    "guardado": 186,
    "oficial_convertido": 0,
    "criado": 0,
-   "sem": 22
+   "sem": 23
   },
   "sky-it": {
    "guardado": 116,
@@ -112,7 +112,7 @@
    "guardado": 436,
    "oficial_convertido": 1377,
    "criado": 561,
-   "sem": 526
+   "sem": 523
   }
  },
  "origens": {
@@ -1617,7 +1617,6 @@
    "CNBCEurope.uk@HD": "guardado",
    "EuronewsEnglish.fr@SD": "guardado",
    "BabyTV.uk@UK": "guardado",
-   "Nickelodeon.uk@Plus1": "guardado",
    "NickJr.uk@SD": "guardado",
    "Boomerang.uk@SD": "guardado",
    "Boomerang.uk@Plus1": "guardado",
@@ -1636,7 +1635,6 @@
    "CrimePlusInvestigation.uk@HD": "guardado",
    "1322": "guardado",
    "1324": "guardado",
-   "ComedyCentral.uk@Plus1": "guardado",
    "Movies24Plus.uk@SD": "guardado",
    "GREATromance.uk@UK": "guardado",
    "1343": "guardado",
@@ -1744,7 +1742,6 @@
    "Now80s.uk@SD": "guardado",
    "5Action.uk@HD": "guardado",
    "PremierSports2.ie": "guardado",
-   "CrimePlusInvestigation.uk@Plus1": "guardado",
    "SkyHistory.uk@HD": "guardado",
    "BBCTwo.uk@HD": "guardado",
    "S4C.uk@HD": "guardado",
@@ -2212,9 +2209,6 @@
    "Franceinfo.fr@SD": "guardado",
    "Gulli.fr@SD": "guardado",
    "i24NEWSFrench.il@SD": "guardado",
-   "LaChaineMeteo.fr@SD": "guardado",
-   "LCI.fr@SD": "guardado",
-   "LCP.fr@SD": "guardado",
    "LEquipe.fr@SD": "guardado",
    "M6.fr@HD": "guardado",
    "Mangas.fr@SD": "guardado",
@@ -2268,6 +2262,7 @@
    "Africa24.fr@SD": "guardado",
    "AlAoula.ma@SD": "guardado",
    "Alarabiya.ae@SD": "guardado",
+   "AlJazeera.qa@Arabic": "em-falta",
    "AllFlamenco.es@SD": "guardado",
    "AlMaghribia.ma@SD": "guardado",
    "AngersTele.fr@SD": "guardado",
@@ -5417,9 +5412,6 @@
    "France4.fr@SD": "guardado",
    "Franceinfo.fr@SD": "guardado",
    "i24NEWSFrench.il@SD": "guardado",
-   "LaChaineMeteo.fr@SD": "em-falta",
-   "LCI.fr@SD": "em-falta",
-   "LCP.fr@SD": "em-falta",
    "LEquipe.fr@SD": "guardado",
    "M6.fr@HD": "guardado",
    "Mangas.fr@SD": "guardado",

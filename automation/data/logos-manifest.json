@@ -15461,6 +15461,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Al.Jazeera.Arabic.us": {
+  "ficheiro": "Al.Jazeera.Arabic.us.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Al.Jazeera.Arabic.us.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
  "Al.Jazeera.English.ca2": {
   "ficheiro": "Al.Jazeera.English.fr.png",
   "origem": "partilha",
@@ -15559,6 +15568,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Al Masriya"
+ },
+ "AlJazeera.Arabic.net": {
+  "ficheiro": "AlJazeera.Arabic.net.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/AlJazeera.Arabic.net.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "AlJazeera.English.net": {
   "ficheiro": "Al.Jazeera.English.fr.png",
@@ -15977,7 +15995,7 @@
  "Antena.1.pt": {
   "ficheiro": "Antena.1.pt.png",
   "origem": "original-radio",
-  "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1.png",
+  "fonte": "guardado",
   "metodo": "",
   "canonico": "",
   "nota": "logótipo oficial colorido da estação em logos/original",
@@ -15986,7 +16004,7 @@
  "Antena.2.pt": {
   "ficheiro": "Antena.2.pt.png",
   "origem": "original-radio",
-  "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2.png",
+  "fonte": "guardado",
   "metodo": "",
   "canonico": "",
   "nota": "logótipo oficial colorido da estação em logos/original",
@@ -16022,7 +16040,7 @@
  "Antena.3.pt": {
   "ficheiro": "Antena.3.pt.png",
   "origem": "original-radio",
-  "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena3.png",
+  "fonte": "guardado",
   "metodo": "",
   "canonico": "",
   "nota": "logótipo oficial colorido da estação em logos/original",
@@ -16270,6 +16288,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "AssimePortugal.pt": {
+  "ficheiro": "AssimePortugal.pt.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/vodafone/AssimePortugal.pt.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Astrocenter.TV.fr": {
   "ficheiro": "Astrocenter.TV.fr.png",
@@ -19696,7 +19723,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.1.fr.png",
   "metodo": "",
-  "canonico": "",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 1"
  },
@@ -19705,7 +19732,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.10.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 10"
  },
@@ -19714,7 +19741,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.11.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 11"
  },
@@ -19723,7 +19750,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.12.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 12"
  },
@@ -19732,7 +19759,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.13.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 13"
  },
@@ -19741,7 +19768,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.14.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 14"
  },
@@ -19750,7 +19777,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.15.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 15"
  },
@@ -19759,7 +19786,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.16.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 16"
  },
@@ -19768,7 +19795,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.17.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 17"
  },
@@ -19777,7 +19804,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.18.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 18"
  },
@@ -19786,7 +19813,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.19.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 19"
  },
@@ -19795,7 +19822,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.2.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 2"
  },
@@ -19804,7 +19831,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.3.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 3"
  },
@@ -19813,7 +19840,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.4.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 4"
  },
@@ -19822,7 +19849,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.5.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 5"
  },
@@ -19831,7 +19858,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.6.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 6"
  },
@@ -19840,7 +19867,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.7.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 7"
  },
@@ -19849,7 +19876,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.8.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 8"
  },
@@ -19858,7 +19885,7 @@
   "origem": "criado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CANAL-LIVE.9.fr.png",
   "metodo": "",
-  "canonico": "CANAL+LIVE.1.fr",
+  "canonico": "CANAL+.UHD.HDR.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CANAL+LIVE 9"
  },
@@ -87641,15 +87668,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "SIC.Alta.Definição.pt": {
-  "ficheiro": "SIC.Alta.Definicao.pt.png",
-  "origem": "composto-vodafone",
-  "fonte": "https://cfvod.kaltura.com/p/4526593/sp/452659300/thumbnail/entry_id/1_h7yt338j/width/0/height/0/quality/85/format/png32",
-  "metodo": "vodafone-aprovado-fixo",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "SIC.Caras.HD.pt": {
   "ficheiro": "SICCaras.pt.png",
   "origem": "partilha",
@@ -87737,15 +87755,6 @@
   "fonte": "pacote Vodafone operadoras",
   "metodo": "",
   "canonico": "SICRadical.pt",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "SIC.Replay.pt": {
-  "ficheiro": "SIC.Replay.pt.png",
-  "origem": "composto-vodafone",
-  "fonte": "https://cfvod.kaltura.com/p/4526593/sp/452659300/thumbnail/entry_id/1_7zok2d2g/width/0/height/0/quality/85/format/png32",
-  "metodo": "vodafone-aprovado-fixo",
-  "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -89537,69 +89546,6 @@
   "fonte": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-showcase-hd-uk.png",
   "metodo": "",
   "canonico": "Sky.One.uk",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Sky.Sport..251.it": {
-  "ficheiro": "Sky.Sport.4K.it.png",
-  "origem": "partilha",
-  "fonte": "https://i.imgur.com/J74SMxj.png",
-  "metodo": "",
-  "canonico": "Sky.Sport.4K.it",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Sky.Sport..252.it": {
-  "ficheiro": "Sky.Sport.4K.it.png",
-  "origem": "partilha",
-  "fonte": "https://i.imgur.com/J74SMxj.png",
-  "metodo": "",
-  "canonico": "Sky.Sport.4K.it",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Sky.Sport..253.it": {
-  "ficheiro": "Sky.Sport.4K.it.png",
-  "origem": "partilha",
-  "fonte": "https://i.imgur.com/J74SMxj.png",
-  "metodo": "",
-  "canonico": "Sky.Sport.4K.it",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Sky.Sport..254.it": {
-  "ficheiro": "Sky.Sport.4K.it.png",
-  "origem": "partilha",
-  "fonte": "https://i.imgur.com/J74SMxj.png",
-  "metodo": "",
-  "canonico": "Sky.Sport.4K.it",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Sky.Sport..255.it": {
-  "ficheiro": "Sky.Sport.4K.it.png",
-  "origem": "partilha",
-  "fonte": "https://i.imgur.com/J74SMxj.png",
-  "metodo": "",
-  "canonico": "Sky.Sport.4K.it",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Sky.Sport..256.it": {
-  "ficheiro": "Sky.Sport.4K.it.png",
-  "origem": "partilha",
-  "fonte": "https://i.imgur.com/J74SMxj.png",
-  "metodo": "",
-  "canonico": "Sky.Sport.4K.it",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Sky.Sport..257.it": {
-  "ficheiro": "Sky.Sport.4K.it.png",
-  "origem": "partilha",
-  "fonte": "https://i.imgur.com/J74SMxj.png",
-  "metodo": "",
-  "canonico": "Sky.Sport.4K.it",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -128045,7 +127991,7 @@
  "Radio.Cidade.FM.pt": {
   "ficheiro": "Radio.Cidade.FM.pt.png",
   "origem": "original-radio",
-  "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_Radio_Cidade_FM_256x256.png",
+  "fonte": "guardado",
   "metodo": "",
   "canonico": "",
   "nota": "logótipo oficial colorido da estação em logos/original",
@@ -128054,7 +128000,7 @@
  "Radio.M80.pt": {
   "ficheiro": "Radio.M80.pt.png",
   "origem": "original-radio",
-  "fonte": "https://m80.pt/upload/I/img-share-m80-1200x680.jpg",
+  "fonte": "guardado",
   "metodo": "",
   "canonico": "",
   "nota": "logótipo oficial colorido da estação em logos/original",
@@ -128063,7 +128009,7 @@
  "Radio.Nova.Era.pt": {
   "ficheiro": "Radio.Nova.Era.pt.png",
   "origem": "original-radio",
-  "fonte": "https://www.radionovaera.pt/favicon.ico",
+  "fonte": "guardado",
   "metodo": "",
   "canonico": "",
   "nota": "logótipo oficial colorido da estação em logos/original",
@@ -128072,7 +128018,7 @@
  "Radio.RFM.pt": {
   "ficheiro": "Radio.RFM.pt.png",
   "origem": "original-radio",
-  "fonte": "https://rfm.pt/apple-touch-icon.png",
+  "fonte": "guardado",
   "metodo": "",
   "canonico": "",
   "nota": "logótipo oficial colorido da estação em logos/original",
@@ -128081,7 +128027,7 @@
  "Radio.RTP.Zig.Zag.pt": {
   "ficheiro": "Radio.RTP.Zig.Zag.pt.png",
   "origem": "original-radio",
-  "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_RadioZigZag.png",
+  "fonte": "guardado",
   "metodo": "",
   "canonico": "",
   "nota": "logótipo oficial colorido da estação em logos/original",
@@ -128090,7 +128036,7 @@
  "Radio.Sines.pt": {
   "ficheiro": "Radio.Sines.pt.png",
   "origem": "original-radio",
-  "fonte": "https://radiosines.pt/assets/dist/img/favicons/apple-icon-180x180.png",
+  "fonte": "guardado",
   "metodo": "",
   "canonico": "",
   "nota": "logótipo oficial colorido da estação em logos/original",
@@ -128099,7 +128045,7 @@
  "Radio.Universitaria.De.Coimbra.pt": {
   "ficheiro": "Radio.Universitaria.De.Coimbra.pt.png",
   "origem": "original-radio",
-  "fonte": "https://ruc.pt/apple-icon.png",
+  "fonte": "guardado",
   "metodo": "",
   "canonico": "",
   "nota": "logótipo oficial colorido da estação em logos/original",

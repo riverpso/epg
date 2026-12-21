@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-12-20T06:53:10.811000+00:00",
+ "gerado_em": "2026-12-21T04:50:29.268728+00:00",
  "totais": {
   "radios_m3upt": 85,
   "com_grelha_real": 10,
   "com_blocos_genericos": 72,
   "fora_nao_pt": 3,
   "com_logotipo": 10,
-  "programas_reais": 787,
+  "programas_reais": 797,
   "programas_genericos": 13824
  },
  "radios": [
@@ -15,25 +15,21 @@
    "id": "Antena.1.pt",
    "estado": "real",
    "fonte": "EPG único (operadoras)",
-   "programas": 144,
-   "titulos_distintos": null,
+   "programas": 134,
+   "titulos_distintos": 19,
    "logo": {
     "ficheiro": "Antena.1.pt.png",
-    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1.png",
+    "fonte": "guardado",
     "pasta": "original"
    },
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
      "fonte": "antena1",
      "resultado": "sem programas"
-    },
-    {
-     "fonte": "https://cdn-images.rtp.pt/common/img/channels/logos/gray/horizontal/rtp_2026.png?w=300",
-     "resultado": "logo sem cor"
     }
    ]
   },
@@ -42,25 +38,21 @@
    "id": "Antena.2.pt",
    "estado": "real",
    "fonte": "EPG único (operadoras)",
-   "programas": 112,
-   "titulos_distintos": null,
+   "programas": 111,
+   "titulos_distintos": 45,
    "logo": {
     "ficheiro": "Antena.2.pt.png",
-    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2.png",
+    "fonte": "guardado",
     "pasta": "original"
    },
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena2/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena2/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
      "fonte": "antena2",
      "resultado": "sem programas"
-    },
-    {
-     "fonte": "https://cdn-images.rtp.pt/common/img/channels/logos/gray/horizontal/rtp_2026.png?w=300",
-     "resultado": "logo sem cor"
     }
    ]
   },
@@ -69,25 +61,21 @@
    "id": "Antena.3.pt",
    "estado": "real",
    "fonte": "EPG único (operadoras)",
-   "programas": 98,
-   "titulos_distintos": null,
+   "programas": 100,
+   "titulos_distintos": 34,
    "logo": {
     "ficheiro": "Antena.3.pt.png",
-    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena3.png",
+    "fonte": "guardado",
     "pasta": "original"
    },
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena3/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena3/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
      "fonte": "antena3",
      "resultado": "sem programas"
-    },
-    {
-     "fonte": "https://cdn-images.rtp.pt/common/img/channels/logos/gray/horizontal/rtp_2026.png?w=300",
-     "resultado": "logo sem cor"
     }
    ]
   },
@@ -101,7 +89,7 @@
    "logo": null,
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1acores/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1acores/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -109,7 +97,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1-acores/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1-acores/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -128,7 +116,7 @@
    "logo": null,
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1madeira/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1madeira/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -136,7 +124,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1-madeira/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1-madeira/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -155,7 +143,7 @@
    "logo": null,
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena3madeira/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena3madeira/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -163,7 +151,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena3-madeira/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena3-madeira/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -182,7 +170,7 @@
    "logo": null,
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rdpinternacional/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rdpinternacional/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -190,7 +178,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rtpmundo/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rtpmundo/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -198,7 +186,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/mundo/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/mundo/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -217,7 +205,7 @@
    "logo": null,
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rdpafrica/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rdpafrica/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -225,7 +213,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rtpafrica/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/rtpafrica/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -233,7 +221,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/africa/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/africa/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -252,7 +240,7 @@
    "logo": null,
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1vida/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1vida/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -260,7 +248,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/vida/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/vida/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -279,7 +267,7 @@
    "logo": null,
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/lusitania/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/lusitania/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -287,7 +275,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1lusitania/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1lusitania/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -306,7 +294,7 @@
    "logo": null,
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/fado/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/fado/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -314,7 +302,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1fado/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena1fado/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -333,7 +321,7 @@
    "logo": null,
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/jazzin/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/jazzin/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -341,7 +329,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena2jazzin/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena2jazzin/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -360,7 +348,7 @@
    "logo": null,
    "tentativas": [
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/opera/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/opera/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -368,7 +356,7 @@
      "resultado": "sem programas"
     },
     {
-     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena2opera/19-12-2026/lis",
+     "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/antena2opera/20-12-2026/lis",
      "resultado": "erro HTTP Error 500: Internal Server Error"
     },
     {
@@ -429,24 +417,14 @@
    "id": "Radio.Cidade.FM.pt",
    "estado": "real",
    "fonte": "https://cidade.fm/programas/domingo",
-   "programas": 21,
-   "titulos_distintos": 1,
+   "programas": 33,
+   "titulos_distintos": 5,
    "logo": {
     "ficheiro": "Radio.Cidade.FM.pt.png",
-    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_Radio_Cidade_FM_256x256.avif",
-    "pasta": "original",
-    "monocromatico": true
+    "fonte": "guardado",
+    "pasta": "original"
    },
-   "tentativas": [
-    {
-     "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_Radio_Cidade_FM_256x256.avif",
-     "resultado": "logo sem cor"
-    },
-    {
-     "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_Radio_Cidade_FM_256x256.png",
-     "resultado": "logo sem cor"
-    }
-   ]
+   "tentativas": []
   },
   {
    "nome": "Rádio Cidade Hip Hop",
@@ -610,11 +588,11 @@
    "id": "Radio.M80.pt",
    "estado": "real",
    "fonte": "https://m80.pt/programas",
-   "programas": 29,
+   "programas": 32,
    "titulos_distintos": 11,
    "logo": {
     "ficheiro": "Radio.M80.pt.png",
-    "fonte": "https://m80.pt/upload/I/img-share-m80-1200x680.jpg",
+    "fonte": "guardado",
     "pasta": "original"
    },
    "tentativas": [
@@ -667,11 +645,11 @@
    "id": "Radio.Nova.Era.pt",
    "estado": "real",
    "fonte": "https://www.radionovaera.pt/programacao",
-   "programas": 43,
-   "titulos_distintos": 13,
+   "programas": 47,
+   "titulos_distintos": 10,
    "logo": {
     "ficheiro": "Radio.Nova.Era.pt.png",
-    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo.png",
+    "fonte": "guardado",
     "pasta": "original"
    },
    "tentativas": []
@@ -923,11 +901,11 @@
    "id": "Radio.RFM.pt",
    "estado": "real",
    "fonte": "https://rfm.pt/ajax/programacao/getgrelha.aspx",
-   "programas": 22,
-   "titulos_distintos": 9,
+   "programas": 26,
+   "titulos_distintos": 8,
    "logo": {
     "ficheiro": "Radio.RFM.pt.png",
-    "fonte": "https://rfm.pt/apple-touch-icon.png",
+    "fonte": "guardado",
     "pasta": "original"
    },
    "tentativas": []
@@ -1210,20 +1188,15 @@
    "nome": "Rádio RTP Zig Zag",
    "id": "Radio.RTP.Zig.Zag.pt",
    "estado": "real",
-   "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/zigzag/23-12-2026/lis",
-   "programas": 167,
-   "titulos_distintos": 43,
+   "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/zigzag/24-12-2026/lis",
+   "programas": 166,
+   "titulos_distintos": 31,
    "logo": {
     "ficheiro": "Radio.RTP.Zig.Zag.pt.png",
-    "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_RadioZigZag.png",
+    "fonte": "guardado",
     "pasta": "original"
    },
-   "tentativas": [
-    {
-     "fonte": "https://cdn-images.rtp.pt/common/img/channels/logos/gray/horizontal/rtp_2026.png?w=300",
-     "resultado": "logo sem cor"
-    }
-   ]
+   "tentativas": []
   },
   {
    "nome": "Rádio Quinta do Conde",
@@ -1895,11 +1868,11 @@
    "id": "Radio.Sines.pt",
    "estado": "real",
    "fonte": "https://radiosines.pt/programacao",
-   "programas": 25,
-   "titulos_distintos": 12,
+   "programas": 23,
+   "titulos_distintos": 10,
    "logo": {
     "ficheiro": "Radio.Sines.pt.png",
-    "fonte": "https://radiosines.pt/assets/dist/img/favicons/apple-icon-57x57.png",
+    "fonte": "guardado",
     "pasta": "original"
    },
    "tentativas": []
@@ -1979,13 +1952,12 @@
    "id": "Radio.Universitaria.De.Coimbra.pt",
    "estado": "real",
    "fonte": "https://ruc.pt/grelha",
-   "programas": 126,
-   "titulos_distintos": 78,
+   "programas": 125,
+   "titulos_distintos": 75,
    "logo": {
     "ficheiro": "Radio.Universitaria.De.Coimbra.pt.png",
-    "fonte": "https://ruc.pt/apple-icon.png",
-    "pasta": "original",
-    "monocromatico": true
+    "fonte": "guardado",
+    "pasta": "original"
    },
    "tentativas": [
     {
@@ -1995,18 +1967,6 @@
     {
      "fonte": "https://ruc.pt/programas",
      "resultado": "sem grelha legível"
-    },
-    {
-     "fonte": "https://ruc.pt/apple-icon.png",
-     "resultado": "logo sem cor"
-    },
-    {
-     "fonte": "https://www.ruc.pt/RUC_logo_thumbnail.png",
-     "resultado": "logo sem cor"
-    },
-    {
-     "fonte": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Logo-RUC-2020_assinaturas_Prancheta-1-copia.png",
-     "resultado": "logo sem cor"
     }
    ]
   },

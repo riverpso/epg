@@ -2,15 +2,15 @@
  "operadora": "orange-fr",
  "ficheiro_saida": "epg-orange.fr.xml.gz",
  "janela": {
-  "inicio": "2026-12-20",
+  "inicio": "2026-12-21",
   "dias": 8
  },
  "canais_grelha": 397,
- "canais_com_programas": 208,
- "programas": 21921,
- "com_resumo": 14186,
- "com_categoria": 19888,
- "com_creditos": 635,
+ "canais_com_programas": 209,
+ "programas": 21970,
+ "com_resumo": 13944,
+ "com_categoria": 19830,
+ "com_creditos": 627,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {
@@ -190,6 +190,7 @@
   "Africa24.fr@SD": "pool",
   "AlAoula.ma@SD": "pool",
   "Alarabiya.ae@SD": "pool",
+  "AlJazeera.qa@Arabic": "pool",
   "AllFlamenco.es@SD": "pool",
   "AlMaghribia.ma@SD": "pool",
   "AngersTele.fr@SD": "pool",
@@ -382,7 +383,7 @@
   "RTPInternacional.pt@SD": "pool"
  },
  "fontes_contadas": {
-  "pool": 208
+  "pool": 209
  },
  "canais_fora": [
   {
@@ -749,11 +750,6 @@
    "canal": "ALARABY TELEVISION",
    "id": "AlArabyTV.qa@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
-   "canal": "AL JAZEERA Arabic",
-   "id": "AlJazeera.qa@Arabic",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "ALMA LUSA",

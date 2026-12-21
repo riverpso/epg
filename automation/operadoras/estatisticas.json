@@ -2,31 +2,31 @@
  "nos": {
   "grelha": 164,
   "canais": 164,
-  "programas": 39996,
+  "programas": 39275,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "1+1 International",
-    "hora": "11:00",
+    "hora": "15:10",
     "titulo": "The World Inside Out"
    },
    {
     "canal": "1+1",
-    "hora": "05:00",
-    "titulo": "United News"
+    "hora": "12:40",
+    "titulo": "One Day"
    },
    {
     "canal": "TVE 24h",
-    "hora": "13:54",
-    "titulo": "Telediario 1"
+    "hora": "13:00",
+    "titulo": "Noticias 24 h"
    }
   ]
  },
  "digi": {
   "grelha": 89,
   "canais": 88,
-  "programas": 23750,
+  "programas": 23705,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -126,8 +126,8 @@
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "12:19",
-    "titulo": "Prato do Dia"
+    "hora": "12:20",
+    "titulo": "Os Segredos da Tia Cátia"
    },
    {
     "canal": "360 TuneBox",
@@ -136,32 +136,32 @@
    },
    {
     "canal": "A Bola TV",
-    "hora": "09:40",
-    "titulo": "OFF"
+    "hora": "10:10",
+    "titulo": "Desporto Motorizado"
    }
   ]
  },
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 39492,
+  "programas": 39587,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "12:19",
-    "titulo": "Prato do Dia"
+    "hora": "12:20",
+    "titulo": "Os Segredos da Tia Cátia"
    },
    {
     "canal": "A Bola TV",
-    "hora": "09:40",
-    "titulo": "OFF"
+    "hora": "10:10",
+    "titulo": "Desporto Motorizado"
    },
    {
     "canal": "AMC",
-    "hora": "12:13",
-    "titulo": "Polícias em Grandes Apuros"
+    "hora": "12:16",
+    "titulo": "O Estagiário"
    }
   ]
  }
