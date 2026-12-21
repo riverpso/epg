@@ -372,17 +372,20 @@ for _el in prog_els:
                                max(_janela_canal[_cid][1], _iv[1]))
     else:
         _janela_canal[_cid] = _iv
+# índice por canal com intervalos pré-calculados: a procura de
+# sobrepostos deixa de percorrer a lista completa por cada dador
+_por_canal = defaultdict(list)
+for _el in prog_els:
+    _por_canal[_el.get('channel')].append((_el, _intervalos(_el)))
+_removidos = set()
 for core, dador in dadores:
     div = _intervalos(dador)
     if not div:
         continue
-    sobrepostos = []
-    for _el in prog_els:
-        if _el.get('channel') != core:
-            continue
-        _iv = _intervalos(_el)
-        if _iv and div[0] < _iv[1] and div[1] > _iv[0]:
-            sobrepostos.append(_el)
+    sobrepostos = [
+        _el for _el, _iv in _por_canal.get(core, [])
+        if _iv and div[0] < _iv[1] and div[1] > _iv[0]
+    ]
     reais = [_el for _el in sobrepostos
              if not _eh_preenchimento_el(_el, display_src.get(core, ''))]
     if reais:
@@ -405,12 +408,19 @@ for core, dador in dadores:
         continue
     if sobrepostos:
         for _el in sobrepostos:
-            prog_els.remove(_el)
+            _removidos.add(id(_el))
+        _por_canal[core] = [
+            (_el, _iv) for _el, _iv in _por_canal.get(core, [])
+            if id(_el) not in _removidos
+        ]
         preenchimentos_substituidos += 1
     novo = copy.deepcopy(dador)
     novo.set('channel', core)
     prog_els.append(novo)
+    _por_canal[core].append((novo, _intervalos(novo)))
     inseridos_guia += 1
+if _removidos:
+    prog_els = [_el for _el in prog_els if id(_el) not in _removidos]
 
 # 3c) consulta à API perante resumo a 255 caracteres
 enriquecidos_api = 0

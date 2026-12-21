@@ -1247,7 +1247,17 @@ def main():
         for _suf0, _n0 in _cont.most_common():
             if _suf0 not in _cobertos:
                 _ordem.append((f"canais .{_suf0}", [_suf0]))
-        for _pais, _suf in _ordem:
+
+        def _lotes(ordem, n=4):
+            # aligeiramento em lotes de grupos consecutivos da
+            # ordem fixada: uma leitura e uma recompressão por
+            # lote, com medição do tamanho real entre lotes e
+            # paragem nos 99 MB
+            for i in range(0, len(ordem), n):
+                lote = ordem[i:i + n]
+                yield (", ".join(p for p, _ in lote),
+                       [s for _, ss in lote for s in ss])
+        for _pais, _suf in _lotes(_ordem):
             # paragem nos 99 MB: margem de segurança face ao
             # limite de 100 MB, sem aligeirar além do necessário
             if os.path.getsize(final_candidato) <= 99_000_000:
@@ -1265,7 +1275,7 @@ def main():
             # de resumos: sem sub-título nem número de episódio
             # e sem espaços de formatação, pela mesma ordem,
             # com portugueses sempre completos.
-            for _pais, _suf in _ordem:
+            for _pais, _suf in _lotes(_ordem):
                 if os.path.getsize(final_candidato) <= \
                         99_000_000:
                     break
@@ -1284,7 +1294,7 @@ def main():
             # limite de 100 MB depois do aligeiramento de todos
             # os países da ordem, pela mesma ordem alargada,
             # com portugueses sempre completos.
-            for _pais, _suf in _ordem:
+            for _pais, _suf in _lotes(_ordem):
                 if os.path.getsize(final_candidato) <= \
                         99_000_000:
                     break
@@ -1302,7 +1312,7 @@ def main():
             # programas dos países aligeirados, pela mesma
             # ordem, com portugueses sempre completos e
             # canais Pluto fora.
-            for _pais, _suf in _ordem:
+            for _pais, _suf in _lotes(_ordem):
                 if os.path.getsize(final_candidato) <= \
                         99_000_000:
                     break
@@ -1320,7 +1330,7 @@ def main():
             # caracteres por fronteira de palavra, pela
             # mesma ordem, com portugueses sempre
             # completos.
-            for _pais, _suf in _ordem:
+            for _pais, _suf in _lotes(_ordem):
                 if os.path.getsize(final_candidato) <= \
                         99_000_000:
                     break
@@ -1339,7 +1349,7 @@ def main():
             # caracteres por fronteira de palavra, pela
             # mesma ordem, com portugueses sempre
             # completos e canais Pluto fora.
-            for _pais, _suf in _ordem:
+            for _pais, _suf in _lotes(_ordem):
                 if os.path.getsize(final_candidato) <= \
                         99_000_000:
                     break
