@@ -984,7 +984,62 @@ def main():
                         return (_d.text, dict(_d.attrib))
                 return None
 
-            def _indice_resumos(_path):
+            # Passagem leve em três leituras: primeiro as
+            # chaves necessárias (programas de entradas de
+            # operadora sem resumo), depois o índice só com os
+            # resumos dessas chaves e por fim a escrita. O
+            # índice completo de resumos ocupava memória a mais
+            # e derrubava o corredor nas passagens seguintes.
+            _canais_par = {}
+            _entradas_par = {}
+            _nec_base_t = set()
+            _nec_base_f = set()
+            _nec_comp = {}
+            with _gz_par.open(final_candidato, "rb") as _f:
+                for _ev, _el in _ET_par.iterparse(
+                        _f, events=("end",)):
+                    if _el.tag == "channel":
+                        if _el.get("id"):
+                            _canais_par[_el.get("id")] = \
+                                _el.findtext(
+                                    "display-name") or ""
+                        _el.clear()
+                    elif _el.tag == "programme":
+                        _cid_n = _el.get("channel")
+                        if _cid_n not in _entradas_par:
+                            _r_n = _ent_op(_cid_n, _canais_par)
+                            _entradas_par[_cid_n] = _r_n
+                        _r_n = _entradas_par[_cid_n]
+                        if _r_n and not _desc_de(_el):
+                            _st = _parse_par(_el.get("start"))
+                            if _st is not None:
+                                _sp = _parse_par(_el.get("stop"))
+                                _kt = (_st.isoformat(),
+                                       _chave_par(
+                                           _el.findtext(
+                                               "title") or ""))
+                                _kf = (_st.isoformat(),
+                                       _sp.isoformat()
+                                       if _sp else "")
+                                _base_n, _slug_n = _r_n
+                                _nec_base_t.add((_base_n, _kt))
+                                _nec_base_f.add((_base_n, _kf))
+                                for _ch_n in {
+                                        _chave_par(_base_n),
+                                        _chave_par(
+                                            _canais_par.get(
+                                                _base_n, ""))}:
+                                    if _ch_n:
+                                        _nec_comp.setdefault(
+                                            _slug_n, set()).add(
+                                                (_ch_n, _kt))
+                                        _nec_comp[_slug_n].add(
+                                            (_ch_n, _kf))
+                        _el.clear()
+            _entradas_par = {k: v for k, v in
+                             _entradas_par.items() if v}
+
+            def _indice_filtrado(_path, _aceita):
                 _canais_i = {}
                 _idx_t = {}
                 _idx_f = {}
@@ -1002,39 +1057,48 @@ def main():
                             _st = _parse_par(_el.get("start"))
                             if _desc and _st is not None:
                                 _sp = _parse_par(_el.get("stop"))
-                                _tit = _chave_par(
-                                    _el.findtext("title") or "")
+                                _kt = (_st.isoformat(),
+                                       _chave_par(
+                                           _el.findtext(
+                                               "title") or ""))
+                                _kf = (_st.isoformat(),
+                                       _sp.isoformat()
+                                       if _sp else "")
                                 _cid_i = _el.get("channel")
-                                _idx_t.setdefault(
-                                    _cid_i, {})[
-                                        (_st.isoformat(), _tit)] = \
-                                    _desc
-                                _idx_f.setdefault(
-                                    _cid_i, {})[
-                                        (_st.isoformat(),
-                                         _sp.isoformat()
-                                         if _sp else "")] = _desc
+                                if _aceita(_cid_i, _canais_i,
+                                           _kt, _kf):
+                                    _idx_t.setdefault(
+                                        _cid_i, {})[_kt] = _desc
+                                    _idx_f.setdefault(
+                                        _cid_i, {})[_kf] = _desc
                             _el.clear()
                 return _canais_i, _idx_t, _idx_f
 
-            _canais_par, _base_t, _base_f = _indice_resumos(
-                final_candidato)
-            _entradas_par = {}
-            for _cid_par in _canais_par:
-                _r_par = _ent_op(_cid_par, _canais_par)
-                if _r_par:
-                    _entradas_par[_cid_par] = _r_par
             _reparados = 0
-            if _entradas_par:
+            if _entradas_par and (_nec_base_t or _nec_base_f):
+                _canais_b, _base_t, _base_f = _indice_filtrado(
+                    final_candidato,
+                    lambda _c, _m, _kt, _kf:
+                        (_c, _kt) in _nec_base_t or
+                        (_c, _kf) in _nec_base_f)
                 _comp_par = {}
                 for _slug_par in sorted(
                         {s for _b, s in _entradas_par.values()}):
                     _path_c = os.path.join(
                         OPW, f"epg-{_slug_par}-completo.xml.gz")
-                    if not os.path.exists(_path_c):
+                    _nec_s = _nec_comp.get(_slug_par, set())
+                    if not os.path.exists(_path_c) or not _nec_s:
                         _comp_par[_slug_par] = {}
                         continue
-                    _cc, _ct, _cf = _indice_resumos(_path_c)
+                    _cc, _ct, _cf = _indice_filtrado(
+                        _path_c,
+                        lambda _c, _m, _kt, _kf, _n=_nec_s:
+                            any((_ch, _kt) in _n or
+                                (_ch, _kf) in _n
+                                for _ch in
+                                {_chave_par(_c),
+                                 _chave_par(_m.get(_c, ""))}
+                                if _ch))
                     _por_chave = {}
                     for _ccid, _cnome in _cc.items():
                         for _chave_c in {_chave_par(_ccid),
@@ -1121,6 +1185,14 @@ def main():
                 os.replace(_tmp_par, final_candidato)
             log(f"resumos de paridade reparados no EPG único: "
                 f"{_reparados}")
+            import gc as _gc_par
+            try:
+                del _base_t, _base_f, _comp_par
+            except NameError:
+                pass
+            del _nec_base_t, _nec_base_f, _nec_comp
+            del _canais_par, _entradas_par
+            _gc_par.collect()
         except Exception as _e_par:  # noqa: BLE001
             falhas_globais.append(
                 {"etapa": "paridade-reparacao", "rc": 1,
@@ -1491,6 +1563,9 @@ def main():
                     else:
                         _partes.append(_p)
                 _txt = "".join(_partes)
+                del _partes, _saida, _blocos
+                import gc as _gc_fus
+                _gc_fus.collect()
                 print(f"::warning::programas consecutivos "
                       f"fundidos: {_fundidos}", flush=True)
             with _gz.open(_tmp, "wt", encoding="utf-8",
