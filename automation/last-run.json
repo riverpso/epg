@@ -1,34 +1,32 @@
 {
- "inicio_utc": "2026-12-21T01:07:15.612478+00:00",
- "fim_utc": "2026-12-21T05:51:21.505608+00:00",
+ "inicio_utc": "2026-12-21T15:03:33.508672+00:00",
+ "fim_utc": "2026-12-21T20:57:12.950940+00:00",
  "janela": {
   "inicio": "2026-12-21",
   "dias": 8
  },
  "evento": "workflow_dispatch",
- "run_id": "50705172966",
- "run_url": "https://github.com/riverpso/epg/actions/runs/50705172966",
+ "run_id": "50828948722",
+ "run_url": "https://github.com/riverpso/epg/actions/runs/50828948722",
  "iptv_org_commit": "803342c069ba7ee30bb3f434469e31af1e698ed1",
  "ficheiros": {
   "epg.xml.gz": {
    "estado": "mantido",
    "falhas": [
-    "190049 sobreposições",
-    "Cheddar.News.us com 0 resumos em 360 programas, abaixo de metade",
-    "157 entradas de operadora sem o logótipo a cores da operadora",
-    "paridade de resumos: 520 programas de entradas de operadora sem resumo com resumo na base ou no completo, em 55 canais"
+    "151 entradas de operadora sem o logótipo a cores da operadora",
+    "paridade de resumos: 4 programas de entradas de operadora sem resumo com resumo na base ou no completo, em 3 canais"
    ],
    "canais": 16796,
-   "programas": 2017326,
-   "resumos": 1886908,
+   "programas": 1866579,
+   "resumos": 1767584,
    "canais_sem_programas": 0,
-   "sobreposicoes": 190049,
-   "bytes": 86652418,
-   "sha256": "2305008eaa39aac7b125619e8dc1d44ad80abde2bfe308a6d28653720056c4e0",
-   "git_blob_sha": "29da885fd02adf5a3b07b127f66aa4236552463f",
+   "sobreposicoes": 0,
+   "bytes": 86056048,
+   "sha256": "3678e66256f6f0f7e673f9e06a5dd1d33c307f93d25dd8ae1c81502cf5b82975",
+   "git_blob_sha": "4b745f877d329af91552aea0912331aa84d02e42",
    "queda_canais_pct": -11.41,
-   "icones_em_falta": 623,
-   "canais_sem_icone": 623,
+   "icones_em_falta": 617,
+   "canais_sem_icone": 617,
    "avisos_auditoria_mensal": [
     {
      "canal_id": "61b33085897b9d000702b72e.de",
@@ -824,21 +822,8 @@
     }
    ],
    "paridade_operadoras": {
-    "programas_perdidos": 520,
+    "programas_perdidos": 4,
     "canais": [
-     {
-      "canal": "ABC.News.Live.directv.us",
-      "base": "ABC.News.Live.us",
-      "operadora": "directv",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261221213000 +0000",
-        "titulo": "Searched",
-        "fonte": "base"
-       }
-      ]
-     },
      {
       "canal": "AXN.White.HD.nos.pt",
       "base": "AXN.White.HD.pt",
@@ -853,1048 +838,19 @@
       ]
      },
      {
-      "canal": "BabyTV.movistar.es",
-      "base": "BabyTV.es",
-      "operadora": "movistar",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261222133300 +0000",
-        "titulo": "Descubriendo con Walter y Dude",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "BandSports.claro.br",
-      "base": "BandSports.br",
-      "operadora": "claro",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261223154500 +0000",
-        "titulo": "Supercopa Saudita: Final - Ao Vivo",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Boing.movistar.es",
-      "base": "Boing.es",
-      "operadora": "movistar",
-      "programas": 2,
-      "exemplos": [
-       {
-        "inicio": "20261225011600 +0000",
-        "titulo": "El valiente príncipe Ivandoe",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225021300 +0000",
-        "titulo": "El valiente príncipe Ivandoe",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "CBS.Sports.Network.directv.us",
-      "base": "CBS.Sports.Network.us",
-      "operadora": "directv",
-      "programas": 11,
-      "exemplos": [
-       {
-        "inicio": "20261221110000 +0000",
-        "titulo": "Boomer and Gio",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221170000 +0000",
-        "titulo": "The Early Edge",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221180000 +0000",
-        "titulo": "College Football Insiders",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221190000 +0000",
-        "titulo": "CBS Sports HQ Spotlight",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221230000 +0000",
-        "titulo": "Inside College Basketball",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "CMTV.HD.nos.pt",
-      "base": "CMTV.HD.pt",
-      "operadora": "nos",
-      "programas": 2,
-      "exemplos": [
-       {
-        "inicio": "20261227155500 +0000",
-        "titulo": "Liga Dos Campeões Asiática 1ªparte",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261227170000 +0000",
-        "titulo": "Liga Dos Campeões Asiática 2ªparte",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Canal.11.HD.nos.pt",
-      "base": "Canal.11.HD.pt",
-      "operadora": "nos",
-      "programas": 5,
-      "exemplos": [
-       {
-        "inicio": "20261224063000 +0000",
-        "titulo": "Seleção Sub-23 Futsal - Jogo Prep. - Portugal x França",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224204500 +0000",
-        "titulo": "Entrevista 11",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225162500 +0000",
-        "titulo": "Entrevista 11",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261226230000 +0000",
-        "titulo": "Jogo Prep. Seleção A Fem - Eua x Portugal",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261227043000 +0000",
-        "titulo": "Jogo Prep. Seleção A Fem - Eua x Portugal",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Canal.Brasil.claro.br",
-      "base": "Canal.Brasil.br",
-      "operadora": "claro",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261221023000 +0000",
-        "titulo": "Nelson Vezes Quatro : Não se Pode Amar e Ser Feliz ao...",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Canal.Brasil.oi.br",
-      "base": "Canal.Brasil.br",
-      "operadora": "oi",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261221023000 +0000",
-        "titulo": "Nelson Vezes Quatro : Não se Pode Amar e Ser Feliz ao...",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Canal.Brasil.sky.br",
-      "base": "Canal.Brasil.br",
-      "operadora": "sky",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261221023000 +0000",
-        "titulo": "Nelson Vezes Quatro : Não se Pode Amar e Ser Feliz ao...",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Canção.Nova.nos.pt",
-      "base": "Canção.Nova.pt",
-      "operadora": "nos",
-      "programas": 9,
-      "exemplos": [
-       {
-        "inicio": "20261224180000 +0000",
-        "titulo": "Novena de Natal - 9 Dia",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224210000 +0000",
-        "titulo": "Santa Missa Na Noite de Natal Papa Leão Xiv - Direto Ctv",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225090000 +0000",
-        "titulo": "Santa Missa E Benção Urbi Et Orbi - Direto Ctv",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225133000 +0000",
-        "titulo": "Refletir A Liturgia 1ª Exibição",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225220000 +0000",
-        "titulo": "Cantata de Natal - 1ª Exibição",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "DW-TV.claro.br",
-      "base": "DW-TV.br",
-      "operadora": "claro",
-      "programas": 11,
-      "exemplos": [
-       {
-        "inicio": "20261221113000 +0000",
-        "titulo": "The Dip",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221163000 +0000",
-        "titulo": "Twist",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221180000 +0000",
-        "titulo": "DW News",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221183000 +0000",
-        "titulo": "Close up: The Current Affairs Documentary",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221223000 +0000",
-        "titulo": "The Dip",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "ESPN.Deportes.directv.us",
-      "base": "ESPN.Deportes.us",
-      "operadora": "directv",
-      "programas": 11,
-      "exemplos": [
-       {
-        "inicio": "20261221040000 +0000",
-        "titulo": "SportsCenter",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221050000 +0000",
-        "titulo": "SportsCenter",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221230000 +0000",
-        "titulo": "SportsCenter",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222041500 +0000",
-        "titulo": "Monday Night Postgame",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222043000 +0000",
-        "titulo": "SportsCenter",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "ESPN.directv.us",
-      "base": "ESPN.us",
-      "operadora": "directv",
-      "programas": 14,
-      "exemplos": [
-       {
-        "inicio": "20261221050000 +0000",
-        "titulo": "SportsCenter With Scott Van Pelt",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221060000 +0000",
-        "titulo": "SportsCenter",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221070000 +0000",
-        "titulo": "SportsCenter",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221130000 +0000",
-        "titulo": "Get Up",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221150000 +0000",
-        "titulo": "First Take",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "ESPN2.directv.us",
-      "base": "ESPN2.us",
-      "operadora": "directv",
-      "programas": 19,
-      "exemplos": [
-       {
-        "inicio": "20261221110000 +0000",
-        "titulo": "Unsportsmanlike with Evan, Canty and Michelle",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221150000 +0000",
-        "titulo": "Get Up",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221160000 +0000",
-        "titulo": "First Take",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221190000 +0000",
-        "titulo": "Big Day With Peter Schrager",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222000000 +0000",
-        "titulo": "SportsCenter",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Eurosport.2.orange-es.es",
-      "base": "Eurosport.2.es",
-      "operadora": "orange-es",
-      "programas": 15,
-      "exemplos": [
-       {
-        "inicio": "20261221020000 +0000",
-        "titulo": "Esquí Freestyle: Copa Del Mundo Copper Mountain - T2026, E441: Halfpipe, Masculino Y Femenino",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221060000 +0000",
-        "titulo": "Esquí Alpino: Copa Del Mundo Saint Moritz - T2026, E733: Eslalon Gigante, Femenino, 2ª Manga",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221070000 +0000",
-        "titulo": "Esquí Alpino: Copa Del Mundo Alta Badía - T2026, E588: Eslalon Gigante, Masculino, 2ª Manga",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221083500 +0000",
-        "titulo": "Combinada Nórdica: Copa Del Mundo Ramsau - T2026, E139: Gundersen 10Km, Masculino",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221110000 +0000",
-        "titulo": "Esquí Freestyle: Copa Del Mundo Copper Mountain - T2026, E441: Halfpipe, Masculino Y Femenino",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Fox.Deportes.directv.us",
-      "base": "Fox.Deportes.us",
-      "operadora": "directv",
-      "programas": 6,
-      "exemplos": [
-       {
-        "inicio": "20261221030000 +0000",
-        "titulo": "Cuadro titular",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221040000 +0000",
-        "titulo": "FOX 365",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221230000 +0000",
-        "titulo": "Los espartanos con José Pablo Coello",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222040000 +0000",
-        "titulo": "FOX 365",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261223040000 +0000",
-        "titulo": "FOX 365",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "France.3.-.Aquitaine.orange-fr.fr",
-      "base": "France.3.-.Aquitaine.fr",
-      "operadora": "orange-fr",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261222175000 +0000",
-        "titulo": "Journal Météo Climat",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "France.3.-.Bretagne.orange-fr.fr",
-      "base": "France.3.-.Bretagne.fr",
-      "operadora": "orange-fr",
-      "programas": 2,
-      "exemplos": [
-       {
-        "inicio": "20261221175000 +0000",
-        "titulo": "Journal Météo Climat",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222175000 +0000",
-        "titulo": "Journal Météo Climat",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "IB3.orange-es.es",
-      "base": "IB3.es",
-      "operadora": "orange-es",
-      "programas": 2,
-      "exemplos": [
-       {
-        "inicio": "20261222125800 +0000",
-        "titulo": "IB3 Notícies Migdia - T2026, E356: 22.12.2026",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261223125800 +0000",
-        "titulo": "IB3 Notícies Migdia - T2026, E357: 23.12.2026",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "M6.nos.pt",
-      "base": "M6.pt",
-      "operadora": "nos",
-      "programas": 2,
-      "exemplos": [
-       {
-        "inicio": "20261224004500 +0000",
-        "titulo": "Programmes de Nuit",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225012000 +0000",
-        "titulo": "Programmes de Nuit",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "MSG.Network.directv.us",
-      "base": "MSG.Network.us",
-      "operadora": "directv",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261222233000 +0000",
-        "titulo": "NY Rangers Pre-Game",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "MUTV.virgin-media.uk",
-      "base": "MUTV.uk",
-      "operadora": "virgin-media",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261227163000 +0000",
-        "titulo": "Live: Radio Commentary",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Moto.ADV.orange-es.es",
-      "base": "Moto.ADV.es",
-      "operadora": "orange-es",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261222023300 +0000",
-        "titulo": "Rodando en moto:viaje en moto a los alpes: de león a los alpes franceses",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "NBA.TV.directv.us",
-      "base": "NBA.TV.us",
-      "operadora": "directv",
-      "programas": 7,
-      "exemplos": [
-       {
-        "inicio": "20261221023000 +0000",
-        "titulo": "The Association",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222020000 +0000",
-        "titulo": "The Association: Pregame",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222053000 +0000",
-        "titulo": "The Association: Postgame",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222230000 +0000",
-        "titulo": "The Warmup",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261223010000 +0000",
-        "titulo": "The Association",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "NBC.Sports.California.directv.us",
-      "base": "NBC.Sports.California.us",
-      "operadora": "directv",
-      "programas": 2,
-      "exemplos": [
-       {
-        "inicio": "20261223020000 +0000",
-        "titulo": "Sharks Pregame",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261223050000 +0000",
-        "titulo": "Sharks Postgame",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "NFL.Network.directv.us",
-      "base": "NFL.Network.us",
-      "operadora": "directv",
-      "programas": 11,
-      "exemplos": [
-       {
-        "inicio": "20261221043000 +0000",
-        "titulo": "NFL GameDay Final",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221130000 +0000",
-        "titulo": "Good Morning Football",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221170000 +0000",
-        "titulo": "The Aftermath",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222010000 +0000",
-        "titulo": "MNF Playbook Kickoff",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222041500 +0000",
-        "titulo": "NFL GameDay Final",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "NHK.World.Premium.claro.br",
-      "base": "NHK.World.Premium.br",
-      "operadora": "claro",
-      "programas": 34,
-      "exemplos": [
-       {
-        "inicio": "20261221033000 +0000",
-        "titulo": "Hiyokko Highlights",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221034500 +0000",
-        "titulo": "Drama Serial Blossom",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221183000 +0000",
-        "titulo": "Drama Serial Blossom",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221230000 +0000",
-        "titulo": "Drama Serial Blossom",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222033000 +0000",
-        "titulo": "Hiyokko Highlights",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Nautical.Channel.nos.pt",
-      "base": "Nautical.Channel.pt",
-      "operadora": "nos",
-      "programas": 4,
-      "exemplos": [
-       {
-        "inicio": "20261226200000 +0000",
-        "titulo": "Qatar Airways Gka Kite World Tour Magazines",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261227070000 +0000",
-        "titulo": "Qatar Airways Gka Kite World Tour Magazines",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261227170000 +0000",
-        "titulo": "Qatar Airways Gka Kite World Tour Magazines",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261227220000 +0000",
-        "titulo": "Qatar Airways Gka Kite World Tour Magazines",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Next.Level.Sports.directv.us",
-      "base": "Next.Level.Sports.us",
-      "operadora": "directv",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261223020000 +0000",
-        "titulo": "ISG Show With Larry Ridley",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "PBS.America.virgin-media.uk",
-      "base": "PBS.America.uk",
-      "operadora": "virgin-media",
-      "programas": 10,
-      "exemplos": [
-       {
-        "inicio": "20261224133500 +0000",
-        "titulo": "Eons: Life and Death on Pangea",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224140500 +0000",
-        "titulo": "Eons: Life and Death on Pangea",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225003500 +0000",
-        "titulo": "Eons: Life and Death on Pangea",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225011500 +0000",
-        "titulo": "Eons: Life and Death on Pangea",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225130000 +0000",
-        "titulo": "Eons: Life and Death on Pangea",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "QVC.directv.us",
-      "base": "QVC.us",
-      "operadora": "directv",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261221190000 +0000",
-        "titulo": "HomeWorx by Slatkin + Co",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "QVC.virgin-media.uk",
-      "base": "QVC.uk",
-      "operadora": "virgin-media",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261223230000 +0000",
-        "titulo": "Home Furnishings Up to 40% Off",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "SEC.Network.directv.us",
-      "base": "SEC.Network.us",
-      "operadora": "directv",
-      "programas": 5,
-      "exemplos": [
-       {
-        "inicio": "20261221130000 +0000",
-        "titulo": "SEC This Morning",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221200000 +0000",
-        "titulo": "The Paul Finebaum Show",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222020000 +0000",
-        "titulo": "SEC Now",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222223000 +0000",
-        "titulo": "SEC Now",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261223030000 +0000",
-        "titulo": "SEC Now",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "SPORT.TV+.HD.nos.pt",
-      "base": "SPORT.TV+.HD.pt",
-      "operadora": "nos",
-      "programas": 48,
-      "exemplos": [
-       {
-        "inicio": "20261224020600 +0000",
-        "titulo": "Liga Escocesa 2026-2027 - Magazine",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224025000 +0000",
-        "titulo": "Rugby - Top 14 - Resumo Da Jornada (Magazine)",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224032000 +0000",
-        "titulo": "UEFA Europa League & Conference League Magazine",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224041200 +0000",
-        "titulo": "WRC 2026 - More Than Machine",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224063000 +0000",
-        "titulo": "UEFA Europa League & Conference League Magazine",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "SPORT.TV1.HD.nos.pt",
-      "base": "SPORT.TV1.HD.pt",
-      "operadora": "nos",
-      "programas": 72,
-      "exemplos": [
-       {
-        "inicio": "20261220224700 +0000",
-        "titulo": "Liga Portugal Betclic - Estrela da Amadora x Marítimo",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224030500 +0000",
-        "titulo": "Vamos À Bola",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224053400 +0000",
-        "titulo": "Liga Portugal Betclic - Sporting Clube de Portugal x Estoril",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224074500 +0000",
-        "titulo": "Primeiro Toque",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224084500 +0000",
-        "titulo": "Vamos À Bola",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "SPORT.TV2.HD.nos.pt",
-      "base": "SPORT.TV2.HD.pt",
-      "operadora": "nos",
-      "programas": 15,
-      "exemplos": [
-       {
-        "inicio": "20261224021600 +0000",
-        "titulo": "ATP Masters 1000 2026 - Resumo - Resumo Do Ano 2026 (Magazine)",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224031000 +0000",
-        "titulo": "Judo Grand Prix - Judo - Dia 3 - Tajiquistão",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224080500 +0000",
-        "titulo": "DP World Tour - Highlights - Golfe",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224083100 +0000",
-        "titulo": "Rugby - Top 14 - Resumo Da Jornada (Magazine)",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224114000 +0000",
-        "titulo": "Torneio Das 6 Nações - Irlanda x Escócia",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
       "canal": "SPORT.TV3.HD.nos.pt",
       "base": "SPORT.TV3.HD.pt",
       "operadora": "nos",
-      "programas": 16,
+      "programas": 2,
       "exemplos": [
-       {
-        "inicio": "20261224130000 +0000",
-        "titulo": "ATP Masters 1000 2026 - Resumo - Resumo Do Ano 2026 (Magazine)",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224155100 +0000",
-        "titulo": "World Triathlon Championship Series - Pontevedra - Grand Final - Prova Masculina",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224182100 +0000",
-        "titulo": "Wimbledon - Ténis - K.Muchova x L.Noskova - Final Feminina",
-        "fonte": "base"
-       },
        {
         "inicio": "20261224212000 +0000",
         "titulo": "Wimbledon - Ténis - Sinner x Zverev - Final Masculina",
         "fonte": "base"
        },
        {
-        "inicio": "20261225080000 +0000",
-        "titulo": "Rugby - Top 14 - Resumo Da Jornada (Magazine)",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "SPORT.TV4.HD.nos.pt",
-      "base": "SPORT.TV4.HD.pt",
-      "operadora": "nos",
-      "programas": 23,
-      "exemplos": [
-       {
-        "inicio": "20261220220700 +0000",
-        "titulo": "Hipismo: Taça do Mundo, Fort Worth - Londres, Inglaterra",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261226082000 +0000",
-        "titulo": "ELMS - Resumo Da Época (Magazine)",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261226094500 +0000",
-        "titulo": "WRC 2026 - Resumo Do Dia",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261226150500 +0000",
-        "titulo": "SailGP Highlights",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261226160000 +0000",
-        "titulo": "SailGP Highlights",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "SPORT.TV5.HD.nos.pt",
-      "base": "SPORT.TV5.HD.pt",
-      "operadora": "nos",
-      "programas": 21,
-      "exemplos": [
-       {
-        "inicio": "20261224060000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224100000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224140000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224180000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224220000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Sextreme.claro.br",
-      "base": "Sextreme.br",
-      "operadora": "claro",
-      "programas": 2,
-      "exemplos": [
-       {
-        "inicio": "20261223120000 +0000",
-        "titulo": "Audições Pornô - Reino Unido",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261223180000 +0000",
-        "titulo": "Audições Pornô - Reino Unido",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Sky.Sports.Golf.virgin-media.uk",
-      "base": "Sky.Sports.Golf.uk",
-      "operadora": "virgin-media",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261224223000 +0000",
-        "titulo": "Saudi Ladies International, European Tour Golf",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Sky.Sports.Plus.virgin-media.uk",
-      "base": "Sky.Sports.Plus.uk",
-      "operadora": "virgin-media",
-      "programas": 2,
-      "exemplos": [
-       {
-        "inicio": "20261224010000 +0000",
-        "titulo": "Tennis: ATP Canadian Open 2026",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261227050000 +0000",
-        "titulo": "Tennis: WTA Canadian Open 2026",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Sky.Sports.Tennis.virgin-media.uk",
-      "base": "Sky.Sports.Tennis.uk",
-      "operadora": "virgin-media",
-      "programas": 3,
-      "exemplos": [
-       {
-        "inicio": "20261221160000 +0000",
-        "titulo": "Tennis: ATP Canadian Open 2026",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222170000 +0000",
-        "titulo": "Tennis: WTA Canadian Open 2026",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224173000 +0000",
-        "titulo": "Tennis: ATP Canadian Open 2026",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Sony.claro.br",
-      "base": "Sony.br",
-      "operadora": "claro",
-      "programas": 3,
-      "exemplos": [
-       {
-        "inicio": "20261222112500 +0000",
-        "titulo": "Especial",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261223063500 +0000",
-        "titulo": "Especial",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225120000 +0000",
-        "titulo": "Especial",
+        "inicio": "20261225141000 +0000",
+        "titulo": "Wimbledon - Ténis - Sinner x Zverev - Final Masculina",
         "fonte": "base"
        }
       ]
@@ -1903,260 +859,11 @@
       "canal": "Sport.TV.6.HD.nos.pt",
       "base": "Sport.TV.6.HD.pt",
       "operadora": "nos",
-      "programas": 22,
+      "programas": 1,
       "exemplos": [
        {
         "inicio": "20261220215500 +0000",
         "titulo": "World Surf League - Lexus Pipe Masters (Direto)",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224060000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224100000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224140000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224180000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Sport.TV.7.HD.nos.pt",
-      "base": "Sport.TV.7.HD.pt",
-      "operadora": "nos",
-      "programas": 20,
-      "exemplos": [
-       {
-        "inicio": "20261224100000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224140000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224180000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224220000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225020000 +0000",
-        "titulo": "Pausa na programação",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Sporting.TV.HD.nos.pt",
-      "base": "Sporting.TV.HD.pt",
-      "operadora": "nos",
-      "programas": 14,
-      "exemplos": [
-       {
-        "inicio": "20261224153000 +0000",
-        "titulo": "Magazine Futebol",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224223500 +0000",
-        "titulo": "Sarau De Ginástica De Natal 2.ª Sessão",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225003500 +0000",
-        "titulo": "Sarau De Ginástica - Sarau De Ginástica De Natal 1.ª Sessão",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225093500 +0000",
-        "titulo": "Sarau De Ginástica De Natal 2.ª Sessão",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261225121000 +0000",
-        "titulo": "Voleibol Taça Ibérica - Sporting CP x CV Guaguas - Final",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "TNT.Sports.Box.Office.sky-uk.uk",
-      "base": "TNT.Sports.Box.Office.uk",
-      "operadora": "sky-uk",
-      "programas": 11,
-      "exemplos": [
-       {
-        "inicio": "20261221060000 +0000",
-        "titulo": "..programmes coming soon",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221120000 +0000",
-        "titulo": "..programmes coming soon",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221180000 +0000",
-        "titulo": "..programmes coming soon",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222000000 +0000",
-        "titulo": "..programmes coming soon",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222060000 +0000",
-        "titulo": "..programmes coming soon",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "TUDN.directv.us",
-      "base": "TUDN.us",
-      "operadora": "directv",
-      "programas": 6,
-      "exemplos": [
-       {
-        "inicio": "20261221030000 +0000",
-        "titulo": "Línea de cuatro",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221050000 +0000",
-        "titulo": "La jugada",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222030000 +0000",
-        "titulo": "Contacto deportivo",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261223030000 +0000",
-        "titulo": "Contacto deportivo",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261224030000 +0000",
-        "titulo": "Contacto deportivo",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "TV5Monde.claro.br",
-      "base": "TV5Monde.br",
-      "operadora": "claro",
-      "programas": 16,
-      "exemplos": [
-       {
-        "inicio": "20261221032000 +0000",
-        "titulo": "La Reine Des Neiges",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221061700 +0000",
-        "titulo": "6h Info",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221110000 +0000",
-        "titulo": "Documentaire",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221115400 +0000",
-        "titulo": "Magazine",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221213000 +0000",
-        "titulo": "Passage Secret: Un Orchestre Au Coeur Du Tunnel",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "USA.Network.directv.us",
-      "base": "USA.Network.us",
-      "operadora": "directv",
-      "programas": 2,
-      "exemplos": [
-       {
-        "inicio": "20261221220000 +0000",
-        "titulo": "Premier League Goal Zone",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261223203000 +0000",
-        "titulo": "College Basketball",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "Utsav.Plus.virgin-media.uk",
-      "base": "Utsav.Plus.uk",
-      "operadora": "virgin-media",
-      "programas": 24,
-      "exemplos": [
-       {
-        "inicio": "20261221033000 +0000",
-        "titulo": "Taara",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221090000 +0000",
-        "titulo": "Taara",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261221173000 +0000",
-        "titulo": "Taara",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222033000 +0000",
-        "titulo": "Taara",
-        "fonte": "base"
-       },
-       {
-        "inicio": "20261222090000 +0000",
-        "titulo": "Taara",
-        "fonte": "base"
-       }
-      ]
-     },
-     {
-      "canal": "À.Punt.orange-es.es",
-      "base": "À.Punt.es",
-      "operadora": "orange-es",
-      "programas": 1,
-      "exemplos": [
-       {
-        "inicio": "20261222120000 +0000",
-        "titulo": "Obert pel matí",
         "fonte": "base"
        }
       ]
@@ -2173,14 +880,14 @@
    "estado": "publicado",
    "falhas": [],
    "canais": 162,
-   "programas": 39639,
-   "resumos": 39637,
+   "programas": 44997,
+   "resumos": 44995,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2533685,
-   "sha256": "3b560bd957f010d7815e5f28a5dc7241b77466cf7b121c1426a75d55994cf95f",
-   "git_blob_sha": "14cd8846e80adab80b65a7da8cd17006dc54302f",
-   "queda_canais_pct": -0.62,
+   "bytes": 2890622,
+   "sha256": "53b72c58767ba2456e4c42e224a4e846c0a7172f0186a9d4d22dd20a38fb31f9",
+   "git_blob_sha": "e8cbe1d5c4d173ec68d7b2eefa82c25cfbf38af7",
+   "queda_canais_pct": 0.0,
    "icones_em_falta": 3,
    "canais_sem_icone": 3,
    "avisos_auditoria_mensal": [
@@ -2961,21 +1668,21 @@
     }
    ],
    "canais_publicados": 162,
-   "programas_publicados": 39639,
-   "sha256_publicado": "3b560bd957f010d7815e5f28a5dc7241b77466cf7b121c1426a75d55994cf95f",
-   "git_blob_sha_publicado": "14cd8846e80adab80b65a7da8cd17006dc54302f"
+   "programas_publicados": 44997,
+   "sha256_publicado": "53b72c58767ba2456e4c42e224a4e846c0a7172f0186a9d4d22dd20a38fb31f9",
+   "git_blob_sha_publicado": "e8cbe1d5c4d173ec68d7b2eefa82c25cfbf38af7"
   },
   "epg-nos.pt.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 164,
-   "programas": 39275,
-   "resumos": 36964,
+   "programas": 39753,
+   "resumos": 37465,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1950392,
-   "sha256": "5dcc7eb12ae29e18956f0929b0ddde1296373cd95bdd0c2fab8ce7477392d40c",
-   "git_blob_sha": "3bb430eaab0a9040f0b3449d83f0c9eaf2b753e4",
+   "bytes": 1993131,
+   "sha256": "cdcf5c2a2702792060e45160d8f238af05c477f66b7bb65632a643f002590eff",
+   "git_blob_sha": "1270fec0f5b2e42270095a61107d1ceda6d3ff46",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "canais_sem_icone": 0,
@@ -3741,22 +2448,22 @@
    "exemplos_nomes_qualidade": [],
    "exemplos_icones_em_falta": [],
    "canais_publicados": 164,
-   "programas_publicados": 39275,
-   "sha256_publicado": "5dcc7eb12ae29e18956f0929b0ddde1296373cd95bdd0c2fab8ce7477392d40c",
-   "git_blob_sha_publicado": "3bb430eaab0a9040f0b3449d83f0c9eaf2b753e4"
+   "programas_publicados": 39753,
+   "sha256_publicado": "cdcf5c2a2702792060e45160d8f238af05c477f66b7bb65632a643f002590eff",
+   "git_blob_sha_publicado": "1270fec0f5b2e42270095a61107d1ceda6d3ff46"
   },
   "epg-digi.pt.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 88,
-   "programas": 23705,
-   "resumos": 23247,
+   "programas": 26734,
+   "resumos": 26275,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1289447,
-   "sha256": "a81c43dc67dbe6d6522811297fff83cc735f93cf1a1408bb74406869add2b51d",
-   "git_blob_sha": "d213143c519679872257004bb7885232548a68f0",
-   "queda_canais_pct": -8.64,
+   "bytes": 1456653,
+   "sha256": "07f60e494e12325a88f52548b208bc4d742e84968ce3dfa78696902b48e764a3",
+   "git_blob_sha": "4598c0c9f97a5275c3f166b84e20533e1cf97f7c",
+   "queda_canais_pct": 0.0,
    "icones_em_falta": 1,
    "canais_sem_icone": 1,
    "avisos_auditoria_mensal": [
@@ -4527,21 +3234,21 @@
     }
    ],
    "canais_publicados": 88,
-   "programas_publicados": 23705,
-   "sha256_publicado": "a81c43dc67dbe6d6522811297fff83cc735f93cf1a1408bb74406869add2b51d",
-   "git_blob_sha_publicado": "d213143c519679872257004bb7885232548a68f0"
+   "programas_publicados": 26734,
+   "sha256_publicado": "07f60e494e12325a88f52548b208bc4d742e84968ce3dfa78696902b48e764a3",
+   "git_blob_sha_publicado": "4598c0c9f97a5275c3f166b84e20533e1cf97f7c"
   },
   "epg-vivo.br.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 166,
-   "programas": 32237,
-   "resumos": 31674,
+   "programas": 32250,
+   "resumos": 31804,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1644718,
-   "sha256": "61e0acffcd507926014783ce0e1d0bb0f783276117a6eccb62d02d09ea6c9062",
-   "git_blob_sha": "dba84bd6e6944746d578231b654675c0080baf02",
+   "bytes": 1650015,
+   "sha256": "948f93216b2190545e0a7ffb9dac9b76e663acb7d1295f2eeffc2a2c8ee6a70b",
+   "git_blob_sha": "4a8652449da3f84d2ecc489176366ba914ab14a7",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 11,
    "canais_sem_icone": 11,
@@ -5328,22 +4035,22 @@
     }
    ],
    "canais_publicados": 166,
-   "programas_publicados": 32237,
-   "sha256_publicado": "61e0acffcd507926014783ce0e1d0bb0f783276117a6eccb62d02d09ea6c9062",
-   "git_blob_sha_publicado": "dba84bd6e6944746d578231b654675c0080baf02"
+   "programas_publicados": 32250,
+   "sha256_publicado": "948f93216b2190545e0a7ffb9dac9b76e663acb7d1295f2eeffc2a2c8ee6a70b",
+   "git_blob_sha_publicado": "4a8652449da3f84d2ecc489176366ba914ab14a7"
   },
   "epg-claro.br.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 250,
-   "programas": 51432,
-   "resumos": 45121,
+   "programas": 52303,
+   "resumos": 45245,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2491652,
-   "sha256": "6a6f9659613db02b5c171e41595b79e8988e250f933ad05a37bd0d831d5a2d48",
-   "git_blob_sha": "363b0ea2c861b48ba26c83c14e9775c151b67c9d",
-   "queda_canais_pct": -6.84,
+   "bytes": 2500497,
+   "sha256": "4be6e1e393a78420c950ee6674dc71a04d9db26e648dae20c876c5ae28fe73ce",
+   "git_blob_sha": "2e69d273217f898cc7ac2a8d4aac3b69389fefa9",
+   "queda_canais_pct": 0.0,
    "icones_em_falta": 51,
    "canais_sem_icone": 51,
    "avisos_auditoria_mensal": [
@@ -6141,22 +4848,22 @@
     }
    ],
    "canais_publicados": 250,
-   "programas_publicados": 51432,
-   "sha256_publicado": "6a6f9659613db02b5c171e41595b79e8988e250f933ad05a37bd0d831d5a2d48",
-   "git_blob_sha_publicado": "363b0ea2c861b48ba26c83c14e9775c151b67c9d"
+   "programas_publicados": 52303,
+   "sha256_publicado": "4be6e1e393a78420c950ee6674dc71a04d9db26e648dae20c876c5ae28fe73ce",
+   "git_blob_sha_publicado": "2e69d273217f898cc7ac2a8d4aac3b69389fefa9"
   },
   "epg-oi.br.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 150,
-   "programas": 29560,
-   "resumos": 28622,
+   "programas": 29669,
+   "resumos": 28889,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1756847,
-   "sha256": "3948d75cc1546bff9bd700542bf20453a1050efd35dc22838e7a22a860c4a06f",
-   "git_blob_sha": "5ddf25bf7b88f3fee334266fec33f49f2fcacd2a",
-   "queda_canais_pct": -25.0,
+   "bytes": 1775497,
+   "sha256": "f29032944966f0f55cbc6a819d60e79bfd6fcd4e945eb0f7d39fe857c74b019c",
+   "git_blob_sha": "c3f1be73d6c7dbabe9492ed777f27c07a2f511b4",
+   "queda_canais_pct": 0.0,
    "icones_em_falta": 11,
    "canais_sem_icone": 11,
    "avisos_auditoria_mensal": [
@@ -6972,22 +5679,22 @@
     }
    ],
    "canais_publicados": 150,
-   "programas_publicados": 29560,
-   "sha256_publicado": "3948d75cc1546bff9bd700542bf20453a1050efd35dc22838e7a22a860c4a06f",
-   "git_blob_sha_publicado": "5ddf25bf7b88f3fee334266fec33f49f2fcacd2a"
+   "programas_publicados": 29669,
+   "sha256_publicado": "f29032944966f0f55cbc6a819d60e79bfd6fcd4e945eb0f7d39fe857c74b019c",
+   "git_blob_sha_publicado": "c3f1be73d6c7dbabe9492ed777f27c07a2f511b4"
   },
   "epg-sky.br.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 175,
-   "programas": 32896,
-   "resumos": 31937,
+   "programas": 33121,
+   "resumos": 32268,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1855641,
-   "sha256": "13a7280b3f1ef3ff9eb757b01fa68ba52ea039f1b1435a4f1adcf914e561cd31",
-   "git_blob_sha": "f8f9e389e11e3c849d26df0312744da87d720f6b",
-   "queda_canais_pct": -28.68,
+   "bytes": 1880523,
+   "sha256": "7d3c3812b3e61c85c8e2f6c52c7e648c2be883b4b4ba16ff77fd7787189680ca",
+   "git_blob_sha": "478d5003452c7e0b3186f73f0a58b1b81033c8d7",
+   "queda_canais_pct": 0.0,
    "icones_em_falta": 5,
    "canais_sem_icone": 5,
    "avisos_auditoria_mensal": [
@@ -7778,21 +6485,21 @@
     }
    ],
    "canais_publicados": 175,
-   "programas_publicados": 32896,
-   "sha256_publicado": "13a7280b3f1ef3ff9eb757b01fa68ba52ea039f1b1435a4f1adcf914e561cd31",
-   "git_blob_sha_publicado": "f8f9e389e11e3c849d26df0312744da87d720f6b"
+   "programas_publicados": 33121,
+   "sha256_publicado": "7d3c3812b3e61c85c8e2f6c52c7e648c2be883b4b4ba16ff77fd7787189680ca",
+   "git_blob_sha_publicado": "478d5003452c7e0b3186f73f0a58b1b81033c8d7"
   },
   "epg-sky.uk.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 466,
-   "programas": 105426,
-   "resumos": 105042,
+   "programas": 105485,
+   "resumos": 105089,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 8258509,
-   "sha256": "5c85c785f15e8e11c0c5931537e2f7c4b7263c1811475c42fb25e84ed2bade13",
-   "git_blob_sha": "5dfe970ff6ff81d00d29a40e27d63ac2aa86c5bb",
+   "bytes": 8446951,
+   "sha256": "0b0b063ae218e4bceb020b158a3b3aea1ecdbd3fb1b8080e25f5258b26318bd5",
+   "git_blob_sha": "a2305e3e6ecc616f5234361358be6ea1fc94aaa8",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 10,
    "canais_sem_icone": 10,
@@ -8609,22 +7316,22 @@
     }
    ],
    "canais_publicados": 466,
-   "programas_publicados": 105426,
-   "sha256_publicado": "5c85c785f15e8e11c0c5931537e2f7c4b7263c1811475c42fb25e84ed2bade13",
-   "git_blob_sha_publicado": "5dfe970ff6ff81d00d29a40e27d63ac2aa86c5bb"
+   "programas_publicados": 105485,
+   "sha256_publicado": "0b0b063ae218e4bceb020b158a3b3aea1ecdbd3fb1b8080e25f5258b26318bd5",
+   "git_blob_sha_publicado": "a2305e3e6ecc616f5234361358be6ea1fc94aaa8"
   },
   "epg-virgin-media.uk.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 191,
-   "programas": 44494,
-   "resumos": 44411,
+   "programas": 44510,
+   "resumos": 44430,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 4110895,
-   "sha256": "91b917892a104adfb64ba0c82ebc7dfd8778428708e6c1a4ddfc3654b2a4320f",
-   "git_blob_sha": "bd40d6d82b0bf48b91e35350ff3e1cd78b22c50b",
-   "queda_canais_pct": 1.55,
+   "bytes": 4117041,
+   "sha256": "0b30d4d3afe75d9aa8ed5fe0efc13d814642aaf2aa18e12868c8f6f9a0941639",
+   "git_blob_sha": "0aee462729af8b12addb92af6341a57a9da8a995",
+   "queda_canais_pct": 0.0,
    "icones_em_falta": 16,
    "canais_sem_icone": 16,
    "avisos_auditoria_mensal": [
@@ -9440,21 +8147,21 @@
     }
    ],
    "canais_publicados": 191,
-   "programas_publicados": 44494,
-   "sha256_publicado": "91b917892a104adfb64ba0c82ebc7dfd8778428708e6c1a4ddfc3654b2a4320f",
-   "git_blob_sha_publicado": "bd40d6d82b0bf48b91e35350ff3e1cd78b22c50b"
+   "programas_publicados": 44510,
+   "sha256_publicado": "0b30d4d3afe75d9aa8ed5fe0efc13d814642aaf2aa18e12868c8f6f9a0941639",
+   "git_blob_sha_publicado": "0aee462729af8b12addb92af6341a57a9da8a995"
   },
   "epg-movistar.es.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 137,
-   "programas": 23078,
-   "resumos": 22874,
+   "programas": 21498,
+   "resumos": 21344,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2227074,
-   "sha256": "43c1722274c7f9fd4c7a91555e00c20a92b9f990d7d172bb8c75378c35fb7da9",
-   "git_blob_sha": "fb9a40b25ba46bfe940932045bad37c159c330f1",
+   "bytes": 2060581,
+   "sha256": "fe67506a3b4ed7e8e7f51c99e009fe70a927a92f954b7d81a12e72af7b6aef0e",
+   "git_blob_sha": "ff104f86f42fe04624c8fe359edaed869e30a5ee",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "canais_sem_icone": 0,
@@ -10220,21 +8927,21 @@
    "exemplos_nomes_qualidade": [],
    "exemplos_icones_em_falta": [],
    "canais_publicados": 137,
-   "programas_publicados": 23078,
-   "sha256_publicado": "43c1722274c7f9fd4c7a91555e00c20a92b9f990d7d172bb8c75378c35fb7da9",
-   "git_blob_sha_publicado": "fb9a40b25ba46bfe940932045bad37c159c330f1"
+   "programas_publicados": 21498,
+   "sha256_publicado": "fe67506a3b4ed7e8e7f51c99e009fe70a927a92f954b7d81a12e72af7b6aef0e",
+   "git_blob_sha_publicado": "ff104f86f42fe04624c8fe359edaed869e30a5ee"
   },
   "epg-orange.es.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 208,
-   "programas": 40348,
-   "resumos": 39565,
+   "programas": 40382,
+   "resumos": 39604,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2302211,
-   "sha256": "311c385db78960695d3e03d189ef68d3a77775bd930593d3d4e576726bd9b606",
-   "git_blob_sha": "27c07ac5a60ccff1b625870dbe31d7f19b184566",
+   "bytes": 2315184,
+   "sha256": "694da6f51a75312027e8540dd14becd20c305fbb6cd3fbcc3193895cc365a861",
+   "git_blob_sha": "6a8dae2e76271ffd2024ef5aa6f1255c8b31d249",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "canais_sem_icone": 0,
@@ -11000,9 +9707,9 @@
    "exemplos_nomes_qualidade": [],
    "exemplos_icones_em_falta": [],
    "canais_publicados": 208,
-   "programas_publicados": 40348,
-   "sha256_publicado": "311c385db78960695d3e03d189ef68d3a77775bd930593d3d4e576726bd9b606",
-   "git_blob_sha_publicado": "27c07ac5a60ccff1b625870dbe31d7f19b184566"
+   "programas_publicados": 40382,
+   "sha256_publicado": "694da6f51a75312027e8540dd14becd20c305fbb6cd3fbcc3193895cc365a861",
+   "git_blob_sha_publicado": "6a8dae2e76271ffd2024ef5aa6f1255c8b31d249"
   },
   "epg-canal-plus.fr.xml.gz": {
    "estado": "mantido",
@@ -11010,13 +9717,13 @@
     "queda de canais de 26.0% acima do limite de 20%"
    ],
    "canais": 111,
-   "programas": 11660,
-   "resumos": 8372,
+   "programas": 15528,
+   "resumos": 11523,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 973055,
-   "sha256": "ffc869046a79633891ac3c0b2ac6e2878813aeedb72da71ce00b3233aded3d7e",
-   "git_blob_sha": "f4499d2de5fc9b0d6ca8340bf0b4dea28b25b08c",
+   "bytes": 1331662,
+   "sha256": "c22d08bf9a15251d1e0c378ce9e329a1484e58a353207974fd8105bb598e513a",
+   "git_blob_sha": "3e71c4f88017928aa90bb3839db4eab135136bf3",
    "queda_canais_pct": 26.0,
    "icones_em_falta": 0,
    "canais_sem_icone": 0,
@@ -11790,14 +10497,14 @@
    "estado": "publicado",
    "falhas": [],
    "canais": 209,
-   "programas": 21970,
-   "resumos": 14443,
+   "programas": 27714,
+   "resumos": 18737,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1396205,
-   "sha256": "d19181329fa3031b94004d7840854accac4e85533dd52d12a2172847facaaccd",
-   "git_blob_sha": "40f123eea17b24ca47797874401142298145b4e4",
-   "queda_canais_pct": 3.69,
+   "bytes": 1853839,
+   "sha256": "ef0145e1bfe122cfdee123083926792a6a0d2b269d4957bf163d31eaae162fbf",
+   "git_blob_sha": "9366bd06f282e14a87524788fa964709ea78f4ba",
+   "queda_canais_pct": 0.0,
    "icones_em_falta": 26,
    "canais_sem_icone": 26,
    "avisos_auditoria_mensal": [
@@ -12613,22 +11320,22 @@
     }
    ],
    "canais_publicados": 209,
-   "programas_publicados": 21970,
-   "sha256_publicado": "d19181329fa3031b94004d7840854accac4e85533dd52d12a2172847facaaccd",
-   "git_blob_sha_publicado": "40f123eea17b24ca47797874401142298145b4e4"
+   "programas_publicados": 27714,
+   "sha256_publicado": "ef0145e1bfe122cfdee123083926792a6a0d2b269d4957bf163d31eaae162fbf",
+   "git_blob_sha_publicado": "9366bd06f282e14a87524788fa964709ea78f4ba"
   },
   "epg-sky.it.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 129,
-   "programas": 13951,
-   "resumos": 13934,
+   "programas": 13950,
+   "resumos": 13933,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1183305,
-   "sha256": "64a567f6136106b30fd9b025d71545e541b40fb2827d8a6d57799c9a318a0304",
-   "git_blob_sha": "f5b616fafd709fdf459c3f1db9cf932960f29008",
-   "queda_canais_pct": 1.53,
+   "bytes": 1184803,
+   "sha256": "8522ca7f1408c55c6e8616922e26da7f5df15e25f350ec2393169c4aee43c331",
+   "git_blob_sha": "1c62caf0277a66c8ca14c4f65306852a74557c15",
+   "queda_canais_pct": 0.0,
    "icones_em_falta": 14,
    "canais_sem_icone": 14,
    "avisos_auditoria_mensal": [
@@ -13444,9 +12151,9 @@
     }
    ],
    "canais_publicados": 129,
-   "programas_publicados": 13951,
-   "sha256_publicado": "64a567f6136106b30fd9b025d71545e541b40fb2827d8a6d57799c9a318a0304",
-   "git_blob_sha_publicado": "f5b616fafd709fdf459c3f1db9cf932960f29008"
+   "programas_publicados": 13950,
+   "sha256_publicado": "8522ca7f1408c55c6e8616922e26da7f5df15e25f350ec2393169c4aee43c331",
+   "git_blob_sha_publicado": "1c62caf0277a66c8ca14c4f65306852a74557c15"
   },
   "epg-timvision.it.xml.gz": {
    "estado": "publicado",
@@ -13456,10 +12163,10 @@
    "resumos": 2292,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 197537,
-   "sha256": "9128b6a57e8274feb8bbcf374435f5d113f0d0a63ee538d72acca119f0bb3aae",
-   "git_blob_sha": "9a697c6b0e8bb8059afe3ae5daa3a056951b4e2a",
-   "queda_canais_pct": 3.7,
+   "bytes": 197693,
+   "sha256": "88d12c42c723e2def1a0e5b890ba9f74eb87e92c966fe14be79cdfd8010405cd",
+   "git_blob_sha": "05b98953b6a2108bce5abb9ca004012c14bb75e7",
+   "queda_canais_pct": 0.0,
    "icones_em_falta": 3,
    "canais_sem_icone": 3,
    "avisos_auditoria_mensal": [
@@ -14241,22 +12948,20 @@
    ],
    "canais_publicados": 26,
    "programas_publicados": 2300,
-   "sha256_publicado": "9128b6a57e8274feb8bbcf374435f5d113f0d0a63ee538d72acca119f0bb3aae",
-   "git_blob_sha_publicado": "9a697c6b0e8bb8059afe3ae5daa3a056951b4e2a"
+   "sha256_publicado": "88d12c42c723e2def1a0e5b890ba9f74eb87e92c966fe14be79cdfd8010405cd",
+   "git_blob_sha_publicado": "05b98953b6a2108bce5abb9ca004012c14bb75e7"
   },
   "epg-bell.ca.xml.gz": {
-   "estado": "mantido",
-   "falhas": [
-    "19334 programas US/CA com icon de programa, elemento sem uso no TiviMate"
-   ],
+   "estado": "publicado",
+   "falhas": [],
    "canais": 193,
-   "programas": 21075,
-   "resumos": 20686,
+   "programas": 25584,
+   "resumos": 25132,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1918436,
-   "sha256": "7f261b34703ef45431e0f94e630054c639313f4c233d02fd1918dcf2da38df81",
-   "git_blob_sha": "913ab00652d4f975f5f0af3a4ee00b27d0b81d73",
+   "bytes": 2129912,
+   "sha256": "863d72ee580a39462f510a4a3b274a256ef8f759510d47956c6c2974c9104342",
+   "git_blob_sha": "3c830b6e734c3111e76150382beb34bdc51d9656",
    "queda_canais_pct": 7.66,
    "icones_em_falta": 3,
    "canais_sem_icone": 3,
@@ -15037,26 +13742,22 @@
      "razao": "ícone fora do pacote"
     }
    ],
-   "canais_publicados": 209,
-   "programas_publicados": 28649,
-   "sha256_publicado": "40eb6e8751694c1855317910173c1bd4ffbf199fd4ad6483540deec44168dc93",
-   "git_blob_sha_publicado": "211c3772b5288a0f73b9c72aa2c9ffba5b0b6480"
+   "canais_publicados": 193,
+   "programas_publicados": 25584,
+   "sha256_publicado": "863d72ee580a39462f510a4a3b274a256ef8f759510d47956c6c2974c9104342",
+   "git_blob_sha_publicado": "3c830b6e734c3111e76150382beb34bdc51d9656"
   },
   "epg-rogers.ca.xml.gz": {
-   "estado": "mantido",
-   "falhas": [
-    "207 sobreposições",
-    "1 ids de canal repetidos",
-    "27182 programas US/CA com icon de programa, elemento sem uso no TiviMate"
-   ],
+   "estado": "publicado",
+   "falhas": [],
    "canais": 340,
-   "programas": 35161,
-   "resumos": 33527,
+   "programas": 40920,
+   "resumos": 38967,
    "canais_sem_programas": 0,
-   "sobreposicoes": 207,
-   "bytes": 2805638,
-   "sha256": "6e09eb45f2e35e47f3addec021d107bb37cb8fc7f66e901b5a860202a8801662",
-   "git_blob_sha": "9adc9c53b0f40613106c26d27e411016b318248f",
+   "sobreposicoes": 0,
+   "bytes": 2995861,
+   "sha256": "4b24d3f88546d60a2303491d8bd8f508d93a9c79a9dab6cbaa128e7b5d5ee0bb",
+   "git_blob_sha": "dece4eaab88218b9ea8568e155b453eb0354ee77",
    "queda_canais_pct": 5.82,
    "icones_em_falta": 12,
    "canais_sem_icone": 12,
@@ -15872,22 +14573,22 @@
      "razao": "ícone fora do pacote"
     }
    ],
-   "canais_publicados": 361,
-   "programas_publicados": 41382,
-   "sha256_publicado": "eebf8eb6fb2d337be0be99491bb6a1c9c07c4a8b017fec000ae49ddafad73a98",
-   "git_blob_sha_publicado": "756b9a8ff4a831709fd7d87c9a88aa5cd1a16da1"
+   "canais_publicados": 340,
+   "programas_publicados": 40920,
+   "sha256_publicado": "4b24d3f88546d60a2303491d8bd8f508d93a9c79a9dab6cbaa128e7b5d5ee0bb",
+   "git_blob_sha_publicado": "dece4eaab88218b9ea8568e155b453eb0354ee77"
   },
   "epg-directv.us.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 326,
-   "programas": 65943,
-   "resumos": 62663,
+   "programas": 60882,
+   "resumos": 57664,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 4864277,
-   "sha256": "fa94b3aeca8a9f896e0c6bda0ee4b458aa124a050d576f138ce5c5787afc6371",
-   "git_blob_sha": "f17d2fff306fbc3a83065e2962df142aa5ff82dd",
+   "bytes": 4503974,
+   "sha256": "857d198a508e50fe13fdad43e10ead623f0be06cb9bca4a7dfdd81f82b68935f",
+   "git_blob_sha": "c2e5bd9f9ceed9bc4e9a76fbcc0327fc0b7abeec",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 9,
    "canais_sem_icone": 9,
@@ -16699,23 +15400,21 @@
     }
    ],
    "canais_publicados": 326,
-   "programas_publicados": 65943,
-   "sha256_publicado": "fa94b3aeca8a9f896e0c6bda0ee4b458aa124a050d576f138ce5c5787afc6371",
-   "git_blob_sha_publicado": "f17d2fff306fbc3a83065e2962df142aa5ff82dd"
+   "programas_publicados": 60882,
+   "sha256_publicado": "857d198a508e50fe13fdad43e10ead623f0be06cb9bca4a7dfdd81f82b68935f",
+   "git_blob_sha_publicado": "c2e5bd9f9ceed9bc4e9a76fbcc0327fc0b7abeec"
   },
   "epg-xfinity.us.xml.gz": {
-   "estado": "mantido",
-   "falhas": [
-    "15899 programas US/CA com icon de programa, elemento sem uso no TiviMate"
-   ],
+   "estado": "publicado",
+   "falhas": [],
    "canais": 192,
    "programas": 36770,
-   "resumos": 34982,
+   "resumos": 34984,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 3241143,
-   "sha256": "9c4f9ea5cb47ab967f5c4e70a4f8695f99f66894dd2d06cefd6c97302e5be2fa",
-   "git_blob_sha": "01fb0213a4c9df73f2f3c6240feca1d67c206eb8",
+   "bytes": 3146519,
+   "sha256": "df001911a4bbfee058c83ab1adcb96d18e21c5bde90038637f5621b6658e0b81",
+   "git_blob_sha": "37e0551cfc4b7e80dceea00f5177f9a42ebffe1a",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "canais_sem_icone": 0,
@@ -17481,26 +16180,25 @@
    "exemplos_nomes_qualidade": [],
    "exemplos_icones_em_falta": [],
    "canais_publicados": 192,
-   "programas_publicados": 36755,
-   "sha256_publicado": "e7f0d6359cca808b800701e437052e5904faa7badc3e26087fe6985e55ccb9b2",
-   "git_blob_sha_publicado": "a8ca74f41bd045c0068922b1d2e0e49c34e84664"
+   "programas_publicados": 36770,
+   "sha256_publicado": "df001911a4bbfee058c83ab1adcb96d18e21c5bde90038637f5621b6658e0b81",
+   "git_blob_sha_publicado": "37e0551cfc4b7e80dceea00f5177f9a42ebffe1a"
   },
   "epg-pluto.xml.gz": {
    "estado": "mantido",
    "falhas": [
-    "30 ícones Pluto com identificador interno hexadecimal",
+    "7 ícones Pluto com identificador interno hexadecimal",
     "13 ícones Pluto fora de logos/pluto-branco",
-    "hashes de programas divergem entre branco e cores",
     "par Pluto atómico recusado: branco e cores mantidos"
    ],
    "canais": 2107,
-   "programas": 84195,
-   "resumos": 84147,
+   "programas": 84878,
+   "resumos": 84821,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 6498662,
-   "sha256": "54421be3ef25b28d7b72fdae1dfd611a2e154c842dd43be41e192d23fced64d1",
-   "git_blob_sha": "b1a0e1b1e719e62a3bc2f0b0dba623793ab215c0",
+   "bytes": 6449127,
+   "sha256": "a4c29f49fd38b25df9e0d207ed9038b528fd134dd61ffd228e687411a0231286",
+   "git_blob_sha": "9f219103928d783316295fc9c80a0317d9b86a9c",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 327,
    "exemplos_icones_em_falta": [
@@ -17555,7 +16253,7 @@
      "razao": "ícone fora do pacote"
     }
    ],
-   "hash_programas": "26ecd192ecc277092134542ad51b2926e5925a013330bec258094e03fffe01bf",
+   "hash_programas": "a8723e661b1abace76dd9094a9b56ae555db9b29e61fc58ffa5441a67858b7c3",
    "canais_publicados": 2107,
    "programas_publicados": 83679,
    "sha256_publicado": "ddbeec7307eecf873f398fbad3e874367fcd84a66b3ea20333fbdefa66d8f4e2",
@@ -17564,19 +16262,18 @@
   "epg-plutotv-cores.xml.gz": {
    "estado": "mantido",
    "falhas": [
-    "173 ícones Pluto com identificador interno hexadecimal",
+    "146 ícones Pluto com identificador interno hexadecimal",
     "173 ícones Pluto fora de logos/pluto-cores",
-    "hashes de programas divergem entre branco e cores",
     "par Pluto atómico recusado: branco e cores mantidos"
    ],
    "canais": 2107,
-   "programas": 84195,
-   "resumos": 84147,
+   "programas": 84878,
+   "resumos": 84821,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 6501139,
-   "sha256": "240e87a8cdeb6c83e06a6caae91cb377144e59fb30e129ad304da3758b985841",
-   "git_blob_sha": "199343317c78bf072358258865ce7008b613ef59",
+   "bytes": 6450954,
+   "sha256": "2fb37b69a3ef5937d9abb7e5c2728795299e334c540b11302fd87b5f4250bc89",
+   "git_blob_sha": "44ec77d0f50b8a15c666526677be049d106580f4",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 2,
    "exemplos_icones_em_falta": [
@@ -17591,7 +16288,7 @@
      "razao": "ícone fora do pacote"
     }
    ],
-   "hash_programas": "3a696d26b04c45078ba74a92d5d29dac5258e57b166bc8bdc0dd587bd0425abe",
+   "hash_programas": "a8723e661b1abace76dd9094a9b56ae555db9b29e61fc58ffa5441a67858b7c3",
    "canais_publicados": 2107,
    "programas_publicados": 82520,
    "sha256_publicado": "988eaa1057419b9a1adb348f4ca2761709d5e52b5ccfcc9a4e45ad1868740a4f",
@@ -17613,35 +16310,38 @@
   "epg-orange.fr.xml.gz",
   "epg-sky.it.xml.gz",
   "epg-timvision.it.xml.gz",
-  "epg-directv.us.xml.gz"
+  "epg-bell.ca.xml.gz",
+  "epg-rogers.ca.xml.gz",
+  "epg-directv.us.xml.gz",
+  "epg-xfinity.us.xml.gz"
  ],
- "desc_255_restantes": 746,
+ "desc_255_restantes": 733,
  "pluto_par": {
   "publicado_em_conjunto": false,
-  "hash_programas_branco": "26ecd192ecc277092134542ad51b2926e5925a013330bec258094e03fffe01bf",
-  "hash_programas_cores": "3a696d26b04c45078ba74a92d5d29dac5258e57b166bc8bdc0dd587bd0425abe",
-  "hashes_iguais": false
+  "hash_programas_branco": "a8723e661b1abace76dd9094a9b56ae555db9b29e61fc58ffa5441a67858b7c3",
+  "hash_programas_cores": "a8723e661b1abace76dd9094a9b56ae555db9b29e61fc58ffa5441a67858b7c3",
+  "hashes_iguais": true
  },
  "recolhas": [
   {
    "guia": "guide.xml",
    "estado": "ok",
    "canais": "107",
-   "programas": "18305",
+   "programas": "18374",
    "mensagem": ""
   },
   {
    "guia": "guide-nos.xml",
    "estado": "ok",
    "canais": "165",
-   "programas": "40027",
+   "programas": "40505",
    "mensagem": ""
   },
   {
    "guia": "guide-br.xml",
    "estado": "ok",
    "canais": "393",
-   "programas": "66177",
+   "programas": "67170",
    "mensagem": ""
   },
   {
@@ -17669,7 +16369,7 @@
    "guia": "guide-br-alt-mi.xml",
    "estado": "ok",
    "canais": "22",
-   "programas": "2866",
+   "programas": "2869",
    "mensagem": ""
   },
   {
@@ -17683,7 +16383,7 @@
    "guia": "guide-br-alt-vivoplay.xml",
    "estado": "ok",
    "canais": "28",
-   "programas": "1270",
+   "programas": "1262",
    "mensagem": ""
   },
   {
@@ -17697,70 +16397,70 @@
    "guia": "guide-br-sky-oi.xml",
    "estado": "ok",
    "canais": "21",
-   "programas": "1944",
+   "programas": "1947",
    "mensagem": ""
   },
   {
    "guia": "guide-br-alt-oficiais.xml",
    "estado": "ok",
    "canais": "3",
-   "programas": "780",
+   "programas": "828",
    "mensagem": ""
   },
   {
    "guia": "guide-br-alt-agregadores.xml",
    "estado": "ok",
    "canais": "86",
-   "programas": "5505",
+   "programas": "7259",
    "mensagem": ""
   },
   {
    "guia": "guide-vivo-full.xml",
    "estado": "ok",
    "canais": "397",
-   "programas": "31334",
-   "mensagem": ""
-  },
-  {
-   "guia": "guide-us-pluto-tv.xml",
-   "estado": "ok",
-   "canais": "427",
-   "programas": "17374",
+   "programas": "31476",
    "mensagem": ""
   },
   {
    "guia": "guide-us-directv-com.xml",
    "estado": "ok",
    "canais": "355",
-   "programas": "68824",
+   "programas": "68749",
    "mensagem": ""
   },
   {
    "guia": "guide-us-zap2it-com.xml",
    "estado": "ok",
    "canais": "59",
-   "programas": "2504",
+   "programas": "980",
    "mensagem": ""
   },
   {
-   "guia": "guide-us-xumo-tv.xml",
+   "guia": "guide-us-pluto-tv.xml",
    "estado": "ok",
-   "canais": "165",
-   "programas": "12818",
+   "canais": "427",
+   "programas": "25201",
    "mensagem": ""
   },
   {
    "guia": "guide-us-ontvtonight-com.xml",
    "estado": "ok",
    "canais": "110",
-   "programas": "28475",
+   "programas": "28464",
+   "mensagem": ""
+  },
+  {
+   "guia": "guide-us-xumo-tv.xml",
+   "estado": "ok",
+   "canais": "165",
+   "programas": "14513",
    "mensagem": ""
   },
   {
    "guia": "guide-us-tcm-com.xml",
    "estado": "ok",
    "canais": "1",
-   "programas": "137",
+   "programas": "140",
    "mensagem": ""
   },
   {
@@ -17788,42 +16488,42 @@
    "guia": "guide-us-pluto-tv-repeticao.xml",
    "estado": "ok",
    "canais": "427",
-   "programas": "17377",
+   "programas": "25201",
    "mensagem": ""
   },
   {
    "guia": "guide-us-pluto-tv.xml",
    "estado": "ok",
    "canais": "427",
-   "programas": "17377",
+   "programas": "25201",
    "mensagem": "verificacao US Pluto: canais sem programas reais registados em us-pluto-verificacao.json"
   },
   {
    "guia": "guide-us.xml",
    "estado": "ok",
    "canais": "1042",
-   "programas": "130135",
+   "programas": "138047",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-ee.xml",
    "estado": "ok",
    "canais": "77",
-   "programas": "16250",
+   "programas": "16550",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-mytelly.xml",
    "estado": "ok",
    "canais": "134",
-   "programas": "3909",
+   "programas": "4185",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-sky.xml",
    "estado": "ok",
    "canais": "308",
-   "programas": "63324",
+   "programas": "63353",
    "mensagem": ""
   },
   {
@@ -17842,10 +16542,10 @@
   },
   {
    "guia": "guide-uk-freeview.xml",
-   "estado": "ok",
+   "estado": "falha-reposta-anterior",
    "canais": "265",
    "programas": "47110",
-   "mensagem": ""
+   "mensagem": "rc=124 [info]   [1588/2120] freeview.co.uk (en) - TLC.uk@HD - Dec 26, 2026 (39 programs) [info]   [1589/2120] freeview.co.uk (en) - TLC.uk@Plus1 - Dec 21, 2026 (38 programs) [info]   [1590/2120] freeview.co.uk (en) - TLC.uk@HD - Dec 24, 2026 (40 programs) [info]   [1591/2120] freeview.co.uk (en) - TLC.uk@Plus1 - Dec 22, 2026 (40 programs) [info]   [1592/2120] freeview.co.uk (en) - TLC.uk@HD - Dec 25, 2026 (40 programs) "
   },
   {
    "guia": "guide-uk-itvfix2.xml",
@@ -17872,126 +16572,126 @@
    "guia": "guide-uk.xml",
    "estado": "ok",
    "canais": "496",
-   "programas": "132520",
+   "programas": "133125",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-au.xml",
    "estado": "ok",
    "canais": "40",
-   "programas": "1527",
+   "programas": "2140",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-br.xml",
    "estado": "ok",
    "canais": "172",
-   "programas": "8186",
+   "programas": "11575",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-de.xml",
    "estado": "ok",
    "canais": "203",
-   "programas": "8832",
+   "programas": "12483",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-ca.xml",
    "estado": "ok",
    "canais": "212",
-   "programas": "10563",
+   "programas": "14961",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-fr.xml",
    "estado": "ok",
    "canais": "138",
-   "programas": "6559",
+   "programas": "9282",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-es.xml",
    "estado": "ok",
    "canais": "149",
-   "programas": "6563",
+   "programas": "9211",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-fi.xml",
    "estado": "ok",
    "canais": "157",
-   "programas": "7793",
+   "programas": "10999",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-dk.xml",
    "estado": "ok",
    "canais": "240",
-   "programas": "11986",
+   "programas": "16939",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-it.xml",
    "estado": "ok",
    "canais": "128",
-   "programas": "5810",
+   "programas": "8125",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-no.xml",
    "estado": "ok",
    "canais": "188",
-   "programas": "9561",
+   "programas": "13569",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-latam.xml",
    "estado": "ok",
    "canais": "203",
-   "programas": "9352",
-   "mensagem": ""
-  },
-  {
-   "guia": "guide-pluto-uk.xml",
-   "estado": "ok",
-   "canais": "205",
-   "programas": "8244",
+   "programas": "13167",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-se.xml",
    "estado": "ok",
    "canais": "207",
-   "programas": "10482",
+   "programas": "14832",
+   "mensagem": ""
+  },
+  {
+   "guia": "guide-pluto-uk.xml",
+   "estado": "ok",
+   "canais": "205",
+   "programas": "11611",
    "mensagem": ""
   },
   {
    "guia": "guide-op-orange-es.xml",
    "estado": "ok",
    "canais": "227",
-   "programas": "45447",
+   "programas": "45469",
    "mensagem": ""
   },
   {
    "guia": "guide-op-sky-uk.xml",
    "estado": "ok",
    "canais": "507",
-   "programas": "121255",
+   "programas": "121372",
    "mensagem": ""
   },
   {
    "guia": "guide-op-movistar.xml",
    "estado": "ok",
    "canais": "143",
-   "programas": "24110",
+   "programas": "24271",
    "mensagem": ""
   },
   {
    "guia": "guide-op-virgin-media.xml",
    "estado": "ok",
    "canais": "236",
-   "programas": "47287",
+   "programas": "47300",
    "mensagem": ""
   },
   {
@@ -18017,10 +16717,10 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-01.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
+   "estado": "ok",
+   "canais": "20",
+   "programas": "118",
+   "mensagem": ""
   },
   {
    "guia": "guide-op-canal-plus-batch-02.xml",
@@ -18101,17 +16801,10 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-07.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-07.xml",
-   "estado": "ok",
+   "estado": "falha-zero-reposta",
    "canais": "20",
    "programas": "126",
-   "mensagem": ""
+   "mensagem": "recolha terminou com zero programas"
   },
   {
    "guia": "guide-op-canal-plus-batch-08.xml",
@@ -18131,7 +16824,7 @@
    "guia": "guide-op-canal-plus-batch-10.xml",
    "estado": "ok",
    "canais": "20",
-   "programas": "180",
+   "programas": "164",
    "mensagem": ""
   },
   {
@@ -18185,24 +16878,10 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-14.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-14.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-14.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
+   "estado": "ok",
+   "canais": "20",
+   "programas": "285",
+   "mensagem": ""
   },
   {
    "guia": "guide-op-canal-plus-batch-15.xml",
@@ -18255,30 +16934,16 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-18.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-18.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-18.xml",
-   "estado": "falha-zero-sem-anterior",
-   "canais": "0",
-   "programas": "0",
-   "mensagem": "recolha terminou com zero programas"
+   "estado": "ok",
+   "canais": "8",
+   "programas": "140",
+   "mensagem": ""
   },
   {
    "guia": "guide-op-canal-plus.xml",
    "estado": "ok",
-   "canais": "180",
-   "programas": "1785",
+   "canais": "228",
+   "programas": "2312",
    "mensagem": ""
   },
   {
@@ -18306,7 +16971,7 @@
    "guia": "guide-op-sky-it.xml",
    "estado": "ok",
    "canais": "135",
-   "programas": "32702",
+   "programas": "32856",
    "mensagem": ""
   }
  ],
@@ -18350,12 +17015,10 @@
    "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
   },
   {
-   "fonte": "recolha guide-op-canal-plus-batch-01.xml",
-   "mensagem": "recolha terminou com zero programas",
+   "fonte": "recolha guide-uk-freeview.xml",
+   "mensagem": "rc=124 [info]   [1588/2120] freeview.co.uk (en) - TLC.uk@HD - Dec 26, 2026 (39 programs) [info]   [1589/2120] freeview.co.uk (en) - TLC.uk@Plus1 - Dec 21, 2026 (38 programs) [info]   [1590/2120] freeview.co.uk (en) - TLC.uk@HD - Dec 24, 2026 (40 programs) [info]   [1591/2120] freeview.co.uk (en) - TLC.uk@Plus1 - Dec 22, 2026 (40 programs) [info]   [1592/2120] freeview.co.uk (en) - TLC.uk@HD - Dec 25, 2026 (40 programs) ",
    "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
+    ".uk"
    ],
    "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
   },
@@ -18590,36 +17253,6 @@
    "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
   },
   {
-   "fonte": "recolha guide-op-canal-plus-batch-14.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
-   "fonte": "recolha guide-op-canal-plus-batch-14.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
-   "fonte": "recolha guide-op-canal-plus-batch-14.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
    "fonte": "recolha guide-op-canal-plus-batch-15.xml",
    "mensagem": "recolha terminou com zero programas",
    "sufixos": [
@@ -18690,36 +17323,6 @@
    "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
   },
   {
-   "fonte": "recolha guide-op-canal-plus-batch-18.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
-   "fonte": "recolha guide-op-canal-plus-batch-18.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
-   "fonte": "recolha guide-op-canal-plus-batch-18.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
    "fonte": "recolha guide-op-orange-fr.xml",
    "mensagem": "recolha terminou com zero programas",
    "sufixos": [
@@ -18749,7 +17352,7 @@
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "elementos sem uso no TiviMate e espaços de formatação fora em todos os canais: 146505193 caracteres de XML removidos"
+   "mensagem": "elementos sem uso no TiviMate e espaços de formatação fora em todos os canais: 240134208 caracteres de XML removidos"
   },
   {
    "etapa": "tamanho-epg-unico",
@@ -18759,27 +17362,27 @@
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 95 MB: canais canadianos, britânicos, brasileiros, canais .dk aligeirados pela ordem fixada"
+   "mensagem": "EPG único acima de 95 MB: canais canadianos, britânicos, brasileiros, canais .mx aligeirados pela ordem fixada"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 95 MB: canais canais .mx, canais .se, canais .no, canais .de aligeirados pela ordem fixada"
+   "mensagem": "EPG único acima de 95 MB: canais canais .dk, canais .se, canais .no, canais .de aligeirados pela ordem fixada"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 95 MB: canais canais .fi, canais .plex, canais .au, canais .ir aligeirados pela ordem fixada"
+   "mensagem": "EPG único acima de 95 MB: canais canais .plex, canais .fi, canais .au, canais .ir aligeirados pela ordem fixada"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 95 MB: canais canais .net, canais .ru, canais .sg, canais .mz aligeirados pela ordem fixada"
+   "mensagem": "EPG único acima de 95 MB: canais canais .net, canais .ru, canais .sg, canais .nl aligeirados pela ordem fixada"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 95 MB: canais canais .nl aligeirados pela ordem fixada"
+   "mensagem": "EPG único acima de 95 MB: canais canais .mz aligeirados pela ordem fixada"
   },
   {
    "etapa": "tamanho-epg-unico",
@@ -18789,27 +17392,27 @@
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: canais canadianos, britânicos, brasileiros, canais .dk aligeirados em passagem funda"
+   "mensagem": "EPG único acima de 100 MB: canais canadianos, britânicos, brasileiros, canais .mx aligeirados em passagem funda"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: canais canais .mx, canais .se, canais .no, canais .de aligeirados em passagem funda"
+   "mensagem": "EPG único acima de 100 MB: canais canais .dk, canais .se, canais .no, canais .de aligeirados em passagem funda"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: canais canais .fi, canais .plex, canais .au, canais .ir aligeirados em passagem funda"
+   "mensagem": "EPG único acima de 100 MB: canais canais .plex, canais .fi, canais .au, canais .ir aligeirados em passagem funda"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: canais canais .net, canais .ru, canais .sg, canais .mz aligeirados em passagem funda"
+   "mensagem": "EPG único acima de 100 MB: canais canais .net, canais .ru, canais .sg, canais .nl aligeirados em passagem funda"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: canais canais .nl aligeirados em passagem funda"
+   "mensagem": "EPG único acima de 100 MB: canais canais .mz aligeirados em passagem funda"
   },
   {
    "etapa": "tamanho-epg-unico",
@@ -18819,27 +17422,27 @@
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: resumos canadianos, britânicos, brasileiros, canais .dk cortados a 120 caracteres por palavra"
+   "mensagem": "EPG único acima de 100 MB: resumos canadianos, britânicos, brasileiros, canais .mx cortados a 120 caracteres por palavra"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: resumos canais .mx, canais .se, canais .no, canais .de cortados a 120 caracteres por palavra"
+   "mensagem": "EPG único acima de 100 MB: resumos canais .dk, canais .se, canais .no, canais .de cortados a 120 caracteres por palavra"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: resumos canais .fi, canais .plex, canais .au, canais .ir cortados a 120 caracteres por palavra"
+   "mensagem": "EPG único acima de 100 MB: resumos canais .plex, canais .fi, canais .au, canais .ir cortados a 120 caracteres por palavra"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: resumos canais .net, canais .ru, canais .sg, canais .mz cortados a 120 caracteres por palavra"
+   "mensagem": "EPG único acima de 100 MB: resumos canais .net, canais .ru, canais .sg, canais .nl cortados a 120 caracteres por palavra"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: resumos canais .nl cortados a 120 caracteres por palavra"
+   "mensagem": "EPG único acima de 100 MB: resumos canais .mz cortados a 120 caracteres por palavra"
   },
   {
    "etapa": "tamanho-epg-unico",
@@ -18849,27 +17452,27 @@
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: elementos sem uso fora nos canais canadianos, britânicos, brasileiros, canais .dk"
+   "mensagem": "EPG único acima de 100 MB: elementos sem uso fora nos canais canadianos, britânicos, brasileiros, canais .mx"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: elementos sem uso fora nos canais canais .mx, canais .se, canais .no, canais .de"
+   "mensagem": "EPG único acima de 100 MB: elementos sem uso fora nos canais canais .dk, canais .se, canais .no, canais .de"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: elementos sem uso fora nos canais canais .fi, canais .plex, canais .au, canais .ir"
+   "mensagem": "EPG único acima de 100 MB: elementos sem uso fora nos canais canais .plex, canais .fi, canais .au, canais .ir"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: elementos sem uso fora nos canais canais .net, canais .ru, canais .sg, canais .mz"
+   "mensagem": "EPG único acima de 100 MB: elementos sem uso fora nos canais canais .net, canais .ru, canais .sg, canais .nl"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: elementos sem uso fora nos canais canais .nl"
+   "mensagem": "EPG único acima de 100 MB: elementos sem uso fora nos canais canais .mz"
   },
   {
    "etapa": "tamanho-epg-unico",
@@ -18877,14 +17480,14 @@
    "mensagem": "EPG único acima de 100 MB: resumos italianos, franceses, espanhóis, norte-americanos cortados a 60 caracteres por palavra"
   },
   {
-   "etapa": "pluto-par-igualdade",
-   "rc": 1,
-   "mensagem": "hashes de programas divergem entre branco e cores: par Pluto recusado"
+   "etapa": "cheddar-fonte",
+   "rc": 0,
+   "mensagem": "Cheddar.News.us sem resumos na fonte com resumos US saudáveis: 0 resumos em 144 programas, resumos US 95.15%"
   },
   {
    "etapa": "paridade-operadoras",
    "rc": 1,
-   "mensagem": "EPG único recusado: 520 programas de entradas de operadora sem resumo com resumo na base ou no completo, em 55 canais"
+   "mensagem": "EPG único recusado: 4 programas de entradas de operadora sem resumo com resumo na base ou no completo, em 3 canais"
   }
  ],
  "nomes_hd_limpos": {
@@ -23749,15 +22352,6 @@
    "razao": "ficheiro em falta na pasta"
   },
   {
-   "canal_id": "MTV.LIVE.br",
-   "nome_exibicao": "MTV LIVE",
-   "pacote": "claro",
-   "pais": "BR",
-   "ficheiro_esperado": "MTV.LIVE.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
    "canal_id": "MTV.LIVE.claro.br",
    "nome_exibicao": "MTV LIVE",
    "pacote": "claro",
@@ -24312,1626 +22906,6 @@
    "pacote": "timvision",
    "pais": "IT",
    "ficheiro_esperado": "TGCom.it.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Band.Brasilia.br",
-   "nome_exibicao": "Band Brasília",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Band.Brasilia.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Band.Campinas.br",
-   "nome_exibicao": "Band Campinas",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Band.Campinas.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Band.Maceio.br",
-   "nome_exibicao": "Band Maceió",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Band.Maceio.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Band.Manaus.br",
-   "nome_exibicao": "Band Manaus",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Band.Manaus.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Band.Minas.br",
-   "nome_exibicao": "Band Minas",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Band.Minas.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Band.Natal.br",
-   "nome_exibicao": "Band Natal",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Band.Natal.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Band.Paulista.br",
-   "nome_exibicao": "Band Paulista",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Band.Paulista.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Band.Rio.br",
-   "nome_exibicao": "Band Rio",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Band.Rio.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Band.Vale.br",
-   "nome_exibicao": "Band Vale",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Band.Vale.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Belo.Horizonte/MG..Hbo.Mundi.br",
-   "nome_exibicao": "Belo Horizonte/MG  Hbo Mundi",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Belo.Horizonte-MG..Hbo.Mundi.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Belo.Horizonte/MG..Polishop.br",
-   "nome_exibicao": "Belo Horizonte/MG  Polishop",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Belo.Horizonte-MG..Polishop.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Belo.Horizonte/MG..Premiere.6.br",
-   "nome_exibicao": "Belo Horizonte/MG  Premiere 6",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Belo.Horizonte-MG..Premiere.6.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Belo.Horizonte/MG..Premiere.7.br",
-   "nome_exibicao": "Belo Horizonte/MG  Premiere 7",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Belo.Horizonte-MG..Premiere.7.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Belo.Horizonte/MG..Shoptime.br",
-   "nome_exibicao": "Belo Horizonte/MG  Shoptime",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Belo.Horizonte-MG..Shoptime.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Belo.Horizonte/MG..TV.Pai.Eterno.br",
-   "nome_exibicao": "Belo Horizonte/MG  TV Pai Eterno",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Belo.Horizonte-MG..TV.Pai.Eterno.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "COMEDY.CENTRAL.br",
-   "nome_exibicao": "COMEDY CENTRAL",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "COMEDY.CENTRAL.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "sem ficheiro branco Vivo guardado; endereço da operadora mantido"
-  },
-  {
-   "canal_id": "Comedy.Central.HD.br",
-   "nome_exibicao": "Comedy Central",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Comedy.Central.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "sem ficheiro branco Vivo guardado; endereço da operadora mantido"
-  },
-  {
-   "canal_id": "Comedy.Central.br",
-   "nome_exibicao": "Comedy Central",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Comedy.Central.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "sem ficheiro branco Vivo guardado; endereço da operadora mantido"
-  },
-  {
-   "canal_id": "De.Pelicula.br",
-   "nome_exibicao": "De Película",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "De.Pelicula.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "EPTV.Campinas.br",
-   "nome_exibicao": "EPTV Campinas",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "EPTV.Campinas.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "EPTV.Ribeirao.br",
-   "nome_exibicao": "EPTV Ribeirão",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "EPTV.Ribeirao.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "El.Trece.br",
-   "nome_exibicao": "El Trece Internacional",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "El.Trece.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "FilmBox.Festival.br",
-   "nome_exibicao": "FilmBox+ Festival",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "FilmBox.Festival.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Globo.Belo.Horizonte.br",
-   "nome_exibicao": "Globo Belo Horizonte",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Globo.Belo.Horizonte.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Globo.Brasilia.br",
-   "nome_exibicao": "Globo Brasília",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Globo.Brasilia.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Globo.Recife.br",
-   "nome_exibicao": "Globo Recife",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Globo.Recife.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Globo.Rio.br",
-   "nome_exibicao": "Globo Rio",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Globo.Rio.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Inter.TV.Planicie.br",
-   "nome_exibicao": "Inter TV Planície",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Inter.TV.Planicie.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Inter.TV.dos.Vales.br",
-   "nome_exibicao": "Inter TV dos Vales",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Inter.TV.dos.Vales.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "MTV.HD.br",
-   "nome_exibicao": "MTV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "MTV.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "sem ficheiro branco Vivo guardado; endereço da operadora mantido"
-  },
-  {
-   "canal_id": "MTV.LIVE.br",
-   "nome_exibicao": "MTV LIVE",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "MTV.LIVE.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "sem ficheiro branco Vivo guardado; endereço da operadora mantido"
-  },
-  {
-   "canal_id": "MTV.br",
-   "nome_exibicao": "MTV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "MTV.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "sem ficheiro branco Vivo guardado; endereço da operadora mantido"
-  },
-  {
-   "canal_id": "Max.Prime.2.br",
-   "nome_exibicao": "Maxprime*e",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Max.Prime.2.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "MyTimeMovieNetwork.br",
-   "nome_exibicao": "MyTime Movie Network (BR)",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "MyTimeMovieNetwork.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Paramount.Plus.1.br",
-   "nome_exibicao": "Paramount+ 1",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Paramount.Plus.1.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Paramount.Plus.2.br",
-   "nome_exibicao": "Paramount+ 2",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Paramount.Plus.2.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Paramount.Plus.3.br",
-   "nome_exibicao": "Paramount+ 3",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Paramount.Plus.3.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Paramount.Plus.4.br",
-   "nome_exibicao": "Paramount+ 4",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Paramount.Plus.4.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "RBS.TV.Bage.br",
-   "nome_exibicao": "RBS TV Bagé",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "RBS.TV.Bage.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "RBS.TV.Erechim.br",
-   "nome_exibicao": "RBS TV Erechim",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "RBS.TV.Erechim.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "RBS.TV.Santa.Rosa.br",
-   "nome_exibicao": "RBS TV Santa Rosa",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "RBS.TV.Santa.Rosa.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "RBS.TV.br",
-   "nome_exibicao": "RBS TV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "RBS.TV.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "RIC.TV.Maringa.br",
-   "nome_exibicao": "RIC TV Maringá",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "RIC.TV.Maringa.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "RPC.Cascavel.br",
-   "nome_exibicao": "RPC Cascavel",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "RPC.Cascavel.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "RPC.Foz.do.Iguacu.br",
-   "nome_exibicao": "RPC Foz do Iguaçu",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "RPC.Foz.do.Iguacu.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "RPC.Guarapuava.br",
-   "nome_exibicao": "RPC Guarapuava",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "RPC.Guarapuava.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "RPC.Maringa.br",
-   "nome_exibicao": "RPC Maringá",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "RPC.Maringa.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "RPC.Paranavai.br",
-   "nome_exibicao": "RPC Paranavaí",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "RPC.Paranavai.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "RPC.br",
-   "nome_exibicao": "RPC",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "RPC.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Record.Brasilia.br",
-   "nome_exibicao": "Record Brasília",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Record.Brasilia.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Record.Interior.br",
-   "nome_exibicao": "Record Interior",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Record.Interior.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Record.Litoral.br",
-   "nome_exibicao": "Record Litoral",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Record.Litoral.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Record.Minas.br",
-   "nome_exibicao": "Record Minas",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Record.Minas.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Record.Paulista.br",
-   "nome_exibicao": "Record Paulista",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Record.Paulista.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Record.RIC.Oeste.br",
-   "nome_exibicao": "Record RIC Oeste",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Record.RIC.Oeste.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Record.Rio.Preto.br",
-   "nome_exibicao": "Record Rio Preto",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Record.Rio.Preto.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Record.Rio.br",
-   "nome_exibicao": "Record Rio",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Record.Rio.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Record.Tocantins.br",
-   "nome_exibicao": "Record Tocantins",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Record.Tocantins.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Rede.Boa.Vontade.br",
-   "nome_exibicao": "Rede Boa Vontade",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Rede.Boa.Vontade.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Rede.MS.br",
-   "nome_exibicao": "Rede MS",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Rede.MS.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Rede.Massa.Naipi.br",
-   "nome_exibicao": "Rede Massa Naipi",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Rede.Massa.Naipi.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Rede.Mundial.br",
-   "nome_exibicao": "TV Mundial",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Rede.Mundial.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Rede.Sim.br",
-   "nome_exibicao": "Rede Sim",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Rede.Sim.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "SBT.Belem.br",
-   "nome_exibicao": "SBT Belém",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "SBT.Belem.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "SBT.Brasilia.br",
-   "nome_exibicao": "SBT Brasília",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "SBT.Brasilia.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "SBT.Central.br",
-   "nome_exibicao": "SBT Central",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "SBT.Central.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "SBT.Nova.Friburgo.br",
-   "nome_exibicao": "SBT Nova Friburgo",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "SBT.Nova.Friburgo.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "SBT.RS.br",
-   "nome_exibicao": "SBT RS",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "SBT.RS.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "SBT.Ribeirao.br",
-   "nome_exibicao": "SBT Ribeirão",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "SBT.Ribeirao.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "SBT.Tocantins.br",
-   "nome_exibicao": "SBT Tocantins",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "SBT.Tocantins.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "SCC.SBT.br",
-   "nome_exibicao": "SCC SBT",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "SCC.SBT.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Sex.Prive.br",
-   "nome_exibicao": "SexPrive Brasileirinhas",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sex.Prive.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP...TV.Brasil.2.br",
-   "nome_exibicao": "São Paulo/SP   TV Brasil 2",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP...TV.Brasil.2.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Agro.Mais.HD..br",
-   "nome_exibicao": "São Paulo/SP  Agro Mais",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Agro.Mais.HD..br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Agro.Mais.br",
-   "nome_exibicao": "São Paulo/SP  Agro Mais",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Agro.Mais.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..CGTN.br",
-   "nome_exibicao": "São Paulo/SP  CGTN",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..CGTN.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..CNN.Brasil.HD.br",
-   "nome_exibicao": "São Paulo/SP  CNN Brasil",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..CNN.Brasil.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..CNN.Brasil.br",
-   "nome_exibicao": "São Paulo/SP  CNN Brasil",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..CNN.Brasil.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..CONMEBOL.TV.4.HD.br",
-   "nome_exibicao": "São Paulo/SP  CONMEBOL TV 4",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..CONMEBOL.TV.4.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Canal.2.br",
-   "nome_exibicao": "São Paulo/SP  Canal 2",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Canal.2.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Canal.Comunitário.br",
-   "nome_exibicao": "São Paulo/SP  Canal Comunitário",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Canal.Comunitario.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Canal.Legislativo.br",
-   "nome_exibicao": "São Paulo/SP  Canal Legislativo",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Canal.Legislativo.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Canal.Universitário.br",
-   "nome_exibicao": "São Paulo/SP  Canal Universitário",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Canal.Universitario.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Canal.de.Vendas.NET.br",
-   "nome_exibicao": "São Paulo/SP  Canal de Vendas NET",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Canal.de.Vendas.NET.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Cartoonito.HD.br",
-   "nome_exibicao": "São Paulo/SP  Cartoonito",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Cartoonito.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Curta!.HD.br",
-   "nome_exibicao": "São Paulo/SP  Curta!",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Curta-.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Curta!.br",
-   "nome_exibicao": "São Paulo/SP  Curta!",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Curta-.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Discovery.HD.³.br",
-   "nome_exibicao": "São Paulo/SP  Discovery HD ³",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Discovery.HD.3.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Discovery.Home.and.Health.HD.br",
-   "nome_exibicao": "Discovery Home and Health",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Discovery.Home.and.Health.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Discovery.Home.and.Health.br",
-   "nome_exibicao": "Discovery Home & Health",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Discovery.Home.and.Health.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..DogTV.HD.br",
-   "nome_exibicao": "São Paulo/SP  DogTV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..DogTV.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..FISH.TV.HD.br",
-   "nome_exibicao": "São Paulo/SP  FISH TV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..FISH.TV.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..FISH.TV.br",
-   "nome_exibicao": "São Paulo/SP  FISH TV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..FISH.TV.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..FOOD.NETWORK.HD.br",
-   "nome_exibicao": "São Paulo/SP  FOOD NETWORK",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..FOOD.NETWORK.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Fashion.TV.HD.br",
-   "nome_exibicao": "São Paulo/SP  Fashion TV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Fashion.TV.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Food.Network.br",
-   "nome_exibicao": "São Paulo/SP  Food Network",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Food.Network.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Gazeta.HD.br",
-   "nome_exibicao": "São Paulo/SP  Gazeta",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Gazeta.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Gloobinho.HD.br",
-   "nome_exibicao": "São Paulo/SP  Gloobinho",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Gloobinho.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Gloobinho.br",
-   "nome_exibicao": "São Paulo/SP  Gloobinho",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Gloobinho.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..HBO.MUNDI.HD.br",
-   "nome_exibicao": "São Paulo/SP  HBO MUNDI",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..HBO.MUNDI.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..ID.HD.³.br",
-   "nome_exibicao": "São Paulo/SP  ID HD ³",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..ID.HD.3.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..ID.br",
-   "nome_exibicao": "São Paulo/SP  ID",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..ID.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..LIKE.HD.br",
-   "nome_exibicao": "São Paulo/SP  LIKE",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..LIKE.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Mega.TV.HD.br",
-   "nome_exibicao": "São Paulo/SP  Mega TV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Mega.TV.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Mega.TV.br",
-   "nome_exibicao": "São Paulo/SP  Mega TV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Mega.TV.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Modo.viagem.HD.br",
-   "nome_exibicao": "São Paulo/SP  Modo viagem",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Modo.viagem.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Modo.viagem.br",
-   "nome_exibicao": "São Paulo/SP  Modo viagem",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Modo.viagem.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Mosaico.Multijogos.br",
-   "nome_exibicao": "São Paulo/SP  Mosaico Multijogos",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Mosaico.Multijogos.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Music.Box.Brazil.HD.³.br",
-   "nome_exibicao": "São Paulo/SP  Music Box Brazil HD ³",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Music.Box.Brazil.HD.3.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Music.Box.Brazil.br",
-   "nome_exibicao": "São Paulo/SP  Music Box Brazil",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Music.Box.Brazil.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..NHK.World.Premium.br",
-   "nome_exibicao": "São Paulo/SP  NHK World Premium",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..NHK.World.Premium.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Off.HD.³.br",
-   "nome_exibicao": "São Paulo/SP  Off HD ³",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Off.HD.3.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Off.br",
-   "nome_exibicao": "São Paulo/SP  Off",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Off.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..PREMIERE.HD.3.³.br",
-   "nome_exibicao": "São Paulo/SP  PREMIERE HD 3 ³",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..PREMIERE.HD.3.3.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..PREMIERE.HD.4.³.br",
-   "nome_exibicao": "São Paulo/SP  PREMIERE HD 4 ³",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..PREMIERE.HD.4.3.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..PREMIERE.HD.5.³.br",
-   "nome_exibicao": "São Paulo/SP  PREMIERE HD 5 ³",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..PREMIERE.HD.5.3.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Play.TV.br",
-   "nome_exibicao": "São Paulo/SP  Play TV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Play.TV.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Playboy.HD.br",
-   "nome_exibicao": "São Paulo/SP  Playboy",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Playboy.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Premiere.2.br",
-   "nome_exibicao": "São Paulo/SP  Premiere 2",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Premiere.2.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Premiere.3.br",
-   "nome_exibicao": "São Paulo/SP  Premiere 3",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Premiere.3.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Premiere.4.br",
-   "nome_exibicao": "São Paulo/SP  Premiere 4",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Premiere.4.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Premiere.5.br",
-   "nome_exibicao": "São Paulo/SP  Premiere 5",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Premiere.5.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Premiere.6.br",
-   "nome_exibicao": "São Paulo/SP  Premiere 6",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Premiere.6.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Premiere.7.br",
-   "nome_exibicao": "São Paulo/SP  Premiere 7",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Premiere.7.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Premiere.HD.2.br",
-   "nome_exibicao": "São Paulo/SP  Premiere HD 2",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Premiere.HD.2.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Prime.Box.Brazil.HD.³.br",
-   "nome_exibicao": "São Paulo/SP  Prime Box Brazil HD ³",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Prime.Box.Brazil.HD.3.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Prime.Box.Brazil.br",
-   "nome_exibicao": "São Paulo/SP  Prime Box Brazil",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Prime.Box.Brazil.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..RAI.International.br",
-   "nome_exibicao": "São Paulo/SP  RAI International",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..RAI.International.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..RIT.TV.br",
-   "nome_exibicao": "São Paulo/SP  RIT TV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..RIT.TV.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Rede.Gospel.HD.br",
-   "nome_exibicao": "São Paulo/SP  Rede Gospel",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Rede.Gospel.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Rede.Gospel.br",
-   "nome_exibicao": "São Paulo/SP  Rede Gospel",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Rede.Gospel.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..SIC.International.br",
-   "nome_exibicao": "São Paulo/SP  SIC International",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..SIC.International.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..TV.Climatempo.br",
-   "nome_exibicao": "São Paulo/SP  TV Climatempo",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..TV.Climatempo.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..TV.Câmara.br",
-   "nome_exibicao": "São Paulo/SP  TV Câmara",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..TV.Camara.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..TV.Korea.br",
-   "nome_exibicao": "São Paulo/SP  TV Korea",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..TV.Korea.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..TV.Pai.Eterno.br",
-   "nome_exibicao": "São Paulo/SP  TV Pai Eterno",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..TV.Pai.Eterno.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..TV.Rá.Tim.Bum.HD.³.br",
-   "nome_exibicao": "São Paulo/SP  TV Rá Tim Bum HD ³",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..TV.Ra.Tim.Bum.HD.3.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..TV.Rá.Tim.Bum.br",
-   "nome_exibicao": "São Paulo/SP  TV Rá Tim Bum",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..TV.Ra.Tim.Bum.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..TVE.International.br",
-   "nome_exibicao": "São Paulo/SP  TVE International",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..TVE.International.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Terra.Viva.br",
-   "nome_exibicao": "São Paulo/SP  Terra Viva",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Terra.Viva.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Tnt.novelas.HD.br",
-   "nome_exibicao": "São Paulo/SP  Tnt novelas",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Tnt.novelas.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Tnt.novelas.br",
-   "nome_exibicao": "São Paulo/SP  Tnt novelas",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Tnt.novelas.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..Travel.Box.Brasil.HD..br",
-   "nome_exibicao": "Travel Box Brasil",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..Travel.Box.Brasil.HD..br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..ZooMoo.HD.br",
-   "nome_exibicao": "São Paulo/SP  ZooMoo",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..ZooMoo.HD.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..ZooMoo.br",
-   "nome_exibicao": "São Paulo/SP  ZooMoo",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..ZooMoo.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "São.Paulo/SP..cartoonito.br",
-   "nome_exibicao": "São Paulo/SP  cartoonito",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Sao.Paulo-SP..cartoonito.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Alterosa.Leste.br",
-   "nome_exibicao": "TV Alterosa Leste",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Alterosa.Leste.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Alterosa.br",
-   "nome_exibicao": "TV Alterosa",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Alterosa.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Anhanguera.br",
-   "nome_exibicao": "TV Anhanguera",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Anhanguera.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Assembleia.Ceara.br",
-   "nome_exibicao": "Assembleia Legislativa Ceará",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Assembleia.Ceara.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Assembleia.Minas.Gerais.br",
-   "nome_exibicao": "TV Assembleia de Minas Gerais",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Assembleia.Minas.Gerais.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Catarina.br",
-   "nome_exibicao": "TV Catarina",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Catarina.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Espanha.br",
-   "nome_exibicao": "TV Espanha",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Espanha.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Gazeta.Noroeste.br",
-   "nome_exibicao": "TV Gazeta Noroeste",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Gazeta.Noroeste.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Gazeta.Norte.br",
-   "nome_exibicao": "TV Gazeta Norte",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Gazeta.Norte.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Gazeta.Sul.br",
-   "nome_exibicao": "TV Gazeta Sul",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Gazeta.Sul.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Goiania.br",
-   "nome_exibicao": "TV Goiânia",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Goiania.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Goias.br",
-   "nome_exibicao": "TV Goiás",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Goias.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Itapoan.br",
-   "nome_exibicao": "TV Itapoan",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Itapoan.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Jornal.br",
-   "nome_exibicao": "TV Jornal",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Jornal.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Manaira.br",
-   "nome_exibicao": "TV Manaíra",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Manaira.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Maringa.br",
-   "nome_exibicao": "TV Maringá",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Maringa.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Morena.br",
-   "nome_exibicao": "TV Morena",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Morena.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Pampa.Sul.br",
-   "nome_exibicao": "TV Pampa Sul",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Pampa.Sul.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Ponta.Verde.br",
-   "nome_exibicao": "TV Ponta Verde",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Ponta.Verde.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Rede.Mais.Varginha.br",
-   "nome_exibicao": "TV Rede Mais Varginha",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Rede.Mais.Varginha.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Sorocaba.br",
-   "nome_exibicao": "TV Sorocaba",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Sorocaba.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.TEM.Sao.Jose.do.Rio.Preto.br",
-   "nome_exibicao": "TV TEM São José do Rio Preto",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.TEM.Sao.Jose.do.Rio.Preto.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.TEM.Sorocaba.br",
-   "nome_exibicao": "TV TEM Sorocaba",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.TEM.Sorocaba.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Tambau.br",
-   "nome_exibicao": "TV Tambaú",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Tambau.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Taroba.br",
-   "nome_exibicao": "TV Tarobá",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Taroba.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Tribuna.Santos.br",
-   "nome_exibicao": "TV Tribuna Santos",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Tribuna.Santos.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Vanguarda.br",
-   "nome_exibicao": "TV Vanguarda",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Vanguarda.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TV.Vitoriosa.br",
-   "nome_exibicao": "TV Vitoriosa",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TV.Vitoriosa.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TVB.Band.br",
-   "nome_exibicao": "TVB Band",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TVB.Band.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TVB.Campinas.br",
-   "nome_exibicao": "TVB Campinas",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TVB.Campinas.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "TVE.International.br",
-   "nome_exibicao": "TV Espanha",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "TVE.International.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Times.CNBC.br",
-   "nome_exibicao": "Times CNBC",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Times.CNBC.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "Ulbra.TV.br",
-   "nome_exibicao": "Ulbra TV",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "Ulbra.TV.br.png",
-   "guia": "epg.xml.gz",
-   "razao": "ficheiro em falta na pasta"
-  },
-  {
-   "canal_id": "VTV.SBT.br",
-   "nome_exibicao": "VTV SBT",
-   "pacote": "vivo-branco",
-   "pais": "BR",
-   "ficheiro_esperado": "VTV.SBT.br.png",
    "guia": "epg.xml.gz",
    "razao": "ficheiro em falta na pasta"
   },
@@ -30175,7 +27149,7 @@
    "razao": "correcção registada pendente de ficheiro corrigido na pasta"
   }
  ],
- "logos_em_falta_total": 1251,
+ "logos_em_falta_total": 1070,
  "candidatos_auditoria_mensal": [
   {
    "canal_id": "+.d’Afrique.fr",
@@ -60889,7 +57863,7 @@
  "quebras_endereco_morto": [],
  "logos_violacoes_mecanicas": [],
  "logos_publicacao_recusada": false,
- "logos_hashes_antes": 19072,
- "logos_hashes_depois": 19072,
+ "logos_hashes_antes": 19338,
+ "logos_hashes_depois": 19338,
  "resultado": "parcial"
 }

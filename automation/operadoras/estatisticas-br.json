@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 32237,
+  "programas": 32250,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31649,
-  "programas_com_categoria": 192,
+  "programas_com_resumo": 31780,
+  "programas_com_categoria": 126,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "09:20",
-    "titulo": "As Primeiras 48 Horas : Amigos e Inimigos"
+    "hora": "17:05",
+    "titulo": "As Primeiras 48 Horas - Minutos Críticos : Em Nome do Amor"
    },
    {
     "canal": "AMC",
-    "hora": "09:00",
-    "titulo": "Planet Action"
+    "hora": "14:45",
+    "titulo": "Velozes & Furiosos 9 - A Saga Velozes & Furiosos"
    },
    {
     "canal": "AXN HD",
-    "hora": "09:20",
-    "titulo": "CSI: Miami : Ashes to Ashes"
+    "hora": "16:20",
+    "titulo": "CSI: Miami : Bunk"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 51380,
+  "programas": 52251,
   "sobreposicoes": 0,
-  "programas_com_resumo": 44586,
-  "programas_com_categoria": 5188,
+  "programas_com_resumo": 43939,
+  "programas_com_categoria": 5953,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,8 +1397,8 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "09:20",
-    "titulo": "As Primeiras 48 Horas : Amigos e Inimigos"
+    "hora": "17:05",
+    "titulo": "As Primeiras 48 Horas - Minutos Críticos : Em Nome do Amor"
    },
    {
     "canal": "AGROMAIS",
@@ -1407,18 +1407,18 @@
    },
    {
     "canal": "AMC HD",
-    "hora": "09:00",
-    "titulo": "Planet Action"
+    "hora": "14:45",
+    "titulo": "Velozes & Furiosos 9 - A Saga Velozes & Furiosos"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 29560,
+  "programas": 29669,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28598,
-  "programas_com_categoria": 5676,
+  "programas_com_resumo": 28861,
+  "programas_com_categoria": 5833,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "09:20",
-    "titulo": "As Primeiras 48 Horas : Amigos e Inimigos"
+    "hora": "17:05",
+    "titulo": "As Primeiras 48 Horas - Minutos Críticos : Em Nome do Amor"
    },
    {
     "canal": "AXN",
-    "hora": "09:20",
-    "titulo": "CSI: Miami : Ashes to Ashes"
+    "hora": "16:20",
+    "titulo": "CSI: Miami : Bunk"
    },
    {
     "canal": "Adult Swim",
-    "hora": "09:40",
-    "titulo": "Batman: The Animated Series : Tempo Esgotado"
+    "hora": "16:18",
+    "titulo": "Sociedade da Virtude"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 32896,
+  "programas": 33121,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31901,
-  "programas_com_categoria": 6900,
+  "programas_com_resumo": 32228,
+  "programas_com_categoria": 7016,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "09:20",
-    "titulo": "As Primeiras 48 Horas : Amigos e Inimigos"
+    "hora": "17:05",
+    "titulo": "As Primeiras 48 Horas - Minutos Críticos : Em Nome do Amor"
    },
    {
     "canal": "AMC Séries",
-    "hora": "09:00",
-    "titulo": "Planet Action"
+    "hora": "14:45",
+    "titulo": "Velozes & Furiosos 9 - A Saga Velozes & Furiosos"
    },
    {
     "canal": "AMC",
-    "hora": "09:00",
-    "titulo": "Planet Action"
+    "hora": "14:45",
+    "titulo": "Velozes & Furiosos 9 - A Saga Velozes & Furiosos"
    }
   ]
  }

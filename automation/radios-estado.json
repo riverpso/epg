@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-12-21T04:50:29.268728+00:00",
+ "gerado_em": "2026-12-21T19:49:59.586322+00:00",
  "totais": {
   "radios_m3upt": 85,
   "com_grelha_real": 10,
   "com_blocos_genericos": 72,
   "fora_nao_pt": 3,
   "com_logotipo": 10,
-  "programas_reais": 797,
+  "programas_reais": 794,
   "programas_genericos": 13824
  },
  "radios": [
@@ -39,7 +39,7 @@
    "estado": "real",
    "fonte": "EPG único (operadoras)",
    "programas": 111,
-   "titulos_distintos": 45,
+   "titulos_distintos": 46,
    "logo": {
     "ficheiro": "Antena.2.pt.png",
     "fonte": "guardado",
@@ -417,7 +417,7 @@
    "id": "Radio.Cidade.FM.pt",
    "estado": "real",
    "fonte": "https://cidade.fm/programas/domingo",
-   "programas": 33,
+   "programas": 32,
    "titulos_distintos": 5,
    "logo": {
     "ficheiro": "Radio.Cidade.FM.pt.png",
@@ -1189,8 +1189,8 @@
    "id": "Radio.RTP.Zig.Zag.pt",
    "estado": "real",
    "fonte": "https://www.rtp.pt/EPG/json/rtp-channels-page/list-grid/radio/zigzag/24-12-2026/lis",
-   "programas": 166,
-   "titulos_distintos": 31,
+   "programas": 164,
+   "titulos_distintos": 30,
    "logo": {
     "ficheiro": "Radio.RTP.Zig.Zag.pt.png",
     "fonte": "guardado",

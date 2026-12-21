@@ -7,10 +7,10 @@
  },
  "canais_grelha": 236,
  "canais_com_programas": 191,
- "programas": 44494,
- "com_resumo": 44368,
- "com_categoria": 44494,
- "com_creditos": 28852,
+ "programas": 44510,
+ "com_resumo": 44384,
+ "com_categoria": 44510,
+ "com_creditos": 28865,
  "guias_frescas_usadas": [
   "guide-op-virgin-media.xml"
  ],
@@ -543,7 +543,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 2793,
+  "removidos_duplicados": 2790,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },

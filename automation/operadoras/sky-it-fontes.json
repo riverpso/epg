@@ -7,9 +7,9 @@
  },
  "canais_grelha": 143,
  "canais_com_programas": 129,
- "programas": 13951,
- "com_resumo": 13832,
- "com_categoria": 11695,
+ "programas": 13950,
+ "com_resumo": 13831,
+ "com_categoria": 11694,
  "com_creditos": 3903,
  "guias_frescas_usadas": [
   "guide-op-sky-it.xml"
@@ -241,7 +241,7 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 2,
+  "removidos_sobreposicao": 1,
   "removidos_duplicados": 0,
   "removidos_invalidos": 0,
   "cortados_48h": 2
