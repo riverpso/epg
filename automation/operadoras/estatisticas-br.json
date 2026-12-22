@@ -1,16 +1,12 @@
 {
  "vivo": {
   "grelha": 397,
-  "canais": 166,
-  "programas": 32250,
+  "canais": 167,
+  "programas": 32027,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31780,
-  "programas_com_categoria": 126,
+  "programas_com_resumo": 31469,
+  "programas_com_categoria": 229,
   "em_falta": [
-   {
-    "nome": "REDE 21",
-    "erros": 0
-   },
    {
     "nome": "TV CÂMARA",
     "erros": 0
@@ -849,6 +845,7 @@
    }
   ],
   "fontes": {
+   "REDE 21": "Vivo directa",
    "Discovery Theater": "Vivo directa",
    "ESPN 3": "Vivo directa",
    "Modo Viagem": "Vivo directa",
@@ -1019,28 +1016,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "17:05",
-    "titulo": "As Primeiras 48 Horas - Minutos Críticos : Em Nome do Amor"
+    "hora": "08:04",
+    "titulo": "Casos Arquivados : Incendiário em Série"
    },
    {
     "canal": "AMC",
-    "hora": "14:45",
-    "titulo": "Velozes & Furiosos 9 - A Saga Velozes & Furiosos"
+    "hora": "08:30",
+    "titulo": "Planet Action"
    },
    {
     "canal": "AXN HD",
-    "hora": "16:20",
-    "titulo": "CSI: Miami : Bunk"
+    "hora": "11:00",
+    "titulo": "CSI: Miami : Grand Prix"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 52251,
+  "programas": 51342,
   "sobreposicoes": 0,
-  "programas_com_resumo": 43939,
-  "programas_com_categoria": 5953,
+  "programas_com_resumo": 44056,
+  "programas_com_categoria": 5172,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,28 +1394,28 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "17:05",
-    "titulo": "As Primeiras 48 Horas - Minutos Críticos : Em Nome do Amor"
+    "hora": "08:04",
+    "titulo": "Casos Arquivados : Incendiário em Série"
    },
    {
     "canal": "AGROMAIS",
-    "hora": "06:30",
+    "hora": "07:30",
     "titulo": "Terraviva DBO na TV"
    },
    {
     "canal": "AMC HD",
-    "hora": "14:45",
-    "titulo": "Velozes & Furiosos 9 - A Saga Velozes & Furiosos"
+    "hora": "08:30",
+    "titulo": "Planet Action"
    }
   ]
  },
  "oi": {
   "grelha": 180,
-  "canais": 150,
-  "programas": 29669,
+  "canais": 151,
+  "programas": 29565,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28861,
-  "programas_com_categoria": 5833,
+  "programas_com_resumo": 28420,
+  "programas_com_categoria": 5614,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1497,10 +1494,6 @@
     "fonte": null
    },
    {
-    "nome": "Shoptime",
-    "fonte": null
-   },
-   {
     "nome": "SporTV 4",
     "fonte": null
    },
@@ -1574,7 +1567,7 @@
    "Cartoonito": "Vivo recolha completa",
    "Chef TV": "Vivo recolha completa",
    "Cinemax": "Vivo recolha completa",
-   "Climatempo": "combinado BR v4",
+   "Climatempo": "recolha iptv-org BR",
    "Combate": "Vivo recolha completa",
    "Comedy Central HD": "combinado BR v4",
    "Curta!": "Vivo recolha completa",
@@ -1584,7 +1577,7 @@
    "Discovery Theater": "Vivo recolha completa",
    "Discovery Turbo": "Vivo recolha completa",
    "Discovery World": "Vivo recolha completa",
-   "Disney Channel": "combinado BR v4",
+   "Disney Channel": "recolha iptv-org BR",
    "Disney Junior": "combinado BR v4",
    "Disney XD": "combinado BR v4",
    "E!": "Vivo recolha completa",
@@ -1603,7 +1596,7 @@
    "Fox News": "Vivo recolha completa",
    "Fox Sports2": "combinado BR v4",
    "Futura": "Vivo recolha completa",
-   "Fx HD": "combinado BR v4",
+   "Fx HD": "recolha iptv-org BR",
    "GNT": "Vivo recolha completa",
    "Ge TV": "recolha iptv-org BR",
    "Globo": "epgshare BR2",
@@ -1637,12 +1630,12 @@
    "Multishow": "Vivo recolha completa",
    "Music Box Brasil": "combinado BR v4",
    "Music Box Brazil": "Vivo recolha completa",
-   "National Geographic HD": "combinado BR v4",
+   "National Geographic HD": "recolha iptv-org BR",
    "National Geographic Wild HD": "combinado BR v4",
    "Nick Jr HD": "combinado BR v4",
    "Off": "Vivo recolha completa",
    "Play TV": "Vivo recolha completa",
-   "Playboy TV": "combinado BR v4",
+   "Playboy TV": "recolha iptv-org BR",
    "Polishop": "combinado BR v4",
    "Prime Box Brazil": "Vivo recolha completa",
    "RIT": "Vivo recolha completa",
@@ -1654,7 +1647,8 @@
    "SBT": "Vivo recolha completa",
    "SBT News": "Vivo recolha completa",
    "Sabor & Arte": "Vivo recolha completa",
-   "Sexy Hot": "combinado BR v4",
+   "Sexy Hot": "recolha iptv-org BR",
+   "Shoptime": "recolha iptv-org BR",
    "Sony Channel": "recolha iptv-org BR",
    "Space": "Vivo recolha completa",
    "SporTV": "Vivo recolha completa",
@@ -1662,7 +1656,7 @@
    "SporTV 3": "Vivo recolha completa",
    "SportyNet": "Vivo recolha completa",
    "Studio Universal": "Vivo recolha completa",
-   "Syfy": "combinado BR v4",
+   "Syfy": "recolha iptv-org BR",
    "TBS HD": "epgshare BR2",
    "TCM": "Vivo recolha completa",
    "TLC": "Vivo recolha completa",
@@ -1696,28 +1690,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "17:05",
-    "titulo": "As Primeiras 48 Horas - Minutos Críticos : Em Nome do Amor"
+    "hora": "08:04",
+    "titulo": "Casos Arquivados : Incendiário em Série"
    },
    {
     "canal": "AXN",
-    "hora": "16:20",
-    "titulo": "CSI: Miami : Bunk"
+    "hora": "11:00",
+    "titulo": "CSI: Miami : Grand Prix"
    },
    {
     "canal": "Adult Swim",
-    "hora": "16:18",
-    "titulo": "Sociedade da Virtude"
+    "hora": "11:11",
+    "titulo": "Bravest Warriors : This is Not My Beautiful House;..."
    }
   ]
  },
  "sky": {
   "grelha": 198,
-  "canais": 175,
-  "programas": 33121,
+  "canais": 176,
+  "programas": 32796,
   "sobreposicoes": 0,
-  "programas_com_resumo": 32228,
-  "programas_com_categoria": 7016,
+  "programas_com_resumo": 31528,
+  "programas_com_categoria": 6596,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1769,10 +1763,6 @@
    },
    {
     "nome": "Sex Privé",
-    "fonte": null
-   },
-   {
-    "nome": "Shoptime",
     "fonte": null
    },
    {
@@ -1840,7 +1830,7 @@
    "Cartoonito": "Vivo recolha completa",
    "CGTN": "combinado BR v4",
    "Cinemax": "Vivo recolha completa",
-   "Climatempo": "combinado BR v4",
+   "Climatempo": "recolha iptv-org BR",
    "CNN Brasil": "Vivo recolha completa",
    "CNN Brasil Money": "recolha iptv-org BR",
    "CNN International": "epgshare BR2",
@@ -1854,7 +1844,7 @@
    "Discovery Theater": "Vivo recolha completa",
    "Discovery Turbo": "Vivo recolha completa",
    "Discovery World": "Vivo recolha completa",
-   "Disney Channel": "combinado BR v4",
+   "Disney Channel": "recolha iptv-org BR",
    "DogTV": "combinado BR v4",
    "DumDum": "Vivo recolha completa",
    "DW": "Vivo recolha completa",
@@ -1873,7 +1863,7 @@
    "Fox Sports": "combinado BR v4",
    "Fox Sports 2": "combinado BR v4",
    "Futura": "Vivo recolha completa",
-   "FX": "combinado BR v4",
+   "FX": "recolha iptv-org BR",
    "Ge TV": "recolha iptv-org BR",
    "Globo": "epgshare BR2",
    "GloboNews": "recolha iptv-org BR",
@@ -1905,7 +1895,7 @@
    "MTV": "combinado BR v4",
    "Multishow": "Vivo recolha completa",
    "Nat Geo Wild": "combinado BR v4",
-   "National Geographic": "combinado BR v4",
+   "National Geographic": "recolha iptv-org BR",
    "NHK World Premium": "combinado BR v4",
    "Nick Jr": "combinado BR v4",
    "Nickelodeon": "combinado BR v4",
@@ -1927,7 +1917,7 @@
    "RBI TV": "combinado BR v4",
    "Record": "Vivo recolha completa",
    "Record News": "Vivo recolha completa",
-   "Rede 21": "combinado BR v4",
+   "Rede 21": "recolha iptv-org BR",
    "Rede Brasil": "Vivo recolha completa",
    "Rede Gospel": "recolha iptv-org BR",
    "Rede Vida": "Vivo recolha completa",
@@ -1937,7 +1927,8 @@
    "SBT": "Vivo recolha completa",
    "SBT News": "Vivo recolha completa",
    "Sesc TV": "combinado BR v4",
-   "Sexy Hot": "combinado BR v4",
+   "Sexy Hot": "recolha iptv-org BR",
+   "Shoptime": "recolha iptv-org BR",
    "SIC Internacional": "Vivo recolha completa",
    "Sky News": "combinado BR v4",
    "Sony": "Vivo recolha completa",
@@ -1951,7 +1942,7 @@
    "Star Life": "combinado BR v4",
    "Studio Universal": "Vivo recolha completa",
    "Sundance TV": "combinado BR v4",
-   "Syfy": "combinado BR v4",
+   "Syfy": "recolha iptv-org BR",
    "TBS": "epgshare BR2",
    "TCM": "Vivo recolha completa",
    "Telecine Action": "Vivo recolha completa",
@@ -1992,18 +1983,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "17:05",
-    "titulo": "As Primeiras 48 Horas - Minutos Críticos : Em Nome do Amor"
+    "hora": "08:04",
+    "titulo": "Casos Arquivados : Incendiário em Série"
    },
    {
     "canal": "AMC Séries",
-    "hora": "14:45",
-    "titulo": "Velozes & Furiosos 9 - A Saga Velozes & Furiosos"
+    "hora": "08:30",
+    "titulo": "Planet Action"
    },
    {
     "canal": "AMC",
-    "hora": "14:45",
-    "titulo": "Velozes & Furiosos 9 - A Saga Velozes & Furiosos"
+    "hora": "08:30",
+    "titulo": "Planet Action"
    }
   ]
  }

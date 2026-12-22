@@ -88,6 +88,57 @@
  "claro": {
   "grupos": [
    {
+    "hash": "bb03e6701af114193eb9cb83f75ca412195d634646bf66a18e92f75a9b8eac26",
+    "ficheiros": [
+     "AGROMAIS.br.png",
+     "Agro.Mais.HD.br.png",
+     "Agro.Mais.br.png"
+    ],
+    "bases": [
+     "agromais"
+    ]
+   },
+   {
+    "hash": "c99cbf7df71b6ce59ba14105e0adef22d9fa91e077011033ce5f1da0c7fc261b",
+    "ficheiros": [
+     "AXN.HD.3.br.png",
+     "AXN.br.png"
+    ],
+    "bases": [
+     "axn"
+    ]
+   },
+   {
+    "hash": "cefd1f4c49dbff8a0d4e6145b78c5914062f0ee0a2a8197e7259ec9d35c3afda",
+    "ficheiros": [
+     "BAND.SPORTS.HD.br.png",
+     "Band.Sports.HD.3.br.png"
+    ],
+    "bases": [
+     "bandsports"
+    ]
+   },
+   {
+    "hash": "808380620332d073c91e7598a40727b1290a0d28375791d0fde9f921d6071687",
+    "ficheiros": [
+     "BIS.HD.3.br.png",
+     "BIS.HD.br.png"
+    ],
+    "bases": [
+     "bis"
+    ]
+   },
+   {
+    "hash": "1c24e1eacff40ef258b8a41da57999c5262091815d584700fa90afe0fd2ca3ea",
+    "ficheiros": [
+     "CANAL.BRASIL.HD.br.png",
+     "Canal.Brasil.HD.3.br.png"
+    ],
+    "bases": [
+     "canalbrasil"
+    ]
+   },
+   {
     "hash": "4ac76790618fbf52ce6a0d1f689ae2e702cd900fde1d2dca6b02914551c3ecab",
     "ficheiros": [
      "CINEMAX.HD.br.png",
@@ -128,6 +179,56 @@
     ]
    },
    {
+    "hash": "26dc95bbc7b99cf5cff367a50422b1dfe9e527b7b591d261cad366db2a9ed14e",
+    "ficheiros": [
+     "DISCOVERY.KIDS.HD.br.png",
+     "Discovery.Kids.HD.3.br.png"
+    ],
+    "bases": [
+     "discoverykids"
+    ]
+   },
+   {
+    "hash": "1c4c8f684a72d421366362245d4df5e6c87059a1cf160bea58708de62e2540a0",
+    "ficheiros": [
+     "DISCOVERY.SCIENCE.HD.br.png",
+     "Discovery.Science.HD.3.br.png"
+    ],
+    "bases": [
+     "discoveryscience"
+    ]
+   },
+   {
+    "hash": "7bd18324ec2ec95ac7ff3cfe30a19083bf9e0f8ac6b60cc0d438dbf54bc0281a",
+    "ficheiros": [
+     "DISCOVERY.THEATER.HD.br.png",
+     "Discovery.Theater.HD.3.br.png"
+    ],
+    "bases": [
+     "discoverytheater"
+    ]
+   },
+   {
+    "hash": "969d44a5236da0d2a7d11179ea48561421b721206f5fdda757e6eee794b0eee8",
+    "ficheiros": [
+     "DISCOVERY.TURBO.HD.br.png",
+     "Discovery.Turbo.HD.3.br.png"
+    ],
+    "bases": [
+     "discoveryturbo"
+    ]
+   },
+   {
+    "hash": "0a40f7ef5d2850c265c1b35d55f68b77cc093334a1a5cd6978cccf85b4e6dbf9",
+    "ficheiros": [
+     "DISCOVERY.WORLD.HD.br.png",
+     "Discovery.World.HD.3.br.png"
+    ],
+    "bases": [
+     "discoveryworld"
+    ]
+   },
+   {
     "hash": "a818e412e9dd66f7ff8b55a4f78eecd64e8ec274d60c40be808a633d85c1e3ef",
     "ficheiros": [
      "Disney.Channel.HD.3.br.png",
@@ -150,6 +251,46 @@
     "distintos": true
    },
    {
+    "hash": "2524e7fa770ac4b3db3459288ed747fc0fc3f9545fd6070bd0ac61e926da1623",
+    "ficheiros": [
+     "FX.HD.3.br.png",
+     "FX.br.png"
+    ],
+    "bases": [
+     "fx"
+    ]
+   },
+   {
+    "hash": "fc4d5f0625878a98934bb67f9937c818c7eb41dd60e883f8e18dbf47e85fff3a",
+    "ficheiros": [
+     "GLOBONEWS.br.png",
+     "GloboNews.HD.3.br.png"
+    ],
+    "bases": [
+     "globonews"
+    ]
+   },
+   {
+    "hash": "c2fefdcf1b35bdb3d69bb4ba936f48ccb095747a410bdf039663bd253bd13d37",
+    "ficheiros": [
+     "GLOOB.HD.br.png",
+     "Gloob.HD.3.br.png"
+    ],
+    "bases": [
+     "gloob"
+    ]
+   },
+   {
+    "hash": "a085752931d9663de98fdd73448dc552c3e8f0a0bf4cfd5670b22fd7ee1d9e4c",
+    "ficheiros": [
+     "GNT.HD.3.br.png",
+     "GNT.HD.br.png"
+    ],
+    "bases": [
+     "gnt"
+    ]
+   },
+   {
     "hash": "93df2094d81322ab60ac52ad03e9e2c53e8e1d0a9bbbb71abef15cc79f464a43",
     "ficheiros": [
      "Globoplay.Novelas.br.png",
@@ -161,6 +302,17 @@
      "viva"
     ],
     "distintos": true
+   },
+   {
+    "hash": "9a958f10e0e9a01e54e4dd20ab68cf997589bfc0416ed95a312d363c4b80a1fe",
+    "ficheiros": [
+     "HBO.2.br.png",
+     "HBO.HD.2.3.br.png",
+     "HBO2.br.png"
+    ],
+    "bases": [
+     "hbo2"
+    ]
    },
    {
     "hash": "322d88a0606e9e7f3f3b6e8e255f13c67e4bdbf6ae5cd00002de49590ea8ea60",
@@ -193,6 +345,46 @@
     ]
    },
    {
+    "hash": "89099ba39d13d61a5b6ed52d8b49ca847732d93f2548cfb9f6f5e6efa8866f4e",
+    "ficheiros": [
+     "MEGAPIX.HD.br.png",
+     "Megapix.HD.3.br.png"
+    ],
+    "bases": [
+     "megapix"
+    ]
+   },
+   {
+    "hash": "8b75ccc7dbc1f7350c9cfbbf26c550a5021e208f13929abb01dc17ee8db68286",
+    "ficheiros": [
+     "MULTISHOW.HD.br.png",
+     "Multishow.HD.3.br.png"
+    ],
+    "bases": [
+     "multishow"
+    ]
+   },
+   {
+    "hash": "b785ae677c9474907012102880b3dfe1dfd20f5b5936eda6d73f8f2d495df51e",
+    "ficheiros": [
+     "MUSIC.BOX.BRAZIL.br.png",
+     "Music.Box.Brazil.HD.3.br.png"
+    ],
+    "bases": [
+     "musicboxbrazil"
+    ]
+   },
+   {
+    "hash": "ed8826c235ad638cebdd6b7e1f7d76e268e1dd9682b0aeed5f1debd74105acae",
+    "ficheiros": [
+     "Mega.TV.HD.br.png",
+     "Mega.TV.br.png"
+    ],
+    "bases": [
+     "megatv"
+    ]
+   },
+   {
     "hash": "7dcad9f9b38fdd955279c9a9c5490f13ffe8be6d0cf9d32c5cf756b91f436f65",
     "ficheiros": [
      "National.Geographic.HD.3.br.png",
@@ -200,6 +392,16 @@
     ],
     "bases": [
      "nationalgeographic"
+    ]
+   },
+   {
+    "hash": "c692096bbf3519c97773a4465ac278605409369422c574611d3eab88423e6b8c",
+    "ficheiros": [
+     "PRIME.BOX.BRAZIL.br.png",
+     "Prime.Box.Brazil.HD.3.br.png"
+    ],
+    "bases": [
+     "primeboxbrazil"
     ]
    },
    {
@@ -217,6 +419,16 @@
      "paramount4"
     ],
     "distintos": true
+   },
+   {
+    "hash": "249c5da1379dc26c1915f6068c42222b148e7b80082d5d1e8050fb6f0d1bcf7a",
+    "ficheiros": [
+     "SPACE.HD.br.png",
+     "Space.HD.3.br.png"
+    ],
+    "bases": [
+     "space"
+    ]
    },
    {
     "hash": "17d3fdf5347c613525606d7c7c3ced129a9f88a0fefec4e1b24a695cfda0e443",
@@ -254,6 +466,66 @@
     "distintos": true
    },
    {
+    "hash": "076b54cc5cfd8609cb2e4a99b296b5b7a33ee083d08fc6ebd04d876a70c55c7a",
+    "ficheiros": [
+     "TELECINE.ACTION.br.png",
+     "Telecine.Action.HD.3.br.png"
+    ],
+    "bases": [
+     "telecineaction"
+    ]
+   },
+   {
+    "hash": "fd69581fd902123115e59678162d7d70b0bb150cbc3f1201c8b0b36e74d452e5",
+    "ficheiros": [
+     "TELECINE.CULT.br.png",
+     "Telecine.Cult.HD.3.br.png"
+    ],
+    "bases": [
+     "telecinecult"
+    ]
+   },
+   {
+    "hash": "b2ec2e775b0fc801b4b0aaac529cf7daf7af14f9a9529ac24e79aacb073abd58",
+    "ficheiros": [
+     "TELECINE.FUN.br.png",
+     "Telecine.Fun.HD.3.br.png"
+    ],
+    "bases": [
+     "telecinefun"
+    ]
+   },
+   {
+    "hash": "636ae4716b20bf0015a6046a3de433c764f9eabda00a3bb63811ab1639bceb71",
+    "ficheiros": [
+     "TELECINE.PIPOCA.br.png",
+     "Telecine.Pipoca.HD.3.br.png"
+    ],
+    "bases": [
+     "telecinepipoca"
+    ]
+   },
+   {
+    "hash": "ff2a4f61e9c01b77c12cf858b12b5320ffcec0ed5947d245e6eee454875cda51",
+    "ficheiros": [
+     "TELECINE.PREMIUM.br.png",
+     "Telecine.Premium.HD.3.br.png"
+    ],
+    "bases": [
+     "telecinepremium"
+    ]
+   },
+   {
+    "hash": "a8f88d315f31a78db384dbc6520959df945ff763ec6e11d96cbf1ecfd3c44643",
+    "ficheiros": [
+     "TELECINE.TOUCH.br.png",
+     "Telecine.Touch.HD.3.br.png"
+    ],
+    "bases": [
+     "telecinetouch"
+    ]
+   },
+   {
     "hash": "390601a8c1c13e8d4838c812bf996f259050cb6df3394241f3549532aa7d3112",
     "ficheiros": [
      "TLC.HD.3.br.png",
@@ -261,6 +533,16 @@
     ],
     "bases": [
      "tlc"
+    ]
+   },
+   {
+    "hash": "a703a94cc4d1a70491597577f7d2f567f7b3b2b613982c7d25338d82c551f839",
+    "ficheiros": [
+     "TNT.HD.3.br.png",
+     "TNT.HD.br.png"
+    ],
+    "bases": [
+     "tnt"
     ]
    },
    {
@@ -274,25 +556,97 @@
      "tvaparecidaespelho"
     ],
     "distintos": true
+   },
+   {
+    "hash": "bd8257e8091d5fa760cf5b4763ff3fa0aecc2ca90a50be662c699ffa1ef83b17",
+    "ficheiros": [
+     "TV.RA.TIM.BUM.br.png",
+     "TV.Ra.Tim.Bum.HD.3.br.png"
+    ],
+    "bases": [
+     "tvratimbum"
+    ]
+   },
+   {
+    "hash": "10799598a78c86301e3e98cc02a33d56048b993fa6ae873434c07451c5568b2d",
+    "ficheiros": [
+     "ZooMoo.HD.br.png",
+     "ZooMoo.br.png"
+    ],
+    "bases": [
+     "zoomoo"
+    ]
    }
   ],
   "partilhas": {
+   "Agro.Mais.HD.br": "AGROMAIS.br",
+   "Agro.Mais.br": "AGROMAIS.br",
+   "AXN.HD.3.br": "AXN.br",
+   "Band.Sports.HD.3.br": "BAND.SPORTS.HD.br",
+   "BIS.HD.3.br": "BIS.HD.br",
+   "Canal.Brasil.HD.3.br": "CANAL.BRASIL.HD.br",
    "Cinemax.HD.3.br": "CINEMAX.HD.br",
    "Cartoon.Network.HD.br": "Cartoon.Network.br",
    "Discovery.HD.3.br": "DISCOVERY.HD.br",
    "Discovery.Home.Health.HD.3.br": "DISCOVERY.HOME.HEALTH.HD.br",
+   "Discovery.Kids.HD.3.br": "DISCOVERY.KIDS.HD.br",
+   "Discovery.Science.HD.3.br": "DISCOVERY.SCIENCE.HD.br",
+   "Discovery.Theater.HD.3.br": "DISCOVERY.THEATER.HD.br",
+   "Discovery.Turbo.HD.3.br": "DISCOVERY.TURBO.HD.br",
+   "Discovery.World.HD.3.br": "DISCOVERY.WORLD.HD.br",
    "Disney.Channel.HD.3.br": "Disney.Channel.br",
+   "FX.HD.3.br": "FX.br",
+   "GloboNews.HD.3.br": "GLOBONEWS.br",
+   "Gloob.HD.3.br": "GLOOB.HD.br",
+   "GNT.HD.3.br": "GNT.HD.br",
+   "HBO.2.br": "HBO2.br",
+   "HBO.HD.2.3.br": "HBO2.br",
    "HBO.Family.HD.3.br": "HBO.Family.br",
    "HBO.Signature.HD.3.br": "HBO.Signature.br",
    "ID.HD.3.br": "ID.HD.br",
+   "Megapix.HD.3.br": "MEGAPIX.HD.br",
+   "Multishow.HD.3.br": "MULTISHOW.HD.br",
+   "Music.Box.Brazil.HD.3.br": "MUSIC.BOX.BRAZIL.br",
+   "Mega.TV.HD.br": "Mega.TV.br",
    "National.Geographic.HD.3.br": "National.Geographic.br",
+   "Prime.Box.Brazil.HD.3.br": "PRIME.BOX.BRAZIL.br",
+   "Space.HD.3.br": "SPACE.HD.br",
    "SporTV.2.HD.3.br": "SPORTV.2.br",
    "SporTV.3.HD.3.br": "SPORTV.3.br",
-   "TLC.HD.3.br": "TLC.HD.br"
+   "Telecine.Action.HD.3.br": "TELECINE.ACTION.br",
+   "Telecine.Cult.HD.3.br": "TELECINE.CULT.br",
+   "Telecine.Fun.HD.3.br": "TELECINE.FUN.br",
+   "Telecine.Pipoca.HD.3.br": "TELECINE.PIPOCA.br",
+   "Telecine.Premium.HD.3.br": "TELECINE.PREMIUM.br",
+   "Telecine.Touch.HD.3.br": "TELECINE.TOUCH.br",
+   "TLC.HD.3.br": "TLC.HD.br",
+   "TNT.HD.3.br": "TNT.HD.br",
+   "TV.Ra.Tim.Bum.HD.3.br": "TV.RA.TIM.BUM.br",
+   "ZooMoo.HD.br": "ZooMoo.br"
   }
  },
  "oi": {
   "grupos": [
+   {
+    "hash": "763b60bc7baf25c4c08a8acad3190bdcad2a4141060d2e504e830107319ab948",
+    "ficheiros": [
+     "Arte.1.br.png",
+     "Arte1.br.png"
+    ],
+    "bases": [
+     "arte1"
+    ]
+   },
+   {
+    "hash": "cefd1f4c49dbff8a0d4e6145b78c5914062f0ee0a2a8197e7259ec9d35c3afda",
+    "ficheiros": [
+     "Band.Sports.HD.br.png",
+     "BandSports.br.png"
+    ],
+    "bases": [
+     "bandsports"
+    ]
+   },
    {
     "hash": "9bbf01c214bc58f619359eb342483ad2842adbdc3d865fa736fb8b2ff1b98050",
     "ficheiros": [
@@ -316,9 +670,34 @@
      "foxsports2h"
     ],
     "distintos": true
+   },
+   {
+    "hash": "fc4d5f0625878a98934bb67f9937c818c7eb41dd60e883f8e18dbf47e85fff3a",
+    "ficheiros": [
+     "Globo.News.br.png",
+     "GloboNews.HD.br.png"
+    ],
+    "bases": [
+     "globonews"
+    ]
+   },
+   {
+    "hash": "9a958f10e0e9a01e54e4dd20ab68cf997589bfc0416ed95a312d363c4b80a1fe",
+    "ficheiros": [
+     "HBO.2.HD.br.png",
+     "HBO2.br.png"
+    ],
+    "bases": [
+     "hbo2"
+    ]
    }
   ],
-  "partilhas": {}
+  "partilhas": {
+   "Arte.1.br": "Arte1.br",
+   "Band.Sports.HD.br": "BandSports.br",
+   "GloboNews.HD.br": "Globo.News.br",
+   "HBO.2.HD.br": "HBO2.br"
+  }
  },
  "sky": {
   "grupos": [

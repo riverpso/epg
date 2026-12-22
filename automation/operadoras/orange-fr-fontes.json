@@ -2,15 +2,15 @@
  "operadora": "orange-fr",
  "ficheiro_saida": "epg-orange.fr.xml.gz",
  "janela": {
-  "inicio": "2026-12-21",
+  "inicio": "2026-12-22",
   "dias": 8
  },
  "canais_grelha": 397,
  "canais_com_programas": 209,
- "programas": 27714,
- "com_resumo": 18238,
- "com_categoria": 25578,
- "com_creditos": 847,
+ "programas": 27247,
+ "com_resumo": 17713,
+ "com_categoria": 25298,
+ "com_creditos": 811,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {

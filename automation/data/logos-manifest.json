@@ -23111,15 +23111,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Canal.11.fr": {
-  "ficheiro": "Canal.11.fr.png",
-  "origem": "convertido",
-  "fonte": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Repretel_11_logo.png/960px-Repretel_11_logo.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "Canal.180.pt": {
   "ficheiro": "Canal180.pt.alt.png",
   "origem": "silhueta",
@@ -30895,15 +30886,6 @@
   "canonico": "France.24.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "France 24 Anglais"
- },
- "France.24.Arabe.fr": {
-  "ficheiro": "France.24.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/France.24.Arabe.fr.png",
-  "metodo": "",
-  "canonico": "France.24.fr",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "France 24 Arabe"
  },
  "France.24.English.HD.it": {
   "ficheiro": "France.24.fr.png",
@@ -88577,6 +88559,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Shop On TV"
  },
+ "Shoptime.br": {
+  "ficheiro": "Shoptime.br.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Shoptime.br.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
  "Shorts.TV.us": {
   "ficheiro": "Shorts.TV.us.png",
   "origem": "partilha",
@@ -97955,15 +97946,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "That.S.Melody.MCR.uk": {
-  "ficheiro": "That.S.Melody.MCR.uk.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/That.S.Melody.MCR.uk.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "That's Melody MCR"
- },
  "That.STVMCR.uk": {
   "ficheiro": "That.STVMCR.uk.png",
   "origem": "criado",
@@ -97996,24 +97978,6 @@
   "origem": "convertido",
   "fonte": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/thats-90s-uk.png",
   "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "That.s.Fabulous.uk": {
-  "ficheiro": "That.s.Fabulous.uk.png",
-  "origem": "convertido",
-  "fonte": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/thats-fabulous-uk.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "That.s.Melody.uk": {
-  "ficheiro": "That.s.Melody.uk.png",
-  "origem": "convertido",
-  "fonte": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/thats-melody-uk.png",
-  "metodo": "caixa-vazada",
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
@@ -127007,6 +126971,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Zone interdite 24/24"
  },
+ "Zoo.Moo.br": {
+  "ficheiro": "Zoo.Moo.br.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Zoo.Moo.us": {
   "ficheiro": "ZooMoo.us.png",
   "origem": "partilha",
@@ -128026,15 +127999,6 @@
  },
  "Radio.RTP.Zig.Zag.pt": {
   "ficheiro": "Radio.RTP.Zig.Zag.pt.png",
-  "origem": "original-radio",
-  "fonte": "guardado",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo oficial colorido da estação em logos/original",
-  "nome_texto": ""
- },
- "Radio.Sines.pt": {
-  "ficheiro": "Radio.Sines.pt.png",
   "origem": "original-radio",
   "fonte": "guardado",
   "metodo": "",

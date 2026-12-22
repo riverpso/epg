@@ -2,15 +2,15 @@
  "operadora": "xfinity",
  "ficheiro_saida": "epg-xfinity.us.xml.gz",
  "janela": {
-  "inicio": "2026-12-21",
+  "inicio": "2026-12-22",
   "dias": 8
  },
  "canais_grelha": 208,
  "canais_com_programas": 192,
- "programas": 36770,
- "com_resumo": 34863,
- "com_categoria": 35658,
- "com_creditos": 11532,
+ "programas": 36801,
+ "com_resumo": 34808,
+ "com_categoria": 35855,
+ "com_creditos": 11529,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [],
  "avisos_locale": [
@@ -304,7 +304,7 @@
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
   "removidos_invalidos": 0,
-  "cortados_48h": 1
+  "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "",
