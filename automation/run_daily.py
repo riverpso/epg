@@ -1636,7 +1636,10 @@ def main():
             # episódio, data, classificação e créditos
             # iguais: o primeiro fica com o fim do último.
             # Sem perda de conteúdo, com menos elementos
-            # de programa.
+            # de programa. Excepção: os blocos de uma hora
+            # «🎵🎶 A melhor música de Portugal 🎶🎵» do
+            # Assim é Portugal ficam hora a hora, sem fusão,
+            # por esse título exacto.
             _blocos = list(_prog_todos.finditer(_txt))
             if _blocos:
                 _saida = []
@@ -1683,6 +1686,9 @@ def main():
                         _ant_fim = _re.search(
                             r'stop="([^"]+)"', _ant[1])
                         if (_chave_bloco(_m) == _ant[0]
+                                and _ant[0][1] != (
+                                    "🎵🎶 A melhor música "
+                                    "de Portugal 🎶🎵")
                                 and _ant_fim is not None
                                 and _ini is not None
                                 and _ant_fim.group(1)

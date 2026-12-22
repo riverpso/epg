@@ -340,6 +340,16 @@ def renomear_nome(nome, cid="", icon_src="", excepcoes=None):
     return base + sufixo_operadora(operadora, pais)
 
 
+# Alias exacto da lista M3UPT nas Antena 1, 2 e 3: segundo
+# display-name com o nome exacto da lista, para o leitor casar
+# por nome. Fica sem sufixo de operadora; o nome principal da
+# entrada leva o sufixo como os restantes.
+_ALIAS_EXACTO_M3UPT = {
+    "Antena.1.pt": "Rádio RTP Antena 1",
+    "Antena.2.pt": "Rádio RTP Antena 2",
+    "Antena.3.pt": "Rádio RTP Antena 3",
+}
+
 _RE_CANAL_ID = re.compile(r'<channel\s+id="([^"]+)"')
 _RE_NOME = re.compile(r"(<display-name[^>]*>)([^<]*)(</display-name>)")
 _RE_ICON = re.compile(r'<icon\s+src="([^"]+)"')
@@ -353,6 +363,8 @@ def _renomear_bloco_canal(bloco, contagens):
 
     def _rep(mm):
         bruto = unescape(mm.group(2))
+        if bruto.strip() == _ALIAS_EXACTO_M3UPT.get(cid):
+            return mm.group(0)
         novo = renomear_nome(bruto, cid, icon_src,
                              contagens["excepcoes"])
         if novo != bruto.strip():
