@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-22T07:08:35.585072+00:00",
+ "gerado_em": "2026-12-22T11:57:26.337164+00:00",
  "totais": {
   "radios_m3upt": 85,
-  "com_grelha_real": 10,
-  "com_blocos_genericos": 72,
+  "com_grelha_real": 11,
+  "com_blocos_genericos": 71,
   "fora_nao_pt": 3,
-  "com_logotipo": 9,
-  "programas_reais": 828,
-  "programas_genericos": 13824
+  "com_logotipo": 10,
+  "programas_reais": 844,
+  "programas_genericos": 13632
  },
  "radios": [
   {
@@ -417,7 +417,7 @@
    "id": "Radio.Cidade.FM.pt",
    "estado": "real",
    "fonte": "https://cidade.fm/programas/domingo",
-   "programas": 30,
+   "programas": 25,
    "titulos_distintos": 4,
    "logo": {
     "ficheiro": "Radio.Cidade.FM.pt.png",
@@ -887,52 +887,12 @@
    "logo": null,
    "tentativas": [
     {
-     "fonte": "https://rr.pt/ajax/programacao/getgrelha.aspx dia=0",
-     "resultado": "erro HTTP Error 403: Forbidden"
-    },
-    {
-     "fonte": "https://rr.pt/ajax/programacao/getgrelha.aspx dia=1",
-     "resultado": "erro HTTP Error 403: Forbidden"
-    },
-    {
-     "fonte": "https://rr.pt/ajax/programacao/getgrelha.aspx dia=2",
-     "resultado": "erro HTTP Error 403: Forbidden"
-    },
-    {
-     "fonte": "https://rr.pt/ajax/programacao/getgrelha.aspx dia=3",
-     "resultado": "erro HTTP Error 403: Forbidden"
-    },
-    {
-     "fonte": "https://rr.pt/ajax/programacao/getgrelha.aspx dia=4",
-     "resultado": "erro HTTP Error 403: Forbidden"
-    },
-    {
-     "fonte": "https://rr.pt/ajax/programacao/getgrelha.aspx dia=5",
-     "resultado": "erro HTTP Error 403: Forbidden"
-    },
-    {
-     "fonte": "https://rr.pt/ajax/programacao/getgrelha.aspx dia=6",
-     "resultado": "erro HTTP Error 403: Forbidden"
-    },
-    {
      "fonte": "https://rr.pt/ajax/programacao/getgrelha.aspx",
      "resultado": "sem grelha"
     },
     {
-     "fonte": "https://www.rr.pt/ajax/programacao/getgrelha.aspx dia=0",
-     "resultado": "erro HTTP Error 403: Forbidden"
-    },
-    {
-     "fonte": "https://www.rr.pt/ajax/programacao/getgrelha.aspx dia=1",
-     "resultado": "erro HTTP Error 403: Forbidden"
-    },
-    {
-     "fonte": "https://www.rr.pt/ajax/programacao/getgrelha.aspx dia=2",
-     "resultado": "erro HTTP Error 403: Forbidden"
-    },
-    {
-     "fonte": "https://www.rr.pt/ajax/programacao/getgrelha.aspx dia=3",
-     "resultado": "erro HTTP Error 403: Forbidden"
+     "fonte": "https://www.rr.pt/ajax/programacao/getgrelha.aspx",
+     "resultado": "sem grelha"
     }
    ]
   },
@@ -1494,7 +1454,7 @@
    "tentativas": [
     {
      "fonte": "https://radiohertz.pt/programacao",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiohertz.pt/programas",
@@ -1502,15 +1462,15 @@
     },
     {
      "fonte": "https://radiohertz.pt/grelha",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiohertz.pt/horarios",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiohertz.pt/emissao",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiohertz.pt",
@@ -1529,23 +1489,23 @@
    "tentativas": [
     {
      "fonte": "https://radiolinear.pt/programacao",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiolinear.pt/programas",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiolinear.pt/grelha",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiolinear.pt/horarios",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiolinear.pt/emissao",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiolinear.pt",
@@ -1599,23 +1559,23 @@
    "tentativas": [
     {
      "fonte": "https://radiomonsanto.pt/programacao",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiomonsanto.pt/programas",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiomonsanto.pt/grelha",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiomonsanto.pt/horarios",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiomonsanto.pt/emissao",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radiomonsanto.pt",
@@ -1739,19 +1699,19 @@
    "tentativas": [
     {
      "fonte": "https://radioportalegre.pt/programacao",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radioportalegre.pt/programas",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radioportalegre.pt/grelha",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radioportalegre.pt/horarios",
-     "resultado": "sem grelha legível"
+     "resultado": "erro HTTP Error 404: Not Found"
     },
     {
      "fonte": "https://radioportalegre.pt/emissao",
@@ -1906,37 +1866,16 @@
   {
    "nome": "Rádio Sines",
    "id": "Radio.Sines.pt",
-   "estado": "generico",
-   "fonte": "",
-   "programas": 192,
-   "titulos_distintos": 1,
-   "logo": null,
-   "tentativas": [
-    {
-     "fonte": "https://radiosines.pt/programacao",
-     "resultado": "sem grelha legível"
-    },
-    {
-     "fonte": "https://radiosines.pt/programas",
-     "resultado": "sem grelha legível"
-    },
-    {
-     "fonte": "https://radiosines.pt/grelha",
-     "resultado": "sem grelha legível"
-    },
-    {
-     "fonte": "https://radiosines.pt/horarios",
-     "resultado": "sem grelha legível"
-    },
-    {
-     "fonte": "https://radiosines.pt/emissao",
-     "resultado": "sem grelha legível"
-    },
-    {
-     "fonte": "https://radiosines.pt",
-     "resultado": "sem grelha legível"
-    }
-   ]
+   "estado": "real",
+   "fonte": "https://radiosines.pt/programacao",
+   "programas": 21,
+   "titulos_distintos": 5,
+   "logo": {
+    "ficheiro": "Radio.Sines.pt.png",
+    "fonte": "guardado",
+    "pasta": "original"
+   },
+   "tentativas": []
   },
   {
    "nome": "Fama Rádio",

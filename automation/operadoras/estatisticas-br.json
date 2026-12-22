@@ -1,12 +1,16 @@
 {
  "vivo": {
   "grelha": 397,
-  "canais": 167,
-  "programas": 32027,
+  "canais": 166,
+  "programas": 32471,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31469,
-  "programas_com_categoria": 229,
+  "programas_com_resumo": 32001,
+  "programas_com_categoria": 175,
   "em_falta": [
+   {
+    "nome": "REDE 21",
+    "erros": 0
+   },
    {
     "nome": "TV CÂMARA",
     "erros": 0
@@ -845,7 +849,6 @@
    }
   ],
   "fontes": {
-   "REDE 21": "Vivo directa",
    "Discovery Theater": "Vivo directa",
    "ESPN 3": "Vivo directa",
    "Modo Viagem": "Vivo directa",
@@ -1016,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "08:04",
-    "titulo": "Casos Arquivados : Incendiário em Série"
+    "hora": "12:02",
+    "titulo": "Acusado: Culpado ou Inocente? : Morte Suspeita na Escada"
    },
    {
     "canal": "AMC",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Planet Action"
    },
    {
     "canal": "AXN HD",
-    "hora": "11:00",
-    "titulo": "CSI: Miami : Grand Prix"
+    "hora": "12:50",
+    "titulo": "CSI: Miami : Bait"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 51342,
+  "programas": 51581,
   "sobreposicoes": 0,
-  "programas_com_resumo": 44056,
-  "programas_com_categoria": 5172,
+  "programas_com_resumo": 43943,
+  "programas_com_categoria": 5041,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1394,8 +1397,8 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "08:04",
-    "titulo": "Casos Arquivados : Incendiário em Série"
+    "hora": "12:02",
+    "titulo": "Acusado: Culpado ou Inocente? : Morte Suspeita na Escada"
    },
    {
     "canal": "AGROMAIS",
@@ -1404,18 +1407,18 @@
    },
    {
     "canal": "AMC HD",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Planet Action"
    }
   ]
  },
  "oi": {
   "grelha": 180,
-  "canais": 151,
-  "programas": 29565,
+  "canais": 150,
+  "programas": 29736,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28420,
-  "programas_com_categoria": 5614,
+  "programas_com_resumo": 28904,
+  "programas_com_categoria": 5808,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1494,6 +1497,10 @@
     "fonte": null
    },
    {
+    "nome": "Shoptime",
+    "fonte": null
+   },
+   {
     "nome": "SporTV 4",
     "fonte": null
    },
@@ -1567,7 +1574,7 @@
    "Cartoonito": "Vivo recolha completa",
    "Chef TV": "Vivo recolha completa",
    "Cinemax": "Vivo recolha completa",
-   "Climatempo": "recolha iptv-org BR",
+   "Climatempo": "combinado BR v4",
    "Combate": "Vivo recolha completa",
    "Comedy Central HD": "combinado BR v4",
    "Curta!": "Vivo recolha completa",
@@ -1577,7 +1584,7 @@
    "Discovery Theater": "Vivo recolha completa",
    "Discovery Turbo": "Vivo recolha completa",
    "Discovery World": "Vivo recolha completa",
-   "Disney Channel": "recolha iptv-org BR",
+   "Disney Channel": "combinado BR v4",
    "Disney Junior": "combinado BR v4",
    "Disney XD": "combinado BR v4",
    "E!": "Vivo recolha completa",
@@ -1596,7 +1603,7 @@
    "Fox News": "Vivo recolha completa",
    "Fox Sports2": "combinado BR v4",
    "Futura": "Vivo recolha completa",
-   "Fx HD": "recolha iptv-org BR",
+   "Fx HD": "combinado BR v4",
    "GNT": "Vivo recolha completa",
    "Ge TV": "recolha iptv-org BR",
    "Globo": "epgshare BR2",
@@ -1630,12 +1637,12 @@
    "Multishow": "Vivo recolha completa",
    "Music Box Brasil": "combinado BR v4",
    "Music Box Brazil": "Vivo recolha completa",
-   "National Geographic HD": "recolha iptv-org BR",
+   "National Geographic HD": "combinado BR v4",
    "National Geographic Wild HD": "combinado BR v4",
    "Nick Jr HD": "combinado BR v4",
    "Off": "Vivo recolha completa",
    "Play TV": "Vivo recolha completa",
-   "Playboy TV": "recolha iptv-org BR",
+   "Playboy TV": "combinado BR v4",
    "Polishop": "combinado BR v4",
    "Prime Box Brazil": "Vivo recolha completa",
    "RIT": "Vivo recolha completa",
@@ -1647,8 +1654,7 @@
    "SBT": "Vivo recolha completa",
    "SBT News": "Vivo recolha completa",
    "Sabor & Arte": "Vivo recolha completa",
-   "Sexy Hot": "recolha iptv-org BR",
-   "Shoptime": "recolha iptv-org BR",
+   "Sexy Hot": "combinado BR v4",
    "Sony Channel": "recolha iptv-org BR",
    "Space": "Vivo recolha completa",
    "SporTV": "Vivo recolha completa",
@@ -1656,7 +1662,7 @@
    "SporTV 3": "Vivo recolha completa",
    "SportyNet": "Vivo recolha completa",
    "Studio Universal": "Vivo recolha completa",
-   "Syfy": "recolha iptv-org BR",
+   "Syfy": "combinado BR v4",
    "TBS HD": "epgshare BR2",
    "TCM": "Vivo recolha completa",
    "TLC": "Vivo recolha completa",
@@ -1690,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "08:04",
-    "titulo": "Casos Arquivados : Incendiário em Série"
+    "hora": "12:02",
+    "titulo": "Acusado: Culpado ou Inocente? : Morte Suspeita na Escada"
    },
    {
     "canal": "AXN",
-    "hora": "11:00",
-    "titulo": "CSI: Miami : Grand Prix"
+    "hora": "12:50",
+    "titulo": "CSI: Miami : Bait"
    },
    {
     "canal": "Adult Swim",
-    "hora": "11:11",
-    "titulo": "Bravest Warriors : This is Not My Beautiful House;..."
+    "hora": "13:14",
+    "titulo": "Smiling Friends : O Ovo"
    }
   ]
  },
  "sky": {
   "grelha": 198,
-  "canais": 176,
-  "programas": 32796,
+  "canais": 175,
+  "programas": 33201,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31528,
-  "programas_com_categoria": 6596,
+  "programas_com_resumo": 32300,
+  "programas_com_categoria": 6963,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1763,6 +1769,10 @@
    },
    {
     "nome": "Sex Privé",
+    "fonte": null
+   },
+   {
+    "nome": "Shoptime",
     "fonte": null
    },
    {
@@ -1830,7 +1840,7 @@
    "Cartoonito": "Vivo recolha completa",
    "CGTN": "combinado BR v4",
    "Cinemax": "Vivo recolha completa",
-   "Climatempo": "recolha iptv-org BR",
+   "Climatempo": "combinado BR v4",
    "CNN Brasil": "Vivo recolha completa",
    "CNN Brasil Money": "recolha iptv-org BR",
    "CNN International": "epgshare BR2",
@@ -1844,7 +1854,7 @@
    "Discovery Theater": "Vivo recolha completa",
    "Discovery Turbo": "Vivo recolha completa",
    "Discovery World": "Vivo recolha completa",
-   "Disney Channel": "recolha iptv-org BR",
+   "Disney Channel": "combinado BR v4",
    "DogTV": "combinado BR v4",
    "DumDum": "Vivo recolha completa",
    "DW": "Vivo recolha completa",
@@ -1863,7 +1873,7 @@
    "Fox Sports": "combinado BR v4",
    "Fox Sports 2": "combinado BR v4",
    "Futura": "Vivo recolha completa",
-   "FX": "recolha iptv-org BR",
+   "FX": "combinado BR v4",
    "Ge TV": "recolha iptv-org BR",
    "Globo": "epgshare BR2",
    "GloboNews": "recolha iptv-org BR",
@@ -1895,7 +1905,7 @@
    "MTV": "combinado BR v4",
    "Multishow": "Vivo recolha completa",
    "Nat Geo Wild": "combinado BR v4",
-   "National Geographic": "recolha iptv-org BR",
+   "National Geographic": "combinado BR v4",
    "NHK World Premium": "combinado BR v4",
    "Nick Jr": "combinado BR v4",
    "Nickelodeon": "combinado BR v4",
@@ -1917,7 +1927,7 @@
    "RBI TV": "combinado BR v4",
    "Record": "Vivo recolha completa",
    "Record News": "Vivo recolha completa",
-   "Rede 21": "recolha iptv-org BR",
+   "Rede 21": "combinado BR v4",
    "Rede Brasil": "Vivo recolha completa",
    "Rede Gospel": "recolha iptv-org BR",
    "Rede Vida": "Vivo recolha completa",
@@ -1927,8 +1937,7 @@
    "SBT": "Vivo recolha completa",
    "SBT News": "Vivo recolha completa",
    "Sesc TV": "combinado BR v4",
-   "Sexy Hot": "recolha iptv-org BR",
-   "Shoptime": "recolha iptv-org BR",
+   "Sexy Hot": "combinado BR v4",
    "SIC Internacional": "Vivo recolha completa",
    "Sky News": "combinado BR v4",
    "Sony": "Vivo recolha completa",
@@ -1942,7 +1951,7 @@
    "Star Life": "combinado BR v4",
    "Studio Universal": "Vivo recolha completa",
    "Sundance TV": "combinado BR v4",
-   "Syfy": "recolha iptv-org BR",
+   "Syfy": "combinado BR v4",
    "TBS": "epgshare BR2",
    "TCM": "Vivo recolha completa",
    "Telecine Action": "Vivo recolha completa",
@@ -1983,17 +1992,17 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "08:04",
-    "titulo": "Casos Arquivados : Incendiário em Série"
+    "hora": "12:02",
+    "titulo": "Acusado: Culpado ou Inocente? : Morte Suspeita na Escada"
    },
    {
     "canal": "AMC Séries",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Planet Action"
    },
    {
     "canal": "AMC",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Planet Action"
    }
   ]

@@ -13,7 +13,7 @@
    "sem": 1
   },
   "vivo": {
-   "guardado": 1,
+   "guardado": 0,
    "oficial_convertido": 158,
    "criado": 1,
    "sem": 7
@@ -25,13 +25,13 @@
    "sem": 37
   },
   "oi": {
-   "guardado": 30,
+   "guardado": 29,
    "oficial_convertido": 99,
    "criado": 16,
    "sem": 6
   },
   "sky": {
-   "guardado": 36,
+   "guardado": 35,
    "oficial_convertido": 112,
    "criado": 24,
    "sem": 4
@@ -109,7 +109,7 @@
    "sem": 0
   },
   "original": {
-   "guardado": 437,
+   "guardado": 436,
    "oficial_convertido": 1377,
    "criado": 561,
    "sem": 523
@@ -477,7 +477,6 @@
    "RB.News.br": "Vivo",
    "RBI.br": "Vivo",
    "RBTV.br": "Vivo",
-   "REDE.21.br": "guardado",
    "REDETV.HD.br": "Vivo",
    "RIT.br": "Vivo",
    "Record.HD.br": "em-falta",
@@ -906,7 +905,6 @@
    "SBT.br": "outra fonte oficial convertida",
    "Sabor.Arte.br": "outra fonte oficial convertida",
    "Sexy.Hot.br": "guardado",
-   "Shoptime.br": "guardado",
    "Sony.Channel.br": "outra fonte oficial convertida",
    "Space.br": "outra fonte oficial convertida",
    "SporTV.2.br": "outra fonte oficial convertida",
@@ -1072,7 +1070,6 @@
    "Sabor.Arte.br": "outra fonte oficial convertida",
    "Sesc.TV.br": "guardado",
    "Sexy.Hot.br": "guardado",
-   "Shoptime.br": "guardado",
    "Sky.News.br": "guardado",
    "Sony.Movies.br": "outra fonte oficial convertida",
    "Sony.br": "outra fonte oficial convertida",
@@ -4106,7 +4103,6 @@
    "RB.News.br": "operadora",
    "RBI.br": "operadora",
    "RBTV.br": "operadora",
-   "REDE.21.br": "guardado",
    "REDETV.HD.br": "operadora",
    "RIT.br": "operadora",
    "Record.HD.br": "operadora",

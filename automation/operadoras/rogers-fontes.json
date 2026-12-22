@@ -8,9 +8,9 @@
  "canais_grelha": 646,
  "canais_com_programas": 341,
  "programas": 41025,
- "com_resumo": 38971,
- "com_categoria": 37988,
- "com_creditos": 19634,
+ "com_resumo": 38967,
+ "com_categoria": 37985,
+ "com_creditos": 19636,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {
@@ -2468,7 +2468,7 @@
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
   "removidos_invalidos": 0,
-  "cortados_48h": 19
+  "cortados_48h": 20
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "",

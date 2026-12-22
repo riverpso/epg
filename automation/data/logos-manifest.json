@@ -88559,15 +88559,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Shop On TV"
  },
- "Shoptime.br": {
-  "ficheiro": "Shoptime.br.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Shoptime.br.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
  "Shorts.TV.us": {
   "ficheiro": "Shorts.TV.us.png",
   "origem": "partilha",
@@ -126971,15 +126962,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Zone interdite 24/24"
  },
- "Zoo.Moo.br": {
-  "ficheiro": "Zoo.Moo.br.png",
-  "origem": "em-falta",
-  "fonte": "",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "ficheiro em falta na pasta"
- },
  "Zoo.Moo.us": {
   "ficheiro": "ZooMoo.us.png",
   "origem": "partilha",
@@ -127999,6 +127981,15 @@
  },
  "Radio.RTP.Zig.Zag.pt": {
   "ficheiro": "Radio.RTP.Zig.Zag.pt.png",
+  "origem": "original-radio",
+  "fonte": "guardado",
+  "metodo": "",
+  "canonico": "",
+  "nota": "logótipo oficial colorido da estação em logos/original",
+  "nome_texto": ""
+ },
+ "Radio.Sines.pt": {
+  "ficheiro": "Radio.Sines.pt.png",
   "origem": "original-radio",
   "fonte": "guardado",
   "metodo": "",
