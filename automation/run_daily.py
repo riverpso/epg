@@ -1023,6 +1023,57 @@ def main():
                   env=env) and os.path.exists(radios_candidato):
             shutil.copyfile(radios_candidato, final_candidato)
 
+    # Entradas a cores (Cor PT) dos canais tirados do M3UPT e
+    # SIC Replay e SIC Alta Definição pela fonte original:
+    # versão actual intacta e gémea a cores lado a lado.
+    # Perante falha de uma etapa, o candidato fica como está
+    # nessa etapa e a falha regista-se nas estatísticas.
+    if final_logos_ok and os.path.exists(final_candidato):
+        cor_candidato = os.path.join(
+            BUILD, "epg-m3upt-cor-pt-candidato.xml.gz")
+        if correr("m3upt-cor-pt",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "m3upt_cor_pt.py"),
+                   "--epg", final_candidato,
+                   "--out", cor_candidato,
+                   "--stats", os.path.join(
+                       LOGS, "m3upt-cor-pt.json"),
+                   "--lista-confirmada", os.path.join(
+                       AUT, "m3upt", "lista-confirmada.json"),
+                   "--logos-dir", LOGOS],
+                  env=env) and os.path.exists(cor_candidato):
+            shutil.copyfile(cor_candidato, final_candidato)
+    if final_logos_ok and os.path.exists(final_candidato):
+        sic_candidato = os.path.join(
+            BUILD, "epg-sic-opto-candidato.xml.gz")
+        if correr("sic-opto",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "sic_opto.py"),
+                   "--epg", final_candidato,
+                   "--out", sic_candidato,
+                   "--stats", os.path.join(LOGS, "sic-opto.json"),
+                   "--logos-dir", LOGOS],
+                  env=env) and os.path.exists(sic_candidato):
+            shutil.copyfile(sic_candidato, final_candidato)
+    # Tradução guardada só de resumos e subtítulos dos canais
+    # .pt em língua estrangeira; títulos ficam como estão.
+    if final_logos_ok and os.path.exists(final_candidato):
+        traducao_candidato = os.path.join(
+            BUILD, "epg-traducao-pt-candidato.xml.gz")
+        if correr("traducao-pt",
+                  [sys.executable, os.path.join(
+                      AUT, "final", "traducao_pt.py"),
+                   "--epg", final_candidato,
+                   "--out", traducao_candidato,
+                   "--stats", os.path.join(
+                       LOGS, "traducao-pt.json"),
+                   "--cache", os.path.join(
+                       AUT, "final", "traducoes-pt.json"),
+                   "--canais", os.path.join(
+                       AUT, "final", "canais-traducao-pt.json")],
+                  env=env) and os.path.exists(traducao_candidato):
+            shutil.copyfile(traducao_candidato, final_candidato)
+
     # sem sobreposições no EPG único: por canal, programas
     # ordenados por início e fim; mantém-se o primeiro e
     # descartam-se os que sobrepõem um programa mantido. Os
