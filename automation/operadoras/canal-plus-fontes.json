@@ -2,15 +2,15 @@
  "operadora": "canal-plus",
  "ficheiro_saida": "epg-canal-plus.fr.xml.gz",
  "janela": {
-  "inicio": "2026-12-22",
+  "inicio": "2026-12-26",
   "dias": 8
  },
  "canais_grelha": 368,
- "canais_com_programas": 111,
- "programas": 15084,
- "com_resumo": 10803,
- "com_categoria": 14586,
- "com_creditos": 732,
+ "canais_com_programas": 110,
+ "programas": 15511,
+ "com_resumo": 11256,
+ "com_categoria": 15122,
+ "com_creditos": 728,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
   "guide-op-canal-plus-batch-02.xml",
@@ -72,7 +72,6 @@
   "Animaux.fr@SD": "pool",
   "ArirangWorld.kr@SD": "pool",
   "arte.fr@SD": "pool",
-  "AstrocenterTV.fr@SD": "pool",
   "Automotolachaine.fr@SD": "pool",
   "beINSports1.qa@France": "pool",
   "beINSports2.qa@France": "pool",
@@ -177,7 +176,7 @@
  },
  "fontes_contadas": {
   "pool+recolha-fresca": 5,
-  "pool": 104,
+  "pool": 103,
   "recolha-fresca": 2
  },
  "canais_fora": [
@@ -1172,6 +1171,11 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
+   "canal": "ASTROCENTER TV",
+   "id": "AstrocenterTV.fr@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "BET",
    "id": "BET.fr@SD",
    "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (BET.us) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1470,9 +1474,9 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 4,
-  "removidos_duplicados": 225,
+  "removidos_duplicados": 158,
   "removidos_invalidos": 0,
-  "cortados_48h": 0
+  "cortados_48h": 1
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "canalplus.com: autenticação intermitente nesta rede; mensagens lidas: \"Request failed with status code 401\", \"timeout of 45000ms exceeded\" e HTTP 403 com corpo \"Unexpected Request\" (Akamai). Máximo 3 tentativas por lote; canais e dias sem recolha levam programas do pool.",

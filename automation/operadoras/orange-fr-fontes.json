@@ -2,15 +2,15 @@
  "operadora": "orange-fr",
  "ficheiro_saida": "epg-orange.fr.xml.gz",
  "janela": {
-  "inicio": "2026-12-22",
+  "inicio": "2026-12-26",
   "dias": 8
  },
  "canais_grelha": 397,
- "canais_com_programas": 209,
- "programas": 27342,
- "com_resumo": 17849,
- "com_categoria": 25323,
- "com_creditos": 811,
+ "canais_com_programas": 192,
+ "programas": 26911,
+ "com_resumo": 19443,
+ "com_categoria": 25020,
+ "com_creditos": 846,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {
@@ -189,23 +189,15 @@
   "Action.fr@SD": "pool",
   "Africa24.fr@SD": "pool",
   "AlAoula.ma@SD": "pool",
-  "Alarabiya.ae@SD": "pool",
-  "AlJazeera.qa@Arabic": "pool",
   "AllFlamenco.es@SD": "pool",
-  "AlMaghribia.ma@SD": "pool",
-  "AngersTele.fr@SD": "pool",
   "Animaux.fr@SD": "pool",
   "Antena3.es@National": "pool",
   "APlus.fr@SD": "pool",
   "ArirangTV.kr@SD": "pool",
-  "Armenia1.am@SD": "pool",
-  "Arryadia.ma@HD": "pool",
   "arte.fr@SD": "pool",
   "AsharqNews.sa@SD": "pool",
-  "AstrocenterTV.fr@SD": "pool",
   "Atreseries.es@SD": "pool",
   "Automotolachaine.fr@SD": "pool",
-  "BeijingSatelliteTV.cn@SD": "pool",
   "beINSports1.qa@France": "pool",
   "beINSports2.qa@France": "pool",
   "beINSports3.qa@France": "pool",
@@ -234,7 +226,6 @@
   "CanalPlusSport360.fr@SD": "pool",
   "CanalPlusSport.fr@SD": "pool",
   "CartoonitoWesternEurope.uk@Sweden": "pool",
-  "CCTV4Europe.cn@SD": "pool",
   "CGTNFrench.cn@SD": "pool",
   "CinePlusOCS.fr@SD": "pool",
   "ClubbingTV.us@France": "pool",
@@ -245,12 +236,8 @@
   "CStar.fr@SD": "pool",
   "DiscoveryChannel.fr@SD": "pool",
   "DreamWorks.fr@SD": "pool",
-  "DubaiTV.ae@SD": "pool",
   "DW.de@English": "pool",
   "E.fr@SD": "pool",
-  "EchoroukNews.dz@SD": "pool",
-  "ElBiladTV.dz@SD": "pool",
-  "EnnaharTV.dz@SD": "pool",
   "Equidia.fr@SD": "pool",
   "France2.fr@SD": "pool",
   "France3.fr@Alpes": "pool",
@@ -293,7 +280,6 @@
   "MabokeTV.cg@SD": "pool",
   "Mangas.fr@SD": "pool",
   "MarmitonTV.fr@SD": "pool",
-  "Medi1TVAfrique.ma@SD": "pool",
   "MediasetItalia.it@SD": "pool",
   "Melody.fr@SD": "pool",
   "MelodydAfrique.fr@SD": "pool",
@@ -327,8 +313,6 @@
   "RFMTV.fr@SD": "pool",
   "RMCDecouverte.fr@SD": "pool",
   "RMCStory.fr@SD": "pool",
-  "RotanaCinemaEgypt.eg@SD": "pool",
-  "RotanaClassic.sa@SD": "pool",
   "RotanaComedy.sa@SD": "pool",
   "RTG.mx@SD": "pool",
   "RTI1.ci@SD": "pool",
@@ -361,7 +345,6 @@
   "TraceLatina.fr@SD": "pool",
   "TraceUrban.fr@SD": "pool",
   "TRTWorld.tr@SD": "pool",
-  "TV2.dz@SD": "pool",
   "TV3CAT.es@SD": "pool",
   "TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD": "pool",
   "TV7Bordeaux.fr@SD": "pool",
@@ -383,7 +366,7 @@
   "RTPInternacional.pt@SD": "pool"
  },
  "fontes_contadas": {
-  "pool": 209
+  "pool": 192
  },
  "canais_fora": [
   {
@@ -747,9 +730,24 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "AL ARABIYA",
+   "id": "Alarabiya.ae@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "ALARABY TELEVISION",
    "id": "AlArabyTV.qa@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "AL JAZEERA Arabic",
+   "id": "AlJazeera.qa@Arabic",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "AL MAGHRIBIA",
+   "id": "AlMaghribia.ma@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "ALMA LUSA",
@@ -772,9 +770,34 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "ANGERS TELE",
+   "id": "AngersTele.fr@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ARMENIA 1",
+   "id": "Armenia1.am@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ARRYADIA",
+   "id": "Arryadia.ma@HD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ASTROCENTER",
+   "id": "AstrocenterTV.fr@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "ATHAQAFIA",
    "id": "Athaqafia.ma@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "BEIJING TV",
+   "id": "BeijingSatelliteTV.cn@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "BET",
@@ -795,6 +818,11 @@
    "canal": "CANAL 10 Guadeloupe",
    "id": "Canal10.gp@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "CCTV 4",
+   "id": "CCTV4Europe.cn@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "CCTV DIVERTISSEMENT",
@@ -862,14 +890,34 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "DUBAI TV",
+   "id": "DubaiTV.ae@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ECHOROUK NEWS",
+   "id": "EchoroukNews.dz@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "ECHOROUK TV",
    "id": "EchoroukTV.dz@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "EL BILAD TV",
+   "id": "ElBiladTV.dz@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "EL HIWAR ETTOUNSI",
    "id": "ElhiwarEttounsiTV.tn@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ENNAHAR TV",
+   "id": "EnnaharTV.dz@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "EQUINOXE TELEVISION",
@@ -1052,6 +1100,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "MEDI 1 TV",
+   "id": "Medi1TVAfrique.ma@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "MOSELLE TV",
    "id": "MoselleTV.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1150,6 +1203,16 @@
    "canal": "TV RECORD",
    "id": "RecordTVEuropa.pt@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ROTANA CINEMA",
+   "id": "RotanaCinemaEgypt.eg@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ROTANA CLASSIC",
+   "id": "RotanaClassic.sa@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "ROTANA CLIP",
@@ -1270,6 +1333,11 @@
    "canal": "TRAVEL CHANNEL",
    "id": "TravelChannel.us@East",
    "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Travel.Channel.us) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "CANAL ALGERIE",
+   "id": "TV2.dz@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "TV5 TURKEY",

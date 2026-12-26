@@ -2,31 +2,31 @@
  "nos": {
   "grelha": 164,
   "canais": 164,
-  "programas": 39783,
+  "programas": 37291,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "1+1 International",
-    "hora": "15:05",
+    "hora": "11:00",
     "titulo": "The World Inside Out"
    },
    {
     "canal": "1+1",
-    "hora": "15:00",
+    "hora": "07:01",
     "titulo": "United News"
    },
    {
     "canal": "TVE 24h",
-    "hora": "09:30",
-    "titulo": "Diario 24h"
+    "hora": "13:55",
+    "titulo": "Telediario 1"
    }
   ]
  },
  "digi": {
   "grelha": 89,
   "canais": 88,
-  "programas": 23586,
+  "programas": 23673,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -126,7 +126,7 @@
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "11:58",
+    "hora": "13:53",
     "titulo": "Os Segredos da Tia Cátia"
    },
    {
@@ -136,32 +136,32 @@
    },
    {
     "canal": "A Bola TV",
-    "hora": "10:10",
-    "titulo": "Moto +"
+    "hora": "10:50",
+    "titulo": "Jogo Solidário - Luís Trigacheiro: Especial"
    }
   ]
  },
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 39248,
+  "programas": 39409,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "11:58",
+    "hora": "13:53",
     "titulo": "Os Segredos da Tia Cátia"
    },
    {
     "canal": "A Bola TV",
-    "hora": "10:10",
-    "titulo": "Moto +"
+    "hora": "10:50",
+    "titulo": "Jogo Solidário - Luís Trigacheiro: Especial"
    },
    {
     "canal": "AMC",
-    "hora": "12:52",
-    "titulo": "Ocean's Twelve"
+    "hora": "13:28",
+    "titulo": "Sacanas Sem Lei"
    }
   ]
  }
