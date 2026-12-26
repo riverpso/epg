@@ -421,6 +421,159 @@ def correr(nome, cmd, env=None, cwd=None, obrigatorio=False):
     return True
 
 
+def _parse_dt_verificador(s):
+    """Mesma leitura de datas de verify_epg.parse_dt."""
+    s = (s or "").strip()
+    try:
+        return datetime.strptime(s, "%Y%m%d%H%M%S %z").astimezone(
+            timezone.utc)
+    except Exception:
+        pass
+    try:
+        return datetime.strptime(s[:14], "%Y%m%d%H%M%S").replace(
+            tzinfo=timezone.utc)
+    except Exception:
+        return None
+
+
+def _canais_epg(caminho):
+    """Identificador e primeiro nome de exibição por canal, em fluxo."""
+    import gzip as _gz_canais
+    import xml.etree.ElementTree as _ET_canais
+    canais = {}
+    if not caminho or not os.path.exists(caminho):
+        return canais
+    with _gz_canais.open(caminho, "rb") as f:
+        for _ev, el in _ET_canais.iterparse(f, events=("end",)):
+            if el.tag == "channel":
+                cid = el.get("id") or ""
+                if cid not in canais:
+                    canais[cid] = el.findtext("display-name") or cid
+                el.clear()
+            elif el.tag == "programme":
+                el.clear()
+    return canais
+
+
+def _limpar_sobreposicoes_epg(caminho, etapa):
+    """Descarta só programas sobrepostos, sem retirar canais.
+
+    Leitura XML em fluxo, independente da ordem dos atributos.
+    Datas e intervalos seguem verify_epg.analisar: fim ausente,
+    inválido ou não posterior ao início vale início mais 30
+    minutos; programa sem início válido fica, porque o verificador
+    não o conta para sobreposições; por canal, ordenação por início
+    e fim, mantém-se o primeiro e descarta-se cada programa que
+    comece antes do maior fim já visto nesse canal, incluindo fins
+    de programas descartados, tal como o verificador conta. Todas
+    as declarações de canal são reescritas, mesmo canal que fique
+    sem programas nesta limpeza.
+    """
+    import gzip as _gz_sobre
+    import xml.etree.ElementTree as _ET_sobre
+    from datetime import timedelta as _td_sobre
+
+    nomes = {}
+    intervalos = {}
+    programas_antes = 0
+    programas_por_canal = {}
+    with _gz_sobre.open(caminho, "rb") as f:
+        for _ev, el in _ET_sobre.iterparse(f, events=("end",)):
+            if el.tag == "channel":
+                cid = el.get("id") or ""
+                if cid not in nomes:
+                    nomes[cid] = el.findtext("display-name") or cid
+                el.clear()
+            elif el.tag == "programme":
+                cid = el.get("channel") or ""
+                programas_por_canal[cid] = \
+                    programas_por_canal.get(cid, 0) + 1
+                inicio = _parse_dt_verificador(el.get("start"))
+                if inicio is not None:
+                    fim = _parse_dt_verificador(el.get("stop"))
+                    if fim is None or fim <= inicio:
+                        fim = inicio + _td_sobre(minutes=30)
+                    intervalos.setdefault(cid, []).append(
+                        (inicio, fim, programas_antes))
+                programas_antes += 1
+                el.clear()
+
+    manter = set(range(programas_antes))
+    descartados_por_canal = {}
+    for cid, ivs in intervalos.items():
+        ivs.sort()
+        maior_fim = None
+        for inicio, fim, idx in ivs:
+            if maior_fim is not None and inicio < maior_fim:
+                manter.discard(idx)
+                descartados_por_canal[cid] = \
+                    descartados_por_canal.get(cid, 0) + 1
+            maior_fim = fim if maior_fim is None or \
+                fim > maior_fim else maior_fim
+    descartados = programas_antes - len(manter)
+
+    if descartados:
+        tmp = caminho + ".sem-sobreposicoes"
+        idx = 0
+        aberto = False
+        with _gz_sobre.open(caminho, "rb") as fin, \
+                _gz_sobre.open(tmp, "wb", compresslevel=9) as fout:
+            fout.write(b"<?xml version='1.0' encoding='utf-8'?>\n")
+            for ev, el in _ET_sobre.iterparse(
+                    fin, events=("start", "end")):
+                if ev == "start" and el.tag == "tv" and not aberto:
+                    attrs = "".join(
+                        f' {k}="{_ET_sobre._escape_attrib(v)}"'
+                        for k, v in el.attrib.items())
+                    fout.write(f"<tv{attrs}>\n".encode("utf-8"))
+                    aberto = True
+                elif ev == "end" and el.tag == "channel":
+                    fout.write(_ET_sobre.tostring(
+                        el, encoding="utf-8") + b"\n")
+                    el.clear()
+                elif ev == "end" and el.tag == "programme":
+                    if idx in manter:
+                        fout.write(_ET_sobre.tostring(
+                            el, encoding="utf-8") + b"\n")
+                    idx += 1
+                    el.clear()
+            fout.write(b"</tv>\n")
+        os.replace(tmp, caminho)
+
+    canais_depois = _canais_epg(caminho) if descartados else nomes
+    canais_saidos = [
+        {"id": cid, "nome": nomes[cid],
+         "causa": "declaração de canal ausente depois da limpeza"}
+        for cid in sorted(set(nomes) - set(canais_depois))]
+    por_canal = {}
+    for cid in sorted(descartados_por_canal):
+        antes = programas_por_canal.get(cid, 0)
+        fora = descartados_por_canal[cid]
+        por_canal[cid] = {
+            "nome": nomes.get(cid, cid),
+            "programas_antes": antes,
+            "programas_descartados": fora,
+            "programas_depois": antes - fora,
+            "causa": "programa sobreposto a programa anterior "
+                     "mantido ou ao maior fim já visto no canal; "
+                     "mantém-se o primeiro por início e fim",
+        }
+    stats = {
+        "etapa": etapa,
+        "programas_antes": programas_antes,
+        "programas_descartados": descartados,
+        "programas_depois": programas_antes - descartados,
+        "canais_antes": len(nomes),
+        "canais_depois": len(canais_depois),
+        "canais_saidos": canais_saidos,
+        "por_canal": por_canal,
+    }
+    log(f"sobreposições removidas do EPG único ({etapa}): "
+        f"{descartados} programas em {len(por_canal)} canais; "
+        f"canais {len(nomes)} para {len(canais_depois)}")
+    return stats
+
+
 def verificar(caminho, prev=None, max_drop=0.20, logos=False,
               prev_stats=None, paridade_op_dir=None):
     cmd = [sys.executable, os.path.join(AUT, "verify_epg.py"), caminho,
@@ -1074,90 +1227,23 @@ def main():
                   env=env) and os.path.exists(traducao_candidato):
             shutil.copyfile(traducao_candidato, final_candidato)
 
-    # sem sobreposições no EPG único: por canal, programas
-    # ordenados por início e fim; mantém-se o primeiro e
-    # descartam-se os que sobrepõem um programa mantido. Os
-    # resumos, categorias e créditos dos programas mantidos
-    # ficam completos, sem cortes.
+    # Sem sobreposições no EPG único, depois de Cor PT, SIC e
+    # tradução: leitura XML em fluxo, qualquer ordem de atributos,
+    # mesmas datas do verificador. Descarta só programas
+    # sobrepostos, mantém o primeiro por início e fim e não retira
+    # canal nenhum. Estatísticas por canal ficam para last-run.
+    sobreposicoes_stats = []
     if final_logos_ok and os.path.exists(final_candidato):
-        import gzip as _gz2
-        import re as _re2
-        _prog_re = _re2.compile(
-            r'<programme[^>]*channel="([^"]+)"[^>]*'
-            r'start="([^"]+)"[^>]*stop="([^"]+)"')
-        _prog_re2 = _re2.compile(
-            r'<programme[^>]*start="([^"]+)"[^>]*'
-            r'stop="([^"]+)"[^>]*channel="([^"]+)"')
-        from datetime import datetime as _dt2
-
-        def _instante(_txt):
-            _txt = (_txt or "").strip()
-            for _fmt in ("%Y%m%d%H%M%S %z", "%Y%m%d%H%M%S"):
-                try:
-                    return _dt2.strptime(_txt, _fmt).timestamp()
-                except Exception:
-                    continue
-            return None
-        _intervalos = {}
-        _idx = 0
-        with _gz2.open(final_candidato, "rt", encoding="utf-8",
-                       errors="ignore") as _fi:
-            for _linha in _fi:
-                if "<programme" in _linha:
-                    _m = _prog_re.search(_linha) or \
-                        _prog_re2.search(_linha)
-                    if _m:
-                        if _m.re is _prog_re:
-                            _cid, _s, _e = _m.groups()
-                        else:
-                            _s, _e, _cid = _m.groups()
-                        _si, _ei = _instante(_s), _instante(_e)
-                        if _si is not None and _ei is not None:
-                            _intervalos.setdefault(_cid, []).append(
-                                (_si, _ei, _idx))
-                        else:
-                            _intervalos.setdefault(_cid, []).append(
-                                (0.0, 0.0, _idx))
-                    _idx += 1
-        _manter = set()
-        _descartados = 0
-        for _cid, _ivs in _intervalos.items():
-            _ivs.sort()
-            _fim = None
-            for _s, _e, _i in _ivs:
-                if _fim is not None and _s < _fim:
-                    _descartados += 1
-                    continue
-                _manter.add(_i)
-                _fim = _e if _fim is None or _e > _fim else _fim
-        if _descartados:
-            _tmp = final_candidato + ".sem-sobreposicoes"
-            _idx = 0
-            _bloco = None
-            with _gz2.open(final_candidato, "rt",
-                           encoding="utf-8",
-                           errors="ignore") as _fi, \
-                    _gz2.open(_tmp, "wt", encoding="utf-8",
-                              compresslevel=9) as _fo:
-                for _linha in _fi:
-                    if _bloco is None and "<programme" in _linha:
-                        _bloco = _linha
-                        if "</programme>" not in _linha:
-                            continue
-                    elif _bloco is not None:
-                        _bloco += _linha
-                        if "</programme>" not in _linha:
-                            continue
-                    else:
-                        _fo.write(_linha)
-                        continue
-                    if _idx in _manter:
-                        _fo.write(_bloco)
-                    _idx += 1
-                    _bloco = None
-            os.replace(_tmp, final_candidato)
-            log(f"sobreposições removidas do EPG único: "
-                f"{_descartados}")
+        try:
+            sobreposicoes_stats.append(_limpar_sobreposicoes_epg(
+                final_candidato, "depois-traducao"))
+        except Exception as _e_sobre:  # noqa: BLE001
+            falhas_globais.append(
+                {"etapa": "sobreposicoes-depois-traducao", "rc": 1,
+                 "mensagem": f"{type(_e_sobre).__name__}: "
+                             f"{_e_sobre}"[:300]})
+            print(f"::error::Limpeza de sobreposições depois da "
+                  f"tradução falhou: {_e_sobre}", flush=True)
 
     _paridade_estado = [False]
 
@@ -2103,6 +2189,87 @@ def main():
                  "mensagem": f"epg.xml.gz: "
                              f"{type(_e_op).__name__}: {_e_op}"[:300]})
 
+    # Segunda limpeza de sobreposições do EPG único, depois do
+    # aligeiramento e da fusão de programas consecutivos e antes
+    # de qualquer verificação: mesma leitura XML em fluxo, mesmas
+    # datas do verificador, descarta só programas sobrepostos,
+    # mantém o primeiro e não retira canal nenhum.
+    if final_logos_ok and os.path.exists(final_candidato):
+        try:
+            sobreposicoes_stats.append(_limpar_sobreposicoes_epg(
+                final_candidato, "depois-aligeiramento-fusao"))
+        except Exception as _e_sobre2:  # noqa: BLE001
+            falhas_globais.append(
+                {"etapa": "sobreposicoes-depois-aligeiramento-fusao",
+                 "rc": 1,
+                 "mensagem": f"{type(_e_sobre2).__name__}: "
+                             f"{_e_sobre2}"[:300]})
+            print(f"::error::Limpeza de sobreposições depois do "
+                  f"aligeiramento e da fusão falhou: {_e_sobre2}",
+                  flush=True)
+
+    # Estatísticas das etapas novas e diferença de canais do EPG
+    # único para last-run: tradução, Cor PT, SIC, sobreposições por
+    # canal nas duas limpezas e canais que entram ou saem face ao
+    # publicado anterior, com nome e causa registada ou ausência de
+    # causa nomeada. A limpeza de sobreposições não retira canais.
+    estatisticas_etapas_epg = {
+        "traducao_pt": ler_json_seguro(
+            os.path.join(LOGS, "traducao-pt.json"), {}),
+        "cor_pt": ler_json_seguro(
+            os.path.join(LOGS, "m3upt-cor-pt.json"), {}),
+        "sic_opto": ler_json_seguro(
+            os.path.join(LOGS, "sic-opto.json"), {}),
+        "sobreposicoes": sobreposicoes_stats,
+    }
+    _canais_prev_epg = _canais_epg(os.path.join(REPO, "epg.xml.gz"))
+    _candidato_epg_existe = os.path.exists(final_candidato)
+    _canais_cand_epg = _canais_epg(final_candidato) \
+        if _candidato_epg_existe else dict(_canais_prev_epg)
+    _cor_ids = set((estatisticas_etapas_epg["cor_pt"].get(
+        "canais") or {}).keys())
+    _sic_bases = set((estatisticas_etapas_epg["sic_opto"].get(
+        "canais") or {}).keys())
+    _sic_ids = set()
+    for _base_sic in _sic_bases:
+        _sic_ids.add(_base_sic)
+        _sic_ids.add(_base_sic + ".cor.pt")
+
+    def _causa_canal_epg(cid, entrou):
+        if entrou and cid in _cor_ids:
+            return "entrada Cor PT criada nesta construção"
+        if entrou and cid in _sic_ids:
+            return "entrada SIC Opto criada ou reaplicada nesta construção"
+        if entrou:
+            return ("presente no candidato e ausente no publicado "
+                    "anterior; etapa de origem não registada")
+        return ("ausente no candidato e presente no publicado "
+                "anterior; causa não registada nas etapas; limpeza "
+                "de sobreposições não retira canais")
+
+    diferenca_canais_epg = {
+        "base": "epg.xml.gz publicado anterior",
+        "candidato": "epg.xml.gz candidato desta construção",
+        "candidato_existe": _candidato_epg_existe,
+        "canais_antes": len(_canais_prev_epg),
+        "canais_depois": len(_canais_cand_epg),
+        "diferenca": len(_canais_cand_epg) - len(_canais_prev_epg),
+        "entraram": [
+            {"id": cid, "nome": _canais_cand_epg[cid],
+             "causa": _causa_canal_epg(cid, True)}
+            for cid in sorted(set(_canais_cand_epg) -
+                              set(_canais_prev_epg))],
+        "sairam": [
+            {"id": cid, "nome": _canais_prev_epg[cid],
+             "causa": _causa_canal_epg(cid, False)}
+            for cid in sorted(set(_canais_prev_epg) -
+                              set(_canais_cand_epg))],
+    }
+    diferenca_canais_epg["entraram_total"] = len(
+        diferenca_canais_epg["entraram"])
+    diferenca_canais_epg["sairam_total"] = len(
+        diferenca_canais_epg["sairam"])
+
     # Par Pluto atómico: branco e cores publicam apenas em
     # conjunto, perante verificações aprovadas nos dois
     # ficheiros, sem duplicados e com hashes de programas
@@ -2485,6 +2652,8 @@ def main():
         "canais_restaurados": len(pos_rel.get(
             "canais_restaurados_fonte_falhada", [])),
         "falhas_etapas": falhas_globais,
+        "estatisticas_etapas_epg_unico": estatisticas_etapas_epg,
+        "diferenca_canais_epg_unico": diferenca_canais_epg,
         "nomes_hd_limpos": nomes_limpos_stats,
         "logos_restaurados": restaurados,
         "logos_alteracoes_evitadas": logos_alteracoes_evitadas,
