@@ -7,10 +7,10 @@
  },
  "canais_grelha": 646,
  "canais_com_programas": 341,
- "programas": 40518,
- "com_resumo": 38527,
- "com_categoria": 37462,
- "com_creditos": 19106,
+ "programas": 40634,
+ "com_resumo": 38638,
+ "com_categoria": 37569,
+ "com_creditos": 19117,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {
@@ -2468,7 +2468,7 @@
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
   "removidos_invalidos": 0,
-  "cortados_48h": 18
+  "cortados_48h": 20
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "",

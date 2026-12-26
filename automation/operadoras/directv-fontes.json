@@ -7,9 +7,9 @@
  },
  "canais_grelha": 355,
  "canais_com_programas": 326,
- "programas": 65399,
- "com_resumo": 60734,
- "com_categoria": 64872,
+ "programas": 63835,
+ "com_resumo": 59270,
+ "com_categoria": 63321,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-us-directv-com.xml"
@@ -503,7 +503,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 2264,
+  "removidos_duplicados": 2261,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },

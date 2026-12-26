@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 31445,
+  "programas": 31537,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31098,
-  "programas_com_categoria": 149,
+  "programas_com_resumo": 31223,
+  "programas_com_categoria": 131,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "11:02",
-    "titulo": "Quem Dá Mais? : Tesouros da Ásia"
+    "hora": "12:14",
+    "titulo": "Quem Dá Mais? : Rene, o Rei de Orange"
    },
    {
     "canal": "AMC",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Making the Movies"
    },
    {
     "canal": "AXN HD",
-    "hora": "11:00",
-    "titulo": "CSI: Miami : Chain Reaction"
+    "hora": "12:50",
+    "titulo": "CSI: Miami : Stand Your Ground"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50491,
+  "programas": 50655,
   "sobreposicoes": 0,
-  "programas_com_resumo": 42116,
-  "programas_com_categoria": 5573,
+  "programas_com_resumo": 43475,
+  "programas_com_categoria": 5320,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,8 +1397,8 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "11:02",
-    "titulo": "Quem Dá Mais? : Tesouros da Ásia"
+    "hora": "12:14",
+    "titulo": "Quem Dá Mais? : Rene, o Rei de Orange"
    },
    {
     "canal": "AGROMAIS",
@@ -1407,7 +1407,7 @@
    },
    {
     "canal": "AMC HD",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Making the Movies"
    }
   ]
@@ -1415,10 +1415,10 @@
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28575,
+  "programas": 28572,
   "sobreposicoes": 0,
-  "programas_com_resumo": 27915,
-  "programas_com_categoria": 5736,
+  "programas_com_resumo": 27955,
+  "programas_com_categoria": 5576,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "11:02",
-    "titulo": "Quem Dá Mais? : Tesouros da Ásia"
+    "hora": "12:14",
+    "titulo": "Quem Dá Mais? : Rene, o Rei de Orange"
    },
    {
     "canal": "AXN",
-    "hora": "11:00",
-    "titulo": "CSI: Miami : Chain Reaction"
+    "hora": "12:50",
+    "titulo": "CSI: Miami : Stand Your Ground"
    },
    {
     "canal": "Adult Swim",
-    "hora": "09:54",
-    "titulo": "Harley Quinn : Devil's Snare"
+    "hora": "12:47",
+    "titulo": "Batman Ninja"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31810,
+  "programas": 31864,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31004,
-  "programas_com_categoria": 6800,
+  "programas_com_resumo": 31082,
+  "programas_com_categoria": 6641,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,17 +1992,17 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "11:02",
-    "titulo": "Quem Dá Mais? : Tesouros da Ásia"
+    "hora": "12:14",
+    "titulo": "Quem Dá Mais? : Rene, o Rei de Orange"
    },
    {
     "canal": "AMC Séries",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Making the Movies"
    },
    {
     "canal": "AMC",
-    "hora": "08:30",
+    "hora": "09:00",
     "titulo": "Making the Movies"
    }
   ]

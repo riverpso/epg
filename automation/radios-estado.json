@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T07:45:57.124089+00:00",
+ "gerado_em": "2026-12-26T12:37:45.731881+00:00",
  "totais": {
   "radios_m3upt": 85,
   "com_grelha_real": 10,
@@ -39,7 +39,7 @@
    "estado": "real",
    "fonte": "EPG único (operadoras)",
    "programas": 112,
-   "titulos_distintos": 46,
+   "titulos_distintos": 47,
    "logo": {
     "ficheiro": "Antena.2.pt.png",
     "fonte": "guardado",
@@ -62,7 +62,7 @@
    "estado": "real",
    "fonte": "EPG único (operadoras)",
    "programas": 98,
-   "titulos_distintos": 35,
+   "titulos_distintos": 34,
    "logo": {
     "ficheiro": "Antena.3.pt.png",
     "fonte": "guardado",

@@ -7,14 +7,16 @@
  },
  "canais_grelha": 368,
  "canais_com_programas": 110,
- "programas": 15511,
- "com_resumo": 11256,
+ "programas": 15475,
+ "com_resumo": 11275,
  "com_categoria": 15122,
- "com_creditos": 728,
+ "com_creditos": 735,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
+  "guide-op-canal-plus-batch-01.xml",
   "guide-op-canal-plus-batch-02.xml",
   "guide-op-canal-plus-batch-03.xml",
+  "guide-op-canal-plus-batch-04.xml",
   "guide-op-canal-plus-batch-07.xml",
   "guide-op-canal-plus-batch-08.xml",
   "guide-op-canal-plus-batch-09.xml",
@@ -1473,19 +1475,14 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 4,
-  "removidos_duplicados": 158,
+  "removidos_sobreposicao": 3,
+  "removidos_duplicados": 121,
   "removidos_invalidos": 0,
   "cortados_48h": 1
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "canalplus.com: autenticação intermitente nesta rede; mensagens lidas: \"Request failed with status code 401\", \"timeout of 45000ms exceeded\" e HTTP 403 com corpo \"Unexpected Request\" (Akamai). Máximo 3 tentativas por lote; canais e dias sem recolha levam programas do pool.",
  "recusas_da_execucao": [
-  {
-   "guia": "guide-op-canal-plus-batch-01.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
   {
    "guia": "guide-op-canal-plus-batch-01.xml",
    "estado": "falha-zero-sem-anterior",
@@ -1504,16 +1501,6 @@
   {
    "guia": "guide-op-canal-plus-batch-03.xml",
    "estado": "falha-zero-reposta",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-04.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-04.xml",
-   "estado": "falha-zero-sem-anterior",
    "mensagem": "recolha terminou com zero programas"
   },
   {
@@ -1558,11 +1545,6 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-08.xml",
-   "estado": "falha-zero-reposta",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-09.xml",
    "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
