@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T12:37:45.731881+00:00",
+ "gerado_em": "2026-12-26T16:46:12.181753+00:00",
  "totais": {
   "radios_m3upt": 85,
   "com_grelha_real": 10,
@@ -16,7 +16,7 @@
    "estado": "real",
    "fonte": "EPG único (operadoras)",
    "programas": 134,
-   "titulos_distintos": 24,
+   "titulos_distintos": 25,
    "logo": {
     "ficheiro": "Antena.1.pt.png",
     "fonte": "guardado",
@@ -39,7 +39,7 @@
    "estado": "real",
    "fonte": "EPG único (operadoras)",
    "programas": 112,
-   "titulos_distintos": 47,
+   "titulos_distintos": 45,
    "logo": {
     "ficheiro": "Antena.2.pt.png",
     "fonte": "guardado",
@@ -961,15 +961,15 @@
    "tentativas": [
     {
      "fonte": "https://sbsr.pt/programacao",
-     "resultado": "erro <urlopen error timed out>"
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
      "fonte": "https://sbsr.pt/programas",
-     "resultado": "erro <urlopen error timed out>"
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
      "fonte": "https://sbsr.pt/grelha",
-     "resultado": "erro <urlopen error timed out>"
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
      "fonte": "https://sbsr.pt/horarios",
@@ -1384,15 +1384,15 @@
    "tentativas": [
     {
      "fonte": "https://jm-madeira.pt/programacao",
-     "resultado": "erro HTTP Error 404: Not Found"
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
      "fonte": "https://jm-madeira.pt/programas",
-     "resultado": "erro HTTP Error 404: Not Found"
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
      "fonte": "https://jm-madeira.pt/grelha",
-     "resultado": "erro HTTP Error 404: Not Found"
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
      "fonte": "https://jm-madeira.pt/horarios",
@@ -1734,11 +1734,11 @@
    "tentativas": [
     {
      "fonte": "https://radioportuense.pt/programacao",
-     "resultado": "erro HTTP Error 404: Not Found"
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
      "fonte": "https://radioportuense.pt/programas",
-     "resultado": "erro HTTP Error 404: Not Found"
+     "resultado": "erro <urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
      "fonte": "https://radioportuense.pt/grelha",

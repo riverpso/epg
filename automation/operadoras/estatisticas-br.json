@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 31537,
+  "programas": 31268,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31223,
-  "programas_com_categoria": 131,
+  "programas_com_resumo": 30978,
+  "programas_com_categoria": 120,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "12:14",
-    "titulo": "Quem Dá Mais? : Rene, o Rei de Orange"
+    "hora": "14:19",
+    "titulo": "Quem Dá Mais? : O Dinheiro É que Manda"
    },
    {
     "canal": "AMC",
-    "hora": "09:00",
-    "titulo": "Making the Movies"
+    "hora": "15:30",
+    "titulo": "Jogos Vorazes: A Esperança - O Final"
    },
    {
     "canal": "AXN HD",
-    "hora": "12:50",
-    "titulo": "CSI: Miami : Stand Your Ground"
+    "hora": "15:30",
+    "titulo": "CSI: Miami : Miami Confidential"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50655,
+  "programas": 50624,
   "sobreposicoes": 0,
-  "programas_com_resumo": 43475,
-  "programas_com_categoria": 5320,
+  "programas_com_resumo": 43912,
+  "programas_com_categoria": 5272,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,8 +1397,8 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "12:14",
-    "titulo": "Quem Dá Mais? : Rene, o Rei de Orange"
+    "hora": "14:19",
+    "titulo": "Quem Dá Mais? : O Dinheiro É que Manda"
    },
    {
     "canal": "AGROMAIS",
@@ -1407,18 +1407,18 @@
    },
    {
     "canal": "AMC HD",
-    "hora": "09:00",
-    "titulo": "Making the Movies"
+    "hora": "15:30",
+    "titulo": "Jogos Vorazes: A Esperança - O Final"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28572,
+  "programas": 28550,
   "sobreposicoes": 0,
-  "programas_com_resumo": 27955,
-  "programas_com_categoria": 5576,
+  "programas_com_resumo": 27961,
+  "programas_com_categoria": 5696,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "12:14",
-    "titulo": "Quem Dá Mais? : Rene, o Rei de Orange"
+    "hora": "14:19",
+    "titulo": "Quem Dá Mais? : O Dinheiro É que Manda"
    },
    {
     "canal": "AXN",
-    "hora": "12:50",
-    "titulo": "CSI: Miami : Stand Your Ground"
+    "hora": "15:30",
+    "titulo": "CSI: Miami : Miami Confidential"
    },
    {
     "canal": "Adult Swim",
-    "hora": "12:47",
-    "titulo": "Batman Ninja"
+    "hora": "15:41",
+    "titulo": "Genndy Tartakovsky's Primal : Nenhuma Sombra Entre os Mortos"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31864,
+  "programas": 31780,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31082,
-  "programas_com_categoria": 6641,
+  "programas_com_resumo": 31034,
+  "programas_com_categoria": 6598,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "12:14",
-    "titulo": "Quem Dá Mais? : Rene, o Rei de Orange"
+    "hora": "14:19",
+    "titulo": "Quem Dá Mais? : O Dinheiro É que Manda"
    },
    {
     "canal": "AMC Séries",
-    "hora": "09:00",
-    "titulo": "Making the Movies"
+    "hora": "15:30",
+    "titulo": "Jogos Vorazes: A Esperança - O Final"
    },
    {
     "canal": "AMC",
-    "hora": "09:00",
-    "titulo": "Making the Movies"
+    "hora": "15:30",
+    "titulo": "Jogos Vorazes: A Esperança - O Final"
    }
   ]
  }

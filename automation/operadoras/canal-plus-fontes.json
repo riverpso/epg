@@ -7,20 +7,22 @@
  },
  "canais_grelha": 368,
  "canais_com_programas": 110,
- "programas": 15475,
- "com_resumo": 11275,
+ "programas": 15407,
+ "com_resumo": 11212,
  "com_categoria": 15122,
- "com_creditos": 735,
+ "com_creditos": 722,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
   "guide-op-canal-plus-batch-01.xml",
   "guide-op-canal-plus-batch-02.xml",
   "guide-op-canal-plus-batch-03.xml",
   "guide-op-canal-plus-batch-04.xml",
+  "guide-op-canal-plus-batch-06.xml",
   "guide-op-canal-plus-batch-07.xml",
   "guide-op-canal-plus-batch-08.xml",
   "guide-op-canal-plus-batch-09.xml",
   "guide-op-canal-plus-batch-10.xml",
+  "guide-op-canal-plus-batch-11.xml",
   "guide-op-canal-plus-batch-13.xml",
   "guide-op-canal-plus-batch-17.xml",
   "guide-op-canal-plus.xml"
@@ -67,7 +69,7 @@
  "fonte_por_canal": {
   "AlJazeera.qa@English": "pool+recolha-fresca",
   "BBCNews.uk@Europe": "pool",
-  "NHKWorldJapan.jp@SD": "pool",
+  "NHKWorldJapan.jp@SD": "pool+recolha-fresca",
   "6ter.fr@SD": "pool+recolha-fresca",
   "AB1.fr@SD": "pool",
   "Action.fr@SD": "pool",
@@ -177,8 +179,8 @@
   "W9.fr@SD": "pool"
  },
  "fontes_contadas": {
-  "pool+recolha-fresca": 5,
-  "pool": 103,
+  "pool+recolha-fresca": 6,
+  "pool": 102,
   "recolha-fresca": 2
  },
  "canais_fora": [
@@ -1475,8 +1477,8 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 3,
-  "removidos_duplicados": 121,
+  "removidos_sobreposicao": 1,
+  "removidos_duplicados": 51,
   "removidos_invalidos": 0,
   "cortados_48h": 1
  },
@@ -1485,12 +1487,7 @@
  "recusas_da_execucao": [
   {
    "guia": "guide-op-canal-plus-batch-01.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-01.xml",
-   "estado": "falha-zero-sem-anterior",
+   "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
   {
@@ -1505,7 +1502,7 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-04.xml",
-   "estado": "falha-zero-sem-anterior",
+   "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
   {
@@ -1520,21 +1517,6 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-05.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-06.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-06.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-06.xml",
    "estado": "falha-zero-sem-anterior",
    "mensagem": "recolha terminou com zero programas"
   },
@@ -1551,11 +1533,6 @@
   {
    "guia": "guide-op-canal-plus-batch-10.xml",
    "estado": "falha-zero-reposta",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-11.xml",
-   "estado": "falha-zero-sem-anterior",
    "mensagem": "recolha terminou com zero programas"
   },
   {

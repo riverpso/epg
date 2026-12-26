@@ -7,8 +7,8 @@
  },
  "canais_grelha": 143,
  "canais_com_programas": 137,
- "programas": 22712,
- "com_resumo": 22572,
+ "programas": 22066,
+ "com_resumo": 21927,
  "com_categoria": 0,
  "com_creditos": 0,
  "guias_frescas_usadas": [
@@ -324,7 +324,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 934,
+  "removidos_duplicados": 957,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },
