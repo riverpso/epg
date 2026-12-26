@@ -140,7 +140,8 @@ def excluir_entradas_operadora(ids, canais):
     mantidos = set()
     excluidos = set()
     for cid in ids:
-        if eh_entrada_operadora(cid, canais):
+        if eh_entrada_operadora(cid, canais) or \
+                (cid or "").endswith(".cor.pt"):
             excluidos.add(cid)
         else:
             mantidos.add(cid)

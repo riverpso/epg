@@ -352,6 +352,7 @@ def main():
     # completo da operadora, com a base como referência
     pt_pool = {c: canais[c]["nome"] for c in order
                if c.endswith(".pt")
+               and not c.endswith(".cor.pt")
                and not eh_entrada_operadora(c, canais)}
     br_pool = {c: canais[c]["nome"] for c in order
                if c.endswith(".br")
@@ -731,10 +732,9 @@ def main():
     # aprovada e a versão a cores fica nesta entrada NOS, com
     # identificador técnico .NOS.pt, nome de exibição sem
     # operadora e programação da entrada base.
-    sic_nos = {
-        "SIC.Replay.pt": "SICReplay.pt.png",
-        "SIC.Alta.Definição.pt": "SICAltaDefinicao.pt.png",
-    }
+    # A versão a cores destes dois canais é a entrada (Cor PT)
+    # criada depois por sic_opto.py; não nasce terceira versão.
+    sic_nos = {}
     # os logótipos a cores destas entradas vivem na pasta
     # pública logos/nos; só se cria perante ficheiro em falta
     nos_pack = os.path.join(os.path.dirname(args.branco_pack), "nos")
