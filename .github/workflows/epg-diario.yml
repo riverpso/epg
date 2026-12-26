@@ -39,11 +39,12 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ]; then
             MIN=$(TZ=Europe/Lisbon date +%H%M)
             echo "hora de Lisboa: $(TZ=Europe/Lisbon date '+%F %T %Z')"
-            # janela larga das 05h30 às 07h30: um atraso do agendador
-            # do GitHub não perde o dia; a duplicação é evitada pelo
-            # passo seguinte com o registo da última execução
-            if [ "$MIN" -lt 0530 ] || [ "$MIN" -gt 0730 ]; then
-              echo "fora da janela das 05h50 de Lisboa: nada a fazer"
+            # Sem limite superior: atrasos do agendador do GitHub
+            # não perdem o dia. A duplicação é evitada pelo passo
+            # seguinte com o registo da última execução; se a
+            # primeira tentativa falhar, a segunda pode recuperar.
+            if [ "$MIN" -lt 0430 ]; then
+              echo "antes da janela diária de Lisboa: nada a fazer"
               echo "proceed=false" >> "$GITHUB_OUTPUT"
               exit 0
             fi
