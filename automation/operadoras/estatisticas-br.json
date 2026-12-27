@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 30373,
+  "programas": 31340,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30122,
-  "programas_com_categoria": 122,
+  "programas_com_resumo": 31094,
+  "programas_com_categoria": 117,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "12:56",
-    "titulo": "Quem Dá Mais? : Legos e Lucros"
+    "hora": "14:36",
+    "titulo": "Quem Dá Mais? : Um Bom Dia para Estar Seguro"
    },
    {
     "canal": "AMC",
-    "hora": "12:45",
-    "titulo": "A Saga Crepúsculo - Lua Nova"
+    "hora": "15:05",
+    "titulo": "A Saga Crepúsculo - Eclipse"
    },
    {
     "canal": "AXN HD",
-    "hora": "14:40",
-    "titulo": "CSI: Miami : Tipping Point"
+    "hora": "16:20",
+    "titulo": "CSI: Miami : And They're Offed"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 49916,
+  "programas": 50505,
   "sobreposicoes": 0,
-  "programas_com_resumo": 42815,
-  "programas_com_categoria": 5229,
+  "programas_com_resumo": 43473,
+  "programas_com_categoria": 5256,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,8 +1397,8 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "12:56",
-    "titulo": "Quem Dá Mais? : Legos e Lucros"
+    "hora": "14:36",
+    "titulo": "Quem Dá Mais? : Um Bom Dia para Estar Seguro"
    },
    {
     "canal": "AGROMAIS",
@@ -1407,18 +1407,18 @@
    },
    {
     "canal": "AMC HD",
-    "hora": "12:45",
-    "titulo": "A Saga Crepúsculo - Lua Nova"
+    "hora": "15:05",
+    "titulo": "A Saga Crepúsculo - Eclipse"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 27820,
+  "programas": 28317,
   "sobreposicoes": 0,
-  "programas_com_resumo": 27300,
-  "programas_com_categoria": 5934,
+  "programas_com_resumo": 27819,
+  "programas_com_categoria": 5898,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "12:56",
-    "titulo": "Quem Dá Mais? : Legos e Lucros"
+    "hora": "14:36",
+    "titulo": "Quem Dá Mais? : Um Bom Dia para Estar Seguro"
    },
    {
     "canal": "AXN",
-    "hora": "14:40",
-    "titulo": "CSI: Miami : Tipping Point"
+    "hora": "16:20",
+    "titulo": "CSI: Miami : And They're Offed"
    },
    {
     "canal": "Adult Swim",
-    "hora": "14:56",
-    "titulo": "Common Side Effects : In the System"
+    "hora": "16:55",
+    "titulo": "Blue Lock : I'm Sorry"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31310,
+  "programas": 31923,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30587,
-  "programas_com_categoria": 7134,
+  "programas_com_resumo": 31205,
+  "programas_com_categoria": 7153,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "12:56",
-    "titulo": "Quem Dá Mais? : Legos e Lucros"
+    "hora": "14:36",
+    "titulo": "Quem Dá Mais? : Um Bom Dia para Estar Seguro"
    },
    {
     "canal": "AMC Séries",
-    "hora": "12:45",
-    "titulo": "A Saga Crepúsculo - Lua Nova"
+    "hora": "15:05",
+    "titulo": "A Saga Crepúsculo - Eclipse"
    },
    {
     "canal": "AMC",
-    "hora": "12:45",
-    "titulo": "A Saga Crepúsculo - Lua Nova"
+    "hora": "15:05",
+    "titulo": "A Saga Crepúsculo - Eclipse"
    }
   ]
  }

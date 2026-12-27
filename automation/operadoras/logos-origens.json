@@ -112,7 +112,7 @@
    "guardado": 409,
    "oficial_convertido": 1375,
    "criado": 560,
-   "sem": 522
+   "sem": 524
   }
  },
  "origens": {
@@ -2206,6 +2206,8 @@
    "Franceinfo.fr@SD": "guardado",
    "Gulli.fr@SD": "guardado",
    "i24NEWSFrench.il@SD": "guardado",
+   "LaChaineMeteo.fr@SD": "guardado",
+   "LCI.fr@SD": "guardado",
    "LEquipe.fr@SD": "guardado",
    "M6.fr@HD": "guardado",
    "Mangas.fr@SD": "guardado",
@@ -5376,6 +5378,8 @@
    "France4.fr@SD": "guardado",
    "Franceinfo.fr@SD": "guardado",
    "i24NEWSFrench.il@SD": "guardado",
+   "LaChaineMeteo.fr@SD": "em-falta",
+   "LCI.fr@SD": "em-falta",
    "LEquipe.fr@SD": "guardado",
    "M6.fr@HD": "guardado",
    "Mangas.fr@SD": "guardado",
