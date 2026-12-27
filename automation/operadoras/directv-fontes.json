@@ -2,14 +2,14 @@
  "operadora": "directv",
  "ficheiro_saida": "epg-directv.us.xml.gz",
  "janela": {
-  "inicio": "2026-12-26",
+  "inicio": "2026-12-27",
   "dias": 8
  },
  "canais_grelha": 355,
- "canais_com_programas": 326,
- "programas": 61897,
- "com_resumo": 57499,
- "com_categoria": 61398,
+ "canais_com_programas": 325,
+ "programas": 62847,
+ "com_resumo": 58259,
+ "com_categoria": 62336,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-us-directv-com.xml"
@@ -231,7 +231,6 @@
   "SportsNetPittsburgh.us@SD": "recolha-fresca",
   "MLBTeamPadres.us@SD": "recolha-fresca",
   "NBABlazers.us@SD": "recolha-fresca",
-  "NBAMavs.us@SD": "recolha-fresca",
   "NHLKraken.us@SD": "recolha-fresca",
   "NHLLightning.us@SD": "recolha-fresca",
   "NewsmaxTV.us@SD": "recolha-fresca",
@@ -351,7 +350,7 @@
   "WLIW471.us@HD": "recolha-fresca"
  },
  "fontes_contadas": {
-  "recolha-fresca": 326
+  "recolha-fresca": 325
  },
  "canais_fora": [
   {
@@ -492,6 +491,11 @@
   {
    "canal": "MLB Minnesota Twins",
    "id": "MLBTeamTwins.us@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "NBA Mavs",
+   "id": "NBAMavs.us@SD",
    "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {

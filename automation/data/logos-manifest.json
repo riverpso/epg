@@ -8,15 +8,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "+.d’Afrique.fr": {
-  "ficheiro": "-.dAfrique.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/-.dAfrique.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "+ d’Afrique"
- },
  "00s.Replay.us": {
   "ficheiro": "00s.Replay.us.png",
   "origem": "convertido",
@@ -14606,15 +14597,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "AL HEKAYAT 1"
  },
- "ALL.FLAMENCO_.fr": {
-  "ficheiro": "ALL.FLAMENCO_.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/XmFciGq.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "ALLBLK.Gems.us": {
   "ficheiro": "ALLBLK.Gems.us.png",
   "origem": "convertido",
@@ -14822,24 +14804,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "ART.AFLAM.2.fr": {
-  "ficheiro": "ART.AFLAM.2.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/icE2WOw.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "ART.CINEMA.fr": {
-  "ficheiro": "ART.CINEMA.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/urnaqiu.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "ARTE.(Deutsch).pt": {
   "ficheiro": "ARTE.-Deutsch-.pt.png",
   "origem": "convertido",
@@ -14889,15 +14853,6 @@
   "ficheiro": "ASSEMBLEE.NATIONALE.-CF.Cable.TV-.ca2.png",
   "origem": "convertido",
   "fonte": "http://dtil.tmsimg.com/assets/s16133_ll_h9_ac.png?w=360&h=270",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "ASTV.fr": {
-  "ficheiro": "ASTV.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/E4DYRWs.png",
   "metodo": "caixa-vazada",
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
@@ -15362,15 +15317,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Africa.24.fr": {
-  "ficheiro": "Africa.24.fr.png",
-  "origem": "convertido",
-  "fonte": "https://africa24tv.com/wp-content/uploads/2021/09/logo.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "AfricanewsEnglish.fr": {
   "ficheiro": "AfricanewsEnglish.fr.png",
   "origem": "convertido",
@@ -15434,14 +15380,14 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Al.Aoula.fr": {
-  "ficheiro": "Al.Aoula.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/nq53d2N.png",
-  "metodo": "caixa-vazada",
+ "Al.Jazeera.Arabic.us": {
+  "ficheiro": "Al.Jazeera.Arabic.us.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Al.Jazeera.Arabic.us.png",
+  "metodo": "",
   "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Al.Jazeera.English.ca2": {
   "ficheiro": "Al.Jazeera.English.fr.png",
@@ -15515,14 +15461,14 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Al.Majd.Holy.Quran.fr": {
-  "ficheiro": "Al.Majd.Holy.Quran.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/JBelAQj.png",
-  "metodo": "silhueta",
+ "AlJazeera.Arabic.net": {
+  "ficheiro": "AlJazeera.Arabic.net.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/AlJazeera.Arabic.net.png",
+  "metodo": "",
   "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "AlJazeera.English.net": {
   "ficheiro": "Al.Jazeera.English.fr.png",
@@ -17630,15 +17576,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "BBLACK.Africa.fr": {
-  "ficheiro": "BBLACK.Africa.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/s1kLdBG.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "BBLACK.Caribbean.fr": {
   "ficheiro": "BBLACK.Caribbean.fr.png",
   "origem": "convertido",
@@ -18638,15 +18575,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Berbère.TV.fr": {
-  "ficheiro": "Berbere.TV.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/Uc2PAmL.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "Best.Direct.uk": {
   "ficheiro": "Best.Direct.uk.png",
   "origem": "convertido",
@@ -18682,15 +18610,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Beur.FM.TV.fr": {
-  "ficheiro": "Beur.FM.TV.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Beur.FM.TV.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Beur FM TV"
  },
  "Beverly.Hillbillies.us": {
   "ficheiro": "Beverly.Hillbillies.us.png",
@@ -19177,15 +19096,6 @@
   "canonico": "Boomerang.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Boomerang.Anglais.fr": {
-  "ficheiro": "Boomerang.Anglais.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Boomerang.Anglais.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Boomerang Anglais"
  },
  "Boomerang.HD.uk": {
   "ficheiro": "Boomerang.HD.uk.png",
@@ -20708,15 +20618,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "CCTV.YuLe.fr": {
-  "ficheiro": "CCTV.YuLe.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CCTV.YuLe.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "CCTV YuLe"
- },
  "CCTV4-China.Central.TV.us": {
   "ficheiro": "CCTV4-China.Central.TV.us.png",
   "origem": "partilha",
@@ -21103,24 +21004,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "CFYK"
- },
- "CGTN-Documentary.fr": {
-  "ficheiro": "CGTN-Documentary.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/JHv0WxM.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "CGTN-Français.fr": {
-  "ficheiro": "CGTN-Francais.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/BwhledK.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
  },
  "CGTN.Español.es": {
   "ficheiro": "CGTN.Espanol.es.png",
@@ -21958,15 +21841,6 @@
   "canonico": "CKWS.ca",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "CMC.fr": {
-  "ficheiro": "CMC.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/CMC.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "CMC"
  },
  "CMT.Equal.Play.us": {
   "ficheiro": "CMT.Equal.Play.us.png",
@@ -23261,15 +23135,6 @@
   "fonte": "https://i.imgur.com/w9R9IIX.png",
   "metodo": "caixa-vazada",
   "canonico": "São.Paulo/SP..Canal.Rural.br",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Canal.Schilick.fr": {
-  "ficheiro": "Canal.Schilick.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/8MXNV3M.jpeg",
-  "metodo": "silhueta",
-  "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -26981,15 +26846,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Discovery.Channel.it": {
-  "ficheiro": "Discovery.Channel.br.png",
-  "origem": "partilha",
-  "fonte": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-  "metodo": "",
-  "canonico": "Discovery.Channel.br",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "Discovery.Channel.pt": {
   "ficheiro": "Discovery.Channel.pt.png",
   "origem": "sem-hd-centrado",
@@ -27512,15 +27368,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Dizi.fr": {
-  "ficheiro": "Dizi.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Dizi.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Dizi"
- },
  "Dizi.pt": {
   "ficheiro": "Dizi.pt.png",
   "origem": "original-vodafone",
@@ -27644,15 +27491,6 @@
   "fonte": "http://dtil.tmsimg.com/assets/s138277_ll_h9_aa.png?w=360&h=270",
   "metodo": "",
   "canonico": "DraftKings.Network.us",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Dragon.TV.fr": {
-  "ficheiro": "Dragon.TV.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/WqM6xnF.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -28646,24 +28484,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Euro.D.fr": {
-  "ficheiro": "Euro.D.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/x9kHsXo.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Euro.Star.fr": {
-  "ficheiro": "Euro.Star.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/kb165Ot.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "EuroChannel.pt": {
   "ficheiro": "EuroChannel.pt.png",
   "origem": "silhueta",
@@ -28672,6 +28492,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "EuroNews.fr": {
+  "ficheiro": "EuroNews.fr.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/EuroNews.fr.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Eurochannel.br": {
   "ficheiro": "Eurochannel.br.png",
@@ -30032,6 +29861,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "FashionBox.HD.pt": {
+  "ficheiro": "FashionBox.HD.pt.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/vodafone/FashionBox.HD.pt.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
  "Fast.FunBox.pt": {
   "ficheiro": "FastFunBox.pt.alt.png",
   "origem": "caixa-vazada",
@@ -30085,15 +29923,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Figaro.TV.IDF.fr": {
-  "ficheiro": "Figaro.TV.IDF.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Figaro.TV.IDF.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Figaro TV IDF"
  },
  "Fight.Network.HD.pt": {
   "ficheiro": "FightNetwork.pt.png",
@@ -31679,15 +31508,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Gabon.1ère.fr": {
-  "ficheiro": "Gabon.1ere.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/K4lOHNw.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "Galavision.Cable.Network.HD.(Pacific).us2": {
   "ficheiro": "Galavision.West.us.png",
   "origem": "partilha",
@@ -32504,15 +32324,6 @@
   "fonte": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4266.png",
   "metodo": "caixa-vazada",
   "canonico": "GREAT!.tv.uk",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Great.Wall.Elite.fr": {
-  "ficheiro": "Great.Wall.Elite.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/fSiGbQP.png",
-  "metodo": "silhueta",
-  "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -33929,15 +33740,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Hunan.TV.fr": {
-  "ficheiro": "Hunan.TV.fr.png",
-  "origem": "convertido",
-  "fonte": "https://parco-zh.github.io/demo/HNWS.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "Hustler.Mature.HD.ca2": {
   "ficheiro": "Hustler.Mature.us.png",
   "origem": "partilha",
@@ -34142,15 +33944,6 @@
   "fonte": "http://dtil.tmsimg.com/assets/s59444_ll_h15_ab.png?w=360&h=270",
   "metodo": "silhueta",
   "canonico": "IFC.HD.us2",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "IL.TV.fr": {
-  "ficheiro": "IL.TV.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/fVhrJHK.png",
-  "metodo": "silhueta",
-  "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -34874,15 +34667,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "JSBC.International.fr": {
-  "ficheiro": "JSBC.International.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/JSBC.International.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "JSBC International"
- },
  "JTV.Jewelry.Love.us": {
   "ficheiro": "JTV.Jewelry.Love.us.png",
   "origem": "criado",
@@ -34981,15 +34765,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Jordan.Satellite.Channel.fr": {
-  "ficheiro": "Jordan.Satellite.Channel.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Jordan.Satellite.Channel.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Jordan Satellite Channel"
  },
  "Journal.du.Golf.TV.fr": {
   "ficheiro": "Journal.du.Golf.TV.fr.png",
@@ -55610,15 +55385,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "KITCHEN.MANIA.fr": {
-  "ficheiro": "KITCHEN.MANIA.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/KITCHEN.MANIA.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "KITCHEN MANIA"
- },
  "KITU-DT.us_locals1": {
   "ficheiro": "K22MQ-D.us_locals1.png",
   "origem": "partilha",
@@ -67733,15 +67499,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "LBC.Sat.fr": {
-  "ficheiro": "LBC.Sat.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/LBC.Sat.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "LBC Sat"
- },
  "LBC.uk": {
   "ficheiro": "LBC.uk.png",
   "origem": "convertido",
@@ -68638,15 +68395,6 @@
   "origem": "caixa-vazada",
   "fonte": "pacote Vodafone operadoras",
   "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Lyon.Capitale.TV.fr": {
-  "ficheiro": "Lyon.Capitale.TV.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/4WfnEaj.png",
-  "metodo": "silhueta",
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
@@ -72080,15 +71828,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Maritima.TV.fr": {
-  "ficheiro": "Maritima.TV.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/BHQZZMX.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "Markket.br": {
   "ficheiro": "Markket.br.png",
   "origem": "criado",
@@ -73844,15 +73583,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Mosaïk.Cristal.fr": {
-  "ficheiro": "Mosaik.Cristal.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/YY7vIQG.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "MostHaunted.uk": {
   "ficheiro": "MostHaunted.uk.png",
   "origem": "partilha",
@@ -74275,15 +74005,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Murder, She Wrote"
- },
- "Murr.TV.fr": {
-  "ficheiro": "Murr.TV.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Murr.TV.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Murr TV"
  },
  "Music.Box.Brasil.br": {
   "ficheiro": "Music.Box.Brasil.br.png",
@@ -75902,15 +75623,6 @@
   "fonte": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/NBC_logo_2022_%28vertical%29.svg/960px-NBC_logo_2022_%28vertical%29.svg.png",
   "metodo": "caixa-vazada",
   "canonico": "NBC.Bay.Area.News.us",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "NCI.fr": {
-  "ficheiro": "NCI.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/I3pv69r.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -78353,15 +78065,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Nessma.fr": {
-  "ficheiro": "Nessma.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Nessma.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Nessma"
- },
  "New.Brasil.pt": {
   "ficheiro": "New.Brasil.pt.png",
   "origem": "convertido",
@@ -79442,24 +79145,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "ORTB.fr": {
-  "ficheiro": "ORTB.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/ORTB.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "ORTB"
- },
- "ORTM.fr": {
-  "ficheiro": "ORTM.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/ORTM.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "ORTM"
- },
  "OReinoInfantil.br": {
   "ficheiro": "OReinoInfantil.br.png",
   "origem": "convertido",
@@ -79583,15 +79268,6 @@
   "fonte": "https://i.imgur.com/t1jP002.png",
   "metodo": "",
   "canonico": "Once.us",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Onda.Algeciras.TV.es": {
-  "ficheiro": "Onda.Algeciras.TV.es.png",
-  "origem": "convertido",
-  "fonte": "https://cdn.sincroguia.tv/storage/channels/753-square.jpg",
-  "metodo": "silhueta",
-  "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -84518,15 +84194,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Porto.Canal.fr": {
-  "ficheiro": "Porto.Canal.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/DwziwMY.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "Positiv.TV.us": {
   "ficheiro": "Positiv.TV.us.png",
   "origem": "partilha",
@@ -85679,15 +85346,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "RTÉ Raidió na Gaeltachta"
  },
- "RTG.fr": {
-  "ficheiro": "RTG.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/k9M2MOT.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "RTI.1.fr": {
   "ficheiro": "RTI.1.fr.png",
   "origem": "convertido",
@@ -85705,15 +85363,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "RTL 102.5"
- },
- "RTL.NITRO.TV.fr": {
-  "ficheiro": "RTL.NITRO.TV.fr.png",
-  "origem": "convertido",
-  "fonte": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
  },
  "RTL.Television.fr": {
   "ficheiro": "RTL.Television.fr.png",
@@ -85958,6 +85607,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Radio.Cidade.FM.pt": {
+  "ficheiro": "Radio.Cidade.FM.pt.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nota": "ficheiro em falta na pasta",
+  "nome_texto": ""
+ },
  "Radio.Italia.TV.HD.it": {
   "ficheiro": "Radio.Italia.TV.HD.it.png",
   "origem": "convertido",
@@ -85974,6 +85632,60 @@
   "metodo": "caixa-vazada",
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
+  "nome_texto": ""
+ },
+ "Radio.M80.pt": {
+  "ficheiro": "Radio.M80.pt.png",
+  "origem": "original-radio",
+  "fonte": "guardado",
+  "metodo": "",
+  "canonico": "",
+  "nota": "logótipo oficial colorido da estação em logos/original",
+  "nome_texto": ""
+ },
+ "Radio.Nova.Era.pt": {
+  "ficheiro": "Radio.Nova.Era.pt.png",
+  "origem": "original-radio",
+  "fonte": "guardado",
+  "metodo": "",
+  "canonico": "",
+  "nota": "logótipo oficial colorido da estação em logos/original",
+  "nome_texto": ""
+ },
+ "Radio.RFM.pt": {
+  "ficheiro": "Radio.RFM.pt.png",
+  "origem": "original-radio",
+  "fonte": "guardado",
+  "metodo": "",
+  "canonico": "",
+  "nota": "logótipo oficial colorido da estação em logos/original",
+  "nome_texto": ""
+ },
+ "Radio.RTP.Zig.Zag.pt": {
+  "ficheiro": "Radio.RTP.Zig.Zag.pt.png",
+  "origem": "original-radio",
+  "fonte": "guardado",
+  "metodo": "",
+  "canonico": "",
+  "nota": "logótipo oficial colorido da estação em logos/original",
+  "nome_texto": ""
+ },
+ "Radio.Sines.pt": {
+  "ficheiro": "Radio.Sines.pt.png",
+  "origem": "original-radio",
+  "fonte": "guardado",
+  "metodo": "",
+  "canonico": "",
+  "nota": "logótipo oficial colorido da estação em logos/original",
+  "nome_texto": ""
+ },
+ "Radio.Universitaria.De.Coimbra.pt": {
+  "ficheiro": "Radio.Universitaria.De.Coimbra.pt.png",
+  "origem": "original-radio",
+  "fonte": "guardado",
+  "metodo": "",
+  "canonico": "",
+  "nota": "logótipo oficial colorido da estação em logos/original",
   "nome_texto": ""
  },
  "Radio.X.uk": {
@@ -87011,15 +86723,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Rotana.M+.fr": {
-  "ficheiro": "Rotana.M-.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Rotana.M-.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Rotana M+"
- },
  "RugbyPassTV.uk": {
   "ficheiro": "RugbyPassTV.uk.png",
   "origem": "criado",
@@ -87362,15 +87065,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "SFR.ACTU.fr": {
-  "ficheiro": "SFR.ACTU.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/SFR.ACTU.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "SFR ACTU"
- },
  "SHO.x.BET.HD.us2": {
   "ficheiro": "SHOxBET.us.png",
   "origem": "partilha",
@@ -87647,15 +87341,6 @@
   "fonte": "pacote Vodafone operadoras",
   "metodo": "",
   "canonico": "SPORTTV5.pt",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "STAR.TVE.fr": {
-  "ficheiro": "STAR.TVE.fr.png",
-  "origem": "convertido",
-  "fonte": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Star_TVE_2026.svg/960px-Star_TVE_2026.svg.png",
-  "metodo": "silhueta",
-  "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -88694,15 +88379,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Sky.Cinema.Epics.uk": {
-  "ficheiro": "Sky.Cinema.Epics.uk.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sky.Cinema.Epics.uk.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
  "Sky.Cinema.Family.it": {
   "ficheiro": "Sky.Cinema.Family.it.png",
   "origem": "convertido",
@@ -88720,15 +88396,6 @@
   "canonico": "Sky.Cinema.Adventure.uk",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Sky.Cinema.Favourites.uk": {
-  "ficheiro": "Sky.Cinema.Favourites.uk.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sky.Cinema.Favourites.uk.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Sky.Cinema.Greats.uk": {
   "ficheiro": "Sky.Cinema.Greats.uk.png",
@@ -88882,15 +88549,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Sky.Cinema80s.uk": {
-  "ficheiro": "Sky.Cinema80s.uk.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sky.Cinema80s.uk.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Sky.Collection.it": {
   "ficheiro": "Sky.Collection.it.png",
@@ -89159,15 +88817,6 @@
   "fonte": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png",
   "metodo": "silhueta",
   "canonico": "Sky.News.fr",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Sky.News.fr": {
-  "ficheiro": "Sky.News.br.png",
-  "origem": "partilha",
-  "fonte": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png",
-  "metodo": "",
-  "canonico": "Sky.News.br",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -89971,15 +89620,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Solocalcio.it.it": {
-  "ficheiro": "Solocalcio.it.it.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Solocalcio.it.it.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Solocalcio"
  },
  "Somos.Novelas.us": {
   "ficheiro": "Somos.Novelas.us.png",
@@ -94832,15 +94472,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "TCM.Anglais.fr": {
-  "ficheiro": "TCM.Anglais.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/TCM.Anglais.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "TCM Anglais"
- },
  "TCM.Cinéma.fr": {
   "ficheiro": "TCM.Cinema.fr.png",
   "origem": "convertido",
@@ -94922,15 +94553,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "TEBEO.fr": {
-  "ficheiro": "TEBEO.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/TEBEO.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "TEBEO"
- },
  "TECH.and.CO.fr": {
   "ficheiro": "TECH.and.CO.fr.png",
   "origem": "criado",
@@ -94991,15 +94613,6 @@
   "fonte": "http://dtil.tmsimg.com/assets/s114048_ll_h15_ab.png?w=360&h=270",
   "metodo": "caixa-vazada",
   "canonico": "[TFC].The.Filipino.Channel.HD.us2",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "TFM.fr": {
-  "ficheiro": "TFM.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/TQWBlXn.png",
-  "metodo": "silhueta",
-  "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -95984,15 +95597,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "TV.Congo.fr": {
-  "ficheiro": "TV.Congo.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/TV.Congo.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "TV Congo"
- },
  "TV.Correio.br": {
   "ficheiro": "TV.Correio.br.png",
   "origem": "convertido",
@@ -96461,15 +96065,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "TV.Romania.International.fr": {
-  "ficheiro": "TV.Romania.International.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/TV.Romania.International.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "TV Romania International"
- },
  "TV.Roraima.br": {
   "ficheiro": "TV.Roraima.br.png",
   "origem": "convertido",
@@ -96677,15 +96272,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "TV2COM.fr": {
-  "ficheiro": "TV2COM.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/aXRTs51.jpeg",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "TV3.es": {
   "ficheiro": "TV3.es.png",
   "origem": "convertido",
@@ -96754,15 +96340,6 @@
   "origem": "convertido",
   "fonte": "https://i.imgur.com/lJdlu2r.png",
   "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "TV78.fr": {
-  "ficheiro": "TV78.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/stzE1Ij.png",
-  "metodo": "caixa-vazada",
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
@@ -97019,24 +96596,6 @@
   "nome_texto": "",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
- "TVM.fr": {
-  "ficheiro": "TVM.fr.png",
-  "origem": "convertido",
-  "fonte": "https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "TVMInternacional.mz": {
-  "ficheiro": "TVMInternacional.mz.png",
-  "origem": "convertido",
-  "fonte": "M3UPT",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "TVMonaco.fr": {
   "ficheiro": "TVMonaco.fr.png",
   "origem": "partilha",
@@ -97078,15 +96637,6 @@
   "origem": "convertido",
   "fonte": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png",
   "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "TVPI.fr": {
-  "ficheiro": "TVPI.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/fuqpmas.png",
-  "metodo": "silhueta",
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
@@ -98015,15 +97565,6 @@
   "fonte": "http://dtil.tmsimg.com/assets/s49266_ll_h9_aa.png?w=360&h=270",
   "metodo": "",
   "canonico": "CIIT.ca2",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "The.Israeli.Network.fr": {
-  "ficheiro": "The.Israeli.Network.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/wOsArb9.png",
-  "metodo": "silhueta",
-  "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -98981,15 +98522,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Tunisia.1.fr": {
-  "ficheiro": "Tunisia.1.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Tunisia.1.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Tunisia 1"
- },
  "Turbo.24/24.fr": {
   "ficheiro": "Turbo.24-24.fr.png",
   "origem": "criado",
@@ -99057,15 +98589,6 @@
   "ficheiro": "TEMOIN.ca2.png",
   "origem": "convertido",
   "fonte": "http://dtil.tmsimg.com/assets/s72005_ll_h15_ac.png?w=360&h=270",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Télé.Bocal.fr": {
-  "ficheiro": "Tele.Bocal.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/9Rj5ird.png",
   "metodo": "caixa-vazada",
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
@@ -126557,15 +126080,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "ZOUK.TV.fr": {
-  "ficheiro": "ZOUK.TV.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/qrhZBi3.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "Zee.Cinema.uk": {
   "ficheiro": "Zee.Cinema.uk.png",
   "origem": "convertido",
@@ -126664,15 +126178,6 @@
   "canonico": "Zeste.ca2",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Zhejiang.Star.TV.fr": {
-  "ficheiro": "Zhejiang.Star.TV.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Zhejiang.Star.TV.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Zhejiang Star TV"
  },
  "Zona.Futbol.us": {
   "ficheiro": "Zona.Futbol.us.png",
@@ -127671,69 +127176,6 @@
   "metodo": "silhueta",
   "canonico": "Canal.Evasion.ca2",
   "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "Radio.Cidade.FM.pt": {
-  "ficheiro": "Radio.Cidade.FM.pt.png",
-  "origem": "original-radio",
-  "fonte": "guardado",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo oficial colorido da estação em logos/original",
-  "nome_texto": ""
- },
- "Radio.M80.pt": {
-  "ficheiro": "Radio.M80.pt.png",
-  "origem": "original-radio",
-  "fonte": "guardado",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo oficial colorido da estação em logos/original",
-  "nome_texto": ""
- },
- "Radio.Nova.Era.pt": {
-  "ficheiro": "Radio.Nova.Era.pt.png",
-  "origem": "original-radio",
-  "fonte": "guardado",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo oficial colorido da estação em logos/original",
-  "nome_texto": ""
- },
- "Radio.RFM.pt": {
-  "ficheiro": "Radio.RFM.pt.png",
-  "origem": "original-radio",
-  "fonte": "guardado",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo oficial colorido da estação em logos/original",
-  "nome_texto": ""
- },
- "Radio.RTP.Zig.Zag.pt": {
-  "ficheiro": "Radio.RTP.Zig.Zag.pt.png",
-  "origem": "original-radio",
-  "fonte": "guardado",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo oficial colorido da estação em logos/original",
-  "nome_texto": ""
- },
- "Radio.Sines.pt": {
-  "ficheiro": "Radio.Sines.pt.png",
-  "origem": "original-radio",
-  "fonte": "guardado",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo oficial colorido da estação em logos/original",
-  "nome_texto": ""
- },
- "Radio.Universitaria.De.Coimbra.pt": {
-  "ficheiro": "Radio.Universitaria.De.Coimbra.pt.png",
-  "origem": "original-radio",
-  "fonte": "guardado",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo oficial colorido da estação em logos/original",
   "nome_texto": ""
  }
 }

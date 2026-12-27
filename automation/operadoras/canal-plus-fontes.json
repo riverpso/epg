@@ -2,15 +2,15 @@
  "operadora": "canal-plus",
  "ficheiro_saida": "epg-canal-plus.fr.xml.gz",
  "janela": {
-  "inicio": "2026-12-26",
+  "inicio": "2026-12-27",
   "dias": 8
  },
  "canais_grelha": 368,
- "canais_com_programas": 110,
- "programas": 15407,
- "com_resumo": 11212,
- "com_categoria": 15122,
- "com_creditos": 722,
+ "canais_com_programas": 108,
+ "programas": 15192,
+ "com_resumo": 11270,
+ "com_categoria": 14916,
+ "com_creditos": 710,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
   "guide-op-canal-plus-batch-01.xml",
@@ -69,7 +69,7 @@
  "fonte_por_canal": {
   "AlJazeera.qa@English": "pool+recolha-fresca",
   "BBCNews.uk@Europe": "pool",
-  "NHKWorldJapan.jp@SD": "pool+recolha-fresca",
+  "NHKWorldJapan.jp@SD": "pool",
   "6ter.fr@SD": "pool+recolha-fresca",
   "AB1.fr@SD": "pool",
   "Action.fr@SD": "pool",
@@ -87,7 +87,7 @@
   "beINSportsMax8.qa@France": "pool",
   "beINSportsMax9.qa@France": "pool",
   "beINSportsMax10.qa@France": "pool",
-  "BFMBusiness.fr@SD": "pool",
+  "BFMBusiness.fr@SD": "pool+recolha-fresca",
   "BFMTV.fr@SD": "pool",
   "BloombergTV.us@Europe": "pool",
   "CanalJ.fr@SD": "pool",
@@ -108,8 +108,6 @@
   "DorcelTV.nl@SD": "pool",
   "Equidia.fr@SD": "pool",
   "EuronewsFrench.fr@SD": "pool",
-  "Eurosport360HD7.fr@SD": "recolha-fresca",
-  "Eurosport360HD8.fr@SD": "recolha-fresca",
   "France2.fr@SD": "pool+recolha-fresca",
   "France3.fr@Alpes": "pool",
   "France3.fr@Alsace": "pool",
@@ -180,8 +178,7 @@
  },
  "fontes_contadas": {
   "pool+recolha-fresca": 6,
-  "pool": 102,
-  "recolha-fresca": 2
+  "pool": 102
  },
  "canais_fora": [
   {
@@ -1280,6 +1277,16 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "EUROSPORT 360 7",
+   "id": "Eurosport360HD7.fr@SD",
+   "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "EUROSPORT 360 8",
+   "id": "Eurosport360HD8.fr@SD",
+   "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "GAME ONE",
    "id": "GameOne.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1478,9 +1485,9 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 1,
-  "removidos_duplicados": 51,
+  "removidos_duplicados": 44,
   "removidos_invalidos": 0,
-  "cortados_48h": 1
+  "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "canalplus.com: autenticação intermitente nesta rede; mensagens lidas: \"Request failed with status code 401\", \"timeout of 45000ms exceeded\" e HTTP 403 com corpo \"Unexpected Request\" (Akamai). Máximo 3 tentativas por lote; canais e dias sem recolha levam programas do pool.",
@@ -1521,6 +1528,11 @@
    "mensagem": "recolha terminou com zero programas"
   },
   {
+   "guia": "guide-op-canal-plus-batch-06.xml",
+   "estado": "falha-zero-reposta",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
    "guia": "guide-op-canal-plus-batch-07.xml",
    "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
@@ -1531,18 +1543,18 @@
    "mensagem": "recolha terminou com zero programas"
   },
   {
+   "guia": "guide-op-canal-plus-batch-09.xml",
+   "estado": "falha-zero-reposta",
+   "mensagem": "recolha terminou com zero programas"
+  },
+  {
    "guia": "guide-op-canal-plus-batch-10.xml",
    "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
   {
    "guia": "guide-op-canal-plus-batch-11.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-11.xml",
-   "estado": "falha-zero-sem-anterior",
+   "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
   {

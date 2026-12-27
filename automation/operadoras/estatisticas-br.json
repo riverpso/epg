@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 31268,
+  "programas": 30373,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30978,
-  "programas_com_categoria": 120,
+  "programas_com_resumo": 30122,
+  "programas_com_categoria": 122,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "14:19",
-    "titulo": "Quem Dá Mais? : O Dinheiro É que Manda"
+    "hora": "12:56",
+    "titulo": "Quem Dá Mais? : Legos e Lucros"
    },
    {
     "canal": "AMC",
-    "hora": "15:30",
-    "titulo": "Jogos Vorazes: A Esperança - O Final"
+    "hora": "12:45",
+    "titulo": "A Saga Crepúsculo - Lua Nova"
    },
    {
     "canal": "AXN HD",
-    "hora": "15:30",
-    "titulo": "CSI: Miami : Miami Confidential"
+    "hora": "14:40",
+    "titulo": "CSI: Miami : Tipping Point"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50624,
+  "programas": 49916,
   "sobreposicoes": 0,
-  "programas_com_resumo": 43912,
-  "programas_com_categoria": 5272,
+  "programas_com_resumo": 42815,
+  "programas_com_categoria": 5229,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,28 +1397,28 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "14:19",
-    "titulo": "Quem Dá Mais? : O Dinheiro É que Manda"
+    "hora": "12:56",
+    "titulo": "Quem Dá Mais? : Legos e Lucros"
    },
    {
     "canal": "AGROMAIS",
-    "hora": "06:00",
-    "titulo": "Que Seja Eterno Enquanto Cure"
+    "hora": "05:00",
+    "titulo": "Mulheres e Homens da Terra"
    },
    {
     "canal": "AMC HD",
-    "hora": "15:30",
-    "titulo": "Jogos Vorazes: A Esperança - O Final"
+    "hora": "12:45",
+    "titulo": "A Saga Crepúsculo - Lua Nova"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28550,
+  "programas": 27820,
   "sobreposicoes": 0,
-  "programas_com_resumo": 27961,
-  "programas_com_categoria": 5696,
+  "programas_com_resumo": 27300,
+  "programas_com_categoria": 5934,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "14:19",
-    "titulo": "Quem Dá Mais? : O Dinheiro É que Manda"
+    "hora": "12:56",
+    "titulo": "Quem Dá Mais? : Legos e Lucros"
    },
    {
     "canal": "AXN",
-    "hora": "15:30",
-    "titulo": "CSI: Miami : Miami Confidential"
+    "hora": "14:40",
+    "titulo": "CSI: Miami : Tipping Point"
    },
    {
     "canal": "Adult Swim",
-    "hora": "15:41",
-    "titulo": "Genndy Tartakovsky's Primal : Nenhuma Sombra Entre os Mortos"
+    "hora": "14:56",
+    "titulo": "Common Side Effects : In the System"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31780,
+  "programas": 31310,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31034,
-  "programas_com_categoria": 6598,
+  "programas_com_resumo": 30587,
+  "programas_com_categoria": 7134,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "14:19",
-    "titulo": "Quem Dá Mais? : O Dinheiro É que Manda"
+    "hora": "12:56",
+    "titulo": "Quem Dá Mais? : Legos e Lucros"
    },
    {
     "canal": "AMC Séries",
-    "hora": "15:30",
-    "titulo": "Jogos Vorazes: A Esperança - O Final"
+    "hora": "12:45",
+    "titulo": "A Saga Crepúsculo - Lua Nova"
    },
    {
     "canal": "AMC",
-    "hora": "15:30",
-    "titulo": "Jogos Vorazes: A Esperança - O Final"
+    "hora": "12:45",
+    "titulo": "A Saga Crepúsculo - Lua Nova"
    }
   ]
  }

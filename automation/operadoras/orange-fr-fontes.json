@@ -2,15 +2,15 @@
  "operadora": "orange-fr",
  "ficheiro_saida": "epg-orange.fr.xml.gz",
  "janela": {
-  "inicio": "2026-12-26",
+  "inicio": "2026-12-27",
   "dias": 8
  },
  "canais_grelha": 397,
- "canais_com_programas": 192,
- "programas": 26974,
- "com_resumo": 19553,
- "com_categoria": 25037,
- "com_creditos": 846,
+ "canais_com_programas": 181,
+ "programas": 26805,
+ "com_resumo": 20398,
+ "com_categoria": 24977,
+ "com_creditos": 834,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {
@@ -187,9 +187,7 @@
   "AB1.fr@SD": "pool",
   "ABolaTV.pt@SD": "pool",
   "Action.fr@SD": "pool",
-  "Africa24.fr@SD": "pool",
-  "AlAoula.ma@SD": "pool",
-  "AllFlamenco.es@SD": "pool",
+  "AlJazeera.qa@Arabic": "pool",
   "Animaux.fr@SD": "pool",
   "Antena3.es@National": "pool",
   "APlus.fr@SD": "pool",
@@ -208,7 +206,6 @@
   "beINSportsMax8.qa@France": "pool",
   "beINSportsMax9.qa@France": "pool",
   "beINSportsMax10.qa@France": "pool",
-  "BeurTV.fr@SD": "pool",
   "BFMBusiness.fr@SD": "pool",
   "BFMLyon.fr@SD": "pool",
   "BFMMarseille.fr@SD": "pool",
@@ -226,7 +223,6 @@
   "CanalPlusSport360.fr@SD": "pool",
   "CanalPlusSport.fr@SD": "pool",
   "CartoonitoWesternEurope.uk@Sweden": "pool",
-  "CGTNFrench.cn@SD": "pool",
   "CinePlusOCS.fr@SD": "pool",
   "ClubbingTV.us@France": "pool",
   "CNews.fr@SD": "pool",
@@ -265,7 +261,6 @@
   "France24.fr@English": "pool",
   "France24.fr@French": "pool",
   "Franceinfo.fr@SD": "pool",
-  "GreatWallElite.cn@SD": "pool",
   "Gulli.fr@SD": "pool",
   "i24NEWSFrench.il@SD": "pool",
   "IqraaAfricaEurope.sa@SD": "pool",
@@ -290,7 +285,6 @@
   "MTV.fr@SD": "pool",
   "MuseumTVFrench.fr@SD": "pool",
   "MyZenTV.fr@SD": "pool",
-  "NCI.ci@SD": "pool",
   "Nickelodeon.fr@Plus1": "pool",
   "Nickelodeon.fr@SD": "pool",
   "NickelodeonJunior.fr@SD": "pool",
@@ -298,7 +292,6 @@
   "NollywoodTV.fr@SD": "pool",
   "NovelasTV.fr@SD": "pool",
   "NRJHits.fr@SD": "pool",
-  "ORTM1.ml@SD": "pool",
   "ParisPremiere.fr@SD": "pool",
   "PhoenixCNEChannel.hk@SD": "pool",
   "PhoenixInfoNewsChannel.hk@SD": "pool",
@@ -314,25 +307,21 @@
   "RMCDecouverte.fr@SD": "pool",
   "RMCStory.fr@SD": "pool",
   "RotanaComedy.sa@SD": "pool",
-  "RTG.mx@SD": "pool",
   "RTI1.ci@SD": "pool",
   "RTL9.lu@SD": "pool",
   "SerieClub.fr@SD": "pool",
   "SICInternacional.pt@SD": "pool",
   "SICNoticias.pt@SD": "pool",
-  "SkyNews.uk@SD": "pool",
   "SportenFrance.fr@SD": "pool",
   "SunuYeuf.sn@SD": "pool",
   "Syfy.fr@SD": "pool",
   "T18.fr@HD": "pool",
   "TCMCinema.fr@SD": "pool",
-  "TebeoTV.fr@SD": "pool",
   "TeleGrenoble.fr@SD": "pool",
   "Telenantes.fr@SD": "pool",
   "Teva.fr@SD": "pool",
   "TF1.fr@SD": "pool",
   "TF1SeriesFilms.fr@SD": "pool",
-  "TFM.sn@SD": "pool",
   "TFX.fr@SD": "pool",
   "TiJi.fr@SD": "pool",
   "TLC.fr@SD": "pool",
@@ -366,7 +355,7 @@
   "RTPInternacional.pt@SD": "pool"
  },
  "fontes_contadas": {
-  "pool": 192
+  "pool": 181
  },
  "canais_fora": [
   {
@@ -730,6 +719,16 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "AFRICA 24",
+   "id": "Africa24.fr@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "AL AOULA",
+   "id": "AlAoula.ma@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "AL ARABIYA",
    "id": "Alarabiya.ae@SD",
    "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -740,8 +739,8 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "AL JAZEERA Arabic",
-   "id": "AlJazeera.qa@Arabic",
+   "canal": "ALL FLAMENCO",
+   "id": "AllFlamenco.es@SD",
    "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
@@ -805,6 +804,11 @@
    "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (BET.us) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "BEUR FM TV",
+   "id": "BeurTV.fr@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "BSMART 4CHANGE",
    "id": "BSmartTV.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -828,6 +832,11 @@
    "canal": "CCTV DIVERTISSEMENT",
    "id": "CCTVEntertainment.cn@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "CGTN Français",
+   "id": "CGTNFrench.cn@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "CHASSE PECHE",
@@ -968,6 +977,11 @@
    "canal": "GAME ONE",
    "id": "GameOne.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "GREAT WALL ELITE",
+   "id": "GreatWallElite.cn@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "GRT GBA Satellite TV",
@@ -1125,6 +1139,11 @@
    "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (Nat.Geo.uk) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "NCI",
+   "id": "NCI.ci@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "NESSMA EL JADIDA",
    "id": "NessmaElJadida.tn@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1148,6 +1167,11 @@
    "canal": "BENIN TV",
    "id": "ORTBTV.bj@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "ORTM",
+   "id": "ORTM1.ml@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "PARAMOUNT NETWORK",
@@ -1235,6 +1259,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "RTG",
+   "id": "RTG.mx@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "MANDEKA",
    "id": "RTNC.cd@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1260,6 +1289,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "SKYNEWS",
+   "id": "SkyNews.uk@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "SOUVENIRS FROM EARTH",
    "id": "SouvenirsfromEarthTV.de@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1278,6 +1312,11 @@
    "canal": "TAMAZIGHT TV",
    "id": "TamazightTV.ma@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TEBEO",
+   "id": "TebeoTV.fr@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "TECH&CO",
@@ -1318,6 +1357,11 @@
    "canal": "TRACE TERANGA",
    "id": "TerangaSenegalTV.sn@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "TFM",
+   "id": "TFM.sn@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "TAHITI NUI TELEVISION",

@@ -2,15 +2,15 @@
  "operadora": "sky-it",
  "ficheiro_saida": "epg-sky.it.xml.gz",
  "janela": {
-  "inicio": "2026-12-26",
+  "inicio": "2026-12-27",
   "dias": 8
  },
  "canais_grelha": 143,
  "canais_com_programas": 129,
- "programas": 14171,
- "com_resumo": 14032,
- "com_categoria": 11962,
- "com_creditos": 3870,
+ "programas": 14428,
+ "com_resumo": 14282,
+ "com_categoria": 12243,
+ "com_creditos": 3973,
  "guias_frescas_usadas": [
   "guide-op-sky-it.xml"
  ],
@@ -161,11 +161,11 @@
   "FoodNetwork.it@HD": "pool",
   "HGTV.it@HD": "pool",
   "SkySportUno.it@SD": "pool",
-  "DiscoveryChannel.it@SD": "pool"
+  "DiscoveryChannel.it@SD": "recolha-fresca"
  },
  "fontes_contadas": {
-  "pool": 126,
-  "recolha-fresca": 3
+  "pool": 125,
+  "recolha-fresca": 4
  },
  "canais_fora": [
   {
