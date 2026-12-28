@@ -2,14 +2,14 @@
  "operadora": "canal-plus",
  "ficheiro_saida": "epg-canal-plus.fr.xml.gz",
  "janela": {
-  "inicio": "2026-12-27",
+  "inicio": "2026-12-28",
   "dias": 8
  },
  "canais_grelha": 368,
  "canais_com_programas": 110,
- "programas": 15436,
- "com_resumo": 11350,
- "com_categoria": 14916,
+ "programas": 15352,
+ "com_resumo": 11427,
+ "com_categoria": 14834,
  "com_creditos": 715,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
@@ -1479,10 +1479,10 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 9,
-  "removidos_duplicados": 296,
+  "removidos_sobreposicao": 8,
+  "removidos_duplicados": 283,
   "removidos_invalidos": 0,
-  "cortados_48h": 0
+  "cortados_48h": 1
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "canalplus.com: autenticação intermitente nesta rede; mensagens lidas: \"Request failed with status code 401\", \"timeout of 45000ms exceeded\" e HTTP 403 com corpo \"Unexpected Request\" (Akamai). Máximo 3 tentativas por lote; canais e dias sem recolha levam programas do pool.",
@@ -1589,22 +1589,12 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-15.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-15.xml",
-   "estado": "falha-zero-sem-anterior",
+   "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
   {
    "guia": "guide-op-canal-plus-batch-16.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-16.xml",
-   "estado": "falha-zero-sem-anterior",
+   "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
   {

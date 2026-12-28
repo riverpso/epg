@@ -2,13 +2,13 @@
  "operadora": "movistar",
  "ficheiro_saida": "epg-movistar.es.xml.gz",
  "janela": {
-  "inicio": "2026-12-27",
+  "inicio": "2026-12-28",
   "dias": 8
  },
  "canais_grelha": 143,
  "canais_com_programas": 137,
- "programas": 21392,
- "com_resumo": 21228,
+ "programas": 21228,
+ "com_resumo": 21033,
  "com_categoria": 0,
  "com_creditos": 0,
  "guias_frescas_usadas": [
@@ -324,7 +324,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 949,
+  "removidos_duplicados": 953,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },

@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 31340,
+  "programas": 30456,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31094,
-  "programas_com_categoria": 117,
+  "programas_com_resumo": 30173,
+  "programas_com_categoria": 104,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "14:36",
-    "titulo": "Quem Dá Mais? : Um Bom Dia para Estar Seguro"
+    "hora": "16:17",
+    "titulo": "Segredos da Playboy : A Garota ao Lado"
    },
    {
     "canal": "AMC",
-    "hora": "15:05",
-    "titulo": "A Saga Crepúsculo - Eclipse"
+    "hora": "13:50",
+    "titulo": "As Trapaceiras"
    },
    {
     "canal": "AXN HD",
-    "hora": "16:20",
-    "titulo": "CSI: Miami : And They're Offed"
+    "hora": "15:30",
+    "titulo": "S.W.A.T. : Contamination"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50505,
+  "programas": 49814,
   "sobreposicoes": 0,
-  "programas_com_resumo": 43473,
-  "programas_com_categoria": 5256,
+  "programas_com_resumo": 42649,
+  "programas_com_categoria": 5182,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,28 +1397,28 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "14:36",
-    "titulo": "Quem Dá Mais? : Um Bom Dia para Estar Seguro"
+    "hora": "16:17",
+    "titulo": "Segredos da Playboy : A Garota ao Lado"
    },
    {
     "canal": "AGROMAIS",
-    "hora": "05:00",
-    "titulo": "Mulheres e Homens da Terra"
+    "hora": "06:30",
+    "titulo": "Terraviva DBO na TV"
    },
    {
     "canal": "AMC HD",
-    "hora": "15:05",
-    "titulo": "A Saga Crepúsculo - Eclipse"
+    "hora": "13:50",
+    "titulo": "As Trapaceiras"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28317,
+  "programas": 27590,
   "sobreposicoes": 0,
-  "programas_com_resumo": 27819,
-  "programas_com_categoria": 5898,
+  "programas_com_resumo": 27074,
+  "programas_com_categoria": 5820,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "14:36",
-    "titulo": "Quem Dá Mais? : Um Bom Dia para Estar Seguro"
+    "hora": "16:17",
+    "titulo": "Segredos da Playboy : A Garota ao Lado"
    },
    {
     "canal": "AXN",
-    "hora": "16:20",
-    "titulo": "CSI: Miami : And They're Offed"
+    "hora": "15:30",
+    "titulo": "S.W.A.T. : Contamination"
    },
    {
     "canal": "Adult Swim",
-    "hora": "16:55",
-    "titulo": "Blue Lock : I'm Sorry"
+    "hora": "15:34",
+    "titulo": "Justiça Jovem : Infalível"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31923,
+  "programas": 31213,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31205,
-  "programas_com_categoria": 7153,
+  "programas_com_resumo": 30505,
+  "programas_com_categoria": 7099,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "14:36",
-    "titulo": "Quem Dá Mais? : Um Bom Dia para Estar Seguro"
+    "hora": "16:17",
+    "titulo": "Segredos da Playboy : A Garota ao Lado"
    },
    {
     "canal": "AMC Séries",
-    "hora": "15:05",
-    "titulo": "A Saga Crepúsculo - Eclipse"
+    "hora": "13:50",
+    "titulo": "As Trapaceiras"
    },
    {
     "canal": "AMC",
-    "hora": "15:05",
-    "titulo": "A Saga Crepúsculo - Eclipse"
+    "hora": "13:50",
+    "titulo": "As Trapaceiras"
    }
   ]
  }

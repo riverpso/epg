@@ -2,15 +2,15 @@
  "operadora": "virgin-media",
  "ficheiro_saida": "epg-virgin-media.uk.xml.gz",
  "janela": {
-  "inicio": "2026-12-27",
+  "inicio": "2026-12-28",
   "dias": 8
  },
  "canais_grelha": 236,
  "canais_com_programas": 191,
- "programas": 44281,
- "com_resumo": 44116,
- "com_categoria": 44278,
- "com_creditos": 29177,
+ "programas": 44495,
+ "com_resumo": 44330,
+ "com_categoria": 44495,
+ "com_creditos": 29332,
  "guias_frescas_usadas": [
   "guide-op-virgin-media.xml"
  ],
@@ -543,7 +543,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 2831,
+  "removidos_duplicados": 2797,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },

@@ -2,19 +2,19 @@
  "nos": {
   "grelha": 164,
   "canais": 164,
-  "programas": 36939,
+  "programas": 36033,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "1+1 International",
-    "hora": "11:00",
+    "hora": "15:05",
     "titulo": "The World Inside Out"
    },
    {
     "canal": "1+1",
-    "hora": "05:00",
-    "titulo": "United News"
+    "hora": "12:40",
+    "titulo": "One Day"
    },
    {
     "canal": "TVE 24h",
@@ -26,7 +26,7 @@
  "digi": {
   "grelha": 89,
   "canais": 88,
-  "programas": 26982,
+  "programas": 23803,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -126,8 +126,8 @@
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "12:01",
-    "titulo": "ComTradição"
+    "hora": "11:16",
+    "titulo": "Simplificar Com Mary Berry"
    },
    {
     "canal": "360 TuneBox",
@@ -136,32 +136,32 @@
    },
    {
     "canal": "A Bola TV",
-    "hora": "11:00",
-    "titulo": "Compacto Desportivo"
+    "hora": "10:45",
+    "titulo": "Isto É Cinema"
    }
   ]
  },
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 44983,
+  "programas": 39360,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "12:01",
-    "titulo": "ComTradição"
+    "hora": "11:16",
+    "titulo": "Simplificar Com Mary Berry"
    },
    {
     "canal": "A Bola TV",
-    "hora": "11:00",
-    "titulo": "Compacto Desportivo"
+    "hora": "10:45",
+    "titulo": "Isto É Cinema"
    },
    {
     "canal": "AMC",
-    "hora": "09:16",
-    "titulo": "Forrest Gump"
+    "hora": "12:17",
+    "titulo": "Zoolander"
    }
   ]
  }

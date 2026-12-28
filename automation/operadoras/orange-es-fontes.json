@@ -2,14 +2,14 @@
  "operadora": "orange-es",
  "ficheiro_saida": "epg-orange.es.xml.gz",
  "janela": {
-  "inicio": "2026-12-27",
+  "inicio": "2026-12-28",
   "dias": 8
  },
  "canais_grelha": 227,
  "canais_com_programas": 208,
- "programas": 38035,
- "com_resumo": 37486,
- "com_categoria": 38035,
+ "programas": 37865,
+ "com_resumo": 37380,
+ "com_categoria": 37865,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-op-orange-es.xml"
@@ -465,8 +465,8 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 4782,
-  "removidos_invalidos": 31,
+  "removidos_duplicados": 4784,
+  "removidos_invalidos": 26,
   "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [

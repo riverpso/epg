@@ -2,15 +2,15 @@
  "operadora": "rogers",
  "ficheiro_saida": "epg-rogers.ca.xml.gz",
  "janela": {
-  "inicio": "2026-12-27",
+  "inicio": "2026-12-28",
   "dias": 8
  },
  "canais_grelha": 646,
  "canais_com_programas": 341,
- "programas": 41163,
- "com_resumo": 39216,
- "com_categoria": 37993,
- "com_creditos": 19437,
+ "programas": 41371,
+ "com_resumo": 39414,
+ "com_categoria": 38259,
+ "com_creditos": 19842,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {

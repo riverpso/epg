@@ -18557,15 +18557,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Belo Horizonte/MG  Shoptime"
  },
- "Belo.Horizonte/MG..TV.Pai.Eterno.br": {
-  "ficheiro": "Belo.Horizonte-MG..TV.Pai.Eterno.br.png",
-  "origem": "criado",
-  "fonte": "https://i.imgur.com/iuoXchN.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Belo Horizonte/MG  TV Pai Eterno"
- },
  "Benfica.TV.fr": {
   "ficheiro": "Benfica.TV.fr.png",
   "origem": "convertido",
@@ -28492,15 +28483,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "EuroNews.fr": {
-  "ficheiro": "EuroNews.fr.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/EuroNews.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Eurochannel.br": {
   "ficheiro": "Eurochannel.br.png",
@@ -68237,15 +68219,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Local.Visao.fr": {
-  "ficheiro": "Local.Visao.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Local.Visao.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Local Visao"
- },
  "Localvisão.TV.HD.pt": {
   "ficheiro": "LocalvisaoTV.pt.png",
   "origem": "partilha",
@@ -74995,15 +74968,6 @@
   "canonico": "NBA-LosAngelesLakers.us",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "NBA.Mavs.us": {
-  "ficheiro": "NBA.Mavs.us.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/NBA.Mavs.us.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "NBA Mavs"
  },
  "NBA.Memphis.Grizzlies.us": {
   "ficheiro": "NBA-MemphisGrizzlies.us.png",
@@ -85607,15 +85571,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Radio.Cidade.FM.pt": {
-  "ficheiro": "Radio.Cidade.FM.pt.png",
-  "origem": "em-falta",
-  "fonte": "",
-  "metodo": "",
-  "canonico": "",
-  "nota": "ficheiro em falta na pasta",
-  "nome_texto": ""
- },
  "Radio.Italia.TV.HD.it": {
   "ficheiro": "Radio.Italia.TV.HD.it.png",
   "origem": "convertido",
@@ -88379,6 +88334,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Sky.Cinema.Epics.uk": {
+  "ficheiro": "Sky.Cinema.Epics.uk.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sky.Cinema.Epics.uk.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
  "Sky.Cinema.Family.it": {
   "ficheiro": "Sky.Cinema.Family.it.png",
   "origem": "convertido",
@@ -88396,6 +88360,15 @@
   "canonico": "Sky.Cinema.Adventure.uk",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Sky.Cinema.Favourites.uk": {
+  "ficheiro": "Sky.Cinema.Favourites.uk.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sky.Cinema.Favourites.uk.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Sky.Cinema.Greats.uk": {
   "ficheiro": "Sky.Cinema.Greats.uk.png",
@@ -88549,6 +88522,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Sky.Cinema80s.uk": {
+  "ficheiro": "Sky.Cinema80s.uk.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sky.Cinema80s.uk.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Sky.Collection.it": {
   "ficheiro": "Sky.Collection.it.png",
@@ -88811,15 +88793,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Sky.News.br": {
-  "ficheiro": "Sky.News.br.png",
-  "origem": "partilha",
-  "fonte": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png",
-  "metodo": "silhueta",
-  "canonico": "Sky.News.fr",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "Sky.News.it": {
   "ficheiro": "Sky.News.br.png",
   "origem": "partilha",
@@ -88927,6 +88900,42 @@
   "canonico": "Sky.One.uk",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Sky.Sport..251.it": {
+  "ficheiro": "Sky.Sport..251.it.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Sky.Sport..252.it": {
+  "ficheiro": "Sky.Sport..252.it.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Sky.Sport..253.it": {
+  "ficheiro": "Sky.Sport..253.it.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Sky.Sport..254.it": {
+  "ficheiro": "Sky.Sport..254.it.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Sky.Sport.24.it": {
   "ficheiro": "Sky.Sport.24.it.png",
@@ -96664,15 +96673,6 @@
   "origem": "convertido",
   "fonte": "https://i.imgur.com/5dseJgw.png",
   "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "TVi.es": {
-  "ficheiro": "TVi.es.png",
-  "origem": "convertido",
-  "fonte": "https://cdn.sincroguia.tv/storage/channels/1070-square.jpg",
-  "metodo": "silhueta",
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
@@ -127176,6 +127176,15 @@
   "metodo": "silhueta",
   "canonico": "Canal.Evasion.ca2",
   "nota": "logótipo guardado na pasta pública, mantido como está",
+  "nome_texto": ""
+ },
+ "Radio.Cidade.FM.pt": {
+  "ficheiro": "Radio.Cidade.FM.pt.png",
+  "origem": "original-radio",
+  "fonte": "guardado",
+  "metodo": "",
+  "canonico": "",
+  "nota": "logótipo oficial colorido da estação em logos/original",
   "nome_texto": ""
  }
 }
