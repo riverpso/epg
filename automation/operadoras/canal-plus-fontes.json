@@ -7,10 +7,10 @@
  },
  "canais_grelha": 368,
  "canais_com_programas": 110,
- "programas": 15352,
- "com_resumo": 11427,
+ "programas": 15251,
+ "com_resumo": 11382,
  "com_categoria": 14834,
- "com_creditos": 715,
+ "com_creditos": 707,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
   "guide-op-canal-plus-batch-01.xml",
@@ -1479,8 +1479,8 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 8,
-  "removidos_duplicados": 283,
+  "removidos_sobreposicao": 5,
+  "removidos_duplicados": 179,
   "removidos_invalidos": 0,
   "cortados_48h": 1
  },
