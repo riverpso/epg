@@ -1,13 +1,13 @@
 {
- "inicio_utc": "2026-12-29T13:10:22.363967+00:00",
- "fim_utc": "2026-12-29T18:13:31.234626+00:00",
+ "inicio_utc": "2026-12-29T18:15:23.171298+00:00",
+ "fim_utc": "2026-12-29T22:58:45.399792+00:00",
  "janela": {
   "inicio": "2026-12-29",
   "dias": 8
  },
  "evento": "schedule",
- "run_id": "52527409424",
- "run_url": "https://github.com/riverpso/epg/actions/runs/52527409424",
+ "run_id": "52536504533",
+ "run_url": "https://github.com/riverpso/epg/actions/runs/52536504533",
  "iptv_org_commit": "803342c069ba7ee30bb3f434469e31af1e698ed1",
  "ficheiros": {
   "epg.xml.gz": {
@@ -16,13 +16,13 @@
     "1 entradas de operadora sem o logótipo a cores da operadora"
    ],
    "canais": 16760,
-   "programas": 1852902,
-   "resumos": 1760310,
+   "programas": 1858734,
+   "resumos": 1766367,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 98017305,
-   "sha256": "2971bb1ac35dd5f581241825582ee8de8ea80ea81a1421515d0413f2efa6e969",
-   "git_blob_sha": "09dd8718ecc1409b8aba282f19e8958fd61cc3f6",
+   "bytes": 98339603,
+   "sha256": "1d108c5bb54591ee204ec1fa94135c0964de7a0650130a47e462fad62c74d40f",
+   "git_blob_sha": "c39fe99db828dc25f183e54fa2ef024f8437ebc5",
    "queda_canais_pct": -0.38,
    "icones_em_falta": 470,
    "canais_sem_icone": 470,
@@ -828,13 +828,13 @@
    "estado": "publicado",
    "falhas": [],
    "canais": 162,
-   "programas": 39750,
-   "resumos": 39750,
+   "programas": 45504,
+   "resumos": 45504,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2548604,
-   "sha256": "824be1ae8d763b47660e925329a81b90ded945280ca6595351d09cd7f095eac6",
-   "git_blob_sha": "4d41a0baa1fe37faa4cb1b09d949fcacd14043d9",
+   "bytes": 2863657,
+   "sha256": "4931b9642f50193eb057ce6004dbb4ff2f6a943d9764da3dc653edfd5bfe14fe",
+   "git_blob_sha": "0a62119b1da6dc1bacb7913966725f8055f4d557",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 4,
    "canais_sem_icone": 4,
@@ -1615,21 +1615,21 @@
     }
    ],
    "canais_publicados": 162,
-   "programas_publicados": 39750,
-   "sha256_publicado": "824be1ae8d763b47660e925329a81b90ded945280ca6595351d09cd7f095eac6",
-   "git_blob_sha_publicado": "4d41a0baa1fe37faa4cb1b09d949fcacd14043d9"
+   "programas_publicados": 45504,
+   "sha256_publicado": "4931b9642f50193eb057ce6004dbb4ff2f6a943d9764da3dc653edfd5bfe14fe",
+   "git_blob_sha_publicado": "0a62119b1da6dc1bacb7913966725f8055f4d557"
   },
   "epg-nos.pt.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 164,
    "programas": 37232,
-   "resumos": 35221,
+   "resumos": 35229,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1938742,
-   "sha256": "a8432c0feec36d233d8be1ee0dbb6ac501f2b91d55130ec318e4a20fce275bc2",
-   "git_blob_sha": "7b24f878e1fecf886ec51aab8595e3206e3791d6",
+   "bytes": 1939950,
+   "sha256": "38e0d574b73937c29b305d554265ad0bc16c4ebae6ca533e5a329d5abe75383d",
+   "git_blob_sha": "8dda578d0fa407a93a341eac6371146671f1b123",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 1,
    "canais_sem_icone": 1,
@@ -2396,20 +2396,20 @@
    ],
    "canais_publicados": 164,
    "programas_publicados": 37232,
-   "sha256_publicado": "a8432c0feec36d233d8be1ee0dbb6ac501f2b91d55130ec318e4a20fce275bc2",
-   "git_blob_sha_publicado": "7b24f878e1fecf886ec51aab8595e3206e3791d6"
+   "sha256_publicado": "38e0d574b73937c29b305d554265ad0bc16c4ebae6ca533e5a329d5abe75383d",
+   "git_blob_sha_publicado": "8dda578d0fa407a93a341eac6371146671f1b123"
   },
   "epg-digi.pt.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 88,
-   "programas": 23824,
-   "resumos": 23422,
+   "programas": 27022,
+   "resumos": 26620,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1342300,
-   "sha256": "f0eb3a0633f59b9dd20036f8ec500114994c95d82e0874efadb5fd2622a7f390",
-   "git_blob_sha": "fca5d55b6b15a33f6362c58a40cfa6fee7d3fb02",
+   "bytes": 1506426,
+   "sha256": "69d7cc19aa18fd2cfb073a4485232ec72ce4b482b49043842b5522263ca2dd2c",
+   "git_blob_sha": "b0d82df308f30f00fceca9957c244398f3678983",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 1,
    "canais_sem_icone": 1,
@@ -3175,21 +3175,21 @@
     }
    ],
    "canais_publicados": 88,
-   "programas_publicados": 23824,
-   "sha256_publicado": "f0eb3a0633f59b9dd20036f8ec500114994c95d82e0874efadb5fd2622a7f390",
-   "git_blob_sha_publicado": "fca5d55b6b15a33f6362c58a40cfa6fee7d3fb02"
+   "programas_publicados": 27022,
+   "sha256_publicado": "69d7cc19aa18fd2cfb073a4485232ec72ce4b482b49043842b5522263ca2dd2c",
+   "git_blob_sha_publicado": "b0d82df308f30f00fceca9957c244398f3678983"
   },
   "epg-vivo.br.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 166,
-   "programas": 31371,
+   "programas": 31359,
    "resumos": 31139,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1672942,
-   "sha256": "74a479ac189fc93fedf5216268e7ee1db40a5754b04e0e83d8bc70e5d1b24eb1",
-   "git_blob_sha": "6068e9263562c4d45490f94b109930cfdb063310",
+   "bytes": 1683137,
+   "sha256": "aeca6a4138f3ffcf284c1b6021f723b546d90b5039c8136e1e156847beed4750",
+   "git_blob_sha": "825815cc5a21a9c0c905e3ba004f151844754ffb",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 11,
    "canais_sem_icone": 11,
@@ -3970,21 +3970,21 @@
     }
    ],
    "canais_publicados": 166,
-   "programas_publicados": 31371,
-   "sha256_publicado": "74a479ac189fc93fedf5216268e7ee1db40a5754b04e0e83d8bc70e5d1b24eb1",
-   "git_blob_sha_publicado": "6068e9263562c4d45490f94b109930cfdb063310"
+   "programas_publicados": 31359,
+   "sha256_publicado": "aeca6a4138f3ffcf284c1b6021f723b546d90b5039c8136e1e156847beed4750",
+   "git_blob_sha_publicado": "825815cc5a21a9c0c905e3ba004f151844754ffb"
   },
   "epg-claro.br.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 250,
-   "programas": 50726,
-   "resumos": 43217,
+   "programas": 50738,
+   "resumos": 43096,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2475314,
-   "sha256": "50644689996b2d421f0ec280a1d3d5ecdabca5994c10680528ea032cf9d507a4",
-   "git_blob_sha": "6a373f21ae9e390847ca0ef5dc85fc0ea9d54bf2",
+   "bytes": 2486926,
+   "sha256": "e74b2535bf69610deddd55569fb95567983be86c15d2aaf6dfe96d6dfd0091ac",
+   "git_blob_sha": "5f3652413c3963c801d6c5280818c98d1b13ae1d",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 14,
    "canais_sem_icone": 14,
@@ -4777,21 +4777,21 @@
     }
    ],
    "canais_publicados": 250,
-   "programas_publicados": 50726,
-   "sha256_publicado": "50644689996b2d421f0ec280a1d3d5ecdabca5994c10680528ea032cf9d507a4",
-   "git_blob_sha_publicado": "6a373f21ae9e390847ca0ef5dc85fc0ea9d54bf2"
+   "programas_publicados": 50738,
+   "sha256_publicado": "e74b2535bf69610deddd55569fb95567983be86c15d2aaf6dfe96d6dfd0091ac",
+   "git_blob_sha_publicado": "5f3652413c3963c801d6c5280818c98d1b13ae1d"
   },
   "epg-oi.br.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 150,
-   "programas": 28759,
-   "resumos": 28370,
+   "programas": 28837,
+   "resumos": 28460,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1805763,
-   "sha256": "794ef09d29f4e0dd2da045b4a9d04b4465ffa7d79553981bca4644473d7a499a",
-   "git_blob_sha": "17d5ab7814f724784718c74cf4b5fbb4640a2041",
+   "bytes": 1822579,
+   "sha256": "d275696ffdb4a5479eed75eb96c62c3fe7c127490a4d284d15c539f17eec0b06",
+   "git_blob_sha": "8c5f18504e4e625bb146cb5dc5c3c0b5c0d721d6",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 5,
    "canais_sem_icone": 5,
@@ -5577,21 +5577,21 @@
     }
    ],
    "canais_publicados": 150,
-   "programas_publicados": 28759,
-   "sha256_publicado": "794ef09d29f4e0dd2da045b4a9d04b4465ffa7d79553981bca4644473d7a499a",
-   "git_blob_sha_publicado": "17d5ab7814f724784718c74cf4b5fbb4640a2041"
+   "programas_publicados": 28837,
+   "sha256_publicado": "d275696ffdb4a5479eed75eb96c62c3fe7c127490a4d284d15c539f17eec0b06",
+   "git_blob_sha_publicado": "8c5f18504e4e625bb146cb5dc5c3c0b5c0d721d6"
   },
   "epg-sky.br.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 175,
-   "programas": 31779,
-   "resumos": 31251,
+   "programas": 31843,
+   "resumos": 31294,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1876119,
-   "sha256": "dec06db2dca6ad52b774cb2f6606363bf4929e68b1ba513945908bf556a27dea",
-   "git_blob_sha": "5eb9d92012be00ae5c4cc4aeb88f63b5f6e9c17a",
+   "bytes": 1889780,
+   "sha256": "9ec1c0aead2588eda9344bf0c76bc4518d3feed8fd31425ec4991eb6b2f3f846",
+   "git_blob_sha": "ac6b2905d64df708aedc3fd7f9a2ad3a5d7021b3",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 1,
    "canais_sem_icone": 1,
@@ -6357,21 +6357,21 @@
     }
    ],
    "canais_publicados": 175,
-   "programas_publicados": 31779,
-   "sha256_publicado": "dec06db2dca6ad52b774cb2f6606363bf4929e68b1ba513945908bf556a27dea",
-   "git_blob_sha_publicado": "5eb9d92012be00ae5c4cc4aeb88f63b5f6e9c17a"
+   "programas_publicados": 31843,
+   "sha256_publicado": "9ec1c0aead2588eda9344bf0c76bc4518d3feed8fd31425ec4991eb6b2f3f846",
+   "git_blob_sha_publicado": "ac6b2905d64df708aedc3fd7f9a2ad3a5d7021b3"
   },
   "epg-sky.uk.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 466,
-   "programas": 106698,
-   "resumos": 106285,
+   "programas": 106679,
+   "resumos": 106266,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 8654692,
-   "sha256": "6bebb8f8e2cfb904ab02df071ef2dd169019df883ee5ea5a332746aa197601a1",
-   "git_blob_sha": "6117b061ea54c62935d121ad9e05c7e02d75c352",
+   "bytes": 8656462,
+   "sha256": "5f8aa0e862141ee81ef0506522c668b69bc754ed87b684c8d88f7e4b00ba8349",
+   "git_blob_sha": "bf6a4c39b0173e9bc36b17b0ac17c4d195cb1d3b",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 10,
    "canais_sem_icone": 10,
@@ -7182,21 +7182,21 @@
     }
    ],
    "canais_publicados": 466,
-   "programas_publicados": 106698,
-   "sha256_publicado": "6bebb8f8e2cfb904ab02df071ef2dd169019df883ee5ea5a332746aa197601a1",
-   "git_blob_sha_publicado": "6117b061ea54c62935d121ad9e05c7e02d75c352"
+   "programas_publicados": 106679,
+   "sha256_publicado": "5f8aa0e862141ee81ef0506522c668b69bc754ed87b684c8d88f7e4b00ba8349",
+   "git_blob_sha_publicado": "bf6a4c39b0173e9bc36b17b0ac17c4d195cb1d3b"
   },
   "epg-virgin-media.uk.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 191,
-   "programas": 44995,
-   "resumos": 44920,
+   "programas": 45057,
+   "resumos": 45000,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 4213577,
-   "sha256": "57ccf2a0c4c66ecb21e44de678689d029f17305c27779dc648eda4048d0db077",
-   "git_blob_sha": "c6ec0b68cd3779303a3594ef3f3e9489a74130f2",
+   "bytes": 4221264,
+   "sha256": "5fabd6d4a49efce362ffb7cee85202f0ece9bb84c950282c4352e64c515b1478",
+   "git_blob_sha": "78e1a4791cf57a5fcd71b6e96ce0fe0bac990e89",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 16,
    "canais_sem_icone": 16,
@@ -8007,21 +8007,21 @@
     }
    ],
    "canais_publicados": 191,
-   "programas_publicados": 44995,
-   "sha256_publicado": "57ccf2a0c4c66ecb21e44de678689d029f17305c27779dc648eda4048d0db077",
-   "git_blob_sha_publicado": "c6ec0b68cd3779303a3594ef3f3e9489a74130f2"
+   "programas_publicados": 45057,
+   "sha256_publicado": "5fabd6d4a49efce362ffb7cee85202f0ece9bb84c950282c4352e64c515b1478",
+   "git_blob_sha_publicado": "78e1a4791cf57a5fcd71b6e96ce0fe0bac990e89"
   },
   "epg-movistar.es.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 137,
-   "programas": 22388,
-   "resumos": 22225,
+   "programas": 21824,
+   "resumos": 21687,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2126241,
-   "sha256": "f1849188f18a736d7f9296fc3f79548d82fd979cdce20cbcfef00701ba4bf873",
-   "git_blob_sha": "fe9548e31b420c53fae287fc05d1aeff38d195f2",
+   "bytes": 2064698,
+   "sha256": "00333356afd40b8c2c9f497d368d01f5478c29bad1ab8b630b17a8ccf6f8f44f",
+   "git_blob_sha": "5a40d6fbe4ae7a9fdfcc6e66abb2bcb2457744e6",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "canais_sem_icone": 0,
@@ -8781,9 +8781,9 @@
    "exemplos_nomes_qualidade": [],
    "exemplos_icones_em_falta": [],
    "canais_publicados": 137,
-   "programas_publicados": 22388,
-   "sha256_publicado": "f1849188f18a736d7f9296fc3f79548d82fd979cdce20cbcfef00701ba4bf873",
-   "git_blob_sha_publicado": "fe9548e31b420c53fae287fc05d1aeff38d195f2"
+   "programas_publicados": 21824,
+   "sha256_publicado": "00333356afd40b8c2c9f497d368d01f5478c29bad1ab8b630b17a8ccf6f8f44f",
+   "git_blob_sha_publicado": "5a40d6fbe4ae7a9fdfcc6e66abb2bcb2457744e6"
   },
   "epg-orange.es.xml.gz": {
    "estado": "publicado",
@@ -8793,9 +8793,9 @@
    "resumos": 39584,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2442772,
-   "sha256": "69810a00ab15360691ae3d30f73da0e018614a1d43c4e9aeb7cdcea97eeb1325",
-   "git_blob_sha": "264cacf4a69e2ad2b50d95ce5aa00b0014a80a4e",
+   "bytes": 2442642,
+   "sha256": "f3200765b4715fe297b0faf0c0fbdf3083dc8f669d9a3604d4d7f0755417525b",
+   "git_blob_sha": "d1e0f1bccf39a57f74523b5a65117d2ae268b8d1",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "canais_sem_icone": 0,
@@ -9556,8 +9556,8 @@
    "exemplos_icones_em_falta": [],
    "canais_publicados": 208,
    "programas_publicados": 40307,
-   "sha256_publicado": "69810a00ab15360691ae3d30f73da0e018614a1d43c4e9aeb7cdcea97eeb1325",
-   "git_blob_sha_publicado": "264cacf4a69e2ad2b50d95ce5aa00b0014a80a4e"
+   "sha256_publicado": "f3200765b4715fe297b0faf0c0fbdf3083dc8f669d9a3604d4d7f0755417525b",
+   "git_blob_sha_publicado": "d1e0f1bccf39a57f74523b5a65117d2ae268b8d1"
   },
   "epg-canal-plus.fr.xml.gz": {
    "estado": "mantido",
@@ -9565,13 +9565,13 @@
     "queda de canais de 26.0% acima do limite de 20%"
    ],
    "canais": 111,
-   "programas": 15144,
-   "resumos": 11323,
+   "programas": 15051,
+   "resumos": 11235,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1273723,
-   "sha256": "f3c803166e8ec8ba3253206d9128874f9e54458ee02f902c7f8acbafd0ce65d0",
-   "git_blob_sha": "044a15d045a87937cfd153da629a74fab988950e",
+   "bytes": 1271913,
+   "sha256": "17a8e5182d918dec6da02dce273d66f8d76a8763d3f5cf6403568fc9ac6a6c46",
+   "git_blob_sha": "d3b434bcd3f3c06108c065936a49c863cace6c4d",
    "queda_canais_pct": 26.0,
    "icones_em_falta": 0,
    "canais_sem_icone": 0,
@@ -10339,13 +10339,13 @@
    "estado": "publicado",
    "falhas": [],
    "canais": 209,
-   "programas": 27838,
-   "resumos": 20399,
+   "programas": 27887,
+   "resumos": 20479,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1846186,
-   "sha256": "cff59423a5415b348da5ff0831a741a51182153061cb3674baacdfc4038eeb5b",
-   "git_blob_sha": "6b5fc30846a4d899fe25575eae24a22be4d9b83c",
+   "bytes": 1847791,
+   "sha256": "e5f4eaf2309ec52dda5dd574cb1412ee5f42f1cae2c0ff9994108d907026b622",
+   "git_blob_sha": "ebf46f67da49fa18124f34b428017f9e2c6f772d",
    "queda_canais_pct": -15.47,
    "icones_em_falta": 26,
    "canais_sem_icone": 26,
@@ -11156,21 +11156,21 @@
     }
    ],
    "canais_publicados": 209,
-   "programas_publicados": 27838,
-   "sha256_publicado": "cff59423a5415b348da5ff0831a741a51182153061cb3674baacdfc4038eeb5b",
-   "git_blob_sha_publicado": "6b5fc30846a4d899fe25575eae24a22be4d9b83c"
+   "programas_publicados": 27887,
+   "sha256_publicado": "e5f4eaf2309ec52dda5dd574cb1412ee5f42f1cae2c0ff9994108d907026b622",
+   "git_blob_sha_publicado": "ebf46f67da49fa18124f34b428017f9e2c6f772d"
   },
   "epg-sky.it.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 129,
-   "programas": 14244,
-   "resumos": 14192,
+   "programas": 14245,
+   "resumos": 14193,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 1218605,
-   "sha256": "b38f66772e0086882684ed6b67a831efd1dea2761dce3bc82109a916f8d3f493",
-   "git_blob_sha": "a3bf67393406771550c73d1c5f4297ceb7af196c",
+   "bytes": 1219938,
+   "sha256": "2db3dabf8b2215559b406445f443685bf5a3bf841e09d1ff249b524ff301ab44",
+   "git_blob_sha": "d7e576cd57e8af487bc776aa5b1d9163aeece476",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 14,
    "canais_sem_icone": 14,
@@ -11981,9 +11981,9 @@
     }
    ],
    "canais_publicados": 129,
-   "programas_publicados": 14244,
-   "sha256_publicado": "b38f66772e0086882684ed6b67a831efd1dea2761dce3bc82109a916f8d3f493",
-   "git_blob_sha_publicado": "a3bf67393406771550c73d1c5f4297ceb7af196c"
+   "programas_publicados": 14245,
+   "sha256_publicado": "2db3dabf8b2215559b406445f443685bf5a3bf841e09d1ff249b524ff301ab44",
+   "git_blob_sha_publicado": "d7e576cd57e8af487bc776aa5b1d9163aeece476"
   },
   "epg-timvision.it.xml.gz": {
    "estado": "publicado",
@@ -11993,9 +11993,9 @@
    "resumos": 2188,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 184044,
-   "sha256": "c75167d76e8f01289f21b1a8a4d1bc2f20c38093a3c21b4eca9ae8b5396a09d3",
-   "git_blob_sha": "b86d26e5881049f2417593223ae130280f25fb40",
+   "bytes": 183963,
+   "sha256": "a48fc954bbe89524b9517eb04b5687738f8771d94e50829d587327c03b597ef3",
+   "git_blob_sha": "a6c8c091c212ba9bcb09f815205b603e216eb0b6",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 2,
    "canais_sem_icone": 2,
@@ -12767,20 +12767,20 @@
    ],
    "canais_publicados": 25,
    "programas_publicados": 2195,
-   "sha256_publicado": "c75167d76e8f01289f21b1a8a4d1bc2f20c38093a3c21b4eca9ae8b5396a09d3",
-   "git_blob_sha_publicado": "b86d26e5881049f2417593223ae130280f25fb40"
+   "sha256_publicado": "a48fc954bbe89524b9517eb04b5687738f8771d94e50829d587327c03b597ef3",
+   "git_blob_sha_publicado": "a6c8c091c212ba9bcb09f815205b603e216eb0b6"
   },
   "epg-bell.ca.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 193,
-   "programas": 25732,
-   "resumos": 25232,
+   "programas": 25729,
+   "resumos": 25229,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 2176042,
-   "sha256": "65b464fe1b1de1e938e781ece9b5772fa17f7dbda8c3ba2926b39c3e5288c30a",
-   "git_blob_sha": "3e49e4c5edcb3df730da517e9987e07afafa98a4",
+   "bytes": 2175888,
+   "sha256": "01b1ca73d9e5178aade09bcc10e0e2f2c48db0d3dc1e139d89e059d4129a3e9a",
+   "git_blob_sha": "d9d2d7da3f2c08525a0bc9bf169d7bb5c5b55d6e",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 3,
    "canais_sem_icone": 3,
@@ -13556,21 +13556,21 @@
     }
    ],
    "canais_publicados": 193,
-   "programas_publicados": 25732,
-   "sha256_publicado": "65b464fe1b1de1e938e781ece9b5772fa17f7dbda8c3ba2926b39c3e5288c30a",
-   "git_blob_sha_publicado": "3e49e4c5edcb3df730da517e9987e07afafa98a4"
+   "programas_publicados": 25729,
+   "sha256_publicado": "01b1ca73d9e5178aade09bcc10e0e2f2c48db0d3dc1e139d89e059d4129a3e9a",
+   "git_blob_sha_publicado": "d9d2d7da3f2c08525a0bc9bf169d7bb5c5b55d6e"
   },
   "epg-rogers.ca.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 340,
-   "programas": 41139,
-   "resumos": 39199,
+   "programas": 41234,
+   "resumos": 39293,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 3038638,
-   "sha256": "32770a18a39da7111f0dfe895299c557962fbfbf046132e0ee1e3c6ddbd9e3cf",
-   "git_blob_sha": "43e58986cd4d554bf44d755420b8e73f7996605b",
+   "bytes": 3042984,
+   "sha256": "036baf39f556753b2383af619d89e60fc5a7b248513a027ab1445b4468b55487",
+   "git_blob_sha": "133540e02361253ddf7bf9f6a69c7d0e2f8fe23b",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 12,
    "canais_sem_icone": 12,
@@ -14381,21 +14381,21 @@
     }
    ],
    "canais_publicados": 340,
-   "programas_publicados": 41139,
-   "sha256_publicado": "32770a18a39da7111f0dfe895299c557962fbfbf046132e0ee1e3c6ddbd9e3cf",
-   "git_blob_sha_publicado": "43e58986cd4d554bf44d755420b8e73f7996605b"
+   "programas_publicados": 41234,
+   "sha256_publicado": "036baf39f556753b2383af619d89e60fc5a7b248513a027ab1445b4468b55487",
+   "git_blob_sha_publicado": "133540e02361253ddf7bf9f6a69c7d0e2f8fe23b"
   },
   "epg-directv.us.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 325,
-   "programas": 62291,
-   "resumos": 58829,
+   "programas": 60403,
+   "resumos": 57206,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 4590806,
-   "sha256": "b6ee367f3a45c09b085bde36b13c0879d59dcdda0933ac5f801415c7f2c4ea3f",
-   "git_blob_sha": "d0311653655d5493e51a031101025b22cdba9596",
+   "bytes": 4470307,
+   "sha256": "264b2703613e273501d64a3d90cec4c5481208b278ecaf9cdbb7afd7ace62c0c",
+   "git_blob_sha": "4f0575b1dc781dcb964c83fef57279a05719af63",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 9,
    "canais_sem_icone": 9,
@@ -15201,21 +15201,21 @@
     }
    ],
    "canais_publicados": 325,
-   "programas_publicados": 62291,
-   "sha256_publicado": "b6ee367f3a45c09b085bde36b13c0879d59dcdda0933ac5f801415c7f2c4ea3f",
-   "git_blob_sha_publicado": "d0311653655d5493e51a031101025b22cdba9596"
+   "programas_publicados": 60403,
+   "sha256_publicado": "264b2703613e273501d64a3d90cec4c5481208b278ecaf9cdbb7afd7ace62c0c",
+   "git_blob_sha_publicado": "4f0575b1dc781dcb964c83fef57279a05719af63"
   },
   "epg-xfinity.us.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 192,
-   "programas": 37564,
-   "resumos": 35383,
+   "programas": 37565,
+   "resumos": 35422,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 3097591,
-   "sha256": "1e494650a65c0dfd56e454e27cf3600a81432fbf28abeb1ea6067c9338b2fc74",
-   "git_blob_sha": "ff877e0708afa561cb06ea2b7b35a974cfb5fde2",
+   "bytes": 3096734,
+   "sha256": "62df2e77f560e94b987c93028c6593c41056fb9af6825378fb9248966df6404a",
+   "git_blob_sha": "b5faa50f213c208451126816f940d23e49f49063",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "canais_sem_icone": 0,
@@ -15975,49 +15975,49 @@
    "exemplos_nomes_qualidade": [],
    "exemplos_icones_em_falta": [],
    "canais_publicados": 192,
-   "programas_publicados": 37564,
-   "sha256_publicado": "1e494650a65c0dfd56e454e27cf3600a81432fbf28abeb1ea6067c9338b2fc74",
-   "git_blob_sha_publicado": "ff877e0708afa561cb06ea2b7b35a974cfb5fde2"
+   "programas_publicados": 37565,
+   "sha256_publicado": "62df2e77f560e94b987c93028c6593c41056fb9af6825378fb9248966df6404a",
+   "git_blob_sha_publicado": "b5faa50f213c208451126816f940d23e49f49063"
   },
   "epg-pluto.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 2107,
-   "programas": 85691,
-   "resumos": 85640,
+   "programas": 85996,
+   "resumos": 85945,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 6568585,
-   "sha256": "91c93f0d235fe715b7c0e7cb6bf797f249e7aeef6cb558459aff354ca6a8b228",
-   "git_blob_sha": "02c5795ad3f25e078dd3619207d19ec25354d3eb",
+   "bytes": 6602958,
+   "sha256": "901c10dfe8f34af324b7583597519858fbbc0352144fdc0fa0b7d8c13dd4916b",
+   "git_blob_sha": "a95cc4aa8cc5c69e16fbe6b7d7f4eae6a5cc8df7",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
-   "hash_programas": "abeeedad348317df694326d25654578280fb77345f5b470181b2d0cfa118023a",
+   "hash_programas": "de79a8fcf4b20d3630cbe2c7b9c5c43f45ee2b827531d8e9c653f8498e849db3",
    "canais_publicados": 2107,
-   "programas_publicados": 85691,
-   "sha256_publicado": "91c93f0d235fe715b7c0e7cb6bf797f249e7aeef6cb558459aff354ca6a8b228",
-   "git_blob_sha_publicado": "02c5795ad3f25e078dd3619207d19ec25354d3eb"
+   "programas_publicados": 85996,
+   "sha256_publicado": "901c10dfe8f34af324b7583597519858fbbc0352144fdc0fa0b7d8c13dd4916b",
+   "git_blob_sha_publicado": "a95cc4aa8cc5c69e16fbe6b7d7f4eae6a5cc8df7"
   },
   "epg-plutotv-cores.xml.gz": {
    "estado": "publicado",
    "falhas": [],
    "canais": 2107,
-   "programas": 85691,
-   "resumos": 85640,
+   "programas": 85996,
+   "resumos": 85945,
    "canais_sem_programas": 0,
    "sobreposicoes": 0,
-   "bytes": 6568581,
-   "sha256": "e5ee07cda1c3fc2152ea8d0042ec9ba5076cd73eed802a0cc5321da050d7a9a2",
-   "git_blob_sha": "b8761a42b0ee965c972a4a4ab997cfd87a09b341",
+   "bytes": 6603059,
+   "sha256": "68933da36c43a3ea2254259e3536b91b3aa2e2c21ca25cd60662082ed34b7a7c",
+   "git_blob_sha": "7d0fa4d384454d12059ce679513d15a52f56bc62",
    "queda_canais_pct": 0.0,
    "icones_em_falta": 0,
    "exemplos_icones_em_falta": [],
-   "hash_programas": "abeeedad348317df694326d25654578280fb77345f5b470181b2d0cfa118023a",
+   "hash_programas": "de79a8fcf4b20d3630cbe2c7b9c5c43f45ee2b827531d8e9c653f8498e849db3",
    "canais_publicados": 2107,
-   "programas_publicados": 85691,
-   "sha256_publicado": "e5ee07cda1c3fc2152ea8d0042ec9ba5076cd73eed802a0cc5321da050d7a9a2",
-   "git_blob_sha_publicado": "b8761a42b0ee965c972a4a4ab997cfd87a09b341"
+   "programas_publicados": 85996,
+   "sha256_publicado": "68933da36c43a3ea2254259e3536b91b3aa2e2c21ca25cd60662082ed34b7a7c",
+   "git_blob_sha_publicado": "7d0fa4d384454d12059ce679513d15a52f56bc62"
   }
  },
  "publicados": [
@@ -16042,11 +16042,11 @@
   "epg-pluto.xml.gz",
   "epg-plutotv-cores.xml.gz"
  ],
- "desc_255_restantes": 702,
+ "desc_255_restantes": 703,
  "pluto_par": {
   "publicado_em_conjunto": true,
-  "hash_programas_branco": "abeeedad348317df694326d25654578280fb77345f5b470181b2d0cfa118023a",
-  "hash_programas_cores": "abeeedad348317df694326d25654578280fb77345f5b470181b2d0cfa118023a",
+  "hash_programas_branco": "de79a8fcf4b20d3630cbe2c7b9c5c43f45ee2b827531d8e9c653f8498e849db3",
+  "hash_programas_cores": "de79a8fcf4b20d3630cbe2c7b9c5c43f45ee2b827531d8e9c653f8498e849db3",
   "hashes_iguais": true
  },
  "recolhas": [
@@ -16054,42 +16054,42 @@
    "guia": "guide-br-alt-mi.xml",
    "estado": "ok",
    "canais": "22",
-   "programas": "2682",
+   "programas": "2685",
    "mensagem": ""
   },
   {
    "guia": "guide-br-mi.xml",
    "estado": "ok",
    "canais": "43",
-   "programas": "5301",
+   "programas": "5353",
    "mensagem": ""
   },
   {
    "guia": "guide-br-sky-oi.xml",
    "estado": "ok",
    "canais": "21",
-   "programas": "1944",
+   "programas": "1966",
    "mensagem": ""
   },
   {
    "guia": "guide.xml",
    "estado": "ok",
    "canais": "107",
-   "programas": "18945",
+   "programas": "19583",
    "mensagem": ""
   },
   {
    "guia": "guide-br-alt-mi2.xml",
    "estado": "ok",
    "canais": "5",
-   "programas": "361",
+   "programas": "396",
    "mensagem": ""
   },
   {
    "guia": "guide-br-mi2.xml",
    "estado": "ok",
    "canais": "31",
-   "programas": "4790",
+   "programas": "4884",
    "mensagem": ""
   },
   {
@@ -16110,84 +16110,84 @@
    "guia": "guide-br-alt-mi-retry.xml",
    "estado": "ok",
    "canais": "33",
-   "programas": "2630",
+   "programas": "2569",
    "mensagem": ""
   },
   {
    "guia": "guide-br-mi3.xml",
    "estado": "ok",
    "canais": "43",
-   "programas": "3136",
+   "programas": "2952",
    "mensagem": ""
   },
   {
    "guia": "guide-br.xml",
    "estado": "ok",
    "canais": "393",
-   "programas": "63455",
+   "programas": "63248",
    "mensagem": ""
   },
   {
    "guia": "guide-vivo-full.xml",
    "estado": "ok",
    "canais": "397",
-   "programas": "30782",
+   "programas": "30772",
    "mensagem": ""
   },
   {
    "guia": "guide-br-alt-oficiais.xml",
    "estado": "ok",
    "canais": "2",
-   "programas": "370",
+   "programas": "430",
    "mensagem": ""
   },
   {
    "guia": "guide-br-alt-agregadores.xml",
    "estado": "ok",
    "canais": "86",
-   "programas": "6837",
-   "mensagem": ""
-  },
-  {
-   "guia": "guide-us-directv-com.xml",
-   "estado": "ok",
-   "canais": "355",
-   "programas": "69438",
+   "programas": "6836",
    "mensagem": ""
   },
   {
    "guia": "guide-us-pluto-tv.xml",
    "estado": "ok",
    "canais": "427",
-   "programas": "24249",
+   "programas": "26818",
+   "mensagem": ""
+  },
+  {
+   "guia": "guide-us-directv-com.xml",
+   "estado": "ok",
+   "canais": "355",
+   "programas": "69394",
    "mensagem": ""
   },
   {
    "guia": "guide-us-zap2it-com.xml",
    "estado": "ok",
    "canais": "59",
-   "programas": "1077",
-   "mensagem": ""
-  },
-  {
-   "guia": "guide-us-ontvtonight-com.xml",
-   "estado": "ok",
-   "canais": "110",
-   "programas": "28274",
+   "programas": "603",
    "mensagem": ""
   },
   {
    "guia": "guide-us-xumo-tv.xml",
    "estado": "ok",
    "canais": "165",
-   "programas": "14823",
+   "programas": "14900",
+   "mensagem": ""
+  },
+  {
+   "guia": "guide-us-ontvtonight-com.xml",
+   "estado": "ok",
+   "canais": "110",
+   "programas": "28232",
    "mensagem": ""
   },
   {
    "guia": "guide-us-tcm-com.xml",
    "estado": "ok",
    "canais": "1",
-   "programas": "129",
+   "programas": "127",
    "mensagem": ""
   },
   {
@@ -16215,49 +16215,49 @@
    "guia": "guide-us-pluto-tv-repeticao.xml",
    "estado": "ok",
    "canais": "427",
-   "programas": "24249",
+   "programas": "26818",
    "mensagem": ""
   },
   {
    "guia": "guide-us-pluto-tv.xml",
    "estado": "ok",
    "canais": "427",
-   "programas": "24249",
+   "programas": "26818",
    "mensagem": "verificacao US Pluto: canais sem programas reais registados em us-pluto-verificacao.json"
   },
   {
    "guia": "guide-us.xml",
    "estado": "ok",
    "canais": "1042",
-   "programas": "137990",
+   "programas": "140074",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-ee.xml",
    "estado": "ok",
    "canais": "77",
-   "programas": "16412",
+   "programas": "16493",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-mytelly.xml",
    "estado": "ok",
    "canais": "134",
-   "programas": "4612",
+   "programas": "3638",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-sky.xml",
    "estado": "ok",
    "canais": "308",
-   "programas": "64008",
+   "programas": "63982",
    "mensagem": ""
   },
   {
    "guia": "guide-uk-freeview.xml",
    "estado": "ok",
    "canais": "265",
-   "programas": "49122",
+   "programas": "49202",
    "mensagem": ""
   },
   {
@@ -16285,7 +16285,7 @@
    "guia": "guide-uk-virgin.xml",
    "estado": "ok",
    "canais": "4",
-   "programas": "322",
+   "programas": "321",
    "mensagem": ""
   },
   {
@@ -16299,98 +16299,98 @@
    "guia": "guide-uk.xml",
    "estado": "ok",
    "canais": "496",
-   "programas": "137427",
+   "programas": "136587",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-au.xml",
    "estado": "ok",
    "canais": "40",
-   "programas": "2064",
+   "programas": "2285",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-br.xml",
    "estado": "ok",
    "canais": "172",
-   "programas": "11151",
+   "programas": "12346",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-de.xml",
    "estado": "ok",
    "canais": "203",
-   "programas": "11915",
+   "programas": "13236",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-ca.xml",
    "estado": "ok",
    "canais": "212",
-   "programas": "14492",
+   "programas": "16045",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-fr.xml",
    "estado": "ok",
    "canais": "138",
-   "programas": "9001",
+   "programas": "9864",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-es.xml",
    "estado": "ok",
    "canais": "149",
-   "programas": "8890",
+   "programas": "9820",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-fi.xml",
    "estado": "ok",
    "canais": "157",
-   "programas": "10524",
+   "programas": "11666",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-dk.xml",
    "estado": "ok",
    "canais": "240",
-   "programas": "16299",
+   "programas": "18063",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-it.xml",
    "estado": "ok",
    "canais": "128",
-   "programas": "7714",
+   "programas": "8521",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-no.xml",
    "estado": "ok",
    "canais": "188",
-   "programas": "13026",
-   "mensagem": ""
-  },
-  {
-   "guia": "guide-pluto-se.xml",
-   "estado": "ok",
-   "canais": "207",
-   "programas": "14149",
-   "mensagem": ""
-  },
-  {
-   "guia": "guide-pluto-latam.xml",
-   "estado": "ok",
-   "canais": "203",
-   "programas": "12700",
+   "programas": "14446",
    "mensagem": ""
   },
   {
    "guia": "guide-pluto-uk.xml",
    "estado": "ok",
    "canais": "205",
-   "programas": "11031",
+   "programas": "12194",
+   "mensagem": ""
+  },
+  {
+   "guia": "guide-pluto-latam.xml",
+   "estado": "ok",
+   "canais": "203",
+   "programas": "14000",
+   "mensagem": ""
+  },
+  {
+   "guia": "guide-pluto-se.xml",
+   "estado": "ok",
+   "canais": "207",
+   "programas": "15683",
    "mensagem": ""
   },
   {
@@ -16404,28 +16404,28 @@
    "guia": "guide-op-sky-uk.xml",
    "estado": "ok",
    "canais": "507",
-   "programas": "121967",
+   "programas": "121985",
    "mensagem": ""
   },
   {
    "guia": "guide-op-movistar.xml",
    "estado": "ok",
    "canais": "143",
-   "programas": "24902",
+   "programas": "24917",
    "mensagem": ""
   },
   {
    "guia": "guide-op-virgin-media.xml",
    "estado": "ok",
    "canais": "236",
-   "programas": "47722",
+   "programas": "47788",
    "mensagem": ""
   },
   {
    "guia": "guide-op-canal-plus-batch-00.xml",
    "estado": "ok",
    "canais": "20",
-   "programas": "296",
+   "programas": "148",
    "mensagem": ""
   },
   {
@@ -16451,10 +16451,10 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-04.xml",
-   "estado": "falha-zero-reposta",
+   "estado": "ok",
    "canais": "20",
-   "programas": "146",
-   "mensagem": "recolha terminou com zero programas"
+   "programas": "151",
+   "mensagem": ""
   },
   {
    "guia": "guide-op-canal-plus-batch-05.xml",
@@ -16548,6 +16548,13 @@
    "mensagem": "recolha terminou com zero programas"
   },
   {
+   "guia": "guide-op-sky-it.xml",
+   "estado": "ok",
+   "canais": "135",
+   "programas": "33061",
+   "mensagem": ""
+  },
+  {
    "guia": "guide-op-canal-plus-batch-14.xml",
    "estado": "falha-zero-sem-anterior",
    "canais": "0",
@@ -16591,10 +16598,10 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-17.xml",
-   "estado": "falha-zero-reposta",
+   "estado": "ok",
    "canais": "20",
-   "programas": "150",
-   "mensagem": "recolha terminou com zero programas"
+   "programas": "111",
+   "mensagem": ""
   },
   {
    "guia": "guide-op-canal-plus-batch-18.xml",
@@ -16621,7 +16628,7 @@
    "guia": "guide-op-canal-plus.xml",
    "estado": "ok",
    "canais": "300",
-   "programas": "2626",
+   "programas": "2444",
    "mensagem": ""
   },
   {
@@ -16699,16 +16706,6 @@
   },
   {
    "fonte": "recolha guide-op-canal-plus-batch-03.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
-   "fonte": "recolha guide-op-canal-plus-batch-04.xml",
    "mensagem": "recolha terminou com zero programas",
    "sufixos": [
     ".us",
@@ -16898,16 +16895,6 @@
    "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
   },
   {
-   "fonte": "recolha guide-op-canal-plus-batch-17.xml",
-   "mensagem": "recolha terminou com zero programas",
-   "sufixos": [
-    ".us",
-    ".us2",
-    ".us_locals1"
-   ],
-   "nota": "fonte falhada: programas bons anteriores restaurados no âmbito da guia"
-  },
-  {
    "fonte": "recolha guide-op-canal-plus-batch-18.xml",
    "mensagem": "recolha terminou com zero programas",
    "sufixos": [
@@ -16967,7 +16954,7 @@
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "elementos sem uso no TiviMate e espaços de formatação fora em todos os canais: 238076258 caracteres de XML removidos"
+   "mensagem": "elementos sem uso no TiviMate e espaços de formatação fora em todos os canais: 238208105 caracteres de XML removidos"
   },
   {
    "etapa": "tamanho-epg-unico",
@@ -16977,12 +16964,12 @@
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 95 MB: canais canadianos, britânicos, brasileiros, canais .mx aligeirados pela ordem fixada"
+   "mensagem": "EPG único acima de 95 MB: canais canadianos, britânicos, brasileiros, canais .dk aligeirados pela ordem fixada"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 95 MB: canais canais .dk, canais .se, canais .no, canais .de aligeirados pela ordem fixada"
+   "mensagem": "EPG único acima de 95 MB: canais canais .mx, canais .se, canais .no, canais .de aligeirados pela ordem fixada"
   },
   {
    "etapa": "tamanho-epg-unico",
@@ -17007,12 +16994,12 @@
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: canais canadianos, britânicos, brasileiros, canais .mx aligeirados em passagem funda"
+   "mensagem": "EPG único acima de 100 MB: canais canadianos, britânicos, brasileiros, canais .dk aligeirados em passagem funda"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: canais canais .dk, canais .se, canais .no, canais .de aligeirados em passagem funda"
+   "mensagem": "EPG único acima de 100 MB: canais canais .mx, canais .se, canais .no, canais .de aligeirados em passagem funda"
   },
   {
    "etapa": "tamanho-epg-unico",
@@ -17037,12 +17024,12 @@
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: resumos canadianos, britânicos, brasileiros, canais .mx cortados a 120 caracteres por palavra"
+   "mensagem": "EPG único acima de 100 MB: resumos canadianos, britânicos, brasileiros, canais .dk cortados a 120 caracteres por palavra"
   },
   {
    "etapa": "tamanho-epg-unico",
    "rc": 0,
-   "mensagem": "EPG único acima de 100 MB: resumos canais .dk, canais .se, canais .no, canais .de cortados a 120 caracteres por palavra"
+   "mensagem": "EPG único acima de 100 MB: resumos canais .mx, canais .se, canais .no, canais .de cortados a 120 caracteres por palavra"
   },
   {
    "etapa": "tamanho-epg-unico",
@@ -17069,13 +17056,13 @@
   "traducao_pt": {
    "canais_ambito": 69,
    "entradas_cache": 4966,
-   "programas_ambito": 20120,
-   "resumos_vistos": 23257,
-   "resumos_traduzidos": 10641,
-   "subtitulos_vistos": 3637,
-   "subtitulos_traduzidos": 1744,
+   "programas_ambito": 20983,
+   "resumos_vistos": 24094,
+   "resumos_traduzidos": 11374,
+   "subtitulos_vistos": 3571,
+   "subtitulos_traduzidos": 1709,
    "temporadas_convertidas": 0,
-   "textos_sem_cache": 14509,
+   "textos_sem_cache": 14582,
    "canais_com_traducao": [
     "360.TuneBox.pt",
     "ARTE.(Deutsch).pt",
@@ -17106,6 +17093,8 @@
     "FightBox.pt",
     "France.24.(F).pt",
     "France.24.(I).pt",
+    "France.24.Frances.pt",
+    "France.24.Ingles.pt",
     "FunBox.4K.pt",
     "FunBox.pt",
     "Gametoon.pt",
@@ -17150,9 +17139,9 @@
    "alvos": 27,
    "criadas": 27,
    "sem_criar": [],
-   "programas_adicionados": 4481,
-   "resumos_adicionados": 3787,
-   "categorias_adicionadas": 3365,
+   "programas_adicionados": 4482,
+   "resumos_adicionados": 3788,
+   "categorias_adicionadas": 3366,
    "falha_fonte_fresca": null,
    "canais": {
     "AfricanewsEnglish.cor.pt": {
@@ -17357,9 +17346,9 @@
      "nome_visivel": "Italian Fishing TV (Cor PT)",
      "fonte_programas": "clone-base",
      "base_presente": true,
-     "programas": 159,
-     "resumos": 159,
-     "categorias": 141,
+     "programas": 160,
+     "resumos": 160,
+     "categorias": 142,
      "logo": "https://raw.githubusercontent.com/riverpso/epg/main/logos/m3upt/ItalianFishingTV.it.png",
      "logo_guardado": true,
      "criada": true,
@@ -17603,9 +17592,9 @@
   "sobreposicoes": [
    {
     "etapa": "depois-traducao",
-    "programas_antes": 2043713,
-    "programas_descartados": 1275,
-    "programas_depois": 2042438,
+    "programas_antes": 2049584,
+    "programas_descartados": 1240,
+    "programas_depois": 2048344,
     "canais_antes": 16760,
     "canais_depois": 16760,
     "canais_saidos": [],
@@ -17619,9 +17608,16 @@
      },
      "A.and.E.br": {
       "nome": "A&E",
-      "programas_antes": 302,
-      "programas_descartados": 7,
+      "programas_antes": 303,
+      "programas_descartados": 8,
       "programas_depois": 295,
+      "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
+     },
+     "AMC.br": {
+      "nome": "AMC",
+      "programas_antes": 143,
+      "programas_descartados": 1,
+      "programas_depois": 142,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "AXN.br": {
@@ -17641,15 +17637,15 @@
      "Animal.Planet.br": {
       "nome": "Animal Planet",
       "programas_antes": 259,
-      "programas_descartados": 7,
-      "programas_depois": 252,
+      "programas_descartados": 5,
+      "programas_depois": 254,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Arte.1.br": {
       "nome": "Arte 1",
-      "programas_antes": 221,
-      "programas_descartados": 3,
-      "programas_depois": 218,
+      "programas_antes": 217,
+      "programas_descartados": 2,
+      "programas_depois": 215,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "BBC.World.News.br": {
@@ -17661,9 +17657,9 @@
      },
      "BIS.br": {
       "nome": "Bis",
-      "programas_antes": 206,
-      "programas_descartados": 2,
-      "programas_depois": 204,
+      "programas_antes": 223,
+      "programas_descartados": 3,
+      "programas_depois": 220,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Band.Bahia.br": {
@@ -17682,30 +17678,30 @@
      },
      "Band.Curitiba.br": {
       "nome": "Band Curitiba",
-      "programas_antes": 175,
-      "programas_descartados": 6,
-      "programas_depois": 169,
+      "programas_antes": 173,
+      "programas_descartados": 3,
+      "programas_depois": 170,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Band.Maceio.br": {
       "nome": "Band Maceió",
-      "programas_antes": 167,
+      "programas_antes": 145,
       "programas_descartados": 3,
-      "programas_depois": 164,
+      "programas_depois": 142,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Band.Minas.br": {
       "nome": "Band Minas",
-      "programas_antes": 167,
+      "programas_antes": 121,
       "programas_descartados": 3,
-      "programas_depois": 164,
+      "programas_depois": 118,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Band.Natal.br": {
       "nome": "Band Natal",
-      "programas_antes": 162,
-      "programas_descartados": 3,
-      "programas_depois": 159,
+      "programas_antes": 160,
+      "programas_descartados": 6,
+      "programas_depois": 154,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Band.Rio.br": {
@@ -17717,23 +17713,30 @@
      },
      "Band.br": {
       "nome": "Band",
-      "programas_antes": 166,
+      "programas_antes": 167,
       "programas_descartados": 1,
-      "programas_depois": 165,
+      "programas_depois": 166,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "BandNews.br": {
       "nome": "Band News",
-      "programas_antes": 179,
-      "programas_descartados": 2,
+      "programas_antes": 180,
+      "programas_descartados": 3,
       "programas_depois": 177,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "BandSports.br": {
       "nome": "Band Sports",
-      "programas_antes": 202,
+      "programas_antes": 198,
       "programas_descartados": 5,
-      "programas_depois": 197,
+      "programas_depois": 193,
+      "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
+     },
+     "Bloomberg.br": {
+      "nome": "Bloomberg",
+      "programas_antes": 174,
+      "programas_descartados": 1,
+      "programas_depois": 173,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Boa.Vontade.TV.br": {
@@ -17745,9 +17748,9 @@
      },
      "Box.Kids.br": {
       "nome": "Box Kids",
-      "programas_antes": 1045,
-      "programas_descartados": 18,
-      "programas_depois": 1027,
+      "programas_antes": 1100,
+      "programas_descartados": 34,
+      "programas_depois": 1066,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "C3.TV.br": {
@@ -17780,9 +17783,9 @@
      },
      "Canal.Brasil.br": {
       "nome": "Canal Brasil",
-      "programas_antes": 229,
-      "programas_descartados": 4,
-      "programas_depois": 225,
+      "programas_antes": 232,
+      "programas_descartados": 2,
+      "programas_depois": 230,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Canal.Gov.br": {
@@ -17790,13 +17793,6 @@
       "programas_antes": 106,
       "programas_descartados": 4,
       "programas_depois": 102,
-      "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
-     },
-     "Canal.Rural.br": {
-      "nome": "Canal Rural",
-      "programas_antes": 197,
-      "programas_descartados": 3,
-      "programas_depois": 194,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Canal.Universitario.br": {
@@ -17813,32 +17809,25 @@
       "programas_depois": 295,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
-     "Canal.do.Criador.br": {
-      "nome": "Canal do Criador",
-      "programas_antes": 121,
-      "programas_descartados": 4,
-      "programas_depois": 117,
-      "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
-     },
      "Cartoon.Network.br": {
       "nome": "Cartoon Network",
-      "programas_antes": 948,
+      "programas_antes": 949,
       "programas_descartados": 14,
-      "programas_depois": 934,
+      "programas_depois": 935,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Cartoonito.br": {
       "nome": "Cartoonito",
-      "programas_antes": 1346,
+      "programas_antes": 1353,
       "programas_descartados": 2,
-      "programas_depois": 1344,
+      "programas_depois": 1351,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Chef.TV.br": {
       "nome": "Chef TV",
-      "programas_antes": 510,
-      "programas_descartados": 9,
-      "programas_depois": 501,
+      "programas_antes": 517,
+      "programas_descartados": 10,
+      "programas_depois": 507,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Cinemax.br": {
@@ -17864,9 +17853,9 @@
      },
      "DW.br": {
       "nome": "Deutsche Welle",
-      "programas_antes": 261,
+      "programas_antes": 271,
       "programas_descartados": 5,
-      "programas_depois": 256,
+      "programas_depois": 266,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Discovery.Channel.br": {
@@ -17878,16 +17867,16 @@
      },
      "Discovery.Home.and.Health.br": {
       "nome": "Discovery Home & Health",
-      "programas_antes": 218,
+      "programas_antes": 219,
       "programas_descartados": 5,
-      "programas_depois": 213,
+      "programas_depois": 214,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Discovery.Kids.br": {
       "nome": "Discovery Kids",
-      "programas_antes": 948,
-      "programas_descartados": 25,
-      "programas_depois": 923,
+      "programas_antes": 949,
+      "programas_descartados": 27,
+      "programas_depois": 922,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Discovery.Science.br": {
@@ -17899,8 +17888,8 @@
      },
      "Discovery.Theater.br": {
       "nome": "Discovery Theater",
-      "programas_antes": 234,
-      "programas_descartados": 2,
+      "programas_antes": 235,
+      "programas_descartados": 3,
       "programas_depois": 232,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
@@ -17913,16 +17902,16 @@
      },
      "Discovery.World.br": {
       "nome": "Discovery World",
-      "programas_antes": 414,
-      "programas_descartados": 6,
+      "programas_antes": 415,
+      "programas_descartados": 7,
       "programas_depois": 408,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "DreamWorks.br": {
       "nome": "DreamWorks",
-      "programas_antes": 309,
-      "programas_descartados": 7,
-      "programas_depois": 302,
+      "programas_antes": 321,
+      "programas_descartados": 6,
+      "programas_depois": 315,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "DumDum.br": {
@@ -17941,9 +17930,9 @@
      },
      "EPTV.Sul.de.Minas.br": {
       "nome": "EPTV Sul de Minas",
-      "programas_antes": 153,
+      "programas_antes": 149,
       "programas_descartados": 7,
-      "programas_depois": 146,
+      "programas_depois": 142,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "ESPN.2.br": {
@@ -18004,8 +17993,8 @@
      },
      "Food.Network.br": {
       "nome": "Food Network",
-      "programas_antes": 327,
-      "programas_descartados": 3,
+      "programas_antes": 326,
+      "programas_descartados": 2,
       "programas_depois": 324,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
@@ -18025,15 +18014,15 @@
      },
      "Futura.br": {
       "nome": "Futura",
-      "programas_antes": 413,
-      "programas_descartados": 5,
+      "programas_antes": 415,
+      "programas_descartados": 7,
       "programas_depois": 408,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "GNT.br": {
       "nome": "GNT",
-      "programas_antes": 246,
-      "programas_descartados": 4,
+      "programas_antes": 245,
+      "programas_descartados": 3,
       "programas_depois": 242,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
@@ -18047,29 +18036,29 @@
      "Globo.Belo.Horizonte.br": {
       "nome": "Globo Belo Horizonte",
       "programas_antes": 146,
-      "programas_descartados": 4,
-      "programas_depois": 142,
+      "programas_descartados": 7,
+      "programas_depois": 139,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Globo.Brasilia.br": {
       "nome": "Globo Brasília",
-      "programas_antes": 144,
+      "programas_antes": 130,
       "programas_descartados": 4,
-      "programas_depois": 140,
+      "programas_depois": 126,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Globo.News.br": {
       "nome": "GloboNews",
-      "programas_antes": 102,
+      "programas_antes": 104,
       "programas_descartados": 1,
-      "programas_depois": 101,
+      "programas_depois": 89,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Globo.Recife.br": {
       "nome": "Globo Recife",
-      "programas_antes": 147,
+      "programas_antes": 146,
       "programas_descartados": 4,
-      "programas_depois": 143,
+      "programas_depois": 142,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Globo.br": {
@@ -18081,9 +18070,9 @@
      },
      "GloboNews.br": {
       "nome": "GloboNews",
-      "programas_antes": 102,
+      "programas_antes": 104,
       "programas_descartados": 1,
-      "programas_depois": 101,
+      "programas_depois": 103,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "GloboSat.br": {
@@ -18096,8 +18085,8 @@
      "Gloob.br": {
       "nome": "Gloob",
       "programas_antes": 459,
-      "programas_descartados": 14,
-      "programas_depois": 445,
+      "programas_descartados": 12,
+      "programas_depois": 447,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Golf.Channel.br": {
@@ -18109,44 +18098,44 @@
      },
      "HBO+.br": {
       "nome": "HBO Plus",
-      "programas_antes": 70,
+      "programas_antes": 72,
       "programas_descartados": 2,
-      "programas_depois": 68,
+      "programas_depois": 70,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "HBO.2.br": {
       "nome": "HBO 2",
-      "programas_antes": 91,
+      "programas_antes": 92,
       "programas_descartados": 1,
-      "programas_depois": 90,
+      "programas_depois": 91,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "HBO.Family.br": {
       "nome": "HBO Family",
-      "programas_antes": 90,
-      "programas_descartados": 1,
-      "programas_depois": 89,
+      "programas_antes": 95,
+      "programas_descartados": 2,
+      "programas_depois": 93,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "HBO.Pop.br": {
       "nome": "HBO Pop",
-      "programas_antes": 81,
+      "programas_antes": 83,
       "programas_descartados": 2,
-      "programas_depois": 79,
+      "programas_depois": 81,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "HBO.Signature.br": {
       "nome": "HBO Signature",
-      "programas_antes": 111,
-      "programas_descartados": 1,
-      "programas_depois": 110,
+      "programas_antes": 118,
+      "programas_descartados": 3,
+      "programas_depois": 115,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "HBO.br": {
       "nome": "HBO",
-      "programas_antes": 82,
+      "programas_antes": 85,
       "programas_descartados": 2,
-      "programas_depois": 80,
+      "programas_depois": 83,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "History.Channel.br": {
@@ -18158,16 +18147,16 @@
      },
      "ID.br": {
       "nome": "Investigação",
-      "programas_antes": 261,
+      "programas_antes": 268,
       "programas_descartados": 5,
-      "programas_depois": 256,
+      "programas_depois": 263,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Ideal.TV.br": {
       "nome": "Ideal TV",
-      "programas_antes": 36,
+      "programas_antes": 35,
       "programas_descartados": 4,
-      "programas_depois": 32,
+      "programas_depois": 31,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Inter.TV.Grande.Minas.br": {
@@ -18186,9 +18175,9 @@
      },
      "Max.Prime.2.br": {
       "nome": "Maxprime*e",
-      "programas_antes": 99,
-      "programas_descartados": 6,
-      "programas_depois": 93,
+      "programas_antes": 98,
+      "programas_descartados": 3,
+      "programas_depois": 95,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Max.Up.br": {
@@ -18214,23 +18203,23 @@
      },
      "Multishow.br": {
       "nome": "Multishow",
-      "programas_antes": 241,
-      "programas_descartados": 6,
-      "programas_depois": 235,
+      "programas_antes": 255,
+      "programas_descartados": 4,
+      "programas_depois": 251,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "NHK.World.Premium.br": {
       "nome": "NHK World Premium",
-      "programas_antes": 496,
-      "programas_descartados": 101,
-      "programas_depois": 395,
+      "programas_antes": 492,
+      "programas_descartados": 99,
+      "programas_depois": 393,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "NSC.TV.Blumenau.br": {
       "nome": "NSC TV Blumenau",
-      "programas_antes": 154,
-      "programas_descartados": 4,
-      "programas_depois": 150,
+      "programas_antes": 155,
+      "programas_descartados": 6,
+      "programas_depois": 149,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "NSC.TV.Chapeco.br": {
@@ -18242,44 +18231,44 @@
      },
      "NSC.TV.Criciuma.br": {
       "nome": "NSC TV Criciúma",
-      "programas_antes": 154,
-      "programas_descartados": 4,
-      "programas_depois": 150,
+      "programas_antes": 156,
+      "programas_descartados": 5,
+      "programas_depois": 151,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "NSC.TV.Florianopolis.br": {
       "nome": "NSC TV Florianópolis",
-      "programas_antes": 157,
-      "programas_descartados": 8,
-      "programas_depois": 149,
+      "programas_antes": 139,
+      "programas_descartados": 4,
+      "programas_depois": 135,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "NSC.TV.Joinville.br": {
       "nome": "NSC TV Joinville",
-      "programas_antes": 154,
-      "programas_descartados": 6,
-      "programas_depois": 148,
+      "programas_antes": 156,
+      "programas_descartados": 7,
+      "programas_depois": 149,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Novo.Tempo.br": {
       "nome": "TV Novo Tempo",
-      "programas_antes": 210,
-      "programas_descartados": 2,
-      "programas_depois": 208,
+      "programas_antes": 217,
+      "programas_descartados": 1,
+      "programas_depois": 216,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "OFF.HD.br": {
       "nome": "OFF",
-      "programas_antes": 398,
+      "programas_antes": 283,
       "programas_descartados": 6,
-      "programas_depois": 392,
+      "programas_depois": 277,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "OFF.br": {
       "nome": "OFF",
-      "programas_antes": 398,
+      "programas_antes": 283,
       "programas_descartados": 6,
-      "programas_depois": 392,
+      "programas_depois": 277,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Playboy.HD.br": {
@@ -18298,9 +18287,9 @@
      },
      "Playboy.br": {
       "nome": "Playboy",
-      "programas_antes": 278,
+      "programas_antes": 308,
       "programas_descartados": 1,
-      "programas_depois": 277,
+      "programas_depois": 307,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Polishop.br": {
@@ -18319,9 +18308,9 @@
      },
      "Premiere.br": {
       "nome": "Premiere",
-      "programas_antes": 230,
-      "programas_descartados": 5,
-      "programas_depois": 225,
+      "programas_antes": 232,
+      "programas_descartados": 8,
+      "programas_depois": 224,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Prime.Box.Brasil.br": {
@@ -18340,50 +18329,50 @@
      },
      "RAI.Italia.br": {
       "nome": "Rai Italia",
-      "programas_antes": 193,
-      "programas_descartados": 6,
-      "programas_depois": 187,
+      "programas_antes": 191,
+      "programas_descartados": 5,
+      "programas_depois": 186,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "RIT.br": {
       "nome": "RIT",
-      "programas_antes": 184,
-      "programas_descartados": 1,
-      "programas_depois": 183,
+      "programas_antes": 196,
+      "programas_descartados": 7,
+      "programas_depois": 189,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Record.News.br": {
       "nome": "Record News",
-      "programas_antes": 237,
+      "programas_antes": 236,
       "programas_descartados": 4,
-      "programas_depois": 233,
+      "programas_depois": 232,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Record.br": {
       "nome": "Record TV",
-      "programas_antes": 172,
-      "programas_descartados": 2,
+      "programas_antes": 171,
+      "programas_descartados": 1,
       "programas_depois": 170,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Rede.Brasil.br": {
       "nome": "Rede Brasil",
-      "programas_antes": 184,
+      "programas_antes": 189,
       "programas_descartados": 4,
-      "programas_depois": 180,
+      "programas_depois": 185,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Rede.Familia.br": {
       "nome": "Rede Família",
-      "programas_antes": 44,
-      "programas_descartados": 6,
-      "programas_depois": 38,
+      "programas_antes": 46,
+      "programas_descartados": 4,
+      "programas_depois": 42,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Rede.Massa.br": {
       "nome": "Rede Massa",
-      "programas_antes": 135,
-      "programas_descartados": 4,
+      "programas_antes": 134,
+      "programas_descartados": 3,
       "programas_depois": 131,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
@@ -18396,43 +18385,43 @@
      },
      "Rede.Seculo.21.br": {
       "nome": "Rede Século 21",
-      "programas_antes": 293,
-      "programas_descartados": 8,
-      "programas_depois": 285,
+      "programas_antes": 301,
+      "programas_descartados": 6,
+      "programas_depois": 295,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Rede.Vida.br": {
       "nome": "Rede Vida",
-      "programas_antes": 327,
-      "programas_descartados": 4,
+      "programas_antes": 328,
+      "programas_descartados": 5,
       "programas_depois": 323,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "RedeTV.br": {
       "nome": "Rede TV",
-      "programas_antes": 151,
-      "programas_descartados": 3,
+      "programas_antes": 149,
+      "programas_descartados": 1,
       "programas_depois": 148,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "SBT.Belem.br": {
       "nome": "SBT Belém",
-      "programas_antes": 129,
-      "programas_descartados": 6,
+      "programas_antes": 131,
+      "programas_descartados": 8,
       "programas_depois": 123,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "SBT.Brasilia.br": {
       "nome": "SBT Brasília",
       "programas_antes": 119,
-      "programas_descartados": 4,
-      "programas_depois": 115,
+      "programas_descartados": 3,
+      "programas_depois": 116,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "SBT.Cuiaba.br": {
       "nome": "SBT Cuiabá",
-      "programas_antes": 105,
-      "programas_descartados": 3,
+      "programas_antes": 103,
+      "programas_descartados": 1,
       "programas_depois": 102,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
@@ -18445,37 +18434,44 @@
      },
      "SBT.Rio.br": {
       "nome": "SBT Rio",
-      "programas_antes": 104,
-      "programas_descartados": 2,
-      "programas_depois": 102,
+      "programas_antes": 116,
+      "programas_descartados": 4,
+      "programas_depois": 112,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "SBT.Tocantins.br": {
       "nome": "SBT Tocantins",
-      "programas_antes": 114,
-      "programas_descartados": 1,
+      "programas_antes": 115,
+      "programas_descartados": 2,
+      "programas_depois": 113,
+      "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
+     },
+     "SBT.br": {
+      "nome": "SBT",
+      "programas_antes": 115,
+      "programas_descartados": 2,
       "programas_depois": 113,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "SIC.Internacional.br": {
       "nome": "SIC Internacional",
-      "programas_antes": 105,
-      "programas_descartados": 3,
-      "programas_depois": 102,
+      "programas_antes": 109,
+      "programas_descartados": 4,
+      "programas_depois": 105,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "SPACE.br": {
       "nome": "Space",
-      "programas_antes": 143,
-      "programas_descartados": 5,
-      "programas_depois": 138,
+      "programas_antes": 141,
+      "programas_descartados": 1,
+      "programas_depois": 140,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Sesc.TV.br": {
       "nome": "Sesc TV",
-      "programas_antes": 253,
-      "programas_descartados": 2,
-      "programas_depois": 251,
+      "programas_antes": 262,
+      "programas_descartados": 5,
+      "programas_depois": 257,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Sex.Prive.br": {
@@ -18508,58 +18504,58 @@
      },
      "Sky.Cinema.Favourites.uk": {
       "nome": "Sky Cinema Favourites",
-      "programas_antes": 111,
+      "programas_antes": 109,
       "programas_descartados": 10,
-      "programas_depois": 101,
+      "programas_depois": 99,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Sky.Cinema80s.uk": {
       "nome": "Sky Cinema 80s",
-      "programas_antes": 137,
+      "programas_antes": 134,
       "programas_descartados": 11,
-      "programas_depois": 126,
+      "programas_depois": 123,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Sony.Movies.br": {
       "nome": "Sony Movies",
-      "programas_antes": 109,
+      "programas_antes": 113,
       "programas_descartados": 1,
-      "programas_depois": 108,
+      "programas_depois": 112,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Sony.br": {
       "nome": "Sony",
-      "programas_antes": 204,
-      "programas_descartados": 6,
-      "programas_depois": 198,
+      "programas_antes": 207,
+      "programas_descartados": 1,
+      "programas_depois": 206,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Space.br": {
       "nome": "Space",
-      "programas_antes": 144,
+      "programas_antes": 143,
       "programas_descartados": 2,
-      "programas_depois": 142,
+      "programas_depois": 141,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "SporTV.2.br": {
       "nome": "SporTV 2",
-      "programas_antes": 99,
-      "programas_descartados": 1,
-      "programas_depois": 98,
+      "programas_antes": 97,
+      "programas_descartados": 2,
+      "programas_depois": 95,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "SporTV.br": {
       "nome": "SporTV",
-      "programas_antes": 197,
+      "programas_antes": 198,
       "programas_descartados": 1,
-      "programas_depois": 196,
+      "programas_depois": 197,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Studio.Universal.br": {
       "nome": "Studio Universal",
-      "programas_antes": 110,
-      "programas_descartados": 1,
-      "programas_depois": 109,
+      "programas_antes": 113,
+      "programas_descartados": 2,
+      "programas_depois": 111,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TBS.br": {
@@ -18571,16 +18567,16 @@
      },
      "TCM.br": {
       "nome": "TCM",
-      "programas_antes": 103,
-      "programas_descartados": 3,
-      "programas_depois": 100,
+      "programas_antes": 106,
+      "programas_descartados": 1,
+      "programas_depois": 105,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TLC.br": {
       "nome": "TLC",
-      "programas_antes": 313,
-      "programas_descartados": 8,
-      "programas_depois": 305,
+      "programas_antes": 312,
+      "programas_descartados": 5,
+      "programas_depois": 307,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TNT.Novelas.br": {
@@ -18593,28 +18589,28 @@
      "TNT.Series.br": {
       "nome": "TNT Séries",
       "programas_antes": 272,
-      "programas_descartados": 7,
-      "programas_depois": 265,
+      "programas_descartados": 6,
+      "programas_depois": 266,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TNT.br": {
       "nome": "TNT",
-      "programas_antes": 186,
-      "programas_descartados": 7,
-      "programas_depois": 179,
+      "programas_antes": 183,
+      "programas_descartados": 1,
+      "programas_depois": 182,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Alterosa.br": {
       "nome": "TV Alterosa",
-      "programas_antes": 143,
-      "programas_descartados": 8,
+      "programas_antes": 140,
+      "programas_descartados": 5,
       "programas_depois": 135,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Antena.10.br": {
       "nome": "TV Antena 10",
-      "programas_antes": 132,
-      "programas_descartados": 12,
+      "programas_antes": 134,
+      "programas_descartados": 14,
       "programas_depois": 120,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
@@ -18641,9 +18637,9 @@
      },
      "TV.Atalaia.br": {
       "nome": "TV Atalaia",
-      "programas_antes": 159,
-      "programas_descartados": 18,
-      "programas_depois": 141,
+      "programas_antes": 172,
+      "programas_descartados": 19,
+      "programas_depois": 153,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Bahia.br": {
@@ -18655,16 +18651,16 @@
      },
      "TV.Brasil.br": {
       "nome": "TV Brasil",
-      "programas_antes": 443,
-      "programas_descartados": 14,
-      "programas_depois": 429,
+      "programas_antes": 412,
+      "programas_descartados": 2,
+      "programas_depois": 410,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Cabo.Branco.br": {
       "nome": "TV Cabo Branco",
-      "programas_antes": 145,
-      "programas_descartados": 4,
-      "programas_depois": 141,
+      "programas_antes": 146,
+      "programas_descartados": 3,
+      "programas_depois": 143,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Camara.br": {
@@ -18676,9 +18672,9 @@
      },
      "TV.Catarina.br": {
       "nome": "TV Catarina",
-      "programas_antes": 147,
-      "programas_descartados": 2,
-      "programas_depois": 145,
+      "programas_antes": 146,
+      "programas_descartados": 6,
+      "programas_depois": 140,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Centro.America.Cuiaba.br": {
@@ -18697,22 +18693,22 @@
      },
      "TV.Cidade.Verde.br": {
       "nome": "TV Cidade Verde",
-      "programas_antes": 116,
-      "programas_descartados": 3,
+      "programas_antes": 115,
+      "programas_descartados": 2,
       "programas_depois": 113,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Cidade.br": {
       "nome": "TV Cidade",
-      "programas_antes": 155,
+      "programas_antes": 154,
       "programas_descartados": 2,
-      "programas_depois": 153,
+      "programas_depois": 152,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Clube.br": {
       "nome": "TV Clube",
-      "programas_antes": 120,
-      "programas_descartados": 4,
+      "programas_antes": 121,
+      "programas_descartados": 5,
       "programas_depois": 116,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
@@ -18732,15 +18728,15 @@
      },
      "TV.Diario.br": {
       "nome": "TV Diário",
-      "programas_antes": 119,
-      "programas_descartados": 11,
+      "programas_antes": 121,
+      "programas_descartados": 13,
       "programas_depois": 108,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Em.Tempo.br": {
       "nome": "TV Em Tempo",
-      "programas_antes": 143,
-      "programas_descartados": 4,
+      "programas_antes": 141,
+      "programas_descartados": 2,
       "programas_depois": 139,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
@@ -18753,9 +18749,9 @@
      },
      "TV.Evangelizar.br": {
       "nome": "TV Evangelizar",
-      "programas_antes": 174,
-      "programas_descartados": 2,
-      "programas_depois": 172,
+      "programas_antes": 182,
+      "programas_descartados": 4,
+      "programas_depois": 178,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Gazeta.Sul.br": {
@@ -18767,37 +18763,37 @@
      },
      "TV.Interativa.br": {
       "nome": "TV Interativa",
-      "programas_antes": 160,
+      "programas_antes": 166,
       "programas_descartados": 5,
-      "programas_depois": 155,
+      "programas_depois": 161,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Jangadeiro.br": {
       "nome": "TV Jangadeiro",
-      "programas_antes": 162,
-      "programas_descartados": 13,
+      "programas_antes": 165,
+      "programas_descartados": 16,
       "programas_depois": 149,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Jornal.br": {
       "nome": "TV Jornal",
-      "programas_antes": 122,
+      "programas_antes": 112,
       "programas_descartados": 3,
-      "programas_depois": 119,
+      "programas_depois": 109,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Justica.br": {
       "nome": "TV Justiça",
-      "programas_antes": 120,
-      "programas_descartados": 3,
+      "programas_antes": 118,
+      "programas_descartados": 1,
       "programas_depois": 117,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Liberal.br": {
       "nome": "TV Liberal",
       "programas_antes": 147,
-      "programas_descartados": 4,
-      "programas_depois": 143,
+      "programas_descartados": 9,
+      "programas_depois": 138,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Manaira.br": {
@@ -18809,9 +18805,9 @@
      },
      "TV.Morena.br": {
       "nome": "TV Morena",
-      "programas_antes": 147,
+      "programas_antes": 145,
       "programas_descartados": 8,
-      "programas_depois": 139,
+      "programas_depois": 137,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Pajucara.br": {
@@ -18823,8 +18819,8 @@
      },
      "TV.Pampa.br": {
       "nome": "TV Pampa",
-      "programas_antes": 129,
-      "programas_descartados": 7,
+      "programas_antes": 133,
+      "programas_descartados": 11,
       "programas_depois": 122,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
@@ -18844,15 +18840,15 @@
      },
      "TV.Roraima.br": {
       "nome": "TV Roraima",
-      "programas_antes": 154,
+      "programas_antes": 153,
       "programas_descartados": 5,
-      "programas_depois": 149,
+      "programas_depois": 148,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Senado.br": {
       "nome": "TV Senado",
-      "programas_antes": 210,
-      "programas_descartados": 1,
+      "programas_antes": 211,
+      "programas_descartados": 2,
       "programas_depois": 209,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
@@ -18872,9 +18868,9 @@
      },
      "TV.Tambau.br": {
       "nome": "TV Tambaú",
-      "programas_antes": 134,
-      "programas_descartados": 5,
-      "programas_depois": 129,
+      "programas_antes": 125,
+      "programas_descartados": 7,
+      "programas_depois": 118,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Tribuna.br": {
@@ -18886,9 +18882,9 @@
      },
      "TV.Tropical.br": {
       "nome": "TV Tropical",
-      "programas_antes": 112,
-      "programas_descartados": 14,
-      "programas_depois": 98,
+      "programas_antes": 110,
+      "programas_descartados": 11,
+      "programas_depois": 99,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TV.Verdes.Mares.br": {
@@ -18907,9 +18903,9 @@
      },
      "TV5Monde.br": {
       "nome": "TV5 Monde",
-      "programas_antes": 212,
-      "programas_descartados": 8,
-      "programas_depois": 204,
+      "programas_antes": 228,
+      "programas_descartados": 5,
+      "programas_depois": 223,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "TVT.br": {
@@ -18917,6 +18913,13 @@
       "programas_antes": 141,
       "programas_descartados": 1,
       "programas_depois": 140,
+      "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
+     },
+     "Telecine.Action.br": {
+      "nome": "Telecine Action",
+      "programas_antes": 74,
+      "programas_descartados": 1,
+      "programas_depois": 73,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Telecine.Cult.br": {
@@ -18928,16 +18931,16 @@
      },
      "Telecine.Fun.br": {
       "nome": "Telecine Fun",
-      "programas_antes": 81,
+      "programas_antes": 84,
       "programas_descartados": 1,
-      "programas_depois": 80,
+      "programas_depois": 83,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Telecine.Pipoca.br": {
       "nome": "Telecine Pipoca",
-      "programas_antes": 73,
+      "programas_antes": 76,
       "programas_descartados": 1,
-      "programas_depois": 72,
+      "programas_depois": 75,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Telecine.Premium.br": {
@@ -18947,25 +18950,18 @@
       "programas_depois": 72,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
-     "Telecine.Touch.br": {
-      "nome": "Telecine Touch",
-      "programas_antes": 73,
-      "programas_descartados": 1,
-      "programas_depois": 72,
-      "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
-     },
      "Terraviva.br": {
       "nome": "Terraviva",
-      "programas_antes": 241,
+      "programas_antes": 240,
       "programas_descartados": 2,
-      "programas_depois": 239,
+      "programas_depois": 238,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Tooncast.br": {
       "nome": "Tooncast",
-      "programas_antes": 721,
-      "programas_descartados": 34,
-      "programas_depois": 687,
+      "programas_antes": 742,
+      "programas_descartados": 18,
+      "programas_depois": 724,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Travel.Box.Brasil.br": {
@@ -18977,9 +18973,9 @@
      },
      "TruTV.br": {
       "nome": "TruTV",
-      "programas_antes": 451,
-      "programas_descartados": 19,
-      "programas_depois": 432,
+      "programas_antes": 450,
+      "programas_descartados": 10,
+      "programas_depois": 440,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "USA.br": {
@@ -19005,8 +19001,8 @@
      },
      "Univesp.TV.br": {
       "nome": "Univesp TV",
-      "programas_antes": 385,
-      "programas_descartados": 29,
+      "programas_antes": 378,
+      "programas_descartados": 22,
       "programas_depois": 356,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
@@ -19026,15 +19022,15 @@
      },
      "Warner.br": {
       "nome": "Warner Channel",
-      "programas_antes": 374,
-      "programas_descartados": 13,
-      "programas_depois": 361,
+      "programas_antes": 373,
+      "programas_descartados": 9,
+      "programas_depois": 364,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      },
      "Woohoo.br": {
       "nome": "Woohoo",
-      "programas_antes": 617,
-      "programas_descartados": 7,
+      "programas_antes": 621,
+      "programas_descartados": 11,
       "programas_depois": 610,
       "causa": "programa sobreposto a programa anterior mantido ou ao maior fim já visto no canal; mantém-se o primeiro por início e fim"
      }
@@ -19042,9 +19038,9 @@
    },
    {
     "etapa": "depois-aligeiramento-fusao",
-    "programas_antes": 1852902,
+    "programas_antes": 1858734,
     "programas_descartados": 0,
-    "programas_depois": 1852902,
+    "programas_depois": 1858734,
     "canais_antes": 16760,
     "canais_depois": 16760,
     "canais_saidos": [],

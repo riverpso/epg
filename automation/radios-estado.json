@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-12-29T17:01:45.154296+00:00",
+ "gerado_em": "2026-12-29T21:49:48.117941+00:00",
  "totais": {
   "radios_m3upt": 85,
   "com_grelha_real": 11,
   "com_blocos_genericos": 71,
   "fora_nao_pt": 3,
   "com_logotipo": 11,
-  "programas_reais": 826,
+  "programas_reais": 827,
   "programas_genericos": 13632
  },
  "radios": [
@@ -15,8 +15,8 @@
    "id": "Antena.1.pt",
    "estado": "real",
    "fonte": "EPG único (operadoras)",
-   "programas": 127,
-   "titulos_distintos": 20,
+   "programas": 128,
+   "titulos_distintos": 22,
    "logo": {
     "ficheiro": "Antena.1.pt.png",
     "fonte": "guardado",

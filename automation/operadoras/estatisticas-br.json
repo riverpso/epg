@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 31371,
+  "programas": 31359,
   "sobreposicoes": 0,
   "programas_com_resumo": 31134,
-  "programas_com_categoria": 160,
+  "programas_com_categoria": 132,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "16:01",
-    "titulo": "Polícia em Ação"
+    "hora": "18:00",
+    "titulo": "Esquadrão de Homicídios - Nova Orleans : Conheça o Seu Vizinho"
    },
    {
     "canal": "AMC",
-    "hora": "16:30",
-    "titulo": "Uncharted - Fora do Mapa"
+    "hora": "18:40",
+    "titulo": "Pra Sempre"
    },
    {
     "canal": "AXN HD",
-    "hora": "15:35",
-    "titulo": "S.W.A.T. : Los Huesos"
+    "hora": "18:15",
+    "titulo": "S.W.A.T. : Fallen"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50659,
+  "programas": 50671,
   "sobreposicoes": 0,
-  "programas_com_resumo": 42366,
-  "programas_com_categoria": 5444,
+  "programas_com_resumo": 42238,
+  "programas_com_categoria": 5550,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,8 +1397,8 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "16:01",
-    "titulo": "Polícia em Ação"
+    "hora": "18:00",
+    "titulo": "Esquadrão de Homicídios - Nova Orleans : Conheça o Seu Vizinho"
    },
    {
     "canal": "AGROMAIS",
@@ -1407,18 +1407,18 @@
    },
    {
     "canal": "AMC HD",
-    "hora": "16:30",
-    "titulo": "Uncharted - Fora do Mapa"
+    "hora": "18:40",
+    "titulo": "Pra Sempre"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28759,
+  "programas": 28837,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28313,
-  "programas_com_categoria": 6322,
+  "programas_com_resumo": 28401,
+  "programas_com_categoria": 6434,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "16:01",
-    "titulo": "Polícia em Ação"
+    "hora": "18:00",
+    "titulo": "Esquadrão de Homicídios - Nova Orleans : Conheça o Seu Vizinho"
    },
    {
     "canal": "AXN",
-    "hora": "15:35",
-    "titulo": "S.W.A.T. : Los Huesos"
+    "hora": "18:15",
+    "titulo": "S.W.A.T. : Fallen"
    },
    {
     "canal": "Adult Swim",
-    "hora": "15:28",
-    "titulo": "Justiça Jovem : Deslocados"
+    "hora": "17:52",
+    "titulo": "Spy x Family : Bond's Strategy to Stay Alive;..."
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31779,
+  "programas": 31843,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31221,
-  "programas_com_categoria": 7395,
+  "programas_com_resumo": 31265,
+  "programas_com_categoria": 7396,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "16:01",
-    "titulo": "Polícia em Ação"
+    "hora": "18:00",
+    "titulo": "Esquadrão de Homicídios - Nova Orleans : Conheça o Seu Vizinho"
    },
    {
     "canal": "AMC Séries",
-    "hora": "16:30",
-    "titulo": "Uncharted - Fora do Mapa"
+    "hora": "18:40",
+    "titulo": "Pra Sempre"
    },
    {
     "canal": "AMC",
-    "hora": "16:30",
-    "titulo": "Uncharted - Fora do Mapa"
+    "hora": "18:40",
+    "titulo": "Pra Sempre"
    }
   ]
  }

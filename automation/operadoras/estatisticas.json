@@ -26,7 +26,7 @@
  "digi": {
   "grelha": 89,
   "canais": 88,
-  "programas": 23824,
+  "programas": 27022,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -136,15 +136,15 @@
    },
    {
     "canal": "A Bola TV",
-    "hora": "10:10",
-    "titulo": "Moto +"
+    "hora": "10:00",
+    "titulo": "A Bola da Manhã"
    }
   ]
  },
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 39683,
+  "programas": 45437,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
@@ -155,8 +155,8 @@
    },
    {
     "canal": "A Bola TV",
-    "hora": "10:10",
-    "titulo": "Moto +"
+    "hora": "10:00",
+    "titulo": "A Bola da Manhã"
    },
    {
     "canal": "AMC",
