@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 30780,
+  "programas": 31371,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30499,
-  "programas_com_categoria": 100,
+  "programas_com_resumo": 31134,
+  "programas_com_categoria": 160,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "17:52",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Assassinato no Madri Gras"
+    "hora": "16:01",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AMC",
-    "hora": "17:35",
-    "titulo": "Ad Astra"
+    "hora": "16:30",
+    "titulo": "Uncharted - Fora do Mapa"
    },
    {
     "canal": "AXN HD",
-    "hora": "18:00",
-    "titulo": "S.W.A.T. : Crews"
+    "hora": "15:35",
+    "titulo": "S.W.A.T. : Los Huesos"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50153,
+  "programas": 50659,
   "sobreposicoes": 0,
-  "programas_com_resumo": 43014,
-  "programas_com_categoria": 5326,
+  "programas_com_resumo": 42366,
+  "programas_com_categoria": 5444,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,28 +1397,28 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "17:52",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Assassinato no Madri Gras"
+    "hora": "16:01",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AGROMAIS",
-    "hora": "06:30",
+    "hora": "07:30",
     "titulo": "Terraviva DBO na TV"
    },
    {
     "canal": "AMC HD",
-    "hora": "17:35",
-    "titulo": "Ad Astra"
+    "hora": "16:30",
+    "titulo": "Uncharted - Fora do Mapa"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 27997,
+  "programas": 28759,
   "sobreposicoes": 0,
-  "programas_com_resumo": 27502,
-  "programas_com_categoria": 6080,
+  "programas_com_resumo": 28313,
+  "programas_com_categoria": 6322,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "17:52",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Assassinato no Madri Gras"
+    "hora": "16:01",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AXN",
-    "hora": "18:00",
-    "titulo": "S.W.A.T. : Crews"
+    "hora": "15:35",
+    "titulo": "S.W.A.T. : Los Huesos"
    },
    {
     "canal": "Adult Swim",
-    "hora": "17:34",
-    "titulo": "DAN DA DAN : Viramos uma Família"
+    "hora": "15:28",
+    "titulo": "Justiça Jovem : Deslocados"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31633,
+  "programas": 31779,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30920,
-  "programas_com_categoria": 7287,
+  "programas_com_resumo": 31221,
+  "programas_com_categoria": 7395,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "17:52",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Assassinato no Madri Gras"
+    "hora": "16:01",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AMC Séries",
-    "hora": "17:35",
-    "titulo": "Ad Astra"
+    "hora": "16:30",
+    "titulo": "Uncharted - Fora do Mapa"
    },
    {
     "canal": "AMC",
-    "hora": "17:35",
-    "titulo": "Ad Astra"
+    "hora": "16:30",
+    "titulo": "Uncharted - Fora do Mapa"
    }
   ]
  }

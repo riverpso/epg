@@ -2,7 +2,7 @@
  "nos": {
   "grelha": 164,
   "canais": 164,
-  "programas": 36033,
+  "programas": 37232,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
@@ -13,20 +13,20 @@
    },
    {
     "canal": "1+1",
-    "hora": "12:40",
-    "titulo": "One Day"
+    "hora": "15:00",
+    "titulo": "United News"
    },
    {
     "canal": "TVE 24h",
-    "hora": "13:00",
-    "titulo": "Noticias 24 h"
+    "hora": "13:55",
+    "titulo": "Telediario 1"
    }
   ]
  },
  "digi": {
   "grelha": 89,
   "canais": 88,
-  "programas": 27037,
+  "programas": 23824,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -126,7 +126,7 @@
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "11:16",
+    "hora": "10:54",
     "titulo": "Simplificar Com Mary Berry"
    },
    {
@@ -136,32 +136,32 @@
    },
    {
     "canal": "A Bola TV",
-    "hora": "10:45",
-    "titulo": "Isto É Cinema"
+    "hora": "10:10",
+    "titulo": "Moto +"
    }
   ]
  },
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 45433,
+  "programas": 39683,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "11:16",
+    "hora": "10:54",
     "titulo": "Simplificar Com Mary Berry"
    },
    {
     "canal": "A Bola TV",
-    "hora": "10:45",
-    "titulo": "Isto É Cinema"
+    "hora": "10:10",
+    "titulo": "Moto +"
    },
    {
     "canal": "AMC",
-    "hora": "12:17",
-    "titulo": "Zoolander"
+    "hora": "12:14",
+    "titulo": "Poder Absoluto"
    }
   ]
  }

@@ -2,15 +2,15 @@
  "operadora": "sky-it",
  "ficheiro_saida": "epg-sky.it.xml.gz",
  "janela": {
-  "inicio": "2026-12-28",
+  "inicio": "2026-12-29",
   "dias": 8
  },
  "canais_grelha": 143,
  "canais_com_programas": 129,
- "programas": 14308,
- "com_resumo": 14190,
- "com_categoria": 12022,
- "com_creditos": 3919,
+ "programas": 14244,
+ "com_resumo": 14095,
+ "com_categoria": 12098,
+ "com_creditos": 4103,
  "guias_frescas_usadas": [
   "guide-op-sky-it.xml"
  ],

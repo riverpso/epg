@@ -2,15 +2,15 @@
  "operadora": "canal-plus",
  "ficheiro_saida": "epg-canal-plus.fr.xml.gz",
  "janela": {
-  "inicio": "2026-12-28",
+  "inicio": "2026-12-29",
   "dias": 8
  },
  "canais_grelha": 368,
- "canais_com_programas": 110,
- "programas": 15251,
- "com_resumo": 11382,
- "com_categoria": 14834,
- "com_creditos": 707,
+ "canais_com_programas": 111,
+ "programas": 15144,
+ "com_resumo": 11051,
+ "com_categoria": 14691,
+ "com_creditos": 728,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
   "guide-op-canal-plus-batch-01.xml",
@@ -78,6 +78,7 @@
   "Animaux.fr@SD": "pool",
   "ArirangWorld.kr@SD": "pool",
   "arte.fr@SD": "pool",
+  "AstrocenterTV.fr@SD": "pool",
   "Automotolachaine.fr@SD": "pool",
   "beINSports1.qa@France": "pool",
   "beINSports2.qa@France": "pool",
@@ -182,7 +183,7 @@
  },
  "fontes_contadas": {
   "pool+recolha-fresca": 7,
-  "pool": 101,
+  "pool": 102,
   "recolha-fresca": 2
  },
  "canais_fora": [
@@ -1177,11 +1178,6 @@
    "razao": "sem xmltv_id nem correspondência na grelha registada"
   },
   {
-   "canal": "ASTROCENTER TV",
-   "id": "AstrocenterTV.fr@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "BET",
    "id": "BET.fr@SD",
    "razao": "sem fonte do país da operadora com resumo no pool reconstruído; fonte de país errado removida (BET.us) e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1479,8 +1475,8 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 5,
-  "removidos_duplicados": 179,
+  "removidos_sobreposicao": 7,
+  "removidos_duplicados": 251,
   "removidos_invalidos": 0,
   "cortados_48h": 1
  },
