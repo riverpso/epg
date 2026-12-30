@@ -163,6 +163,16 @@ _PAISES_SEG = {"pt", "br", "uk", "us", "us2", "ca", "ca2", "es",
 _RENOMEACOES_NOME = {"RTP.Internacional.pt": "RTP Mundo"}
 
 
+def ficheiro_sem_qualidade(ficheiro):
+    """Nome do ficheiro de logótipo sem o segmento de qualidade
+    (Syfy.HD.br.png -> Syfy.br.png): o desenho branco guardado
+    do mesmo canal serve a variante com qualidade no
+    identificador, sem manter o endereço a cores da operadora
+    na entrada principal."""
+    return re.sub(r"\.(HD|SD|UHD|4K|FHD)(?=\.)", "",
+                  ficheiro or "", flags=re.I)
+
+
 
 _MARCAS_EMPRESA = (
     "France Télévisions", "National Geographic", "Warner Bros",
@@ -580,11 +590,21 @@ def main():
                 principal = (ocid_vdf + ".png") if ocid_vdf else None
                 caminho_principal = (os.path.join(
                     args.branco_pack, principal) if principal else None)
+                _sem_q_pt = ficheiro_sem_qualidade(base + ".png")
+                _wl_pt = os.path.join(
+                    os.path.dirname(args.branco_pack),
+                    "white-logos", _sem_q_pt)
                 if os.path.exists(destino):
                     url = RAW + "vodafone/" + base + ".png"
                 elif caminho_principal and os.path.exists(
                         caminho_principal):
                     url = RAW + "vodafone/" + principal
+                elif _sem_q_pt != base + ".png" and os.path.exists(
+                        os.path.join(args.branco_pack, _sem_q_pt)):
+                    url = RAW + "vodafone/" + _sem_q_pt
+                elif _sem_q_pt != base + ".png" and os.path.exists(
+                        _wl_pt):
+                    url = RAW + "white-logos/" + _sem_q_pt
                 elif caminho:
                     url = logo_operadora_url(op, ocid)
                     faltas_logos.append({
@@ -609,10 +629,23 @@ def main():
                 _wl_novo = os.path.join(
                     os.path.dirname(args.cores_pack),
                     "white-logos", ficheiro)
+                _sem_q_br = ficheiro_sem_qualidade(ficheiro)
                 if os.path.exists(destino):
                     url = RAW + "vivo-branco/" + ficheiro
                 elif os.path.exists(_wl_novo):
                     url = RAW + "white-logos/" + ficheiro
+                elif _sem_q_br != ficheiro and os.path.exists(
+                        os.path.join(vb_pack, _sem_q_br)):
+                    # branco guardado do mesmo canal sem o
+                    # segmento de qualidade (Syfy.HD.br usa
+                    # Syfy.br.png): a entrada principal nunca
+                    # fica com o logótipo a cores da operadora
+                    url = RAW + "vivo-branco/" + _sem_q_br
+                elif _sem_q_br != ficheiro and os.path.exists(
+                        os.path.join(
+                            os.path.dirname(args.cores_pack),
+                            "white-logos", _sem_q_br)):
+                    url = RAW + "white-logos/" + _sem_q_br
                 else:
                     url = logo_operadora_url(op, ocid)
                     faltas_logos.append({
@@ -917,14 +950,17 @@ def main():
         # white-logos: branco guardado do mesmo canal, sem
         # conversão nem criação na construção diária
         _mf = (manifest.get(cid, {}) or {}).get("ficheiro") or ""
-        for _cand in (_mf, ficheiro):
+        _cands = (_mf, ficheiro,
+                  ficheiro_sem_qualidade(_mf),
+                  ficheiro_sem_qualidade(ficheiro))
+        for _cand in _cands:
             if _cand and os.path.exists(
                     os.path.join(vivo_branco_pack, _cand)):
                 return RAW + "vivo-branco/" + _cand, \
                     "vivo-branco-manifesto"
         _wl_pack = os.path.join(os.path.dirname(args.cores_pack),
                                 "white-logos")
-        for _cand in (_mf, ficheiro):
+        for _cand in _cands:
             if _cand and os.path.exists(
                     os.path.join(_wl_pack, _cand)):
                 return RAW + "white-logos/" + _cand, \
