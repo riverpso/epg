@@ -97,7 +97,7 @@
    "sem": 12
   },
   "directv": {
-   "guardado": 0,
+   "guardado": 1,
    "oficial_convertido": 183,
    "criado": 133,
    "sem": 9
@@ -109,7 +109,7 @@
    "sem": 0
   },
   "original": {
-   "guardado": 436,
+   "guardado": 437,
    "oficial_convertido": 1375,
    "criado": 560,
    "sem": 524
@@ -3358,6 +3358,7 @@
    "SportsNetPittsburgh.us@SD": "criado sem fonte a cores",
    "MLBTeamPadres.us@SD": "criado sem fonte a cores",
    "NBABlazers.us@SD": "criado sem fonte a cores",
+   "NBAMavs.us@SD": "guardado",
    "NHLKraken.us@SD": "criado sem fonte a cores",
    "NHLLightning.us@SD": "criado sem fonte a cores",
    "NewsmaxTV.us@SD": "tv-logos/logos.json com cor medida",
@@ -6271,6 +6272,7 @@
    "SportsNetPittsburgh.us@SD": "criado",
    "MLBTeamPadres.us@SD": "criado",
    "NBABlazers.us@SD": "criado",
+   "NBAMavs.us@SD": "guardado",
    "NHLKraken.us@SD": "criado",
    "NHLLightning.us@SD": "criado",
    "NewsmaxTV.us@SD": "outra fonte oficial",

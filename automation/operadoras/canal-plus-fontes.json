@@ -7,16 +7,17 @@
  },
  "canais_grelha": 368,
  "canais_com_programas": 111,
- "programas": 15130,
- "com_resumo": 10823,
+ "programas": 15202,
+ "com_resumo": 10892,
  "com_categoria": 14732,
- "com_creditos": 708,
+ "com_creditos": 716,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
   "guide-op-canal-plus-batch-01.xml",
   "guide-op-canal-plus-batch-02.xml",
   "guide-op-canal-plus-batch-03.xml",
   "guide-op-canal-plus-batch-04.xml",
+  "guide-op-canal-plus-batch-05.xml",
   "guide-op-canal-plus-batch-06.xml",
   "guide-op-canal-plus-batch-07.xml",
   "guide-op-canal-plus-batch-08.xml",
@@ -1475,8 +1476,8 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 2,
-  "removidos_duplicados": 128,
+  "removidos_sobreposicao": 4,
+  "removidos_duplicados": 202,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },
@@ -1514,22 +1515,12 @@
    "mensagem": "recolha terminou com zero programas"
   },
   {
-   "guia": "guide-op-canal-plus-batch-05.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
    "guia": "guide-op-canal-plus-batch-06.xml",
    "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
   {
    "guia": "guide-op-canal-plus-batch-07.xml",
-   "estado": "falha-zero-reposta",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-08.xml",
    "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },

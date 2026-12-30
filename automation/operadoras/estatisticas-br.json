@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 31141,
+  "programas": 31209,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30951,
-  "programas_com_categoria": 96,
+  "programas_com_resumo": 31021,
+  "programas_com_categoria": 89,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "15:39",
-    "titulo": "Polícia em Ação"
+    "hora": "16:25",
+    "titulo": "Culto à Personalidade"
    },
    {
     "canal": "AMC",
-    "hora": "14:10",
-    "titulo": "As Trapaceiras"
+    "hora": "17:55",
+    "titulo": "A Casa da Árvore"
    },
    {
     "canal": "AXN HD",
-    "hora": "15:30",
-    "titulo": "S.W.A.T. : Good Cop"
+    "hora": "17:10",
+    "titulo": "S.W.A.T. : Animus"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50348,
+  "programas": 50412,
   "sobreposicoes": 0,
-  "programas_com_resumo": 42825,
-  "programas_com_categoria": 5690,
+  "programas_com_resumo": 42935,
+  "programas_com_categoria": 5734,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,8 +1397,8 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "15:39",
-    "titulo": "Polícia em Ação"
+    "hora": "16:25",
+    "titulo": "Culto à Personalidade"
    },
    {
     "canal": "AGROMAIS",
@@ -1407,18 +1407,18 @@
    },
    {
     "canal": "AMC HD",
-    "hora": "14:10",
-    "titulo": "As Trapaceiras"
+    "hora": "17:55",
+    "titulo": "A Casa da Árvore"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28361,
+  "programas": 28373,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28031,
-  "programas_com_categoria": 6213,
+  "programas_com_resumo": 28045,
+  "programas_com_categoria": 6222,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "15:39",
-    "titulo": "Polícia em Ação"
+    "hora": "16:25",
+    "titulo": "Culto à Personalidade"
    },
    {
     "canal": "AXN",
-    "hora": "15:30",
-    "titulo": "S.W.A.T. : Good Cop"
+    "hora": "17:10",
+    "titulo": "S.W.A.T. : Animus"
    },
    {
     "canal": "Adult Swim",
-    "hora": "15:06",
-    "titulo": "My Hero Academia : Bizarre! Gran Torino Appears"
+    "hora": "17:30",
+    "titulo": "DAN DA DAN : Manda Ver, Okarun!"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31621,
+  "programas": 31724,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31137,
-  "programas_com_categoria": 7378,
+  "programas_com_resumo": 31216,
+  "programas_com_categoria": 7399,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "15:39",
-    "titulo": "Polícia em Ação"
+    "hora": "16:25",
+    "titulo": "Culto à Personalidade"
    },
    {
     "canal": "AMC Séries",
-    "hora": "14:10",
-    "titulo": "As Trapaceiras"
+    "hora": "17:55",
+    "titulo": "A Casa da Árvore"
    },
    {
     "canal": "AMC",
-    "hora": "14:10",
-    "titulo": "As Trapaceiras"
+    "hora": "17:55",
+    "titulo": "A Casa da Árvore"
    }
   ]
  }

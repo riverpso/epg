@@ -6,10 +6,10 @@
   "dias": 8
  },
  "canais_grelha": 355,
- "canais_com_programas": 325,
- "programas": 62877,
- "com_resumo": 58416,
- "com_categoria": 62381,
+ "canais_com_programas": 326,
+ "programas": 61046,
+ "com_resumo": 56822,
+ "com_categoria": 60574,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-us-directv-com.xml"
@@ -231,6 +231,7 @@
   "SportsNetPittsburgh.us@SD": "recolha-fresca",
   "MLBTeamPadres.us@SD": "recolha-fresca",
   "NBABlazers.us@SD": "recolha-fresca",
+  "NBAMavs.us@SD": "recolha-fresca",
   "NHLKraken.us@SD": "recolha-fresca",
   "NHLLightning.us@SD": "recolha-fresca",
   "NewsmaxTV.us@SD": "recolha-fresca",
@@ -350,7 +351,7 @@
   "WLIW471.us@HD": "recolha-fresca"
  },
  "fontes_contadas": {
-  "recolha-fresca": 325
+  "recolha-fresca": 326
  },
  "canais_fora": [
   {
@@ -494,11 +495,6 @@
    "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
-   "canal": "NBA Mavs",
-   "id": "NBAMavs.us@SD",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
-  },
-  {
    "canal": "BabyTV",
    "id": "BabyTV.us@SD",
    "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -507,7 +503,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 2259,
+  "removidos_duplicados": 2260,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },
