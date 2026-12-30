@@ -2416,6 +2416,8 @@ def main():
                     "nomes_com_qualidade_final",
                     "exemplos_nomes_qualidade",
                     "exemplos_icones_em_falta",
+                    "entradas_operadora_icone_errado",
+                    "exemplos_icone_errado",
                     "paridade_operadoras") if k in v})
                 entrada["falhas"].extend(v.get("falhas", []))
                 if v.get("cheddar_news_fonte_sem_resumos"):
