@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 31359,
+  "programas": 31141,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31134,
-  "programas_com_categoria": 132,
+  "programas_com_resumo": 30951,
+  "programas_com_categoria": 96,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "18:00",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Conheça o Seu Vizinho"
+    "hora": "15:39",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AMC",
-    "hora": "18:40",
-    "titulo": "Pra Sempre"
+    "hora": "14:10",
+    "titulo": "As Trapaceiras"
    },
    {
     "canal": "AXN HD",
-    "hora": "18:15",
-    "titulo": "S.W.A.T. : Fallen"
+    "hora": "15:30",
+    "titulo": "S.W.A.T. : Good Cop"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50671,
+  "programas": 50348,
   "sobreposicoes": 0,
-  "programas_com_resumo": 42238,
-  "programas_com_categoria": 5550,
+  "programas_com_resumo": 42825,
+  "programas_com_categoria": 5690,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,8 +1397,8 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "18:00",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Conheça o Seu Vizinho"
+    "hora": "15:39",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AGROMAIS",
@@ -1407,18 +1407,18 @@
    },
    {
     "canal": "AMC HD",
-    "hora": "18:40",
-    "titulo": "Pra Sempre"
+    "hora": "14:10",
+    "titulo": "As Trapaceiras"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28837,
+  "programas": 28361,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28401,
-  "programas_com_categoria": 6434,
+  "programas_com_resumo": 28031,
+  "programas_com_categoria": 6213,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "18:00",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Conheça o Seu Vizinho"
+    "hora": "15:39",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AXN",
-    "hora": "18:15",
-    "titulo": "S.W.A.T. : Fallen"
+    "hora": "15:30",
+    "titulo": "S.W.A.T. : Good Cop"
    },
    {
     "canal": "Adult Swim",
-    "hora": "17:52",
-    "titulo": "Spy x Family : Bond's Strategy to Stay Alive;..."
+    "hora": "15:06",
+    "titulo": "My Hero Academia : Bizarre! Gran Torino Appears"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31843,
+  "programas": 31621,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31265,
-  "programas_com_categoria": 7396,
+  "programas_com_resumo": 31137,
+  "programas_com_categoria": 7378,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "18:00",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Conheça o Seu Vizinho"
+    "hora": "15:39",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AMC Séries",
-    "hora": "18:40",
-    "titulo": "Pra Sempre"
+    "hora": "14:10",
+    "titulo": "As Trapaceiras"
    },
    {
     "canal": "AMC",
-    "hora": "18:40",
-    "titulo": "Pra Sempre"
+    "hora": "14:10",
+    "titulo": "As Trapaceiras"
    }
   ]
  }

@@ -2,15 +2,15 @@
  "operadora": "xfinity",
  "ficheiro_saida": "epg-xfinity.us.xml.gz",
  "janela": {
-  "inicio": "2026-12-29",
+  "inicio": "2026-12-30",
   "dias": 8
  },
  "canais_grelha": 208,
  "canais_com_programas": 192,
- "programas": 37565,
- "com_resumo": 35398,
- "com_categoria": 36350,
- "com_creditos": 11430,
+ "programas": 37794,
+ "com_resumo": 35457,
+ "com_categoria": 36685,
+ "com_creditos": 11346,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [],
  "avisos_locale": [

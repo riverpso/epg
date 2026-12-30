@@ -2,15 +2,15 @@
  "operadora": "bell",
  "ficheiro_saida": "epg-bell.ca.xml.gz",
  "janela": {
-  "inicio": "2026-12-29",
+  "inicio": "2026-12-30",
   "dias": 8
  },
  "canais_grelha": 278,
  "canais_com_programas": 193,
- "programas": 25729,
- "com_resumo": 25214,
- "com_categoria": 25057,
- "com_creditos": 15676,
+ "programas": 25422,
+ "com_resumo": 24876,
+ "com_categoria": 24763,
+ "com_creditos": 15355,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {
@@ -816,7 +816,7 @@
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
   "removidos_invalidos": 0,
-  "cortados_48h": 1
+  "cortados_48h": 0
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "",
