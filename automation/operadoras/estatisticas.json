@@ -2,14 +2,14 @@
  "nos": {
   "grelha": 164,
   "canais": 164,
-  "programas": 36654,
+  "programas": 39036,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "1+1 International",
-    "hora": "14:55",
-    "titulo": "The World Inside Out"
+    "hora": "12:00",
+    "titulo": "Married at First Sight"
    },
    {
     "canal": "1+1",
@@ -18,15 +18,15 @@
    },
    {
     "canal": "TVE 24h",
-    "hora": "13:55",
-    "titulo": "Telediario 1"
+    "hora": "09:35",
+    "titulo": "Diario 24h"
    }
   ]
  },
  "digi": {
   "grelha": 89,
   "canais": 88,
-  "programas": 27063,
+  "programas": 23845,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -126,42 +126,42 @@
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "11:07",
-    "titulo": "Simplificar Com Mary Berry"
+    "hora": "11:53",
+    "titulo": "Renovações em Família"
    },
    {
     "canal": "360 TuneBox",
-    "hora": "12:00",
-    "titulo": "Ultra Mix"
+    "hora": "10:00",
+    "titulo": "Electric Jam"
    },
    {
     "canal": "A Bola TV",
-    "hora": "11:10",
-    "titulo": "Magazine Girabola"
+    "hora": "09:45",
+    "titulo": "Colecções de Sonho"
    }
   ]
  },
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 45651,
+  "programas": 39799,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "11:07",
-    "titulo": "Simplificar Com Mary Berry"
+    "hora": "11:53",
+    "titulo": "Renovações em Família"
    },
    {
     "canal": "A Bola TV",
-    "hora": "11:10",
-    "titulo": "Magazine Girabola"
+    "hora": "09:45",
+    "titulo": "Colecções de Sonho"
    },
    {
     "canal": "AMC",
-    "hora": "10:45",
-    "titulo": "Indiana Jones e a Grande Cruzada"
+    "hora": "09:13",
+    "titulo": "Miss Detective 2: Armada e Fabulosa"
    }
   ]
  }

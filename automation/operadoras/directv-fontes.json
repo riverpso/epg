@@ -2,14 +2,14 @@
  "operadora": "directv",
  "ficheiro_saida": "epg-directv.us.xml.gz",
  "janela": {
-  "inicio": "2026-12-30",
+  "inicio": "2026-12-31",
   "dias": 8
  },
  "canais_grelha": 355,
  "canais_com_programas": 326,
- "programas": 61046,
- "com_resumo": 56822,
- "com_categoria": 60574,
+ "programas": 62911,
+ "com_resumo": 58454,
+ "com_categoria": 62397,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-us-directv-com.xml"
@@ -503,7 +503,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 2260,
+  "removidos_duplicados": 2261,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },

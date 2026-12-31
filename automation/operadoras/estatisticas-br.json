@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 31209,
+  "programas": 30984,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31021,
-  "programas_com_categoria": 89,
+  "programas_com_resumo": 30825,
+  "programas_com_categoria": 52,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "16:25",
-    "titulo": "Culto à Personalidade"
+    "hora": "15:19",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AMC",
-    "hora": "17:55",
-    "titulo": "A Casa da Árvore"
+    "hora": "14:15",
+    "titulo": "Gente Grande 2"
    },
    {
     "canal": "AXN HD",
-    "hora": "17:10",
-    "titulo": "S.W.A.T. : Animus"
+    "hora": "15:30",
+    "titulo": "S.W.A.T. : U-Turn"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50412,
+  "programas": 50682,
   "sobreposicoes": 0,
-  "programas_com_resumo": 42935,
-  "programas_com_categoria": 5734,
+  "programas_com_resumo": 43723,
+  "programas_com_categoria": 5489,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,8 +1397,8 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "16:25",
-    "titulo": "Culto à Personalidade"
+    "hora": "15:19",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AGROMAIS",
@@ -1407,18 +1407,18 @@
    },
    {
     "canal": "AMC HD",
-    "hora": "17:55",
-    "titulo": "A Casa da Árvore"
+    "hora": "14:15",
+    "titulo": "Gente Grande 2"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28373,
+  "programas": 28429,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28045,
-  "programas_com_categoria": 6222,
+  "programas_com_resumo": 28165,
+  "programas_com_categoria": 6308,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "16:25",
-    "titulo": "Culto à Personalidade"
+    "hora": "15:19",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AXN",
-    "hora": "17:10",
-    "titulo": "S.W.A.T. : Animus"
+    "hora": "15:30",
+    "titulo": "S.W.A.T. : U-Turn"
    },
    {
     "canal": "Adult Swim",
-    "hora": "17:30",
-    "titulo": "DAN DA DAN : Manda Ver, Okarun!"
+    "hora": "15:21",
+    "titulo": "Justiça Jovem : Os Suspeitos de Sempre"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31724,
+  "programas": 31551,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31216,
-  "programas_com_categoria": 7399,
+  "programas_com_resumo": 31106,
+  "programas_com_categoria": 7497,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "16:25",
-    "titulo": "Culto à Personalidade"
+    "hora": "15:19",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AMC Séries",
-    "hora": "17:55",
-    "titulo": "A Casa da Árvore"
+    "hora": "14:15",
+    "titulo": "Gente Grande 2"
    },
    {
     "canal": "AMC",
-    "hora": "17:55",
-    "titulo": "A Casa da Árvore"
+    "hora": "14:15",
+    "titulo": "Gente Grande 2"
    }
   ]
  }

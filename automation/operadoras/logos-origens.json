@@ -61,7 +61,7 @@
    "sem": 0
   },
   "canal-plus": {
-   "guardado": 111,
+   "guardado": 113,
    "oficial_convertido": 0,
    "criado": 0,
    "sem": 0
@@ -82,7 +82,7 @@
    "guardado": 23,
    "oficial_convertido": 0,
    "criado": 0,
-   "sem": 2
+   "sem": 3
   },
   "bell": {
    "guardado": 188,
@@ -112,7 +112,7 @@
    "guardado": 437,
    "oficial_convertido": 1375,
    "criado": 560,
-   "sem": 524
+   "sem": 527
   }
  },
  "origens": {
@@ -2241,7 +2241,9 @@
    "TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD": "guardado",
    "TVBreizh.fr@SD": "guardado",
    "UshuaiaTV.fr@SD": "guardado",
-   "W9.fr@SD": "guardado"
+   "VixenTV.ca@SD": "guardado",
+   "W9.fr@SD": "guardado",
+   "XXL.fr@SD": "guardado"
   },
   "orange-fr": {
    "AlJazeera.qa@English": "guardado",
@@ -2600,6 +2602,7 @@
    "Food.Network.it": "guardado",
    "Cine34.it": "guardado",
    "Focus.it": "guardado",
+   "Discovery.Channel.it": "em-falta",
    "Giallo.TV.it": "guardado",
    "Top.Crime.it": "guardado",
    "Italia.2.it": "guardado",
@@ -5439,7 +5442,9 @@
    "TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD": "guardado",
    "TVBreizh.fr@SD": "guardado",
    "UshuaiaTV.fr@SD": "guardado",
+   "VixenTV.ca@SD": "em-falta",
    "W9.fr@SD": "guardado",
+   "XXL.fr@SD": "em-falta",
    "LuxeTV.lu@SD": "guardado",
    "2STV.sn@SD": "guardado",
    "13emeRue.fr@SD": "guardado",
@@ -5678,6 +5683,7 @@
    "Food.Network.it": "guardado",
    "Cine34.it": "guardado",
    "Focus.it": "guardado",
+   "Discovery.Channel.it": "em-falta",
    "Giallo.TV.it": "guardado",
    "Top.Crime.it": "guardado",
    "Italia.2.it": "guardado",

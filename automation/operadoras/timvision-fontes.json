@@ -2,15 +2,15 @@
  "operadora": "timvision",
  "ficheiro_saida": "epg-timvision.it.xml.gz",
  "janela": {
-  "inicio": "2026-12-30",
+  "inicio": "2026-12-31",
   "dias": 8
  },
  "canais_grelha": 32,
- "canais_com_programas": 25,
- "programas": 2174,
- "com_resumo": 2163,
- "com_categoria": 1330,
- "com_creditos": 197,
+ "canais_com_programas": 26,
+ "programas": 2259,
+ "com_resumo": 2247,
+ "com_categoria": 1363,
+ "com_creditos": 212,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {
@@ -35,6 +35,7 @@
   "Food.Network.it": "pool",
   "Cine34.it": "pool",
   "Focus.it": "pool",
+  "Discovery.Channel.it": "pool",
   "Giallo.TV.it": "pool",
   "Top.Crime.it": "pool",
   "Italia.2.it": "pool",
@@ -48,18 +49,13 @@
   "Euronews.it": "pool"
  },
  "fontes_contadas": {
-  "pool": 25
+  "pool": 26
  },
  "canais_fora": [
   {
    "canal": "TIMvision promo",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
-  },
-  {
-   "canal": "Discovery",
-   "id": "Discovery.Channel.it",
-   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "K2",
