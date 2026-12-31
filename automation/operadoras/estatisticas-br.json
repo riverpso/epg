@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 166,
-  "programas": 30984,
+  "programas": 31060,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30825,
-  "programas_com_categoria": 52,
+  "programas_com_resumo": 30909,
+  "programas_com_categoria": 42,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1019,28 +1019,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "15:19",
-    "titulo": "Polícia em Ação"
+    "hora": "16:05",
+    "titulo": "Culto à Personalidade"
    },
    {
     "canal": "AMC",
-    "hora": "14:15",
-    "titulo": "Gente Grande 2"
+    "hora": "16:10",
+    "titulo": "Rocky V"
    },
    {
     "canal": "AXN HD",
-    "hora": "15:30",
-    "titulo": "S.W.A.T. : U-Turn"
+    "hora": "17:10",
+    "titulo": "S.W.A.T. : Reckoning"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50682,
+  "programas": 50791,
   "sobreposicoes": 0,
-  "programas_com_resumo": 43723,
-  "programas_com_categoria": 5489,
+  "programas_com_resumo": 44332,
+  "programas_com_categoria": 5966,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1397,27 +1397,27 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "15:19",
-    "titulo": "Polícia em Ação"
+    "hora": "16:05",
+    "titulo": "Culto à Personalidade"
    },
    {
     "canal": "AGROMAIS",
-    "hora": "07:30",
-    "titulo": "Terraviva DBO na TV"
+    "hora": "08:00",
+    "titulo": "Agroband - Ao Vivo"
    },
    {
     "canal": "AMC HD",
-    "hora": "14:15",
-    "titulo": "Gente Grande 2"
+    "hora": "16:10",
+    "titulo": "Rocky V"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28429,
+  "programas": 28542,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28165,
+  "programas_com_resumo": 28275,
   "programas_com_categoria": 6308,
   "em_falta": [
    {
@@ -1696,28 +1696,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "15:19",
-    "titulo": "Polícia em Ação"
+    "hora": "16:05",
+    "titulo": "Culto à Personalidade"
    },
    {
     "canal": "AXN",
-    "hora": "15:30",
-    "titulo": "S.W.A.T. : U-Turn"
+    "hora": "17:10",
+    "titulo": "S.W.A.T. : Reckoning"
    },
    {
     "canal": "Adult Swim",
-    "hora": "15:21",
-    "titulo": "Justiça Jovem : Os Suspeitos de Sempre"
+    "hora": "17:22",
+    "titulo": "DAN DA DAN : I Want to Rebuild the House"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31551,
+  "programas": 31701,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31106,
-  "programas_com_categoria": 7497,
+  "programas_com_resumo": 31235,
+  "programas_com_categoria": 7413,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1992,18 +1992,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "15:19",
-    "titulo": "Polícia em Ação"
+    "hora": "16:05",
+    "titulo": "Culto à Personalidade"
    },
    {
     "canal": "AMC Séries",
-    "hora": "14:15",
-    "titulo": "Gente Grande 2"
+    "hora": "16:10",
+    "titulo": "Rocky V"
    },
    {
     "canal": "AMC",
-    "hora": "14:15",
-    "titulo": "Gente Grande 2"
+    "hora": "16:10",
+    "titulo": "Rocky V"
    }
   ]
  }

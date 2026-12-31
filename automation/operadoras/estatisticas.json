@@ -26,7 +26,7 @@
  "digi": {
   "grelha": 89,
   "canais": 88,
-  "programas": 23845,
+  "programas": 27283,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -144,7 +144,7 @@
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 39799,
+  "programas": 45821,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
@@ -160,8 +160,8 @@
    },
    {
     "canal": "AMC",
-    "hora": "09:13",
-    "titulo": "Miss Detective 2: Armada e Fabulosa"
+    "hora": "11:00",
+    "titulo": "Paddington (V.P.)"
    }
   ]
  }

@@ -7,9 +7,9 @@
  },
  "canais_grelha": 227,
  "canais_com_programas": 208,
- "programas": 40691,
- "com_resumo": 39911,
- "com_categoria": 40691,
+ "programas": 40707,
+ "com_resumo": 39927,
+ "com_categoria": 40707,
  "com_creditos": 0,
  "guias_frescas_usadas": [
   "guide-op-orange-es.xml"
@@ -465,7 +465,7 @@
  "limpeza": {
   "reparacoes_stop": 0,
   "removidos_sobreposicao": 0,
-  "removidos_duplicados": 4782,
+  "removidos_duplicados": 4784,
   "removidos_invalidos": 24,
   "cortados_48h": 0
  },
