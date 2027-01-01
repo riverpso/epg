@@ -3140,15 +3140,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "62b97c5f0d8c8e0007cf48b9.ca": {
-  "ficheiro": "62b97c5f0d8c8e0007cf48b9.ca.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/pluto-branco/LifeAmpLegendOfWyattEarp.ca.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Life & Legend of Wyatt Earp"
- },
  "62b9b63d3bbe9000073c0a2d.dk": {
   "ficheiro": "62b9b63d3bbe9000073c0a2d.dk.png",
   "origem": "partilha",
@@ -3212,15 +3203,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "62bdb1c5e25122000798ac79.ca": {
-  "ficheiro": "SouthPark.uk.png",
-  "origem": "partilha",
-  "fonte": "https://images.pluto.tv/channels/62bdb1c5e25122000798ac79/colorLogoPNG.png",
-  "metodo": "",
-  "canonico": "SouthPark.uk",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "62bdb5500c21270007218ce1.ca": {
   "ficheiro": "FailArmy.br.png",
   "origem": "partilha",
@@ -3236,15 +3218,6 @@
   "fonte": "https://images.pluto.tv/channels/62bdb7f0db2eb30007376d4d/colorLogoPNG.png",
   "metodo": "",
   "canonico": "Cheers.de",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "62bdb919d36cbd0007e6ab8a.ca": {
-  "ficheiro": "62bdb919d36cbd0007e6ab8a.ca.png",
-  "origem": "convertido",
-  "fonte": "https://images.pluto.tv/channels/62bdb919d36cbd0007e6ab8a/colorLogoPNG.png",
-  "metodo": "silhueta",
-  "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
@@ -3698,6 +3671,24 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "62e91563ce7ce300076f917e.ca": {
+  "ficheiro": "62e91563ce7ce300076f917e.ca.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "62e916affb29c60007211c8a.ca": {
+  "ficheiro": "62e916affb29c60007211c8a.ca.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "62e917b5e354cf0007b97a67.ca": {
   "ficheiro": "Happy.Days.us.png",
   "origem": "partilha",
@@ -3715,6 +3706,15 @@
   "canonico": "66b229b0d2d50d00083990b2.dk",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "62e919ca865c590007ecd0bd.ca": {
+  "ficheiro": "62e919ca865c590007ecd0bd.ca.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "62e91b5ca909cb0008114ae4.ca": {
   "ficheiro": "62e91b5ca909cb0008114ae4.ca.png",
@@ -8090,42 +8090,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Primeval"
  },
- "65df47f428730900089f83ac.ca": {
-  "ficheiro": "646b1404ee6a2f00082b5d66.de.png",
-  "origem": "partilha",
-  "fonte": "https://images.pluto.tv/channels/65df47f428730900089f83ac/colorLogoPNG.png",
-  "metodo": "",
-  "canonico": "646b1404ee6a2f00082b5d66.de",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "65df48ba28730900089f8480.ca": {
-  "ficheiro": "646b1438e94c3800082a8cff.de.png",
-  "origem": "partilha",
-  "fonte": "https://images.pluto.tv/channels/65df48ba28730900089f8480/colorLogoPNG.png",
-  "metodo": "",
-  "canonico": "646b1438e94c3800082a8cff.de",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "65df4934f7f0af0008c32545.ca": {
-  "ficheiro": "646b14747cb4b1000875724d.de.png",
-  "origem": "partilha",
-  "fonte": "https://images.pluto.tv/channels/65df4934f7f0af0008c32545/colorLogoPNG.png",
-  "metodo": "",
-  "canonico": "646b14747cb4b1000875724d.de",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "65df49b30d45610008172c5b.ca": {
-  "ficheiro": "646b14d0e1979c0008915a09.de.png",
-  "origem": "partilha",
-  "fonte": "https://images.pluto.tv/channels/65df49b30d45610008172c5b/colorLogoPNG.png",
-  "metodo": "",
-  "canonico": "646b14d0e1979c0008915a09.de",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "65df4bb6332fec000845e088.au": {
   "ficheiro": "65df4bb6332fec000845e088.au.png",
   "origem": "criado",
@@ -8395,6 +8359,15 @@
   "canonico": "REAL.MADRID.TV.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "65fd548f29adfd00089c662c.ca": {
+  "ficheiro": "65fd548f29adfd00089c662c.ca.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "6601948129adfd0008a1c0ba.ca": {
   "ficheiro": "6601948129adfd0008a1c0ba.ca.png",
@@ -8872,15 +8845,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Sony One Escape Perfecto"
- },
- "663115d923e24f000843b49c.ca": {
-  "ficheiro": "663115d923e24f000843b49c.ca.png",
-  "origem": "convertido",
-  "fonte": "https://images.pluto.tv/channels/663115d923e24f000843b49c/colorLogoPNG.png",
-  "metodo": "silhueta",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
  },
  "66337e365a402e00087eccaf.de": {
   "ficheiro": "66337e365a402e00087eccaf.de.png",
@@ -12563,15 +12527,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "691b023a7613e09a8b209539.ca": {
-  "ficheiro": "The.X.Files.us.png",
-  "origem": "partilha",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/pluto-branco/TheXFiles.ca.png",
-  "metodo": "",
-  "canonico": "The.X.Files.us",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "691b2b690d121b44ad4a53ef.de": {
   "ficheiro": "691b2b690d121b44ad4a53ef.de.png",
   "origem": "criado",
@@ -14354,15 +14309,6 @@
   "nome_texto": "",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
- "AL.HEKAYAT.1.fr": {
-  "ficheiro": "AL.HEKAYAT.1.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/AL.HEKAYAT.1.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "AL HEKAYAT 1"
- },
  "ALL.FLAMENCO_.fr": {
   "ficheiro": "ALL.FLAMENCO_.fr.png",
   "origem": "guardado",
@@ -14565,15 +14511,6 @@
   "ficheiro": "APTN.Languages.ca2.png",
   "origem": "convertido",
   "fonte": "http://dtil.tmsimg.com/assets/s38061_ll_h15_aa.png?w=360&h=270",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "ART.AFLAM.1.fr": {
-  "ficheiro": "ART.AFLAM.1.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/aeY4ax8.png",
   "metodo": "caixa-vazada",
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
@@ -15200,15 +15137,6 @@
   "nome_texto": "",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
- "Al.Jazeera.Arabic.us": {
-  "ficheiro": "Al.Jazeera.Arabic.us.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Al.Jazeera.Arabic.us.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
  "Al.Jazeera.English.ca2": {
   "ficheiro": "Al.Jazeera.English.fr.png",
   "origem": "partilha",
@@ -15308,15 +15236,6 @@
   "nome_texto": "",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
- "AlJazeera.Arabic.net": {
-  "ficheiro": "AlJazeera.Arabic.net.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/AlJazeera.Arabic.net.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
  "AlJazeera.English.net": {
   "ficheiro": "Al.Jazeera.English.fr.png",
   "origem": "partilha",
@@ -15325,24 +15244,6 @@
   "canonico": "Al.Jazeera.English.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Alaraby.1.fr": {
-  "ficheiro": "Alaraby.1.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Alaraby.1.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Alaraby 1"
- },
- "Alaraby.2.fr": {
-  "ficheiro": "Alaraby.2.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Alaraby.2.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Alaraby 2"
  },
  "Alert.(Static).ca2": {
   "ficheiro": "Alert.-Static-.ca2.png",
@@ -28826,6 +28727,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "FILMEX.CLASICO.us": {
+  "ficheiro": "FILMEX.CLASICO.us.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "FM.HD.us2": {
   "ficheiro": "FM.us.png",
   "origem": "partilha",
@@ -28906,6 +28816,15 @@
   "canonico": "FOX.LOCAL.Houston.us",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "FOX.LOCAL.Minnesota.us": {
+  "ficheiro": "FOX.LOCAL.Minnesota.us.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "FOX.LOCAL.Phoenix.us": {
   "ficheiro": "FOX.LOCAL.Houston.us.png",
@@ -34927,6 +34846,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Johnny.Carson.TV.us": {
+  "ficheiro": "Johnny.Carson.TV.us.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Jordan.Satellite.Channel.fr": {
   "ficheiro": "Jordan.Satellite.Channel.fr.png",
@@ -85904,24 +85832,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Radio.Cidade.FM.pt": {
-  "ficheiro": "Radio.Cidade.FM.pt.png",
-  "origem": "em-falta",
-  "fonte": "",
-  "metodo": "",
-  "canonico": "",
-  "nota": "ficheiro em falta na pasta",
-  "nome_texto": ""
- },
- "Radio.Comercial.pt": {
-  "ficheiro": "Radio.Comercial.pt.png",
-  "origem": "em-falta",
-  "fonte": "",
-  "metodo": "",
-  "canonico": "",
-  "nota": "ficheiro em falta na pasta",
-  "nome_texto": ""
- },
  "Radio.Italia.TV.HD.it": {
   "ficheiro": "Radio.Italia.TV.HD.it.png",
   "origem": "convertido",
@@ -85978,11 +85888,11 @@
  },
  "Radio.Sines.pt": {
   "ficheiro": "Radio.Sines.pt.png",
-  "origem": "em-falta",
-  "fonte": "",
+  "origem": "original-radio",
+  "fonte": "guardado",
   "metodo": "",
   "canonico": "",
-  "nota": "ficheiro em falta na pasta",
+  "nota": "logótipo oficial colorido da estação em logos/original",
   "nome_texto": ""
  },
  "Radio.Universitaria.De.Coimbra.pt": {
@@ -87011,15 +86921,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Rotana.Aflam+.fr": {
-  "ficheiro": "Rotana.Aflam-.fr.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Rotana.Aflam-.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
  "Rotana.Cinema.fr": {
   "ficheiro": "Rotana.Cinema.fr.png",
   "origem": "guardado",
@@ -87028,15 +86929,6 @@
   "canonico": "",
   "nome_texto": "",
   "nota": "logótipo guardado na pasta pública, mantido como está"
- },
- "Rotana.Cinéma+.FR.fr": {
-  "ficheiro": "Rotana.Cinema-.FR.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Rotana.Cinema-.FR.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Rotana Cinéma+ FR"
  },
  "Rotana.Classic.fr": {
   "ficheiro": "Rotana.Classic.fr.png",
@@ -88775,15 +88667,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Sky.Cinema.Epics.uk": {
-  "ficheiro": "Sky.Cinema.Epics.uk.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sky.Cinema.Epics.uk.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
  "Sky.Cinema.Family.it": {
   "ficheiro": "Sky.Cinema.Family.it.png",
   "origem": "convertido",
@@ -88801,15 +88684,6 @@
   "canonico": "Sky.Cinema.Adventure.uk",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Sky.Cinema.Favourites.uk": {
-  "ficheiro": "Sky.Cinema.Favourites.uk.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sky.Cinema.Favourites.uk.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Sky.Cinema.Greats.uk": {
   "ficheiro": "Sky.Cinema.Greats.uk.png",
@@ -89398,6 +89272,42 @@
  },
  "Sky.Sport..255.it": {
   "ficheiro": "Sky.Sport..255.it.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Sky.Sport..256.it": {
+  "ficheiro": "Sky.Sport..256.it.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Sky.Sport..257.it": {
+  "ficheiro": "Sky.Sport..257.it.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Sky.Sport..258.it": {
+  "ficheiro": "Sky.Sport..258.it.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Sky.Sport..259.it": {
+  "ficheiro": "Sky.Sport..259.it.png",
   "origem": "em-falta",
   "fonte": "",
   "metodo": "",
@@ -126421,6 +126331,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Xumo Free Documentaries"
+ },
+ "Xumo.Free.Game.Show.TV.us": {
+  "ficheiro": "Xumo.Free.Game.Show.TV.us.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Xumo.Free.Horror.and.Thriller.Movies.us": {
   "ficheiro": "Xumo.Free.Horror.and.Thriller.Movies.us.png",

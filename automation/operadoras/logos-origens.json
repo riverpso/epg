@@ -14,7 +14,7 @@
   },
   "vivo": {
    "guardado": 0,
-   "oficial_convertido": 158,
+   "oficial_convertido": 156,
    "criado": 1,
    "sem": 7
   },
@@ -61,7 +61,7 @@
    "sem": 0
   },
   "canal-plus": {
-   "guardado": 113,
+   "guardado": 112,
    "oficial_convertido": 0,
    "criado": 0,
    "sem": 0
@@ -70,7 +70,7 @@
    "guardado": 186,
    "oficial_convertido": 0,
    "criado": 0,
-   "sem": 23
+   "sem": 22
   },
   "sky-it": {
    "guardado": 116,
@@ -91,7 +91,7 @@
    "sem": 5
   },
   "rogers": {
-   "guardado": 328,
+   "guardado": 327,
    "oficial_convertido": 0,
    "criado": 0,
    "sem": 12
@@ -110,9 +110,9 @@
   },
   "original": {
    "guardado": 437,
-   "oficial_convertido": 1375,
+   "oficial_convertido": 1373,
    "criado": 560,
-   "sem": 527
+   "sem": 525
   }
  },
  "origens": {
@@ -512,10 +512,8 @@
    "TV.Aparecida.HD.br": "Vivo",
    "TV.Brasil.HD.br": "Vivo",
    "TV.Evangelizar.br": "Vivo",
-   "TV.JUSTICA.br": "outra fonte oficial convertida",
    "TV.Novo.Tempo.br": "Vivo",
    "TV.RA.Tim.Bum.br": "Vivo",
-   "TV.SENADO.br": "outra fonte oficial convertida",
    "TV5Monde.br": "Vivo",
    "TVE.br": "Vivo",
    "Telecine.Action.HD.br": "Vivo",
@@ -2208,7 +2206,6 @@
    "Gulli.fr@SD": "guardado",
    "i24NEWSFrench.il@SD": "guardado",
    "LaChaineMeteo.fr@SD": "guardado",
-   "LCI.fr@SD": "guardado",
    "LEquipe.fr@SD": "guardado",
    "M6.fr@HD": "guardado",
    "Mangas.fr@SD": "guardado",
@@ -2264,7 +2261,6 @@
    "Africa24.fr@SD": "guardado",
    "AlAoula.ma@SD": "guardado",
    "Alarabiya.ae@SD": "guardado",
-   "AlJazeera.qa@Arabic": "em-falta",
    "AllFlamenco.es@SD": "guardado",
    "AlMaghribia.ma@SD": "guardado",
    "AngersTele.fr@SD": "guardado",
@@ -2828,7 +2824,6 @@
    "Antiques.Road.Trip.us": "guardado",
    "Aboriginal.Peoples.Television.Network.HD.ca2": "guardado",
    "APTN.Languages.ca2": "guardado",
-   "ART.AFLAM.1.fr": "guardado",
    "ARY.Digital.uk": "guardado",
    "Asharq.News.fr": "guardado",
    "and.TV.us": "guardado",
@@ -4140,10 +4135,8 @@
    "TV.Aparecida.HD.br": "operadora",
    "TV.Brasil.HD.br": "operadora",
    "TV.Evangelizar.br": "operadora",
-   "TV.JUSTICA.br": "outra fonte oficial",
    "TV.Novo.Tempo.br": "operadora",
    "TV.RA.Tim.Bum.br": "operadora",
-   "TV.SENADO.br": "outra fonte oficial",
    "TV5Monde.br": "operadora",
    "TVE.br": "operadora",
    "Telecine.Action.HD.br": "operadora",
@@ -5413,7 +5406,6 @@
    "Franceinfo.fr@SD": "guardado",
    "i24NEWSFrench.il@SD": "guardado",
    "LaChaineMeteo.fr@SD": "em-falta",
-   "LCI.fr@SD": "em-falta",
    "LEquipe.fr@SD": "guardado",
    "M6.fr@HD": "guardado",
    "Mangas.fr@SD": "guardado",
@@ -5894,7 +5886,6 @@
    "6408ae8f9b39550008caf94f.ca": "em-falta",
    "Antiques.Road.Trip.us": "em-falta",
    "APTN.Languages.ca2": "em-falta",
-   "ART.AFLAM.1.fr": "em-falta",
    "ARY.Digital.uk": "em-falta",
    "Asharq.News.fr": "em-falta",
    "and.TV.us": "em-falta",

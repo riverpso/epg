@@ -2,15 +2,15 @@
  "operadora": "canal-plus",
  "ficheiro_saida": "epg-canal-plus.fr.xml.gz",
  "janela": {
-  "inicio": "2026-12-31",
+  "inicio": "2027-01-01",
   "dias": 8
  },
  "canais_grelha": 368,
- "canais_com_programas": 113,
- "programas": 11532,
- "com_resumo": 7861,
- "com_categoria": 10886,
- "com_creditos": 539,
+ "canais_com_programas": 112,
+ "programas": 7646,
+ "com_resumo": 4923,
+ "com_categoria": 7075,
+ "com_creditos": 335,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
   "guide-op-canal-plus-batch-01.xml",
@@ -148,7 +148,6 @@
   "Gulli.fr@SD": "pool",
   "i24NEWSFrench.il@SD": "pool",
   "LaChaineMeteo.fr@SD": "recolha-fresca",
-  "LCI.fr@SD": "recolha-fresca",
   "LEquipe.fr@SD": "pool",
   "M6.fr@HD": "pool",
   "Mangas.fr@SD": "pool",
@@ -188,7 +187,7 @@
  "fontes_contadas": {
   "pool+recolha-fresca": 9,
   "pool": 100,
-  "recolha-fresca": 4
+  "recolha-fresca": 3
  },
  "canais_fora": [
   {
@@ -1322,6 +1321,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "LCI",
+   "id": "LCI.fr@SD",
+   "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "LCP",
    "id": "LCP.fr@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1469,8 +1473,8 @@
  ],
  "limpeza": {
   "reparacoes_stop": 4,
-  "removidos_sobreposicao": 10,
-  "removidos_duplicados": 423,
+  "removidos_sobreposicao": 9,
+  "removidos_duplicados": 386,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },
@@ -1488,12 +1492,7 @@
    "mensagem": "recolha terminou com zero programas"
   },
   {
-   "guia": "guide-op-canal-plus-batch-03.xml",
-   "estado": "falha-zero-reposta",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-05.xml",
+   "guia": "guide-op-canal-plus-batch-04.xml",
    "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },

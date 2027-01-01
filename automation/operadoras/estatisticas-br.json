@@ -1,11 +1,11 @@
 {
  "vivo": {
   "grelha": 397,
-  "canais": 166,
-  "programas": 31060,
+  "canais": 164,
+  "programas": 30963,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30909,
-  "programas_com_categoria": 42,
+  "programas_com_resumo": 30851,
+  "programas_com_categoria": 22,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -32,7 +32,15 @@
     "erros": 0
    },
    {
+    "nome": "TV JUSTIÇA",
+    "erros": 0
+   },
+   {
     "nome": "Canal Gov",
+    "erros": 0
+   },
+   {
+    "nome": "TV SENADO",
     "erros": 0
    },
    {
@@ -852,14 +860,12 @@
    "Discovery Theater": "Vivo directa",
    "ESPN 3": "Vivo directa",
    "Modo Viagem": "Vivo directa",
-   "TV JUSTIÇA": "Vivo directa",
    "CBI": "Vivo directa",
    "HBO Pop HD": "Vivo directa",
    "Megapix HD": "Vivo directa",
    "BIS HD": "Vivo directa",
    "Record HD": "Vivo directa",
    "RedeTV! HD": "Vivo directa",
-   "TV SENADO": "Vivo directa",
    "SBT HD": "Vivo directa",
    "Space HD": "Vivo directa",
    "Telecine Action HD": "Vivo directa",
@@ -1019,28 +1025,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "16:05",
-    "titulo": "Culto à Personalidade"
+    "hora": "15:05",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AMC",
-    "hora": "16:10",
-    "titulo": "Rocky V"
+    "hora": "12:00",
+    "titulo": "Rocky - O Lutador"
    },
    {
     "canal": "AXN HD",
-    "hora": "17:10",
-    "titulo": "S.W.A.T. : Reckoning"
+    "hora": "15:30",
+    "titulo": "S.W.A.T. : Provenance"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50791,
+  "programas": 50234,
   "sobreposicoes": 0,
-  "programas_com_resumo": 44332,
-  "programas_com_categoria": 5966,
+  "programas_com_resumo": 43460,
+  "programas_com_categoria": 5522,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1383,7 +1389,7 @@
    "ZooMoo": "Claro gatekeeper",
    "ZooMoo HD": "Claro gatekeeper",
    "The History Channel": "Claro gatekeeper",
-   "Travel Box Brasil HD": "Claro gatekeeper",
+   "Travel Box Brasil HD": "combinado BR v4",
    "Playboy HD": "Claro gatekeeper",
    "DogTV HD": "Claro gatekeeper",
    "TV Brasil 2": "Claro gatekeeper",
@@ -1397,28 +1403,28 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "16:05",
-    "titulo": "Culto à Personalidade"
+    "hora": "15:05",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AGROMAIS",
-    "hora": "08:00",
-    "titulo": "Agroband - Ao Vivo"
+    "hora": "07:00",
+    "titulo": "Agritendências - Ao Vivo"
    },
    {
     "canal": "AMC HD",
-    "hora": "16:10",
-    "titulo": "Rocky V"
+    "hora": "12:00",
+    "titulo": "Rocky - O Lutador"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28542,
+  "programas": 28584,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28275,
-  "programas_com_categoria": 6308,
+  "programas_com_resumo": 28073,
+  "programas_com_categoria": 6579,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1568,7 +1574,7 @@
    "Canal Rural": "Vivo recolha completa",
    "Canal Sony HD": "recolha iptv-org BR",
    "Canal UOL": "recolha iptv-org BR",
-   "Canal Viva HD": "recolha iptv-org BR",
+   "Canal Viva HD": "epgshare BR2",
    "Canção Nova": "Vivo recolha completa",
    "Cartoon Network": "recolha iptv-org BR",
    "Cartoonito": "Vivo recolha completa",
@@ -1672,11 +1678,11 @@
    "TV Brasil": "Vivo recolha completa",
    "TV Cultura": "recolha iptv-org BR",
    "TV Câmara": "combinado BR v4",
-   "TV Escola": "recolha iptv-org BR",
-   "TV Justiça": "recolha iptv-org BR",
+   "TV Escola": "epgshare BR2",
+   "TV Justiça": "epgshare BR2",
    "TV Pai Eterno": "recolha iptv-org BR",
    "TV Ra Tim Bum": "Vivo recolha completa",
-   "TV Senado": "recolha iptv-org BR",
+   "TV Senado": "epgshare BR2",
    "Telecine Action": "Vivo recolha completa",
    "Telecine Cult": "Vivo recolha completa",
    "Telecine Fun": "Vivo recolha completa",
@@ -1696,28 +1702,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "16:05",
-    "titulo": "Culto à Personalidade"
+    "hora": "15:05",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AXN",
-    "hora": "17:10",
-    "titulo": "S.W.A.T. : Reckoning"
+    "hora": "15:30",
+    "titulo": "S.W.A.T. : Provenance"
    },
    {
     "canal": "Adult Swim",
-    "hora": "17:22",
-    "titulo": "DAN DA DAN : I Want to Rebuild the House"
+    "hora": "15:22",
+    "titulo": "Justiça Jovem : Terráqueos"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31701,
+  "programas": 31678,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31235,
-  "programas_com_categoria": 7413,
+  "programas_com_resumo": 30992,
+  "programas_com_categoria": 7724,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1974,14 +1980,14 @@
    "TV Câmara": "combinado BR v4",
    "TV Centro América": "combinado BR v4",
    "TV Cultura": "recolha iptv-org BR",
-   "TV Escola": "recolha iptv-org BR",
+   "TV Escola": "epgshare BR2",
    "TV Evangelizar": "Vivo recolha completa",
    "TV Gazeta": "epgshare BR2",
-   "TV Justiça": "recolha iptv-org BR",
+   "TV Justiça": "epgshare BR2",
    "TV Pai Eterno": "recolha iptv-org BR",
    "TV Rá Tim Bum": "Vivo recolha completa",
    "TV Roraima": "combinado BR v4",
-   "TV Senado": "recolha iptv-org BR",
+   "TV Senado": "epgshare BR2",
    "TV5Monde": "Vivo recolha completa",
    "Univesp TV": "combinado BR v4",
    "USA": "Vivo recolha completa",
@@ -1992,18 +1998,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "16:05",
-    "titulo": "Culto à Personalidade"
+    "hora": "15:05",
+    "titulo": "Polícia em Ação"
    },
    {
     "canal": "AMC Séries",
-    "hora": "16:10",
-    "titulo": "Rocky V"
+    "hora": "12:00",
+    "titulo": "Rocky - O Lutador"
    },
    {
     "canal": "AMC",
-    "hora": "16:10",
-    "titulo": "Rocky V"
+    "hora": "12:00",
+    "titulo": "Rocky - O Lutador"
    }
   ]
  }

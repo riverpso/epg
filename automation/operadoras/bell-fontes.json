@@ -2,15 +2,15 @@
  "operadora": "bell",
  "ficheiro_saida": "epg-bell.ca.xml.gz",
  "janela": {
-  "inicio": "2026-12-31",
+  "inicio": "2027-01-01",
   "dias": 8
  },
  "canais_grelha": 278,
  "canais_com_programas": 193,
- "programas": 24942,
- "com_resumo": 24449,
- "com_categoria": 24297,
- "com_creditos": 14940,
+ "programas": 25000,
+ "com_resumo": 24516,
+ "com_categoria": 24336,
+ "com_creditos": 15065,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {

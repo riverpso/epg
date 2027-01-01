@@ -2,15 +2,15 @@
  "operadora": "rogers",
  "ficheiro_saida": "epg-rogers.ca.xml.gz",
  "janela": {
-  "inicio": "2026-12-31",
+  "inicio": "2027-01-01",
   "dias": 8
  },
  "canais_grelha": 646,
- "canais_com_programas": 341,
- "programas": 40373,
- "com_resumo": 38519,
- "com_categoria": 37111,
- "com_creditos": 18932,
+ "canais_com_programas": 340,
+ "programas": 40120,
+ "com_resumo": 38350,
+ "com_categoria": 36943,
+ "com_creditos": 18963,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {
@@ -609,7 +609,6 @@
   "Antiques.Road.Trip.us": "pool",
   "Aboriginal.Peoples.Television.Network.HD.ca2": "pool",
   "APTN.Languages.ca2": "pool",
-  "ART.AFLAM.1.fr": "pool",
   "ARY.Digital.uk": "pool",
   "Asharq.News.fr": "pool",
   "and.TV.us": "pool",
@@ -934,7 +933,7 @@
   "Cable.Public.Affairs.Channel.(French).ca2": "pool"
  },
  "fontes_contadas": {
-  "pool": 340
+  "pool": 339
  },
  "canais_fora": [
   {
@@ -1031,6 +1030,11 @@
    "canal": "Aquarium Channel",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "ART Aflam 1",
+   "id": "ART.AFLAM.1.fr",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "ART Aflam 2",

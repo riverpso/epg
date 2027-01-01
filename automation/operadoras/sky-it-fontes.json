@@ -2,15 +2,15 @@
  "operadora": "sky-it",
  "ficheiro_saida": "epg-sky.it.xml.gz",
  "janela": {
-  "inicio": "2026-12-31",
+  "inicio": "2027-01-01",
   "dias": 8
  },
  "canais_grelha": 143,
  "canais_com_programas": 129,
- "programas": 14194,
- "com_resumo": 14052,
- "com_categoria": 11969,
- "com_creditos": 3970,
+ "programas": 14180,
+ "com_resumo": 14032,
+ "com_categoria": 11947,
+ "com_creditos": 3858,
  "guias_frescas_usadas": [
   "guide-op-sky-it.xml"
  ],
@@ -241,7 +241,7 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 0,
+  "removidos_sobreposicao": 1,
   "removidos_duplicados": 0,
   "removidos_invalidos": 0,
   "cortados_48h": 2

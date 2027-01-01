@@ -2,14 +2,14 @@
  "nos": {
   "grelha": 164,
   "canais": 164,
-  "programas": 39036,
+  "programas": 38085,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "1+1 International",
-    "hora": "12:00",
-    "titulo": "Married at First Sight"
+    "hora": "13:35",
+    "titulo": "SydOrenky - SydorEnky"
    },
    {
     "canal": "1+1",
@@ -18,7 +18,7 @@
    },
    {
     "canal": "TVE 24h",
-    "hora": "09:35",
+    "hora": "12:00",
     "titulo": "Diario 24h"
    }
   ]
@@ -26,7 +26,7 @@
  "digi": {
   "grelha": 89,
   "canais": 88,
-  "programas": 27283,
+  "programas": 24174,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -126,42 +126,42 @@
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "11:53",
-    "titulo": "Renovações em Família"
+    "hora": "12:39",
+    "titulo": "À Descoberta da Gastronomia Portuguesa Com Neven"
    },
    {
     "canal": "360 TuneBox",
-    "hora": "10:00",
-    "titulo": "Electric Jam"
+    "hora": "20:00",
+    "titulo": "DJ Mixes premiere"
    },
    {
     "canal": "A Bola TV",
-    "hora": "09:45",
-    "titulo": "Colecções de Sonho"
+    "hora": "10:00",
+    "titulo": "A Bola da Manhã"
    }
   ]
  },
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 45821,
+  "programas": 40161,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "11:53",
-    "titulo": "Renovações em Família"
+    "hora": "12:39",
+    "titulo": "À Descoberta da Gastronomia Portuguesa Com Neven"
    },
    {
     "canal": "A Bola TV",
-    "hora": "09:45",
-    "titulo": "Colecções de Sonho"
+    "hora": "10:00",
+    "titulo": "A Bola da Manhã"
    },
    {
     "canal": "AMC",
-    "hora": "11:00",
-    "titulo": "Paddington (V.P.)"
+    "hora": "12:15",
+    "titulo": "Jogos de Poder - O Atentado"
    }
   ]
  }
