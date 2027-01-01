@@ -1,13 +1,13 @@
 {
- "gerado_em": "2027-01-01T17:33:50.114881+00:00",
+ "gerado_em": "2027-01-01T22:29:43.693990+00:00",
  "totais": {
   "radios_m3upt": 85,
-  "com_grelha_real": 9,
-  "com_blocos_genericos": 73,
+  "com_grelha_real": 8,
+  "com_blocos_genericos": 74,
   "fora_nao_pt": 3,
-  "com_logotipo": 9,
-  "programas_reais": 739,
-  "programas_genericos": 14016
+  "com_logotipo": 8,
+  "programas_reais": 718,
+  "programas_genericos": 14208
  },
  "radios": [
   {
@@ -15,8 +15,8 @@
    "id": "Antena.1.pt",
    "estado": "real",
    "fonte": "EPG único (operadoras)",
-   "programas": 138,
-   "titulos_distintos": 18,
+   "programas": 140,
+   "titulos_distintos": 20,
    "logo": {
     "ficheiro": "Antena.1.pt.png",
     "fonte": "guardado",
@@ -39,7 +39,7 @@
    "estado": "real",
    "fonte": "EPG único (operadoras)",
    "programas": 116,
-   "titulos_distintos": 49,
+   "titulos_distintos": 50,
    "logo": {
     "ficheiro": "Antena.2.pt.png",
     "fonte": "guardado",
@@ -862,7 +862,7 @@
     },
     {
      "fonte": "https://radar.fm/programas",
-     "resultado": "erro HTTP Error 404: Not Found"
+     "resultado": "erro <urlopen error timed out>"
     },
     {
      "fonte": "https://radar.fm/grelha",
@@ -878,7 +878,7 @@
     },
     {
      "fonte": "https://radar.fm",
-     "resultado": "sem grelha legível"
+     "resultado": "erro <urlopen error timed out>"
     }
    ]
   },
@@ -1599,27 +1599,27 @@
    "tentativas": [
     {
      "fonte": "https://radiomontemuro.pt/programacao",
-     "resultado": "sem grelha legível"
+     "resultado": "erro <urlopen error [Errno 101] Network is unreachable>"
     },
     {
      "fonte": "https://radiomontemuro.pt/programas",
-     "resultado": "sem grelha legível"
+     "resultado": "erro <urlopen error [Errno 101] Network is unreachable>"
     },
     {
      "fonte": "https://radiomontemuro.pt/grelha",
-     "resultado": "erro HTTP Error 404: Not Found"
+     "resultado": "erro <urlopen error [Errno 101] Network is unreachable>"
     },
     {
      "fonte": "https://radiomontemuro.pt/horarios",
-     "resultado": "erro HTTP Error 404: Not Found"
+     "resultado": "erro <urlopen error [Errno 101] Network is unreachable>"
     },
     {
      "fonte": "https://radiomontemuro.pt/emissao",
-     "resultado": "erro HTTP Error 404: Not Found"
+     "resultado": "erro <urlopen error [Errno 101] Network is unreachable>"
     },
     {
      "fonte": "https://radiomontemuro.pt",
-     "resultado": "sem grelha legível"
+     "resultado": "erro <urlopen error [Errno 101] Network is unreachable>"
     }
    ]
   },
@@ -1871,16 +1871,37 @@
   {
    "nome": "Rádio Sines",
    "id": "Radio.Sines.pt",
-   "estado": "real",
-   "fonte": "https://radiosines.pt/programacao",
-   "programas": 23,
-   "titulos_distintos": 10,
-   "logo": {
-    "ficheiro": "Radio.Sines.pt.png",
-    "fonte": "guardado",
-    "pasta": "original"
-   },
-   "tentativas": []
+   "estado": "generico",
+   "fonte": "",
+   "programas": 192,
+   "titulos_distintos": 1,
+   "logo": null,
+   "tentativas": [
+    {
+     "fonte": "https://radiosines.pt/programacao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radiosines.pt/programas",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radiosines.pt/grelha",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radiosines.pt/horarios",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radiosines.pt/emissao",
+     "resultado": "sem grelha legível"
+    },
+    {
+     "fonte": "https://radiosines.pt",
+     "resultado": "sem grelha legível"
+    }
+   ]
   },
   {
    "nome": "Fama Rádio",

@@ -26,7 +26,7 @@
  "digi": {
   "grelha": 89,
   "canais": 88,
-  "programas": 24174,
+  "programas": 27486,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -144,7 +144,7 @@
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 40161,
+  "programas": 46164,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [

@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 164,
-  "programas": 30963,
+  "programas": 31386,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30851,
-  "programas_com_categoria": 22,
+  "programas_com_resumo": 31269,
+  "programas_com_categoria": 24,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1025,28 +1025,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "15:05",
-    "titulo": "Polícia em Ação"
+    "hora": "17:40",
+    "titulo": "Esquadrão de Homicídios - Nova Orleans : Cuidado com o Vizinho"
    },
    {
     "canal": "AMC",
-    "hora": "12:00",
-    "titulo": "Rocky - O Lutador"
+    "hora": "18:25",
+    "titulo": "Rocky IV"
    },
    {
     "canal": "AXN HD",
-    "hora": "15:30",
-    "titulo": "S.W.A.T. : Provenance"
+    "hora": "18:00",
+    "titulo": "S.W.A.T. : Donor"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50234,
+  "programas": 50680,
   "sobreposicoes": 0,
-  "programas_com_resumo": 43460,
-  "programas_com_categoria": 5522,
+  "programas_com_resumo": 44153,
+  "programas_com_categoria": 5781,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1403,28 +1403,28 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "15:05",
-    "titulo": "Polícia em Ação"
+    "hora": "17:40",
+    "titulo": "Esquadrão de Homicídios - Nova Orleans : Cuidado com o Vizinho"
    },
    {
     "canal": "AGROMAIS",
-    "hora": "07:00",
-    "titulo": "Agritendências - Ao Vivo"
+    "hora": "07:30",
+    "titulo": "Terraviva DBO na TV"
    },
    {
     "canal": "AMC HD",
-    "hora": "12:00",
-    "titulo": "Rocky - O Lutador"
+    "hora": "18:25",
+    "titulo": "Rocky IV"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28584,
+  "programas": 28923,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28073,
-  "programas_com_categoria": 6579,
+  "programas_com_resumo": 28400,
+  "programas_com_categoria": 6617,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1702,28 +1702,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "15:05",
-    "titulo": "Polícia em Ação"
+    "hora": "17:40",
+    "titulo": "Esquadrão de Homicídios - Nova Orleans : Cuidado com o Vizinho"
    },
    {
     "canal": "AXN",
-    "hora": "15:30",
-    "titulo": "S.W.A.T. : Provenance"
+    "hora": "18:00",
+    "titulo": "S.W.A.T. : Donor"
    },
    {
     "canal": "Adult Swim",
-    "hora": "15:22",
-    "titulo": "Justiça Jovem : Terráqueos"
+    "hora": "18:10",
+    "titulo": "Frieren e a Jornada para o Além : Exame do Primeiro Nível de Magos"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 31678,
+  "programas": 32067,
   "sobreposicoes": 0,
-  "programas_com_resumo": 30992,
-  "programas_com_categoria": 7724,
+  "programas_com_resumo": 31351,
+  "programas_com_categoria": 7736,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1998,18 +1998,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "15:05",
-    "titulo": "Polícia em Ação"
+    "hora": "17:40",
+    "titulo": "Esquadrão de Homicídios - Nova Orleans : Cuidado com o Vizinho"
    },
    {
     "canal": "AMC Séries",
-    "hora": "12:00",
-    "titulo": "Rocky - O Lutador"
+    "hora": "18:25",
+    "titulo": "Rocky IV"
    },
    {
     "canal": "AMC",
-    "hora": "12:00",
-    "titulo": "Rocky - O Lutador"
+    "hora": "18:25",
+    "titulo": "Rocky IV"
    }
   ]
  }

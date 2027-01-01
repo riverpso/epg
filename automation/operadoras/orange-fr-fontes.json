@@ -7,9 +7,9 @@
  },
  "canais_grelha": 397,
  "canais_com_programas": 208,
- "programas": 16137,
- "com_resumo": 11585,
- "com_categoria": 14611,
+ "programas": 16206,
+ "com_resumo": 11668,
+ "com_categoria": 14686,
  "com_creditos": 366,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
@@ -1336,7 +1336,7 @@
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
   "removidos_invalidos": 0,
-  "cortados_48h": 0
+  "cortados_48h": 2
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "chaines-tv.orange.fr: recolha recusada; mensagens lidas: \"ERR: socket hang up\", \"timeout of 30000ms exceeded\" e HTTP 451 (resposta vazia) do rp-ott-mediation-tv.woopic.com. Programas datados dos mesmos canais a partir do pool.",
