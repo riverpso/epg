@@ -2,10 +2,10 @@
  "vivo": {
   "grelha": 397,
   "canais": 164,
-  "programas": 31386,
+  "programas": 31502,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31269,
-  "programas_com_categoria": 24,
+  "programas_com_resumo": 31395,
+  "programas_com_categoria": 26,
   "em_falta": [
    {
     "nome": "REDE 21",
@@ -1025,28 +1025,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "17:40",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Cuidado com o Vizinho"
+    "hora": "13:30",
+    "titulo": "Quem Dá Mais? : Máquinas Misteriosas"
    },
    {
     "canal": "AMC",
-    "hora": "18:25",
-    "titulo": "Rocky IV"
+    "hora": "12:00",
+    "titulo": "A Queda"
    },
    {
     "canal": "AXN HD",
-    "hora": "18:00",
-    "titulo": "S.W.A.T. : Donor"
+    "hora": "14:40",
+    "titulo": "S.W.A.T. : Atonement"
    }
   ]
  },
  "claro": {
   "grelha": 270,
   "canais": 249,
-  "programas": 50680,
+  "programas": 51044,
   "sobreposicoes": 0,
-  "programas_com_resumo": 44153,
-  "programas_com_categoria": 5781,
+  "programas_com_resumo": 43890,
+  "programas_com_categoria": 5338,
   "em_falta": [
    {
     "nome": "Like + | Claro tv+",
@@ -1389,7 +1389,7 @@
    "ZooMoo": "Claro gatekeeper",
    "ZooMoo HD": "Claro gatekeeper",
    "The History Channel": "Claro gatekeeper",
-   "Travel Box Brasil HD": "combinado BR v4",
+   "Travel Box Brasil HD": "Claro gatekeeper",
    "Playboy HD": "Claro gatekeeper",
    "DogTV HD": "Claro gatekeeper",
    "TV Brasil 2": "Claro gatekeeper",
@@ -1403,28 +1403,28 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "17:40",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Cuidado com o Vizinho"
+    "hora": "13:30",
+    "titulo": "Quem Dá Mais? : Máquinas Misteriosas"
    },
    {
     "canal": "AGROMAIS",
-    "hora": "07:30",
-    "titulo": "Terraviva DBO na TV"
+    "hora": "09:30",
+    "titulo": "Campo Vivo"
    },
    {
     "canal": "AMC HD",
-    "hora": "18:25",
-    "titulo": "Rocky IV"
+    "hora": "12:00",
+    "titulo": "A Queda"
    }
   ]
  },
  "oi": {
   "grelha": 180,
   "canais": 150,
-  "programas": 28923,
+  "programas": 28727,
   "sobreposicoes": 0,
-  "programas_com_resumo": 28400,
-  "programas_com_categoria": 6617,
+  "programas_com_resumo": 28241,
+  "programas_com_categoria": 6588,
   "em_falta": [
    {
     "nome": "Agro Mais",
@@ -1702,28 +1702,28 @@
   "exemplos": [
    {
     "canal": "A&E HD",
-    "hora": "17:40",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Cuidado com o Vizinho"
+    "hora": "13:30",
+    "titulo": "Quem Dá Mais? : Máquinas Misteriosas"
    },
    {
     "canal": "AXN",
-    "hora": "18:00",
-    "titulo": "S.W.A.T. : Donor"
+    "hora": "14:40",
+    "titulo": "S.W.A.T. : Atonement"
    },
    {
     "canal": "Adult Swim",
-    "hora": "18:10",
-    "titulo": "Frieren e a Jornada para o Além : Exame do Primeiro Nível de Magos"
+    "hora": "15:18",
+    "titulo": "Common Side Effects : Borda do Penhasco"
    }
   ]
  },
  "sky": {
   "grelha": 198,
   "canais": 175,
-  "programas": 32067,
+  "programas": 32005,
   "sobreposicoes": 0,
-  "programas_com_resumo": 31351,
-  "programas_com_categoria": 7736,
+  "programas_com_resumo": 31373,
+  "programas_com_categoria": 7712,
   "em_falta": [
    {
     "nome": "Agro Canal",
@@ -1998,18 +1998,18 @@
   "exemplos": [
    {
     "canal": "A&E",
-    "hora": "17:40",
-    "titulo": "Esquadrão de Homicídios - Nova Orleans : Cuidado com o Vizinho"
+    "hora": "13:30",
+    "titulo": "Quem Dá Mais? : Máquinas Misteriosas"
    },
    {
     "canal": "AMC Séries",
-    "hora": "18:25",
-    "titulo": "Rocky IV"
+    "hora": "12:00",
+    "titulo": "A Queda"
    },
    {
     "canal": "AMC",
-    "hora": "18:25",
-    "titulo": "Rocky IV"
+    "hora": "12:00",
+    "titulo": "A Queda"
    }
   ]
  }

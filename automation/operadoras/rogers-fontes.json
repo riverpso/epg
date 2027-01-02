@@ -2,15 +2,15 @@
  "operadora": "rogers",
  "ficheiro_saida": "epg-rogers.ca.xml.gz",
  "janela": {
-  "inicio": "2027-01-01",
+  "inicio": "2027-01-02",
   "dias": 8
  },
  "canais_grelha": 646,
- "canais_com_programas": 340,
- "programas": 40184,
- "com_resumo": 38416,
- "com_categoria": 36944,
- "com_creditos": 18968,
+ "canais_com_programas": 339,
+ "programas": 40300,
+ "com_resumo": 38575,
+ "com_categoria": 37158,
+ "com_creditos": 19112,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {
@@ -827,7 +827,6 @@
   "REV.TV.Canada.ca2": "pool",
   "Rewind.HD.ca2": "pool",
   "RFD.TV.us": "pool",
-  "Rotana.Comedy.fr": "pool",
   "RTP.Internacional.pt": "pool",
   "RTV.International.ca2": "pool",
   "Réseau.des.Sports.Info.ca2": "pool",
@@ -933,7 +932,7 @@
   "Cable.Public.Affairs.Channel.(French).ca2": "pool"
  },
  "fontes_contadas": {
-  "pool": 339
+  "pool": 338
  },
  "canais_fora": [
   {
@@ -1755,6 +1754,11 @@
    "canal": "Rotana Clip",
    "id": "",
    "razao": "sem xmltv_id nem correspondência na grelha registada"
+  },
+  {
+   "canal": "Rotana Comedy",
+   "id": "Rotana.Comedy.fr",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "Rotana Drama",

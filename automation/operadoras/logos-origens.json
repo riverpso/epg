@@ -67,7 +67,7 @@
    "sem": 0
   },
   "orange-fr": {
-   "guardado": 186,
+   "guardado": 184,
    "oficial_convertido": 0,
    "criado": 0,
    "sem": 22
@@ -91,7 +91,7 @@
    "sem": 5
   },
   "rogers": {
-   "guardado": 327,
+   "guardado": 326,
    "oficial_convertido": 0,
    "criado": 0,
    "sem": 12
@@ -109,10 +109,10 @@
    "sem": 0
   },
   "original": {
-   "guardado": 437,
+   "guardado": 435,
    "oficial_convertido": 1373,
    "criado": 560,
-   "sem": 525
+   "sem": 524
   }
  },
  "origens": {
@@ -2253,7 +2253,6 @@
    "2STV.sn@SD": "guardado",
    "6ter.fr@SD": "guardado",
    "13emeRue.fr@SD": "guardado",
-   "20MinutesTV.fr@SD": "guardado",
    "24Horas.es@SD": "guardado",
    "AB1.fr@SD": "guardado",
    "ABolaTV.pt@SD": "guardado",
@@ -2399,7 +2398,6 @@
    "RMCStory.fr@SD": "guardado",
    "RotanaCinemaEgypt.eg@SD": "guardado",
    "RotanaClassic.sa@SD": "guardado",
-   "RotanaComedy.sa@SD": "guardado",
    "RTG.mx@SD": "guardado",
    "RTI1.ci@SD": "guardado",
    "RTL9.lu@SD": "guardado",
@@ -3042,7 +3040,6 @@
    "REV.TV.Canada.ca2": "guardado",
    "Rewind.HD.ca2": "guardado",
    "RFD.TV.us": "guardado",
-   "Rotana.Comedy.fr": "guardado",
    "RTP.Internacional.pt": "guardado",
    "RTV.International.ca2": "guardado",
    "Réseau.des.Sports.Info.ca2": "guardado",
@@ -5440,7 +5437,6 @@
    "LuxeTV.lu@SD": "guardado",
    "2STV.sn@SD": "guardado",
    "13emeRue.fr@SD": "guardado",
-   "20MinutesTV.fr@SD": "guardado",
    "ABolaTV.pt@SD": "guardado",
    "Africa24.fr@SD": "guardado",
    "AlAoula.ma@SD": "guardado",
@@ -5508,7 +5504,6 @@
    "RecordNews.br@SD": "guardado",
    "RotanaCinemaEgypt.eg@SD": "guardado",
    "RotanaClassic.sa@SD": "guardado",
-   "RotanaComedy.sa@SD": "guardado",
    "RTG.mx@SD": "guardado",
    "RTI1.ci@SD": "guardado",
    "SICInternacional.pt@SD": "guardado",
@@ -6007,7 +6002,6 @@
    "Record.TV.br": "em-falta",
    "Rewind.HD.ca2": "em-falta",
    "RFD.TV.us": "em-falta",
-   "Rotana.Comedy.fr": "em-falta",
    "RTP.Internacional.pt": "em-falta",
    "RTV.International.ca2": "em-falta",
    "SET.-.Asia.International.Canada.ca2": "em-falta",

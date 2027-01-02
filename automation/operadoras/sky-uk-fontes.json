@@ -2,13 +2,13 @@
  "operadora": "sky-uk",
  "ficheiro_saida": "epg-sky.uk.xml.gz",
  "janela": {
-  "inicio": "2027-01-01",
+  "inicio": "2027-01-02",
   "dias": 8
  },
  "canais_grelha": 507,
  "canais_com_programas": 466,
- "programas": 107970,
- "com_resumo": 107372,
+ "programas": 108058,
+ "com_resumo": 107459,
  "com_categoria": 0,
  "com_creditos": 0,
  "guias_frescas_usadas": [
@@ -1258,8 +1258,8 @@
  ],
  "limpeza": {
   "reparacoes_stop": 0,
-  "removidos_sobreposicao": 328,
-  "removidos_duplicados": 70548,
+  "removidos_sobreposicao": 291,
+  "removidos_duplicados": 70696,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },

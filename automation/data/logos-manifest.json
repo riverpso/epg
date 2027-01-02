@@ -44,20 +44,20 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "13ème.Rue.fr": {
+  "ficheiro": "13eme.Rue.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "13ème.rue.fr": {
   "ficheiro": "13eme.rue.fr.png",
   "origem": "convertido",
   "fonte": "https://i.imgur.com/k0DCMTL.png",
   "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
- "20.Minutes.TV.fr": {
-  "ficheiro": "20.Minutes.TV.fr.png",
-  "origem": "convertido",
-  "fonte": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/20_Minutes_TV_IDF_logo_%282023%29.png/960px-20_Minutes_TV_IDF_logo_%282023%29.png",
-  "metodo": "silhueta",
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
@@ -14120,6 +14120,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "AB.Xplore.fr": {
+  "ficheiro": "AB.Xplore.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "AB1.fr": {
   "ficheiro": "AB1.fr.png",
   "origem": "convertido",
@@ -14128,6 +14137,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "AB3.Channel.fr": {
+  "ficheiro": "AB3.Channel.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "ABC.National.Feed.Pacific.us2": {
   "ficheiro": "ABC.us.png",
@@ -15200,6 +15218,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Al Jazeera Intl."
  },
+ "Al.Jazeera.fr": {
+  "ficheiro": "Al.Jazeera.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Al.Jazeera.pt": {
   "ficheiro": "Al.Jazeera.pt.png",
   "origem": "convertido",
@@ -15244,6 +15271,24 @@
   "canonico": "Al.Jazeera.English.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Alaraby.1.fr": {
+  "ficheiro": "Alaraby.1.fr.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Alaraby.1.fr.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "Alaraby.2.fr": {
+  "ficheiro": "Alaraby.2.fr.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Alaraby.2.fr.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Alert.(Static).ca2": {
   "ficheiro": "Alert.-Static-.ca2.png",
@@ -15866,6 +15911,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Arte..fr": {
+  "ficheiro": "Arte..fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Arte.1.br": {
   "ficheiro": "Arte.1.br.png",
   "origem": "partilha",
@@ -15883,6 +15937,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Arte Allemand"
+ },
+ "Arte.Belgique.fr": {
+  "ficheiro": "Arte.Belgique.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Arte.fr": {
   "ficheiro": "Arte.fr.png",
@@ -17342,6 +17405,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "BBC.World.News.fr": {
+  "ficheiro": "BBC.World.News.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "BBC.World.Service.uk": {
   "ficheiro": "BBC.World.Service.uk.png",
   "origem": "convertido",
@@ -17656,6 +17728,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "BFM.Alsace.fr": {
+  "ficheiro": "BFM.Alsace.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "BFM.Business.fr": {
   "ficheiro": "BFM.Business.fr.png",
@@ -18269,6 +18350,33 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Be1.fr": {
+  "ficheiro": "Be1.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "BeCiné.fr": {
+  "ficheiro": "BeCine.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "BeSéries.fr": {
+  "ficheiro": "BeSeries.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Beach.Day.us": {
   "ficheiro": "Beach.Day.us.png",
   "origem": "criado",
@@ -18354,15 +18462,6 @@
   "ficheiro": "Belo.Horizonte-MG..Polishop.br.png",
   "origem": "guardado",
   "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Belo.Horizonte-MG..Polishop.br.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
- "Belo.Horizonte/MG..Premiere.6.br": {
-  "ficheiro": "Belo.Horizonte-MG..Premiere.6.br.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Belo.Horizonte-MG..Premiere.6.br.png",
   "metodo": "",
   "canonico": "",
   "nome_texto": "",
@@ -18727,6 +18826,15 @@
   "canonico": "Bloomberg.HD.us2",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Bloomberg.Europe.fr": {
+  "ficheiro": "Bloomberg.Europe.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Bloomberg.HD.uk": {
   "ficheiro": "Bloomberg.HD.uk.png",
@@ -20906,6 +21014,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "CGTN.Français.fr": {
+  "ficheiro": "CGTN.Francais.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "CGTN.br": {
   "ficheiro": "CGTN.br.png",
   "origem": "convertido",
@@ -22085,6 +22202,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "CNN.fr": {
+  "ficheiro": "CNN.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "CNN.pt": {
   "ficheiro": "CNN.pt.png",
   "origem": "convertido",
@@ -22264,6 +22390,15 @@
   "canonico": "C.SPAN3.us",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "CSTAR.fr": {
+  "ficheiro": "CSTAR.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "CStar.fr": {
   "ficheiro": "CStar.fr.png",
@@ -22742,6 +22877,96 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Canal+.Cinéma(s).fr": {
+  "ficheiro": "Canal-.Cinema-s-.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Canal+.Cinéma.DROM.fr": {
+  "ficheiro": "Canal-.Cinema.DROM.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Canal+.DOCS.fr": {
+  "ficheiro": "Canal-.DOCS.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Canal+.Foot.fr": {
+  "ficheiro": "Canal-.Foot.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Canal+.Grand.Ecran.fr": {
+  "ficheiro": "Canal-.Grand.Ecran.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Canal+.KIDS.fr": {
+  "ficheiro": "Canal-.KIDS.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Canal+.Polynésie.fr": {
+  "ficheiro": "Canal-.Polynesie.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Canal+.Sport.360.fr": {
+  "ficheiro": "Canal-.Sport.360.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Canal+.Sport.fr": {
+  "ficheiro": "Canal-.Sport.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Canal+.fr": {
+  "ficheiro": "Canal-.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Canal.11.HD.pt": {
   "ficheiro": "Canal11.pt.png",
   "origem": "partilha",
@@ -22975,6 +23200,15 @@
   "canonico": "CanalHollywood.pt",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Canal.J.fr": {
+  "ficheiro": "Canal.J.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Canal.M.ca2": {
   "ficheiro": "Canal.M.ca2.png",
@@ -23696,6 +23930,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Chasse.&.Pêche.fr": {
+  "ficheiro": "Chasse.-.Peche.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Chasse.et.Pêche.fr": {
   "ficheiro": "Chasse.et.Peche.fr.png",
   "origem": "convertido",
@@ -24316,6 +24559,42 @@
   "canonico": "Cinevault.Classics.us",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Ciné+.Family.fr": {
+  "ficheiro": "Cine-.Family.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Ciné+.Festival.fr": {
+  "ficheiro": "Cine-.Festival.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Ciné+.Frisson.fr": {
+  "ficheiro": "Cine-.Frisson.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Ciné+.Premier.Belgique.fr": {
+  "ficheiro": "Cine-.Premier.Belgique.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "CinéPop.HD.ca2": {
   "ficheiro": "CinePop.ca2.png",
@@ -26153,6 +26432,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Das.Erste.fr": {
+  "ficheiro": "Das.Erste.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "DasErste.de": {
   "ficheiro": "DasErste.de.png",
   "origem": "convertido",
@@ -26431,6 +26719,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Delicious Eats by Food Network"
+ },
+ "Demain.TV.fr": {
+  "ficheiro": "Demain.TV.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Destination.America.HD.us2": {
   "ficheiro": "Destination.America.us.png",
@@ -27089,6 +27386,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Disney+CineHD"
  },
+ "Disney.Channel+1.fr": {
+  "ficheiro": "Disney.Channel-1.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Disney.Channel.(Pacific).us2": {
   "ficheiro": "Disney.Channel.West.us.png",
   "origem": "partilha",
@@ -27161,6 +27467,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Disney.Channel.fr": {
+  "ficheiro": "Disney.Channel.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Disney.Channel.us": {
   "ficheiro": "Disney.Channel.us.png",
   "origem": "partilha",
@@ -27223,6 +27538,15 @@
   "canonico": "Disney.Junior.us",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Disney.Junior.fr": {
+  "ficheiro": "Disney.Junior.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Disney.Junior.uk": {
   "ficheiro": "Disney.Junior.uk.png",
@@ -27485,6 +27809,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Drive.in.movie.channel.fr": {
+  "ficheiro": "Drive.in.movie.channel.fr.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Drive.in.movie.channel.fr.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
  "Dubaï.TV.fr": {
   "ficheiro": "Dubai.TV.fr.png",
   "origem": "guardado",
@@ -27583,6 +27916,15 @@
   "canonico": "E.br",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "E!.fr": {
+  "ficheiro": "E-.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "E.br": {
   "ficheiro": "E.br.png",
@@ -28016,6 +28358,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "ETB.2.fr": {
+  "ficheiro": "ETB.2.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "ETB1.ON.es": {
   "ficheiro": "ETB1.ON.es.png",
   "origem": "convertido",
@@ -28358,15 +28709,6 @@
   "nome_texto": "",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
- "Enquêtes.Criminelles.24/24.fr": {
-  "ficheiro": "Enquetes.Criminelles.24-24.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Enquetes.Criminelles.24-24.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Enquêtes Criminelles 24/24"
- },
  "Entertainment.Tonight.us": {
   "ficheiro": "Entertainment.Tonight.us.png",
   "origem": "convertido",
@@ -28502,6 +28844,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Eurochannel.fr": {
+  "ficheiro": "Eurochannel.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Euronews.Ingles.pt": {
   "ficheiro": "Euronews.Ingles.pt.png",
   "origem": "guardado",
@@ -28610,6 +28961,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Eurosport.1.fr": {
+  "ficheiro": "Eurosport.1.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Eurosport.1.pt": {
   "ficheiro": "Eurosport1.pt.png",
   "origem": "partilha",
@@ -28645,6 +29005,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Eurosport.2.fr": {
+  "ficheiro": "Eurosport.2.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Eurosport.2.pt": {
   "ficheiro": "Eurosport2.pt.png",
@@ -30887,6 +31256,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "France.3.Corse.Via.Stella.fr": {
+  "ficheiro": "France.3.Corse.Via.Stella.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "France.3.Nouvelle.Aquitaine.fr": {
   "ficheiro": "France.3.fr.png",
   "origem": "partilha",
@@ -30967,6 +31345,15 @@
   "canonico": "franceinfo:.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Franceinfo.fr": {
+  "ficheiro": "Franceinfo.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Free.Movies.Plus.us": {
   "ficheiro": "Free.Movies.Plus.us.png",
@@ -31345,6 +31732,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "GIGS"
+ },
+ "GINX.eSports.TV.fr": {
+  "ficheiro": "GINX.eSports.TV.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "GMA.Life.TV.us": {
   "ficheiro": "GMA.Life.TV.us.png",
@@ -32174,6 +32570,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Gong.Max.fr": {
+  "ficheiro": "Gong.Max.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Good.News.TV.uk": {
   "ficheiro": "Good.News.TV.uk.png",
   "origem": "convertido",
@@ -32444,6 +32849,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "Growing Up Hip Hop We TV"
  },
+ "Guadeloupe.1ère.fr": {
+  "ficheiro": "Guadeloupe.1ere.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Gulf.Coast.Sports.and.Entertainment.Network.us2": {
   "ficheiro": "WVUE-DT3.us_locals1.png",
   "origem": "partilha",
@@ -32488,6 +32902,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Guyane.1ère.fr": {
+  "ficheiro": "Guyane.1ere.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "HANNIBAL.TV.fr": {
   "ficheiro": "HANNIBAL.TV.fr.png",
@@ -33343,6 +33766,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Histoire.fr": {
+  "ficheiro": "Histoire.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Historia.-.Canal.Histoire.ca2": {
   "ficheiro": "Historia.HD.ca2.png",
@@ -34352,15 +34784,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "Incroyables.Transformations.24/24.fr": {
-  "ficheiro": "Incroyables.Transformations.24-24.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Incroyables.Transformations.24-24.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Incroyables Transformations 24/24"
- },
  "Indie.por.M+.es": {
   "ficheiro": "Indie.por.M-.es.png",
   "origem": "convertido",
@@ -34396,6 +34819,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Infosport+.fr": {
+  "ficheiro": "Infosport-.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Ink.Master.us": {
   "ficheiro": "Ink.Master.us.png",
@@ -67544,6 +67976,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "L'Equipe.fr": {
+  "ficheiro": "L-Equipe.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "LA7.CINEMA.it": {
   "ficheiro": "LA7.CINEMA.it.png",
   "origem": "convertido",
@@ -67624,6 +68065,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "LCI.fr": {
+  "ficheiro": "LCI.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "LCP-AN-PS.fr": {
   "ficheiro": "LCP-AN-PS.fr.png",
@@ -67841,6 +68291,24 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "La.Chaîne.Météo.fr": {
+  "ficheiro": "La.Chaine.Meteo.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "La.Chaîne.Parlementaire.fr": {
+  "ficheiro": "La.Chaine.Parlementaire.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "La.Familia.del.Barrio.us": {
   "ficheiro": "La.Familia.del.Barrio.us.png",
   "origem": "partilha",
@@ -67876,6 +68344,24 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "La.Trois.fr": {
+  "ficheiro": "La.Trois.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "La.Une.fr": {
+  "ficheiro": "La.Une.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "La.chaine.l’Équipe.fr": {
   "ficheiro": "La.chaine.lEquipe.fr.png",
@@ -68092,15 +68578,6 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Les.Marseillais.24/24.fr": {
-  "ficheiro": "Les.Marseillais.24-24.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Les.Marseillais.24-24.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Les Marseillais 24/24"
  },
  "Let.s.Make.A.Deal.us": {
   "ficheiro": "Let.s.Make.A.Deal.us.png",
@@ -68578,6 +69055,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "M6.Music.fr": {
+  "ficheiro": "M6.Music.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "M6.fr": {
   "ficheiro": "M6.fr.png",
@@ -72026,6 +72512,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Martinique.1ère.fr": {
+  "ficheiro": "Martinique.1ere.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Mas.adrenalina.us": {
   "ficheiro": "Mas.adrenalina.us.png",
   "origem": "convertido",
@@ -74176,6 +74671,15 @@
   "canonico": "",
   "nome_texto": "",
   "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "Museum.fr": {
+  "ficheiro": "Museum.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Music.Box.Brasil.br": {
   "ficheiro": "Music.Box.Brasil.br.png",
@@ -78128,6 +78632,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "National.Geographic.Wild.fr": {
+  "ficheiro": "National.Geographic.Wild.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "National.Geographic.Wild.uk": {
   "ficheiro": "National.Geographic.Wild.uk.png",
   "origem": "partilha",
@@ -78154,6 +78667,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "National.Geographic.fr": {
+  "ficheiro": "National.Geographic.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "National.Geographic.uk": {
   "ficheiro": "Nat.Geo.uk.png",
@@ -78686,6 +79208,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "NickToons.fr": {
+  "ficheiro": "NickToons.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Nickelodeon+1.fr": {
   "ficheiro": "Nickelodeon.fr.png",
   "origem": "partilha",
@@ -78848,6 +79379,24 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Nickelodéon.Junior.fr": {
+  "ficheiro": "Nickelodeon.Junior.fr-cde82633.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Nickelodéon.fr": {
+  "ficheiro": "Nickelodeon.fr-08e8a7c0.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Nicktoons.uk": {
   "ficheiro": "Nicktoons.uk.png",
   "origem": "convertido",
@@ -78973,6 +79522,15 @@
   "canonico": "Nosey.uk",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Nouvelle-Calédonie.1ère.fr": {
+  "ficheiro": "Nouvelle-Caledonie.1ere.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Nova.es": {
   "ficheiro": "Nova.es.png",
@@ -79162,6 +79720,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "OLPLAY"
+ },
+ "OLTV.fr": {
+  "ficheiro": "OLTV.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "OMNI.Calgary.HD.ca2": {
   "ficheiro": "CHNM.ca.png",
@@ -80396,6 +80963,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Piwi+.fr": {
+  "ficheiro": "Piwi-.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "PixL.us": {
   "ficheiro": "PixL.us.png",
   "origem": "partilha",
@@ -80413,6 +80989,33 @@
   "canonico": "PixL.us",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Planète+.Aventure.fr": {
+  "ficheiro": "Planete-.Aventure.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Planète+.Crime.fr": {
+  "ficheiro": "Planete-.Crime.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Planète+.fr": {
+  "ficheiro": "Planete-.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "PlayTV.br": {
   "ficheiro": "PlayTV.br.png",
@@ -84320,6 +84923,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Polar+.fr": {
+  "ficheiro": "Polar-.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Polishop.br": {
   "ficheiro": "Polishop.br.png",
   "origem": "convertido",
@@ -84337,6 +84949,15 @@
   "canonico": "POLITICSPUNJAB.uk",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Polynésie.1ère.fr": {
+  "ficheiro": "Polynesie.1ere.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Pop.TV.us": {
   "ficheiro": "Pop.TV.us.png",
@@ -85382,6 +86003,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "RMC Sport Live 4"
  },
+ "RMC.Story.fr": {
+  "ficheiro": "RMC.Story.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "RMC.Talk.Info.fr": {
   "ficheiro": "RMC.Talk.Info.fr.png",
   "origem": "criado",
@@ -85408,6 +86038,15 @@
   "canonico": "RMC.WOW..fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "RMC.fr": {
+  "ficheiro": "RMC.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "RMC.it": {
   "ficheiro": "RMC.it.png",
@@ -85580,6 +86219,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": "RTL 102.5"
  },
+ "RTL.9.fr": {
+  "ficheiro": "RTL.9.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "RTL.NITRO.TV.fr": {
   "ficheiro": "RTL.NITRO.TV.fr.png",
   "origem": "guardado",
@@ -85598,6 +86246,33 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "RTL.club.fr": {
+  "ficheiro": "RTL.club.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "RTL.fr": {
+  "ficheiro": "RTL.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "RTL.plug.fr": {
+  "ficheiro": "RTL.plug.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "RTL.pt": {
   "ficheiro": "RTL.pt.png",
   "origem": "original-vodafone",
@@ -85606,6 +86281,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "RTL.tvi.fr": {
+  "ficheiro": "RTL.tvi.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "RTL2.fr": {
   "ficheiro": "RTL2.fr.png",
@@ -85879,15 +86563,6 @@
  },
  "Radio.RTP.Zig.Zag.pt": {
   "ficheiro": "Radio.RTP.Zig.Zag.pt.png",
-  "origem": "original-radio",
-  "fonte": "guardado",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo oficial colorido da estação em logos/original",
-  "nome_texto": ""
- },
- "Radio.Sines.pt": {
-  "ficheiro": "Radio.Sines.pt.png",
   "origem": "original-radio",
   "fonte": "guardado",
   "metodo": "",
@@ -86939,15 +87614,6 @@
   "nome_texto": "",
   "nota": "logótipo guardado na pasta pública, mantido como está"
  },
- "Rotana.Comedy.fr": {
-  "ficheiro": "Rotana.Comedy.fr.png",
-  "origem": "convertido",
-  "fonte": "https://i.imgur.com/IlT8U6S.png",
-  "metodo": "caixa-vazada",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": ""
- },
  "Rotana.Kids.fr": {
   "ficheiro": "Rotana.Kids.fr.png",
   "origem": "guardado",
@@ -87055,6 +87721,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Réunion.1ère.fr": {
+  "ficheiro": "Reunion.1ere.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "S+.HD.pt": {
   "ficheiro": "S.pt.png",
@@ -87812,6 +88487,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "SWR-Fernsehen.fr": {
+  "ficheiro": "SWR-Fernsehen.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "SX3-33.es": {
   "ficheiro": "SX3-33.es.png",
   "origem": "convertido",
@@ -88028,6 +88712,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Science.et.vie.fr": {
+  "ficheiro": "Science.et.vie.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Scientology.Media.Productions.us": {
   "ficheiro": "Scientology.Media.Productions.us.png",
   "origem": "partilha",
@@ -88135,6 +88828,15 @@
   "canonico": "Newsy.us2",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Seasons.fr": {
+  "ficheiro": "Seasons.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "SensingMurder.uk": {
   "ficheiro": "SensingMurder.uk.png",
@@ -88667,6 +89369,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Sky.Cinema.Epics.uk": {
+  "ficheiro": "Sky.Cinema.Epics.uk.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sky.Cinema.Epics.uk.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
  "Sky.Cinema.Family.it": {
   "ficheiro": "Sky.Cinema.Family.it.png",
   "origem": "convertido",
@@ -88684,6 +89395,15 @@
   "canonico": "Sky.Cinema.Adventure.uk",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Sky.Cinema.Favourites.uk": {
+  "ficheiro": "Sky.Cinema.Favourites.uk.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sky.Cinema.Favourites.uk.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "Sky.Cinema.Greats.uk": {
   "ficheiro": "Sky.Cinema.Greats.uk.png",
@@ -93698,15 +94418,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "São.Paulo/SP..ID.HD.³.br": {
-  "ficheiro": "Sao.Paulo-SP..ID.HD.3.br.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sao.Paulo-SP..ID.HD.3.br.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
  "São.Paulo/SP..ID.br": {
   "ficheiro": "Sao.Paulo-SP..ID.br.png",
   "origem": "guardado",
@@ -94598,15 +95309,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "São.Paulo/SP..Tnt.novelas.HD.br": {
-  "ficheiro": "Sao.Paulo-SP..Tnt.novelas.HD.br.png",
-  "origem": "guardado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Sao.Paulo-SP..Tnt.novelas.HD.br.png",
-  "metodo": "",
-  "canonico": "",
-  "nome_texto": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está"
- },
  "São.Paulo/SP..Tnt.novelas.br": {
   "ficheiro": "Sao.Paulo-SP..Tnt.novelas.br.png",
   "origem": "guardado",
@@ -94697,15 +95399,6 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
- "São.Paulo/SP..ZooMoo.HD.br": {
-  "ficheiro": "Sao.Paulo-SP..ZooMoo.br.png",
-  "origem": "partilha",
-  "fonte": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/zoomoo-br.png",
-  "metodo": "",
-  "canonico": "São.Paulo/SP..ZooMoo.br",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "São Paulo/SP  ZooMoo"
- },
  "São.Paulo/SP..ZooMoo.br": {
   "ficheiro": "Sao.Paulo-SP..ZooMoo.br-0bf569d7.png",
   "origem": "em-falta",
@@ -94733,6 +95426,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Série.Club.fr": {
+  "ficheiro": "Serie.Club.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "T+E.ca2": {
   "ficheiro": "T-E.ca2.png",
   "origem": "partilha",
@@ -94750,6 +95452,15 @@
   "canonico": "T18.fr",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "T18..fr": {
+  "ficheiro": "T18..fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "T18.fr": {
   "ficheiro": "T18.fr.png",
@@ -95012,6 +95723,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "TF1.Séries.Films.fr": {
+  "ficheiro": "TF1.Series.Films.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "TF1.fr": {
   "ficheiro": "TF1.fr.png",
   "origem": "convertido",
@@ -95128,6 +95848,15 @@
   "canonico": "TLC.Plus1.uk",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "TLC.France.fr": {
+  "ficheiro": "TLC.France.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "TLC.HD.(Pacific).us2": {
   "ficheiro": "TLC.us.png",
@@ -96749,6 +97478,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "TV5.Monde.FBS.fr": {
+  "ficheiro": "TV5.Monde.FBS.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "TV5.Monde.fr": {
   "ficheiro": "TV5Monde.br.png",
   "origem": "partilha",
@@ -97730,6 +98468,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "That.S.Melody.MCR.uk": {
+  "ficheiro": "That.S.Melody.MCR.uk.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/That.S.Melody.MCR.uk.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
  "That.STVMCR.uk": {
   "ficheiro": "That.STVMCR.uk.png",
   "origem": "criado",
@@ -97765,6 +98512,24 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "That.s.Fabulous.uk": {
+  "ficheiro": "That.s.Fabulous.uk.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/That.s.Fabulous.uk.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
+ },
+ "That.s.Melody.uk": {
+  "ficheiro": "That.s.Melody.uk.png",
+  "origem": "guardado",
+  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/That.s.Melody.uk.png",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "logótipo guardado na pasta pública, mantido como está"
  },
  "That.s.Oldies.uk": {
   "ficheiro": "That.s.Oldies.uk.png",
@@ -98477,6 +99242,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Tiji.fr": {
+  "ficheiro": "Tiji.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "TikTok.Radio.on.Stingray.ca2": {
   "ficheiro": "TikTok.Radio.on.Stingray.ca2.png",
   "origem": "convertido",
@@ -98720,6 +99494,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Toute.L'Histoire.fr": {
+  "ficheiro": "Toute.L-Histoire.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Toute.l'Histoire.fr": {
   "ficheiro": "Toute.l-Histoire.fr.png",
   "origem": "convertido",
@@ -98917,6 +99700,15 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Trek.fr": {
+  "ficheiro": "Trek.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Tribeca.Festival.+.us2": {
   "ficheiro": "Tribeca.Festival.-.us2.png",
@@ -99151,6 +99943,33 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "Télésud.fr": {
+  "ficheiro": "Telesud.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Télétoon+.fr": {
+  "ficheiro": "Teletoon-.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "Télétoon+1.fr": {
+  "ficheiro": "Teletoon-1.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Télétoon.Français.ca2": {
   "ficheiro": "Teletoon.Francais.ca2.png",
@@ -100043,6 +100862,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Ushuaïa.TV.fr": {
+  "ficheiro": "Ushuaia.TV.fr-f404230c.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Utsav.Bharat.uk": {
   "ficheiro": "Utsav.Bharat.uk.png",
   "origem": "convertido",
@@ -100925,6 +101753,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "ViàATV.Martinique.fr": {
+  "ficheiro": "ViaATV.Martinique.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Vme.us": {
   "ficheiro": "Vme.us.png",
   "origem": "convertido",
@@ -100933,6 +101770,24 @@
   "canonico": "",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "VooSport.World1.fr": {
+  "ficheiro": "VooSport.World1.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
+ "VooSport.World2.fr": {
+  "ficheiro": "VooSport.World2.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "Vosges.tv.fr": {
   "ficheiro": "Vosges.tv.fr.png",
@@ -125117,6 +125972,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "Warner.TV.fr": {
+  "ficheiro": "Warner.TV.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "Warner.br": {
   "ficheiro": "Warner.br.png",
   "origem": "partilha",
@@ -126620,6 +127484,15 @@
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
  },
+ "ZDF.fr": {
+  "ficheiro": "ZDF.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
+ },
  "ZOUK.TV.fr": {
   "ficheiro": "ZOUK.TV.fr.png",
   "origem": "guardado",
@@ -126754,15 +127627,6 @@
   "canonico": "Zona.Futbol.us",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
- },
- "Zone.interdite.24/24.fr": {
-  "ficheiro": "Zone.interdite.24-24.fr.png",
-  "origem": "criado",
-  "fonte": "https://raw.githubusercontent.com/riverpso/epg/main/logos/white-logos/Zone.interdite.24-24.fr.png",
-  "metodo": "",
-  "canonico": "",
-  "nota": "logótipo guardado na pasta pública, mantido como está",
-  "nome_texto": "Zone interdite 24/24"
  },
  "Zoo.Moo.us": {
   "ficheiro": "ZooMoo.us.png",
@@ -127168,6 +128032,15 @@
   "canonico": "i24.News.English.us2",
   "nota": "logótipo guardado na pasta pública, mantido como está",
   "nome_texto": ""
+ },
+ "i24news.fr": {
+  "ficheiro": "i24news.fr.png",
+  "origem": "em-falta",
+  "fonte": "",
+  "metodo": "",
+  "canonico": "",
+  "nome_texto": "",
+  "nota": "ficheiro em falta na pasta"
  },
  "iCable.Finance.Info.News.Channel.us": {
   "ficheiro": "iCable.Finance.Info.News.Channel.us.png",
@@ -127743,6 +128616,15 @@
   "metodo": "silhueta",
   "canonico": "Canal.Evasion.ca2",
   "nota": "logótipo guardado na pasta pública, mantido como está",
+  "nome_texto": ""
+ },
+ "Radio.Sines.pt": {
+  "ficheiro": "Radio.Sines.pt.png",
+  "origem": "original-radio",
+  "fonte": "guardado",
+  "metodo": "",
+  "canonico": "",
+  "nota": "logótipo oficial colorido da estação em logos/original",
   "nome_texto": ""
  }
 }

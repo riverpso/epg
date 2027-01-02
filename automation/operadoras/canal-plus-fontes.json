@@ -2,15 +2,15 @@
  "operadora": "canal-plus",
  "ficheiro_saida": "epg-canal-plus.fr.xml.gz",
  "janela": {
-  "inicio": "2027-01-01",
+  "inicio": "2027-01-02",
   "dias": 8
  },
  "canais_grelha": 368,
  "canais_com_programas": 112,
- "programas": 7731,
- "com_resumo": 5022,
- "com_categoria": 7075,
- "com_creditos": 442,
+ "programas": 7185,
+ "com_resumo": 5997,
+ "com_categoria": 6735,
+ "com_creditos": 873,
  "guias_frescas_usadas": [
   "guide-op-canal-plus-batch-00.xml",
   "guide-op-canal-plus-batch-01.xml",
@@ -1474,8 +1474,8 @@
  ],
  "limpeza": {
   "reparacoes_stop": 4,
-  "removidos_sobreposicao": 8,
-  "removidos_duplicados": 470,
+  "removidos_sobreposicao": 7,
+  "removidos_duplicados": 369,
   "removidos_invalidos": 0,
   "cortados_48h": 0
  },
@@ -1494,11 +1494,6 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-03.xml",
-   "estado": "falha-zero-reposta",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-04.xml",
    "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
@@ -1539,12 +1534,7 @@
   },
   {
    "guia": "guide-op-canal-plus-batch-12.xml",
-   "estado": "falha-zero-sem-anterior",
-   "mensagem": "recolha terminou com zero programas"
-  },
-  {
-   "guia": "guide-op-canal-plus-batch-12.xml",
-   "estado": "falha-zero-sem-anterior",
+   "estado": "falha-zero-reposta",
    "mensagem": "recolha terminou com zero programas"
   },
   {

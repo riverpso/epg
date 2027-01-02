@@ -2,13 +2,13 @@
  "nos": {
   "grelha": 164,
   "canais": 164,
-  "programas": 38085,
+  "programas": 38156,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "1+1 International",
-    "hora": "13:35",
+    "hora": "16:55",
     "titulo": "SydOrenky - SydorEnky"
    },
    {
@@ -18,15 +18,15 @@
    },
    {
     "canal": "TVE 24h",
-    "hora": "12:00",
-    "titulo": "Diario 24h"
+    "hora": "13:55",
+    "titulo": "Telediario 1"
    }
   ]
  },
  "digi": {
   "grelha": 89,
   "canais": 88,
-  "programas": 27486,
+  "programas": 24476,
   "sobreposicoes": 0,
   "em_falta": [
    {
@@ -126,42 +126,42 @@
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "12:39",
-    "titulo": "À Descoberta da Gastronomia Portuguesa Com Neven"
+    "hora": "11:44",
+    "titulo": "ComTradição"
    },
    {
     "canal": "360 TuneBox",
-    "hora": "20:00",
-    "titulo": "DJ Mixes premiere"
+    "hora": "21:00",
+    "titulo": "Nite Sides"
    },
    {
     "canal": "A Bola TV",
-    "hora": "10:00",
-    "titulo": "A Bola da Manhã"
+    "hora": "11:00",
+    "titulo": "Ride"
    }
   ]
  },
  "vodafone": {
   "grelha": 161,
   "canais": 161,
-  "programas": 46164,
+  "programas": 40630,
   "sobreposicoes": 0,
   "em_falta": [],
   "exemplos": [
    {
     "canal": "24Kitchen",
-    "hora": "12:39",
-    "titulo": "À Descoberta da Gastronomia Portuguesa Com Neven"
+    "hora": "11:44",
+    "titulo": "ComTradição"
    },
    {
     "canal": "A Bola TV",
-    "hora": "10:00",
-    "titulo": "A Bola da Manhã"
+    "hora": "11:00",
+    "titulo": "Ride"
    },
    {
     "canal": "AMC",
-    "hora": "12:15",
-    "titulo": "Jogos de Poder - O Atentado"
+    "hora": "11:19",
+    "titulo": "Assassinos"
    }
   ]
  }

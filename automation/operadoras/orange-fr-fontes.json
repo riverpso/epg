@@ -2,15 +2,15 @@
  "operadora": "orange-fr",
  "ficheiro_saida": "epg-orange.fr.xml.gz",
  "janela": {
-  "inicio": "2027-01-01",
+  "inicio": "2027-01-02",
   "dias": 8
  },
  "canais_grelha": 397,
- "canais_com_programas": 208,
- "programas": 16206,
- "com_resumo": 11668,
- "com_categoria": 14686,
- "com_creditos": 366,
+ "canais_com_programas": 206,
+ "programas": 16461,
+ "com_resumo": 12970,
+ "com_categoria": 15022,
+ "com_creditos": 1036,
  "guias_frescas_usadas": [],
  "ausencias_fonte_pais": [
   {
@@ -182,7 +182,6 @@
   "2STV.sn@SD": "pool",
   "6ter.fr@SD": "pool",
   "13emeRue.fr@SD": "pool",
-  "20MinutesTV.fr@SD": "pool",
   "24Horas.es@SD": "pool",
   "AB1.fr@SD": "pool",
   "ABolaTV.pt@SD": "pool",
@@ -328,7 +327,6 @@
   "RMCStory.fr@SD": "pool",
   "RotanaCinemaEgypt.eg@SD": "pool",
   "RotanaClassic.sa@SD": "pool",
-  "RotanaComedy.sa@SD": "pool",
   "RTG.mx@SD": "pool",
   "RTI1.ci@SD": "pool",
   "RTL9.lu@SD": "pool",
@@ -382,7 +380,7 @@
   "RTPInternacional.pt@SD": "pool"
  },
  "fontes_contadas": {
-  "pool": 208
+  "pool": 206
  },
  "canais_fora": [
   {
@@ -744,6 +742,11 @@
    "canal": "2M MONDE",
    "id": "2MMonde.ma@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
+   "canal": "20 MINUTES TV IDF",
+   "id": "20MinutesTV.fr@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
    "canal": "ALARABY TELEVISION",
@@ -1161,6 +1164,11 @@
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
   },
   {
+   "canal": "ROTANA COMEDY",
+   "id": "RotanaComedy.sa@SD",
+   "razao": "sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
+  },
+  {
    "canal": "ROTANA DRAMA",
    "id": "RotanaDrama.sa@SD",
    "razao": "sem correspondência no pool reconstruído e sem programas datados na recolha fresca nem no pool reconstruído na janela de 8 dias"
@@ -1336,7 +1344,7 @@
   "removidos_sobreposicao": 0,
   "removidos_duplicados": 0,
   "removidos_invalidos": 0,
-  "cortados_48h": 2
+  "cortados_48h": 1
  },
  "nomes_duplicados_resolvidos": [],
  "recusa_registada": "chaines-tv.orange.fr: recolha recusada; mensagens lidas: \"ERR: socket hang up\", \"timeout of 30000ms exceeded\" e HTTP 451 (resposta vazia) do rp-ott-mediation-tv.woopic.com. Programas datados dos mesmos canais a partir do pool.",
